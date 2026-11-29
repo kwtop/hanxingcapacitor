@@ -4,7 +4,6 @@ import { comparisonProduct } from '../../data/comparisonPhotography';
 import { polishedProducts } from '../../data/imagePolish';
 import type { Product } from '../../data/site';
 import { siteVisual } from '../../data/satechiSite';
-import Cbb65Samples from './Cbb65Samples.astro';
 import SiteImage from './SiteImage.astro';
 import BrochurePhoto from './BrochurePhoto.astro';
 interface Props { product: Product; }
@@ -22,7 +21,9 @@ const heading = { CBB60:'A cylindrical format for motor run duty', CBB61:'A comp
     <BrochurePhoto name="cbb61-leads" zoom label="CBB61 wire-lead format" sizes="calc(100vw - 32px)"><h3>Wire leads</h3><p>Specify lead length and the connector.</p></BrochurePhoto>
   </div>
 
+</section> : product.code === 'CBB65' ? <section class="ss-product-story ss-product-story--text" id="product-overview" aria-labelledby="product-overview-title">
+  <h2 id="product-overview-title">{heading}</h2><p>{product.intro}</p>
 </section> : <section class="ss-product-story" id="product-overview" aria-labelledby="product-overview-title">
-  <figure class="co-product-study">{product.code === 'CBB65' ? <Cbb65Samples /> : <SiteImage src={visual.src} alt={visual.alt} />}</figure>
+  <figure class="co-product-study"><SiteImage src={visual.src} alt={visual.alt} /></figure>
   <div><h2 id="product-overview-title">{heading}</h2><p>{product.intro}</p></div>
 </section>}

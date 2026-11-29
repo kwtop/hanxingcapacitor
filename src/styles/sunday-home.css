@@ -258,8 +258,8 @@ body.sunday-site .su-header .mobile-submenu-symbol{transform:none!important}
 body.sunday-site .su-header .mobile-submenu-symbol::before{transform:none!important}
 body.sunday-site .su-header .mobile-submenu-toggle[aria-expanded="true"] .mobile-submenu-symbol::after{transform:rotate(0)!important}
 body.sunday-site .su-header .su-mobile-inquiry{display:block;margin:16px 0 8px;padding:12px 20px;border-radius:99px;background:var(--su-accent);color:#fff!important;text-align:center;font-weight:600}
-body.sunday-site .su-header .menu-toggle.is-open .menu-toggle-lines>span:first-child{transform:translateY(4px) rotate(45deg)!important}
-body.sunday-site .su-header .menu-toggle.is-open .menu-toggle-lines>span:last-child{transform:translateY(-4px) rotate(-45deg)!important}
+body.sunday-site .su-header .menu-toggle.is-open .menu-toggle-lines>span:first-child{transform:rotate(45deg)!important}
+body.sunday-site .su-header .menu-toggle.is-open .menu-toggle-lines>span:last-child{transform:rotate(-45deg)!important}
 .sunday-site .su-guide-copy a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:767px){.sunday-site .su-hero:not(.su-hero--closing){min-height:100svh}
 .sunday-site .su-footer-nav a{padding-block:9px}}

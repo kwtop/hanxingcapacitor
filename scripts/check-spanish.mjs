@@ -23,7 +23,7 @@ for(const path of [...paths,'/thank-you/']){
   if(expected!==actual&&optionLabels[normal(source)]!==actual)errors.push({path,source:normal(source),expected,actual});
   if(/[a-z]{3}/i.test(normal(source))&&!dictionary[normal(source)]&&normal(source)===actual&&source!=='English'&&source!=='Español'&&!/^[\w.-]+@[\w.-]+$/.test(normal(source)))unknown.set(normal(source),path);
  }
- for(const attr of ['alt','aria-label','placeholder','title']){
+ for(const attr of ['alt','aria-label','placeholder','title','data-label']){
   const a=en('['+attr+']').toArray(),b=es('['+attr+']').toArray();if(a.length!==b.length)errors.push(path+': '+attr+' count');
   for(let i=0;i<Math.min(a.length,b.length);i++){
    const source=en(a[i]).attr(attr),actual=es(b[i]).attr(attr);if(normal(tr(source))!==normal(actual))errors.push({path,attribute:attr,source,actual});

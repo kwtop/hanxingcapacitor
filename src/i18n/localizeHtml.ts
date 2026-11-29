@@ -31,7 +31,7 @@ export function localizeHtml(html:string,sourcePath:string) {
   $('html').attr('lang','es');
   $('*').each((_,node)=>{
     const element=$(node);
-    for(const key of ['alt','aria-label','placeholder','title','data-noun']){
+    for(const key of ['alt','aria-label','placeholder','title','data-noun','data-label']){
       const value=element.attr(key);if(value)element.attr(key,spanishText(value));
     }
   });

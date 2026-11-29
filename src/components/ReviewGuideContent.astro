@@ -25,7 +25,7 @@ const { sections } = Astro.props;
         {section.tables && <div class:list={['review-guide-tables', { 'has-two-tables': section.tables.length === 2 }]}>
           {section.tables.map(table => <div class="review-guide-table-wrap" tabindex="0" role="region" aria-label={table.caption}><table class="review-guide-table">
             <caption>{table.caption}</caption>
-            <thead><tr>{table.headers.map(header => <th scope="col">{header}</th>)}</tr></thead>
+            <thead><tr>{table.headers.map(header => <th scope="col" class:list={{ unit: header.includes('µ') }}>{header}</th>)}</tr></thead>
             <tbody>{table.rows.map(row => <tr>{row.map((cell, index) => index === 0
               ? <th scope="row">{typeof cell === 'string' ? cell : <a href={cell.href}>{cell.text}</a>}</th>
               : <td data-label={table.headers[index]}>{typeof cell === 'string' ? cell : <a href={cell.href}>{cell.text}</a>}</td>)}</tr>)}</tbody>

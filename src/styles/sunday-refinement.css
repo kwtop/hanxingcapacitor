@@ -11,7 +11,22 @@ body.sunday-site:not(#hx){
   --accent:var(--su-brand);--accent-hover:var(--su-brand-hover);--accent-active:var(--su-brand-hover);
   --su-muted:#4d545b;
   --su-radius:8px;--su-control-radius:6px;--su-photo-radius:var(--su-radius);
+  --su-graphite:#18222c;
 }
+/* 0. One text family: the legacy type tokens resolve to Inter, which Sunday pages never load, so labels fell back to a system font. */
+body.sunday-site:not(#hx):not(#hx2){
+  --font-body:var(--su-font);
+  --type-body-font:var(--type-body-weight) var(--type-body-size)/var(--type-body-leading) var(--su-font);
+  --type-small-font:var(--type-small-weight) var(--type-small-size)/var(--type-small-leading) var(--su-font);
+  --type-caption-font:var(--type-caption-weight) var(--type-caption-size)/var(--type-caption-leading) var(--su-font);
+  --type-navigation-font:var(--type-navigation-weight) var(--type-navigation-size)/var(--type-navigation-leading) var(--su-font);
+  --type-button-font:var(--type-button-weight) var(--type-button-size)/var(--type-button-leading) var(--su-font);
+  --type-label-font:var(--type-label-weight) var(--type-label-size)/var(--type-label-leading) var(--su-font);
+  --type-data-font:var(--type-data-weight) var(--type-data-size)/var(--type-data-leading) var(--su-font);
+  --type-specification-font:var(--type-specification-weight) var(--type-specification-size)/var(--type-specification-leading) var(--su-font);
+}
+/* The series-help disclosure matches its sibling checklist disclosure (it used the Inter h4 token). */
+body.sunday-site:not(#hx):not(#hx2) #main .rfq-application-help>summary{font:600 20px/1.4 var(--su-heading)}
 
 /* 1. Contrast */
 body.sunday-site:not(#hx) .hx-language a{color:inherit}
@@ -43,13 +58,13 @@ body.sunday-site:not(#hx) .su-home-contact-panel .su-inquiry select{background:#
 
 /* 5a. One radius scale: 8px surfaces and media, 6px controls */
 body.sunday-site:not(#hx) :is(.su-series-card,.su-factory-image,.su-oem-photo,.su-home-contact-panel,.su-company-photo,.su-guide-images,.su-hero--closing,.su-wall-tile,.su-photo-story-image){border-radius:var(--su-radius)!important}
-body.sunday-site:not(#hx) #main :is(.product-card,.compare-wrap,.pdr-main-photo,.pdr-detail-photo,.pdr-section,.hvr-section,.hvr-overview,.hvr-comparison-wrap,.hvr-hero-photo,.hvr-fit-image,.hvr-sample-photo,.hvr-review-photo,.hvr-comparison,.inquiry-callout,.ss-documents-band,.ss-featured-guide,.ss-featured-guide-image,.contact-focused-form,.co-guide-visual,.ss-resource-cover,.ss-factory-visual,.zi-photo,.zi-about-film,.co-product-study,.ss-editorial-visual,.ss-inquiry-visual,.oe-feature-media,.oe-hero-media,.oe-product-photo,.media-image,.video-frame,.resource-photo-open,.visit-gallery-image,.procurement-route-photo,.procurement-approval-steps li,.procurement-dispatch-photo,.application-card-image,.sample-library-card,.su-inner-hero figure,.zi-about-hero>figure,.ss-product-story figure,.ss-product-applications figure,.ss-factory-intro figure,figure img,a>img){border-radius:var(--su-radius)!important}
+body.sunday-site:not(#hx) #main :is(.product-card,.compare-wrap,.pdr-main-photo,.pdr-detail-photo,.hvr-section,.hvr-overview,.hvr-comparison-wrap,.hvr-hero-photo,.hvr-fit-image,.hvr-sample-photo,.hvr-review-photo,.hvr-comparison,.inquiry-callout,.ss-documents-band,.ss-featured-guide,.ss-featured-guide-image,.contact-focused-form,.co-guide-visual,.ss-resource-cover,.ss-factory-visual,.zi-photo,.zi-about-film,.co-product-study,.ss-editorial-visual,.ss-inquiry-visual,.oe-feature-media,.oe-hero-media,.oe-product-photo,.media-image,.video-frame,.resource-photo-open,.visit-gallery-image,.procurement-route-photo,.procurement-approval-steps li,.procurement-dispatch-photo,.application-card-image,.sample-library-card,.su-inner-hero figure,.zi-about-hero>figure,.ss-product-story figure,.ss-product-applications figure,.ss-factory-intro figure,figure img,a>img){border-radius:var(--su-radius)!important}
 body.sunday-site:not(#hx) :is(.su-action,.su-footer-quote,.su-mobile-inquiry,.button:not(.header-cta),.pdr-button,.pdr-secondary,.hvr-button,.hvr-secondary,.card-link,.context-link,.oe-link,.catalog-series-link,.hvr-series-link,.sample-evidence-action,.inquiry-callout-button,.filter-chip,select,input:not([type=checkbox]):not([type=radio]),textarea){border-radius:var(--su-control-radius)!important}
 body.sunday-site:not(#hx) .su-inquiry-field{border-radius:var(--su-radius)!important}
 
-/* 5b. Orange is reserved for inquiry actions */
-body.sunday-site:not(#hx) :is(.header-cta,.su-footer-quote,.su-mobile-inquiry,.su-inquiry .su-action,.inquiry-callout-button,.contact-focused-form button[type=submit],#main a:is([href^="/contact/"],[href^="/request-a-quote/"]):is(.button,.pdr-button,.hvr-button,.su-action)){background:var(--su-cta)!important;border-color:var(--su-cta)!important;color:#fff!important}
-body.sunday-site:not(#hx) :is(.header-cta,.su-footer-quote,.su-mobile-inquiry,.su-inquiry .su-action,.inquiry-callout-button,.contact-focused-form button[type=submit],#main a:is([href^="/contact/"],[href^="/request-a-quote/"]):is(.button,.pdr-button,.hvr-button,.su-action)):hover{background:var(--su-cta-hover)!important;border-color:var(--su-cta-hover)!important}
+/* 5b. Orange is reserved for inquiry actions (English and /es/ inquiry links alike) */
+body.sunday-site:not(#hx) :is(.header-cta,.su-footer-quote,.su-mobile-inquiry,.su-inquiry .su-action,.inquiry-callout-button,.contact-focused-form button[type=submit],#main a:is([href^="/contact/"],[href^="/request-a-quote/"],[href^="/es/contact/"],[href^="/es/request-a-quote/"]):is(.button,.pdr-button,.hvr-button,.su-action)){background:var(--su-cta)!important;border-color:var(--su-cta)!important;color:#fff!important}
+body.sunday-site:not(#hx) :is(.header-cta,.su-footer-quote,.su-mobile-inquiry,.su-inquiry .su-action,.inquiry-callout-button,.contact-focused-form button[type=submit],#main a:is([href^="/contact/"],[href^="/request-a-quote/"],[href^="/es/contact/"],[href^="/es/request-a-quote/"]):is(.button,.pdr-button,.hvr-button,.su-action)):hover{background:var(--su-cta-hover)!important;border-color:var(--su-cta-hover)!important}
 
 /* Historical inner rules use `body.sunday-site.sunday-inner #main .x.y!important`; match them with a second id-level guard. */
 body.sunday-site:not(#hx):not(#hx2) #main :is(.button,.button.secondary,.pdr-button,.pdr-secondary,.hvr-button,.hvr-secondary,.hvr-guide,.card-link,.context-link,.oe-link,.catalog-series-link,.hvr-series-link,.sample-evidence-action,.filter-chip,select,textarea,input:not([type=checkbox]):not([type=radio])){border-radius:var(--su-control-radius)!important}
@@ -63,9 +78,10 @@ body.sunday-site:not(#hx):not(#hx2) #main :is(.pdr-specifications,.pdr-variant-s
 body.sunday-site:not(#hx):not(#hx2) #main :is(.pdr-specifications,.pdr-variant-summary) dd{font-size:15px}
 body.sunday-site:not(#hx):not(#hx2) #main :is(.pdr-note,.sample-evidence-note){font-size:14px!important}
 
-/* 7. Calmer display type: the headings were tracked very tight (-0.04em); a little air reads more considered. */
-body.sunday-site:not(#hx) :is(h1,h2){letter-spacing:-.025em!important}
-body.sunday-site:not(#hx) h3{letter-spacing:-.015em!important}
+/* 7. Calmer display type: the headings were tracked very tight (-0.04em); a little air reads more considered.
+   Optical tracking: about -0.024em at 54px, -0.02em at 40px and -0.01em at 24px, so card titles keep their word spaces. */
+body.sunday-site:not(#hx) :is(h1,h2),body.sunday-site:not(#hx):not(#hx2) #main :is(h1,h2){letter-spacing:calc(.6px - .035em)!important}
+body.sunday-site:not(#hx) h3,body.sunday-site:not(#hx):not(#hx2) #main h3{letter-spacing:-.015em!important}
 
 /* 8. Quiet, consistent image feedback on linked photographs. */
 body.sunday-site:not(#hx) :is(.su-series-card,.su-factory-image,.su-customer-photo a,.su-oem-photo,.product-card) img{transition:transform .5s cubic-bezier(.22,1,.36,1)}
@@ -75,11 +91,18 @@ body.sunday-site:not(#hx) :is(.su-series-card,.su-factory-image,.su-customer-pho
 /* 9. Catalogue numerals: lining, tabular figures for every rating, dimension and table value. */
 body.sunday-site:not(#hx) :is(td,th,dd,.su-series-values,.catalog-voltage,.pdr-hero dd,.hvr-comparison){font-variant-numeric:lining-nums tabular-nums}
 body.sunday-site:not(#hx):not(#hx2) #main :is(table thead th,.pdr-specifications dt,.pdr-variant-summary dt){font-size:12.5px!important;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#4d545b}
+/* Unit symbols are case-sensitive: uppercase would turn µF into ΜF. */
+body.sunday-site:not(#hx):not(#hx2) #main table thead th.unit{text-transform:none;letter-spacing:.02em}
+/* Comparison table: voltage ranges stay on one line, and the series link shares its row's text baseline. */
+body.sunday-site:not(#hx):not(#hx2) #main .compare-table td:nth-child(5){white-space:nowrap}
+body.sunday-site:not(#hx):not(#hx2) #main .compare-table tbody :is(th,td){vertical-align:baseline}
 
 /* 10. One cool steel scale: sections #e9eef3, cards #f2f5f8 with a hairline, replacing ~10 near-identical greys. */
 body.sunday-site:not(#hx){--su-steel:#e9eef3;--su-surface:#f2f5f8;--su-border:#d9e0e7}
 body.sunday-site:not(#hx) :is(.su-factory-overview,.visit-gallery,.su-home-contact-panel){background:var(--su-steel)!important}
-body.sunday-site:not(#hx):not(#hx2) #main :is(.oe-collection,.oe-reading,#specifications,.hvr-overview,.hvr-comparison-wrap,.inquiry-callout){background:var(--su-steel)!important}
+body.sunday-site:not(#hx):not(#hx2) #main :is(.oe-collection,.oe-reading,#specifications,.hvr-overview,.hvr-comparison-wrap,.inquiry-callout,.catalog-comparison){background:var(--su-steel)!important}
+/* A full-width inquiry band meets the section above it on a hairline: no rounded corners or white strip at the page edge. */
+body.sunday-site:not(#hx):not(#hx2) #main .inquiry-callout:not(.inquiry-callout-contained){border-radius:0!important;margin-top:0!important;border-top:1px solid var(--su-border)!important}
 body.sunday-site:not(#hx) :is(.su-series-card,.su-series-label){background:var(--su-surface)!important}
 body.sunday-site:not(#hx) .su-series-card{border:1px solid var(--su-border)}
 body.sunday-site:not(#hx):not(#hx2) #main :is(.product-card,.pdr-detail-photo,.co-guide-visual,.photo-detail){background:var(--su-surface)!important}
@@ -92,13 +115,13 @@ body.sunday-site:not(#hx):not(#hx2) #main .app-card .card-body{padding:20px 0 0!
 body.sunday-site:not(#hx):not(#hx2) #main .app-card h2{font-size:24px!important;margin-bottom:8px}
 @media(max-width:700px){body.sunday-site:not(#hx):not(#hx2) #main .application-directory .grid.two{grid-template-columns:1fr;gap:40px}}
 
-/* 12. About exhibitions: heading above one even row of four booth photographs instead of two 320px tiles beside empty space. */
-body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition{display:block}
-body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition .zi-short-copy{margin-bottom:28px}
-body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition-pair{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;justify-content:stretch}
+/* 12. About exhibitions: the heading beside the two booth photographs not already on the homepage, kept near their 457px source width. */
+body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 56px;align-items:start}
+body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition .zi-short-copy{margin:0}
+body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition-pair{display:grid;grid-template-columns:repeat(2,minmax(0,380px));gap:16px;justify-content:stretch}
 body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition-pair .zi-photo{margin:0;aspect-ratio:4/3;overflow:hidden}
 body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition-pair img{width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:800px){body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(max-width:800px){body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition{grid-template-columns:1fr}body.sunday-site:not(#hx):not(#hx2) #main .zi-exhibition-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 
 /* 13. Resources documents band: a ruled link row on the page background, not another grey box after the guide list. */
 body.sunday-site:not(#hx):not(#hx2) #main .ss-documents-band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;background:none!important;border:0;border-top:1px solid var(--su-border);border-bottom:1px solid var(--su-border);border-radius:0!important;padding:32px 0!important}
@@ -123,8 +146,6 @@ body.sunday-site.sunday-inner:not(#hx):not(#hx2) #main h1{font-size:clamp(38px,3
 
 /* 16. Product pages. */
 @media(min-width:1024px){
-  /* CBB65 single/dual samples: two square photographs at a readable size, not two 200px crops. */
-  body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story:has(.co-dual-samples){grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px}
   /* A single application reads as one compact row instead of a half-page image beside one line. */
   body.sunday-site:not(#hx):not(#hx2) #main .ss-product-applications:has(.pdr-applications>li:only-child){grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}
   body.sunday-site:not(#hx):not(#hx2) #main .ss-product-applications:has(.pdr-applications>li:only-child)>figure img{aspect-ratio:3/2!important}
@@ -134,10 +155,6 @@ body.sunday-site.sunday-inner:not(#hx):not(#hx2) #main h1{font-size:clamp(38px,3
   body.sunday-site:not(#hx):not(#hx2) #main .zi-purchase-layout .pdr-purchase-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;margin-top:0}
   body.sunday-site:not(#hx):not(#hx2) #main .zi-purchase-layout .pdr-purchase-list>div{padding:20px 0 24px;border-top:1px solid var(--su-border);border-bottom:0}
 }
-body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story .co-dual-samples img{aspect-ratio:1!important;height:auto!important;object-fit:cover}
-body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story .co-dual-samples figcaption{text-align:left;padding:12px 0 0;font-size:14px;font-weight:600;color:var(--su-ink,#16181b);background:none}
-body.sunday-site:not(#hx):not(#hx2) #main .co-product-study:has(.co-dual-samples),body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story .co-dual-samples figure{background:none!important;overflow:visible}
-body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story .co-dual-samples figcaption{font-family:inherit}
 body.sunday-site:not(#hx):not(#hx2) #main .zi-purchase-layout .pdr-purchase-list>div{align-content:start;gap:8px}
 
 /* 17. Application detail pages: sections sit on the page, separated by hairlines; the comparison table is the only framed object. */
@@ -165,3 +182,64 @@ body.sunday-site:not(#hx):not(#hx2) #main .contact-focused-details address stron
 body.sunday-site:not(#hx) .su-series-label{display:flex;flex-direction:column}
 body.sunday-site:not(#hx) .su-series-values{margin-top:auto!important}
 body.sunday-site:not(#hx) .su-series-label>p{margin-bottom:20px}
+
+/* 19. Touch forms: controls under 16px make iOS Safari zoom the page on focus. */
+@media (max-width:767px),(pointer:coarse){
+  body.sunday-site:not(#hx):not(#hx2) :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]),select,textarea){font-size:16px!important}
+}
+/* Photographs page on phones: a title without an introduction should not sit 150px above the filters. */
+@media(max-width:767px){
+  body.sunday-site:not(#hx):not(#hx2) #main .review-photo-library .compact-page-hero{padding-bottom:16px!important}
+  body.sunday-site:not(#hx):not(#hx2) #main .review-photo-library .compact-page-hero h1:last-child{margin-bottom:0!important}
+}
+
+/* 20. Catalogue cards: left-aligned like a spec sheet, ratings on a hairline, a quiet text link at the foot; no empty band mid-card. */
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .card-body{padding:20px 20px 16px!important;text-align:left!important;align-items:stretch!important;align-self:stretch!important;width:auto!important;max-width:none!important}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card :is(.catalog-series-title,.catalog-series-duty,.card-title,.card-title a,.catalog-purpose,.catalog-ratings,.catalog-ratings>div,dt,dd,dd span){text-align:left!important}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .card-title{margin:0 0 2px!important;font-size:24px!important}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-series-duty{display:block;font-size:14px!important;color:var(--su-muted)}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-purpose{min-height:0!important;margin:12px 0 0!important;font-size:14px!important;line-height:1.5}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-ratings{margin:16px 0 4px!important;padding-top:14px!important;border-top:1px solid var(--su-border)!important;display:grid;gap:6px!important;justify-items:stretch}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-ratings>div{display:flex!important;flex-wrap:wrap;justify-content:flex-start!important;align-items:baseline!important;gap:0 10px}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-ratings dt:not(.visually-hidden){flex:0 0 100%;margin:4px 0 0!important;font-size:12px!important;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--su-muted)}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-ratings :is(dd,dd span){font-size:15px!important;font-weight:500;color:var(--su-ink,#16181b)}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-series-link{margin-top:auto!important;align-self:flex-start!important;justify-content:flex-start!important;border:0!important;background:none!important;box-shadow:none!important;padding:0!important;color:var(--su-brand)!important;font-weight:600}
+body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-series-link::after{content:"\2192";margin-left:8px;transition:transform .2s}
+@media(hover:hover){body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-series-link:hover::after{transform:translateX(3px)}}
+@media(max-width:600px){
+  body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .card-body{padding:14px 14px 10px!important}
+  body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .card-title{font-size:21px!important}
+  body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-purpose{display:none}
+  body.sunday-site:not(#hx):not(#hx2) #main .series-catalog .product-card .catalog-ratings :is(dd,dd span){font-size:14px!important}
+}
+/* Home series cards share the same left-aligned layout. */
+body.sunday-site:not(#hx) .su-series-label{text-align:left!important;padding:20px 20px 22px!important}
+body.sunday-site:not(#hx) .su-series-label>p{margin:2px 0 20px!important;font-size:14px;color:var(--su-muted)}
+body.sunday-site:not(#hx) .su-series-values{justify-items:start;text-align:left!important;gap:4px!important;padding-top:14px!important;border-top:1px solid var(--su-border)!important;font-weight:500}
+@media(max-width:600px){body.sunday-site:not(#hx) .su-series-label{padding:14px 14px 16px!important}body.sunday-site:not(#hx) .su-series-values{font-size:14px!important}}
+
+/* 21. CBB65 overview without photographs: the samples are shown once, in the sample records below. */
+body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story--text{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 64px;align-items:start}
+body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story--text>h2{margin:0!important;text-wrap:wrap}
+body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story--text>p{margin:0;max-width:40em;font-size:18px;line-height:1.65;color:var(--su-muted)}
+@media(max-width:800px){body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story--text{grid-template-columns:1fr}body.sunday-site:not(#hx):not(#hx2) #main .ss-product-story--text>p{font-size:16px}}
+
+/* Small notes under the hero ratings were tracked at -0.77px. */
+body.sunday-site:not(#hx):not(#hx2) #main .pdr-hero dd small{letter-spacing:0!important}
+
+/* 22. Section rules are straight lines (a radius on a bottom border curls its ends). */
+body.sunday-site:not(#hx):not(#hx2) #main .pdr-section{border-radius:0!important}
+
+/* 23. About: the product-supply photograph is cropped like the other inner-page photographs. */
+body.sunday-site:not(#hx):not(#hx2) #main .zi-company-batch{margin:0;overflow:hidden}
+body.sunday-site:not(#hx):not(#hx2) #main .zi-company-batch img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+
+/* 24. OEM sample terms: introduction and action on the left, the three terms as a ruled list on the right. */
+@media(min-width:1024px){
+  body.sunday-site:not(#hx):not(#hx2) #main .oem-suite .oe-terms-layout{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto auto 1fr;gap:24px 64px}
+  body.sunday-site:not(#hx):not(#hx2) #main .oem-suite .oe-terms-layout>h2{grid-column:1;grid-row:1;margin:0!important}
+  body.sunday-site:not(#hx):not(#hx2) #main .oem-suite .oe-terms-layout>p{grid-column:1;grid-row:2;margin:0}
+  body.sunday-site:not(#hx):not(#hx2) #main .oem-suite .oe-terms-layout>.oe-records{grid-column:2;grid-row:1/4}
+  body.sunday-site:not(#hx):not(#hx2) #main .oem-suite .oe-terms-layout>.oe-terms-link{grid-column:1;grid-row:3;align-self:start;margin-top:8px}
+  body.sunday-site:not(#hx):not(#hx2) #main .oem-suite .oe-records>div:first-child{border-top:0;padding-top:0}
+}

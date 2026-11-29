@@ -1,13 +1,12 @@
 ---
 import BrochurePhoto from './BrochurePhoto.astro';
-import FactoryMedia from './FactoryMedia.astro';
+import { interiorPhotography } from '../../data/interiorPhotography';
 import InquiryCallout from '../InquiryCallout.astro';
 import AboutVisitGallery from '../sunday/AboutVisitGallery.astro';
 import AboutHeroVideo from '../sunday/AboutHeroVideo.astro';
 import AboutChatContacts from '../sunday/AboutChatContacts.astro';
-import { customerVisits } from '../../data/customerVisits';
 import { PUBLIC_BRAND_NAME, PUBLIC_HEADQUARTERS_ADDRESS, PUBLIC_FACTORY_ADDRESS, PUBLIC_COMPANY_RELATIONSHIP, PUBLIC_OFFICE_MOBILE, PUBLIC_OFFICE_PHONE, PUBLIC_COMPANY_NAME, PUBLIC_EMAIL } from '../../data/site';
-const exhibitionVisits = customerVisits.filter(photo => photo.id === 'exhibition-group' || photo.id === 'sample-discussion');
+const supplyPhoto = interiorPhotography.packing;
 ---
 <article class="procurement-page zi-about">
   <section class="zi-about-hero container">
@@ -49,15 +48,14 @@ const exhibitionVisits = customerVisits.filter(photo => photo.id === 'exhibition
       <p>We supply CBB60, CBB61 and CBB65 run capacitors and CD60 start capacitors for pumps, fans, refrigeration and other single-phase motor circuits.</p>
       <a class="card-link" href="/oem/">Explore custom labels and packaging</a>
     </div>
-    <FactoryMedia name="batch" class="zi-company-batch" />
+    <figure class="zi-photo zi-company-batch"><img src={supplyPhoto.src} srcset={supplyPhoto.srcset} sizes="(max-width: 800px) calc(100vw - 32px), 44vw" alt={supplyPhoto.alt} width={supplyPhoto.width} height={supplyPhoto.height} loading="lazy" decoding="async" /></figure>
   </section>
 
   <section class="zi-section container zi-exhibition" aria-labelledby="zi-exhibition-title">
     <div class="zi-short-copy"><h2 id="zi-exhibition-title">Exhibitions</h2></div>
     <div class="zi-exhibition-pair">
-      <BrochurePhoto name="exhibition-meeting" sizes="(max-width: 600px) min(320px, calc(100vw - 48px)), 320px" />
-      <BrochurePhoto name="exhibition-products" sizes="(max-width: 600px) min(320px, calc(100vw - 48px)), 320px" />
-      {exhibitionVisits.map(photo => <figure class="zi-photo"><img src={photo.src} srcset={photo.srcset} sizes="(max-width: 700px) calc(50vw - 24px), 320px" alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" /></figure>)}
+      <BrochurePhoto name="exhibition-meeting" sizes="(max-width: 800px) calc(50vw - 24px), 320px" />
+      <BrochurePhoto name="exhibition-products" sizes="(max-width: 800px) calc(50vw - 24px), 320px" />
     </div>
   </section>
 

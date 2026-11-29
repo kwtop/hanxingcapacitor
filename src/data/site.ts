@@ -205,6 +205,6 @@ export const primaryNav = [
   { label: 'Applications', href: '/applications/', children: applications.map((a) => ({ label: a.shortName, href: applicationHref(a) })) },
   { label: 'OEM & quality', href: '/oem-quality/', children: oemNavigation },
   { label: 'Resources', href: '/resources/', children: resourceSections },
-  { label: 'About US', href: '/about/', children: [] },
+  { label: 'About us', href: '/about/', children: [] },
 ];
 
