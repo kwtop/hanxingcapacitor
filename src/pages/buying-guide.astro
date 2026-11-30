@@ -5,6 +5,7 @@ const useEditorial = usesEditorialPresentation(Astro.url.pathname);
 import RefinedPhoto from '../components/satechi-preview/RefinedPhoto.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import InquiryCallout from '../components/InquiryCallout.astro';
+import BuyerGuideCollection from '../components/sunday/BuyerGuideCollection.astro';
 import '../styles/resource-hubs.css';
 import '../styles/resource-editorial.css';
 import SelectionAssistant from '../components/SelectionAssistant';
@@ -27,7 +28,7 @@ const requestTemplate = [
   <div class="rfq-field-guide review-rfq-page buying-hub resource-suite">
     <section class="rfq-hero" aria-labelledby="rfq-title"><div class="container">
       <p class="breadcrumbs"><a href="/">Home</a> / <a href="/resources/">Resources</a> / Buying &amp; shipping</p>
-      <div class="rfq-hero-copy"><h1 id="rfq-title">Ordering motor capacitors</h1>{useEditorial && <p class="ss-media-lead">From the first model request to sample approval, order terms and carrier handover.</p>}</div>
+      <div class="rfq-hero-copy"><h1 id="rfq-title">Ordering motor capacitors</h1>{useEditorial && <p class="ss-media-lead">From the first model request to sample approval, order terms and carrier handover.</p>}<a class="button secondary" href="#buyer-guides">Browse buyer guides</a></div>
       {useEditorial && <RefinedPhoto name="buying-inquiry" eager />}
     </div></section>
     <section class="rfq-message" id="rfq-template" aria-labelledby="rfq-template-title"><div class="container">
@@ -37,6 +38,7 @@ const requestTemplate = [
         <InquiryCallout contained />
       </div>
     </div></section>
+    <BuyerGuideCollection />
     <section class="rfq-field-notes" aria-labelledby="rfq-notes-title"><div class="container">
       <p class="technical-body-copy">Use the online form for written requirements and send photos or drawings by <a href="/contact/">email or WhatsApp</a>. If you have already submitted the form, include your inquiry reference with the files.</p>
       <details class="buying-checklist-help"><summary id="rfq-notes-title">Help completing the checklist</summary>

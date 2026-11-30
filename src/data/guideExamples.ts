@@ -1,4 +1,4 @@
-export type PhotoExample = { src: string; alt: string; title: string; text: string; focus?: string; zoom?: number; showLabelDetail?: boolean; original?: boolean };
+export type PhotoExample = { src: string; alt: string; title: string; text: string; focus?: string; zoom?: number; showLabelDetail?: boolean; original?: boolean; retouch?: false };
 
 const cbb65Label: PhotoExample = {
   src: '/images/real/cbb65-2.jpg',

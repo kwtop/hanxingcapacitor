@@ -1,0 +1,152 @@
+---
+import GuideCover from '../satechi-preview/GuideCover.astro';
+import { buyerGuides, guideHref } from '../../data/guides';
+
+const featured = buyerGuides.find(guide => guide.buyerGuideOrder === 2);
+const articles = buyerGuides.filter(guide => guide !== featured);
+---
+
+<section class="buyer-guides" id="buyer-guides" aria-labelledby="buyer-guides-title">
+  <div class="container">
+    <h2 id="buyer-guides-title">Buyer guides</h2>
+    {featured && (
+      <a class="buyer-guide-feature" href={guideHref(featured)} aria-labelledby="buyer-guide-feature-title">
+        <GuideCover slug={featured.slug} sizes="(max-width: 720px) calc(100vw - 40px), (max-width: 1440px) 54vw, 700px" />
+        <div class="buyer-guide-feature-copy">
+          <h3 id="buyer-guide-feature-title">{featured.buyerCardTitle ?? featured.title}</h3>
+          <p>{featured.summary}</p>
+          <span class="buyer-guide-feature-action">Read the guide</span>
+        </div>
+      </a>
+    )}
+    <ul class="buyer-guide-grid">
+      {articles.map(guide => (
+        <li>
+          <a class="buyer-guide-card" href={guideHref(guide)} aria-labelledby={`buyer-guide-${guide.slug}`}>
+            <GuideCover slug={guide.slug} sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 1030px) 46vw, (max-width: 1440px) 28vw, 410px" />
+            <h3 id={`buyer-guide-${guide.slug}`}>{guide.buyerCardTitle ?? guide.title}</h3>
+            <p>{guide.summary}</p>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .buyer-guides {
+    padding-block: clamp(48px, 6vw, 92px);
+    scroll-margin-top: 100px;
+    background: var(--resource-paper, #f2f3f4);
+  }
+
+  .buyer-guides h2 {
+    margin: 0 0 clamp(24px, 3vw, 40px);
+  }
+
+  .buyer-guide-feature,
+  .buyer-guide-card {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .buyer-guide-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    margin-bottom: clamp(40px, 5.5vw, 80px);
+    align-items: center;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #fff;
+  }
+
+  .buyer-guide-feature-copy {
+    padding: clamp(24px, 4.2vw, 64px);
+  }
+
+  .buyer-guide-feature h3 {
+    margin: 0 0 16px;
+    font-size: clamp(25px, 3vw, 40px);
+    line-height: 1.12;
+    max-width: 20ch;
+  }
+
+  .buyer-guide-feature p,
+  .buyer-guide-card p {
+    max-width: 46ch;
+    margin: 0;
+    color: var(--su-muted, #555e66);
+    overflow-wrap: anywhere;
+  }
+
+  .buyer-guide-feature-action {
+    display: inline-block;
+    margin-top: 22px;
+    color: var(--su-accent, #b85508);
+    font-weight: 600;
+  }
+
+  .buyer-guides :global(.co-guide-visual) {
+    height: auto;
+    aspect-ratio: 3 / 2;
+  }
+
+  .buyer-guides .buyer-guide-feature :global(.co-guide-visual) {
+    border-radius: 0;
+  }
+
+  .buyer-guides :global(.co-guide-visual > img) {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  .buyer-guide-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(36px, 4vw, 60px) clamp(20px, 2.4vw, 36px);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .buyer-guide-card {
+    display: grid;
+    gap: 12px;
+  }
+
+  .buyer-guide-card h3 {
+    margin: 0;
+    font-size: clamp(20px, 2vw, 25px);
+    line-height: 1.22;
+  }
+
+  .buyer-guide-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .buyer-guide-card:hover h3,
+  .buyer-guide-feature:hover .buyer-guide-feature-action {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .buyer-guides a:focus-visible {
+    outline: 2px solid var(--su-accent, #b85508);
+    outline-offset: 5px;
+  }
+
+  @media (max-width: 1030px) {
+    .buyer-guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 720px) {
+    .buyer-guide-feature { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    .buyer-guide-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

@@ -253,5 +253,171 @@
     "published": "/images/real/cbb65-dual-run-7.jpg",
     "source": "原始素材\\全系电容照片\\CBB65\\7.jpg",
     "treatment": "Original file; CSS close-up only. SHA256 F8822BC9B6F2F925FE390C0F9D51631435C17BA8C80E75CDAD3D6EF97F2087CE. Shows a 50+5 µF sample, not current supply approval."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/buyer-guides-20261130/supplier-qualification-1536.webp",
+    "source": "Supplied motor capacitor photographs listed in the references.",
+    "references": [
+      {
+        "file": "/images/real/cbb60-hanxing-wired.jpg",
+        "sha256": "1e4e671548be5fb2d702ff0c2bd4493d4ef39f9affaf3907a260ccf84bac2b63"
+      },
+      {
+        "file": "/images/real/cbb65-4.jpg",
+        "sha256": "100a6b371d5567c9725f53a1774e4f05db81f2a95912a050c763ee2c144bbe61"
+      }
+    ],
+    "imageGenOutputSha256": "3d454312b83a981239c42f9c4ef61329848619fc570930d6b4a4643d7d7eee0c",
+    "treatment": "ImageGen editorial cover based on the supplied reference photos. WebP widths are 480, 800, 1280 and 1536 pixels."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/buyer-guides-20261130/cbb60-mounted-dimensions-1536.webp",
+    "source": "Supplied motor capacitor photographs listed in the references.",
+    "references": [
+      {
+        "file": "/images/product-samples/sample-2.webp",
+        "sha256": "561515d901c6996adcd50d9121bd3f5990d11e051163c6190e1f514ab06d3bd5"
+      }
+    ],
+    "imageGenOutputSha256": "e96b313ca97e3b900aeffce557f20e09079adacde8c736cb559cfcbc2c3a989f",
+    "treatment": "ImageGen editorial cover based on the supplied reference photos. WebP widths are 480, 800, 1280 and 1536 pixels."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/buyer-guides-20261130/cbb61-wire-and-spade-1536.webp",
+    "source": "Supplied motor capacitor photographs listed in the references.",
+    "references": [
+      {
+        "file": "/images/real/cbb61-leads-10.jpg",
+        "sha256": "031c2d91a0145d1068757433eb2586e90a039092089666637e4535f1f6bfb42d"
+      },
+      {
+        "file": "/images/product-samples/sample-17.webp",
+        "sha256": "8bcdb7303f54be59cf2203774e18314eb066b8690d4feb6c4f588235e1290aad"
+      }
+    ],
+    "imageGenOutputSha256": "42fad3def73ad5f64204788e806b6a73477f3c624fb7b4988f413a9614f4b2c0",
+    "treatment": "ImageGen editorial cover based on the supplied reference photos. WebP widths are 480, 800, 1280 and 1536 pixels."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/buyer-guides-20261130/cbb65-hvac-specifications-1536.webp",
+    "source": "Supplied motor capacitor photographs listed in the references.",
+    "references": [
+      {
+        "file": "/images/real/cbb65-4.jpg",
+        "sha256": "100a6b371d5567c9725f53a1774e4f05db81f2a95912a050c763ee2c144bbe61"
+      },
+      {
+        "file": "/images/real/cbb65-dual-run-7.jpg",
+        "sha256": "f8822bc9b6f2f925fe390c0f9d51631435c17ba8c80e75cdad3d6ef97f2087ce"
+      }
+    ],
+    "imageGenOutputSha256": "0d943b1846d42f4cc3d62393a450f99c3016cdc061b18d801eb757a182878dc6",
+    "treatment": "ImageGen editorial cover based on the supplied reference photos. WebP widths are 480, 800, 1280 and 1536 pixels."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/buyer-guides-20261130/cd60-replacement-1536.webp",
+    "source": "Supplied motor capacitor photographs listed in the references.",
+    "references": [
+      {
+        "file": "/images/product-samples/sample-37.webp",
+        "sha256": "805afc31b459062de162170ca430acfb4d25485382758f3c214f1b435d5055f4"
+      },
+      {
+        "file": "/images/real/cd60-nmd-300uf-250vac.jpg",
+        "sha256": "2925eac98cd23bbacf49b9f5834f52c61e16a1f05a5669135674c4f7e5e8d948"
+      }
+    ],
+    "imageGenOutputSha256": "9c7062f35084061dd1ea3dc3fd3970e890fbc95b1716ffc562bf616584282240",
+    "treatment": "ImageGen editorial cover based on the supplied reference photos. WebP widths are 480, 800, 1280 and 1536 pixels."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/buyer-guides-20261130/engineering-change-approval-1536.webp",
+    "source": "Supplied motor capacitor photographs listed in the references.",
+    "references": [
+      {
+        "file": "/images/real/cbb61-leads-10.jpg",
+        "sha256": "031c2d91a0145d1068757433eb2586e90a039092089666637e4535f1f6bfb42d"
+      },
+      {
+        "file": "/images/product-samples/sample-17.webp",
+        "sha256": "8bcdb7303f54be59cf2203774e18314eb066b8690d4feb6c4f588235e1290aad"
+      }
+    ],
+    "imageGenOutputSha256": "7cea4ecaefa9ae787f865dcec89707bc826efcb71320a83bcccd5393a341e978",
+    "treatment": "ImageGen editorial cover based on the supplied reference photos. WebP widths are 480, 800, 1280 and 1536 pixels."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/buyer-guides-20261130/private-label-packaging-1536.webp",
+    "source": "Supplied motor capacitor photographs listed in the references.",
+    "references": [
+      {
+        "file": "/images/real/cbb65-4.jpg",
+        "sha256": "100a6b371d5567c9725f53a1774e4f05db81f2a95912a050c763ee2c144bbe61"
+      },
+      {
+        "file": "/images/process-source-20261026/22-blue-cartons.jpg",
+        "sha256": "adec77a739b0967f35f422ff5e07deb38b2463fd1f47a70c2ffc9cd775b6e587"
+      }
+    ],
+    "imageGenOutputSha256": "0e8d092838228043edede34e79ff2a865964e0d4583e35efe6013e15a35c096a",
+    "treatment": "ImageGen editorial cover based on the supplied reference photos. WebP widths are 480, 800, 1280 and 1536 pixels."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/buyer-guides-20261130/motor-run-qualification-1536.webp",
+    "source": "Supplied motor capacitor photographs listed in the references.",
+    "references": [
+      {
+        "file": "/images/real/cbb60-hanxing-wired.jpg",
+        "sha256": "1e4e671548be5fb2d702ff0c2bd4493d4ef39f9affaf3907a260ccf84bac2b63"
+      },
+      {
+        "file": "/images/product-samples/sample-2.webp",
+        "sha256": "561515d901c6996adcd50d9121bd3f5990d11e051163c6190e1f514ab06d3bd5"
+      }
+    ],
+    "imageGenOutputSha256": "545d749504ba98a3f1d32d470258085d94fdaedebf9a19f88a0a55e9d079604f",
+    "treatment": "ImageGen editorial cover based on the supplied reference photos. WebP widths are 480, 800, 1280 and 1536 pixels."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/buyer-guides-20261130/motor-start-qualification-1536.webp",
+    "source": "Supplied motor capacitor photographs listed in the references.",
+    "references": [
+      {
+        "file": "/images/product-samples/sample-37.webp",
+        "sha256": "805afc31b459062de162170ca430acfb4d25485382758f3c214f1b435d5055f4"
+      },
+      {
+        "file": "/images/cd60-presentation-20261110/guide-800.webp",
+        "sha256": "8e4855e6078f4abd383a65ba79e46a9f13c5f95ff1cb09f5dcf71fb370443f69"
+      }
+    ],
+    "imageGenOutputSha256": "f1ebcb8b4cf0421fa53e766bf6d1bc269cd88d995d0ed1b826819e4dd9e256db",
+    "treatment": "ImageGen editorial cover based on the supplied reference photos. WebP widths are 480, 800, 1280 and 1536 pixels."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/resource-guides-20261129/cbb65-shipment-packing-1536.webp",
+    "source": "Original Hanxing CBB65 sample and retail box photograph and supplied photograph of Hanxing CBB65 shipping cartons.",
+    "references": [
+      {
+        "file": "/images/real/cbb65-4.jpg",
+        "sha256": "100a6b371d5567c9725f53a1774e4f05db81f2a95912a050c763ee2c144bbe61"
+      },
+      {
+        "file": "/images/process-source-20261026/22-blue-cartons.jpg",
+        "sha256": "adec77a739b0967f35f422ff5e07deb38b2463fd1f47a70c2ffc9cd775b6e587"
+      }
+    ],
+    "imageGenOutputSha256": "463c5501f67387ae7dfcdee8e97b8c0571a80b33107dcdbcb0c4a635c6bb5ef7",
+    "treatment": "ImageGen editorial packing scene with the CBB65 sample, retail carton and a shipping carton containing boxed units. The image is delivered as WebP at widths of 480, 800, 1280 and 1536 pixels."
   }
 ]

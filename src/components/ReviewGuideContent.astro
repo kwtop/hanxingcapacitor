@@ -40,11 +40,15 @@ const { sections } = Astro.props;
         </div>}
       </div>
       {section.photos && <div class:list={['review-guide-photos', { 'has-three-photos': section.photos.length === 3, 'photos-before': section.photoPlacement === 'before' }]}>
-        {section.photos.map(photo => <figure class="review-guide-photo" data-source-kind={getGuidePhotoRetouch(photo.src)?.sourceKind}>
-          <button class="resource-photo-open" type="button" data-resource-photo={getGuidePhotoRetouch(photo.src)?.fullSrc ?? (photo.original ? zoomImageUrl(photo.src) : getFramedPhotography(photo.src)?.fullSrc ?? zoomImageUrl(photo.src))} data-photo-zoom aria-label={`Enlarge ${photo.title}`}><PhotoDetail src={photo.src} alt={photo.alt} original={photo.original} presentation={getGuidePhotoRetouch(photo.src)} complete /></button>
-          {photo.showLabelDetail && <div class:list={['review-label-detail',{'has-retouched-label':!!getGuidePhotoRetouch(photo.src)}]}><img src={getGuidePhotoRetouch(photo.src)?.src ?? displayImageUrl(photo.src)} alt="Close view of a CBB65 label marked 20 µF ±5%, 450 VAC and 50/60 Hz." width={getGuidePhotoRetouch(photo.src)?.width ?? 2000} height={getGuidePhotoRetouch(photo.src)?.height ?? 2000} loading="lazy" /></div>}
-          <figcaption><h3>{photo.title}</h3><p>{photo.text}</p></figcaption>
-        </figure>)}
+        {section.photos.map(photo => {
+          const presentation = photo.retouch === false ? undefined : getGuidePhotoRetouch(photo.src);
+          const zoomSrc = presentation?.fullSrc ?? (photo.original ? undefined : getFramedPhotography(photo.src)?.fullSrc) ?? zoomImageUrl(photo.src);
+          return <figure class="review-guide-photo" data-source-kind={presentation?.sourceKind}>
+            <button class="resource-photo-open" type="button" data-resource-photo={zoomSrc} data-photo-zoom aria-label={`Enlarge ${photo.title}`}><PhotoDetail src={photo.src} alt={photo.alt} original={photo.original} presentation={presentation} complete /></button>
+            {photo.showLabelDetail && <div class:list={['review-label-detail',{'has-retouched-label':!!presentation}]}><img src={presentation?.src ?? displayImageUrl(photo.src)} alt="Close view of a CBB65 label marked 20 µF ±5%, 450 VAC and 50/60 Hz." width={presentation?.width ?? 2000} height={presentation?.height ?? 2000} loading="lazy" /></div>}
+            <figcaption><h3>{photo.title}</h3><p>{photo.text}</p></figcaption>
+          </figure>;
+        })}
       </div>}
     </div>
   </section>)}

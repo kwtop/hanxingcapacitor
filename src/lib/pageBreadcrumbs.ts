@@ -9,7 +9,9 @@ export function pageBreadcrumbs(path: string, title: string, canonical: string) 
   if (sections[first] && path !== `/${first}/`) entries.push({ name: sections[first], path: `/${first}/` });
   if (['/buying-guide/', '/faq/'].includes(path)) entries.push({ name: 'Resources', path: '/resources/' });
   const guide = guides.find(g => path === `/resources/${g.slug}/`);
-  if (guide) entries.push(guide.slug === 'motor-capacitor-order-shipment-checklist' ? { name: 'Buying & shipping', path: '/buying-guide/' } : { name: 'Technical guides', path: '/resources/articles/' });
+  if (guide) entries.push(guide.buyerGuideOrder !== undefined || guide.slug === 'motor-capacitor-order-shipment-checklist'
+    ? { name: 'Buying & shipping', path: '/buying-guide/' }
+    : { name: 'Technical guides', path: '/resources/articles/' });
   if (procurement[path]) entries.push({ name: 'OEM & quality', path: '/oem-quality/' });
   if (['/factory/packing-and-dispatch/', '/factory/process-gallery/'].includes(path)) entries.push({ name: 'Manufacturing & quality', path: '/factory/' });
   entries.push({ name: ({ '/resources/articles/': 'Technical guides', '/buying-guide/': 'Buying & shipping', '/faq/': 'Buyer FAQ' } as Record<string,string>)[path] || procurement[path] || title.split(' | ')[0], path });
