@@ -26,7 +26,7 @@
     "/resources/cbb60-water-pump-capacitor-selection/": "2026-11-12",
     "/resources/well-irrigation-pump-capacitor-control-box/": "2026-11-12",
     "/resources/fan-blower-motor-capacitor-selection/": "2026-11-12",
-    "/resources/washing-machine-motor-capacitor-selection/": "2026-11-12",
+    "/resources/washing-machine-motor-capacitor-selection/": "2026-12-02",
     "/resources/read-motor-capacitor-label/": "2026-11-12",
     "/resources/capacitance-voltage-guide/": "2026-11-12",
     "/resources/dimensions-terminals-mounting/": "2026-11-12",
@@ -44,15 +44,17 @@
     "/terms/": "2026-11-12",
     "/buying-guide/": "2026-11-12",
     "/factory/packing-and-dispatch/": "2026-11-12",
-    "/products/cbb60-motor-run-capacitor/": "2026-11-18",
+    "/products/cbb60-motor-run-capacitor/": "2026-12-02",
     "/products/cbb61-fan-capacitor/": "2026-11-18",
     "/products/cbb65-air-conditioner-capacitor/": "2026-11-18",
-    "/products/": "2026-11-12",
+    "/products/": "2026-12-02",
     "/applications/": "2026-11-12",
     "/factory/": "2026-11-18",
     "/resources/motor-capacitor-manufacturers-china/": "2026-11-19",
     "/resources/china-motor-capacitor-suppliers-pumps-fans-hvac/": "2026-11-19",
     "/resources/wholesale-motor-capacitors-china/": "2026-11-19",
-    "/resources/wholesale-motor-capacitors-resale-private-label/": "2026-11-19"
+    "/resources/wholesale-motor-capacitors-resale-private-label/": "2026-11-19",
+    "/products/washing-machine-capacitors/": "2026-12-02",
+    "/applications/appliances-and-small-motors/": "2026-12-02"
   }
 }

@@ -1,0 +1,16 @@
+---
+import { washingMachineProduct } from '../data/washingMachineCapacitors';
+import SiteImage from './satechi-preview/SiteImage.astro';
+import '../styles/washing-machine-capacitors.css';
+---
+
+<a class="washer-product-card" href={washingMachineProduct.path} aria-labelledby="washer-card-title">
+  <figure class="washer-lineup">
+    <SiteImage src={washingMachineProduct.image} alt={washingMachineProduct.imageAlt} sizes="(max-width: 650px) calc(100vw - 40px), 360px" />
+  </figure>
+  <div class="washer-card-copy">
+    <h2 id="washer-card-title">{washingMachineProduct.title}</h2>
+    <p>View wired CBB60A samples marked 28 µF and 28 + 14 µF at 250 VAC.</p>
+    <span>View product</span>
+  </div>
+</a>

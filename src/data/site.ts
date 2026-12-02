@@ -1,5 +1,6 @@
 import { oemNavigation } from './oemNavigation';
 import { companyProfile, companyRelationship } from './company';
+import { washingMachineProduct } from './washingMachineCapacitors';
 
 export const SITE_NAME = 'Hanxing Capacitor';
 export const PUBLIC_BRAND_NAME = companyProfile.brand.name;
@@ -201,7 +202,11 @@ export const resourceSections = [
 
 export const primaryNav = [
   { label: 'Home', href: '/', children: [] },
-  { label: 'Products', href: '/products/', children: [...products.map((p) => ({ label: `${p.code} · ${p.seriesDescription}`, href: productHref(p) })), { label: 'Sample photographs', href: '/products/photographs/' }] },
+  { label: 'Products', href: '/products/', children: [
+    ...products.map(p => ({ label: `${p.code} · ${p.seriesDescription}`, href: productHref(p) })),
+    { label: washingMachineProduct.title, href: washingMachineProduct.path },
+    { label: 'Sample photographs', href: '/products/photographs/' },
+  ] },
   { label: 'Applications', href: '/applications/', children: applications.map((a) => ({ label: a.shortName, href: applicationHref(a) })) },
   { label: 'OEM & quality', href: '/oem-quality/', children: oemNavigation },
   { label: 'Resources', href: '/resources/', children: resourceSections },

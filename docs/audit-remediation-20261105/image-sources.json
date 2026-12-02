@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-10T01:33:02.117Z",
+  "generatedAt": "2026-12-02T06:25:15.164Z",
   "sourceFilesUnchanged": true,
   "records": [
     {
@@ -511,6 +511,58 @@
       "sourceHeight": 1080,
       "zoomSrc": "/images/webp-delivery-20261105/test-area-d3bb884-zoom.webp",
       "zoomBytes": 135624,
+      "lossless": false
+    },
+    {
+      "originalSrc": "/images/real/washing-machine-capacitors/washer-capacitor-lineup.jpg",
+      "sourceSha256": "015d8d3a01494e4aa6fee94b7e99de7a5d50505e4d76773e41988fe71555536e",
+      "sourceBytes": 183812,
+      "sourceWidth": 1280,
+      "sourceHeight": 1707,
+      "zoomSrc": "/images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-zoom.webp",
+      "zoomBytes": 233358,
+      "lossless": false
+    },
+    {
+      "originalSrc": "/images/real/washing-machine-capacitors/washer-cbb60a-28-14.jpg",
+      "sourceSha256": "e48c45e7cbdb02d04e36d3e26bfb458427ef76125f7b9965761eadf61fd4ceef",
+      "sourceBytes": 282807,
+      "sourceWidth": 1280,
+      "sourceHeight": 1707,
+      "zoomSrc": "/images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-zoom.webp",
+      "zoomBytes": 1202392,
+      "lossless": true,
+      "decodedPixelsMatch": true
+    },
+    {
+      "originalSrc": "/images/real/washing-machine-capacitors/washer-cbb60a-28.jpg",
+      "sourceSha256": "95c13d9ef0b863e404ef37cfad969eda74efacad8350be0dac5449a8f8e72dd3",
+      "sourceBytes": 361056,
+      "sourceWidth": 1280,
+      "sourceHeight": 1707,
+      "zoomSrc": "/images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-zoom.webp",
+      "zoomBytes": 1310118,
+      "lossless": true,
+      "decodedPixelsMatch": true
+    },
+    {
+      "originalSrc": "/images/real/washing-machine-capacitors/washer-cylindrical-case.jpg",
+      "sourceSha256": "f3316ec36139f777af569eda8197f47e26a829ad52c879e959316742a4f5aa1f",
+      "sourceBytes": 315216,
+      "sourceWidth": 1280,
+      "sourceHeight": 1707,
+      "zoomSrc": "/images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-zoom.webp",
+      "zoomBytes": 473862,
+      "lossless": false
+    },
+    {
+      "originalSrc": "/images/real/washing-machine-capacitors/washer-mounting-ears.jpg",
+      "sourceSha256": "7fd0767ae9788214fecccf8fb685a4df537440d9796d57898708ca861b0977c4",
+      "sourceBytes": 354404,
+      "sourceWidth": 1280,
+      "sourceHeight": 1707,
+      "zoomSrc": "/images/webp-delivery-20261105/washer-mounting-ears-b252124-zoom.webp",
+      "zoomBytes": 527692,
       "lossless": false
     },
     {

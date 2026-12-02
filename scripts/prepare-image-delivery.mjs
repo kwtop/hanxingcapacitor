@@ -34,13 +34,14 @@ for (const url of [...inputs].sort()) {
   const slug = path.basename(url, path.extname(url)) + '-' + hash(Buffer.from(url)).slice(0, 7);
   const base = '/images/webp-delivery-20261105/' + slug;
   const lossless = url === '/images/real/cbb61-leads-10.jpg';
+  const losslessZoom = lossless || url.startsWith('/images/real/washing-machine-capacitors/washer-cbb60a-');
   const native = await sharp(input).rotate().png().toBuffer();
   const nativeMeta = await sharp(native).metadata();
   const widths = [...new Set([480, 800, 1280, 1536].map(w => Math.min(w, nativeMeta.width)))];
   for (const width of widths) await sharp(native).resize({ width, withoutEnlargement: true }).webp({ quality: 88, lossless, effort: 4 }).toFile(path.join(publicRoot, `${base}-${width}.webp`));
   for (const width of [160, 240, 320]) await sharp(native).resize({ width, withoutEnlargement: true }).webp({ quality: 82, effort: 4 }).toFile(path.join(publicRoot, `${base}-thumb-${width}.webp`));
   const zoomSrc = `${base}-zoom.webp`;
-  await sharp(native).webp({ lossless, quality: 92, effort: 4 }).toFile(path.join(publicRoot, zoomSrc));
+  await sharp(native).webp({ lossless: losslessZoom, quality: 92, effort: 4 }).toFile(path.join(publicRoot, zoomSrc));
   const width = widths.filter(w => w <= 1280).at(-1) || widths[0];
   registry[url] = {
     src: `${base}-${width}.webp`, srcset: widths.map(w => `${base}-${w}.webp ${w}w`).join(', '),
@@ -50,10 +51,10 @@ for (const url of [...inputs].sort()) {
     zoomSrc, originalSrc: url,
   };
   let decodedPixelsMatch;
-  if (lossless) decodedPixelsMatch = hash(await sharp(input).rotate().raw().toBuffer()) === hash(await sharp(path.join(publicRoot, zoomSrc)).raw().toBuffer());
-  if (lossless && !decodedPixelsMatch) throw new Error('Lossless source-pixel check failed: ' + url);
+  if (losslessZoom) decodedPixelsMatch = hash(await sharp(input).rotate().raw().toBuffer()) === hash(await sharp(path.join(publicRoot, zoomSrc)).raw().toBuffer());
+  if (losslessZoom && !decodedPixelsMatch) throw new Error('Lossless source-pixel check failed: ' + url);
   if (hash(await fs.readFile(file)) !== hash(input)) throw new Error('Source changed: ' + url);
-  records.push({ originalSrc: url, sourceSha256: hash(input), sourceBytes: input.length, sourceWidth: meta.width, sourceHeight: meta.height, zoomSrc, zoomBytes: (await fs.stat(path.join(publicRoot, zoomSrc))).size, lossless, decodedPixelsMatch });
+  records.push({ originalSrc: url, sourceSha256: hash(input), sourceBytes: input.length, sourceWidth: meta.width, sourceHeight: meta.height, zoomSrc, zoomBytes: (await fs.stat(path.join(publicRoot, zoomSrc))).size, lossless: losslessZoom, decodedPixelsMatch });
 }
 // Existing product presentation images already have responsive WebPs; add real small thumbnails.
 const comparisons = JSON.parse(await fs.readFile(path.join(root, 'src/data/comparisonPhotography.generated.json'), 'utf8'));

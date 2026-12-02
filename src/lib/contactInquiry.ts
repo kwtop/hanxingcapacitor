@@ -1,5 +1,6 @@
 import {t,localHref,isSpanish} from '../i18n/client';
 import {trackingContext} from './siteTracking';
+import { washingMachineProduct, washingMachineSampleRatings, washingMachineSamples } from '../data/washingMachineCapacitors';
 type Reference={series:string;text:string};
 const seriesPaths:Record<string,string>={CBB60:'cbb60-motor-run-capacitor',CBB61:'cbb61-fan-capacitor',CBB65:'cbb65-air-conditioner-capacitor',CD60:'cd60-start-capacitor'};
 const purposes:Record<string,string>={quote:'A quotation',documents:'Datasheets or drawings',samples:'Samples',oem:'OEM / private label',packing:'Packing and delivery','after-sales':'Help with an existing order'};
@@ -29,6 +30,10 @@ export function initContactInquiry(){
   const params=new URLSearchParams(location.search),requestedSeries=params.get('series')||'';
   const configurations:Record<string,Reference>=JSON.parse(form.dataset.configurations||'{}'),photos:Record<string,Reference>=JSON.parse(form.dataset.photoReferences||'{}'),guides:Record<string,string>=JSON.parse(form.dataset.guides||'{}');
   const configurationId=params.get('configuration')||'',photoId=params.get('photo')||'',guideId=params.get('guide')||'',applicationId=params.get('application')||'',requestId=params.get('request')||'';
+  const washerProduct = params.get('product') === washingMachineProduct.slug;
+  const washerSample = washerProduct ? washingMachineSamples.find(sample => sample.id === configurationId) : undefined;
+  const { model, voltage, tolerance, frequency } = washingMachineSampleRatings;
+  const washerSampleReference = washerSample ? [model, washerSample.capacitance, voltage, tolerance, frequency].join(' · ') : '';
   const configuration=Object.hasOwn(configurations,configurationId)?configurations[configurationId]:null,photo=Object.hasOwn(photos,photoId)?photos[photoId]:null;
   const series=Object.hasOwn(seriesPaths,requestedSeries)?requestedSeries:params.has('series')||photo?.series==='Additional samples'?'unknown':'CBB60';
   const guide=Object.hasOwn(guides,guideId)?guides[guideId]:'',application=Object.hasOwn(applications,applicationId)?applications[applicationId]:null,purpose=Object.hasOwn(purposes,requestId)?purposes[requestId]:'';
@@ -36,12 +41,23 @@ export function initContactInquiry(){
   function syncReferences(){
     const selected=[...form!.querySelectorAll<HTMLInputElement>('[name=products]:checked')].map(input=>input.value);
     const hasConfiguration=!!configuration&&configuration.series===series&&selected.includes(series),hasPhoto=!!photo&&(photo.series===series&&selected.includes(series)||photo.series==='Additional samples'&&selected.includes('unknown'));
-    context=[hasConfiguration?`Sample reference: ${configuration!.text}`:'',hasPhoto?`Photograph: ${photo!.text}`:'',application?`Application: ${application.name}`:'',guide?`Guide: ${guide}`:'',purpose?`Request: ${purpose}`:''].filter(Boolean);
-    referenceIds=[hasConfiguration?`Configuration ID: ${configurationId}`:'',hasPhoto?`Photograph ID: ${photoId}`:''].filter(Boolean);
+    context = [
+      washerProduct ? `Product: ${washingMachineProduct.title}` : '',
+      washerSampleReference ? `Sample reference: ${washerSampleReference}` : hasConfiguration ? `Sample reference: ${configuration!.text}` : '',
+      hasPhoto ? `Photograph: ${photo!.text}` : '',
+      application ? `Application: ${application.name}` : '',
+      guide ? `Guide: ${guide}` : '',
+      purpose ? `Request: ${purpose}` : '',
+    ].filter(Boolean);
+    referenceIds=[washerSample||hasConfiguration?`Configuration ID: ${configurationId}`:'',hasPhoto?`Photograph ID: ${photoId}`:''].filter(Boolean);
     document.getElementById('contact-context')!.hidden=!context.length;
     document.getElementById('contact-context-value')!.replaceChildren(...context.map(text=>{const li=document.createElement('li');li.textContent=t(text);return li;}));
     const back=document.getElementById('contact-reference-link') as HTMLAnchorElement;
-    if(hasPhoto){back.href=localHref('/products/photographs/');back.textContent=t('Return to sample photographs');}
+    if (washerProduct) {
+      back.href = localHref(washingMachineProduct.path) + (washerSample ? '#sample-ratings' : '');
+      back.textContent = t('Return to product');
+    }
+    else if(hasPhoto){back.href=localHref('/products/photographs/');back.textContent=t('Return to sample photographs');}
     else if(Object.hasOwn(seriesPaths,series)&&requestedSeries&&selected.includes(series)){back.href=localHref(`/products/${seriesPaths[series]}/${hasConfiguration?'#sample-configurations':''}`);back.textContent=t(`Return to ${series}`);}
     else if(guide){back.href=localHref(`/resources/${guideId}/`);back.textContent=t('Return to the guide');}
     else if(application?.slug){back.href=localHref(`/applications/${application.slug}/`);back.textContent=t('Return to the application');}

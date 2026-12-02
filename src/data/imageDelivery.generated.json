@@ -611,6 +611,66 @@
     "zoomSrc": "/images/webp-delivery-20261105/test-area-d3bb884-zoom.webp",
     "originalSrc": "/images/real/test-area.jpg"
   },
+  "/images/real/washing-machine-capacitors/washer-capacitor-lineup.jpg": {
+    "src": "/images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-480.webp 480w, /images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-800.webp 800w, /images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-1280.webp 1280w",
+    "width": 1280,
+    "height": 1707,
+    "thumb": "/images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-thumb-160.webp 160w, /images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-thumb-240.webp 240w, /images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 320,
+    "zoomSrc": "/images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-zoom.webp",
+    "originalSrc": "/images/real/washing-machine-capacitors/washer-capacitor-lineup.jpg"
+  },
+  "/images/real/washing-machine-capacitors/washer-cbb60a-28-14.jpg": {
+    "src": "/images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-480.webp 480w, /images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-800.webp 800w, /images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-1280.webp 1280w",
+    "width": 1280,
+    "height": 1707,
+    "thumb": "/images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-thumb-160.webp 160w, /images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-thumb-240.webp 240w, /images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 320,
+    "zoomSrc": "/images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-zoom.webp",
+    "originalSrc": "/images/real/washing-machine-capacitors/washer-cbb60a-28-14.jpg"
+  },
+  "/images/real/washing-machine-capacitors/washer-cbb60a-28.jpg": {
+    "src": "/images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-480.webp 480w, /images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-800.webp 800w, /images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-1280.webp 1280w",
+    "width": 1280,
+    "height": 1707,
+    "thumb": "/images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-thumb-160.webp 160w, /images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-thumb-240.webp 240w, /images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 320,
+    "zoomSrc": "/images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-zoom.webp",
+    "originalSrc": "/images/real/washing-machine-capacitors/washer-cbb60a-28.jpg"
+  },
+  "/images/real/washing-machine-capacitors/washer-cylindrical-case.jpg": {
+    "src": "/images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-480.webp 480w, /images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-800.webp 800w, /images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-1280.webp 1280w",
+    "width": 1280,
+    "height": 1707,
+    "thumb": "/images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-thumb-160.webp 160w, /images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-thumb-240.webp 240w, /images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 320,
+    "zoomSrc": "/images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-zoom.webp",
+    "originalSrc": "/images/real/washing-machine-capacitors/washer-cylindrical-case.jpg"
+  },
+  "/images/real/washing-machine-capacitors/washer-mounting-ears.jpg": {
+    "src": "/images/webp-delivery-20261105/washer-mounting-ears-b252124-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/washer-mounting-ears-b252124-480.webp 480w, /images/webp-delivery-20261105/washer-mounting-ears-b252124-800.webp 800w, /images/webp-delivery-20261105/washer-mounting-ears-b252124-1280.webp 1280w",
+    "width": 1280,
+    "height": 1707,
+    "thumb": "/images/webp-delivery-20261105/washer-mounting-ears-b252124-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/washer-mounting-ears-b252124-thumb-160.webp 160w, /images/webp-delivery-20261105/washer-mounting-ears-b252124-thumb-240.webp 240w, /images/webp-delivery-20261105/washer-mounting-ears-b252124-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 320,
+    "zoomSrc": "/images/webp-delivery-20261105/washer-mounting-ears-b252124-zoom.webp",
+    "originalSrc": "/images/real/washing-machine-capacitors/washer-mounting-ears.jpg"
+  },
   "/images/real/winding-equipment.jpg": {
     "src": "/images/webp-delivery-20261105/winding-equipment-9643e38-1280.webp",
     "srcset": "/images/webp-delivery-20261105/winding-equipment-9643e38-480.webp 480w, /images/webp-delivery-20261105/winding-equipment-9643e38-800.webp 800w, /images/webp-delivery-20261105/winding-equipment-9643e38-1280.webp 1280w, /images/webp-delivery-20261105/winding-equipment-9643e38-1536.webp 1536w",

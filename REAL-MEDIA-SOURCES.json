@@ -1,5 +1,65 @@
 [
   {
+    "mediaType": "image",
+    "published": "/images/webp-delivery-20261105/washer-capacitor-lineup-eae8793-1280.webp",
+    "source": "User-supplied washing machine capacitor lineup photograph",
+    "references": [
+      {
+        "file": "/images/real/washing-machine-capacitors/washer-capacitor-lineup.jpg",
+        "sha256": "015d8d3a01494e4aa6fee94b7e99de7a5d50505e4d76773e41988fe71555536e"
+      }
+    ],
+    "treatment": "Responsive WebP delivery. The display frame trims the background with CSS; the source JPEG is retained."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/webp-delivery-20261105/washer-cbb60a-28-14-bfd48f0-1280.webp",
+    "source": "User-supplied CBB60A 28 + 14 µF sample photograph",
+    "references": [
+      {
+        "file": "/images/real/washing-machine-capacitors/washer-cbb60a-28-14.jpg",
+        "sha256": "e48c45e7cbdb02d04e36d3e26bfb458427ef76125f7b9965761eadf61fd4ceef"
+      }
+    ],
+    "treatment": "Responsive WebP delivery and a pixel-identical lossless WebP for enlargement. The source JPEG is retained."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/webp-delivery-20261105/washer-cbb60a-28-23a18a3-1280.webp",
+    "source": "User-supplied CBB60A 28 µF sample photograph",
+    "references": [
+      {
+        "file": "/images/real/washing-machine-capacitors/washer-cbb60a-28.jpg",
+        "sha256": "95c13d9ef0b863e404ef37cfad969eda74efacad8350be0dac5449a8f8e72dd3"
+      }
+    ],
+    "treatment": "Responsive WebP delivery and a pixel-identical lossless WebP for enlargement. The source JPEG is retained."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/webp-delivery-20261105/washer-cylindrical-case-9c0285c-1280.webp",
+    "source": "User-supplied washing machine capacitor case photograph",
+    "references": [
+      {
+        "file": "/images/real/washing-machine-capacitors/washer-cylindrical-case.jpg",
+        "sha256": "f3316ec36139f777af569eda8197f47e26a829ad52c879e959316742a4f5aa1f"
+      }
+    ],
+    "treatment": "Responsive WebP delivery. The source JPEG is retained."
+  },
+  {
+    "mediaType": "image",
+    "published": "/images/webp-delivery-20261105/washer-mounting-ears-b252124-1280.webp",
+    "source": "User-supplied washing machine capacitor mounting photograph",
+    "references": [
+      {
+        "file": "/images/real/washing-machine-capacitors/washer-mounting-ears.jpg",
+        "sha256": "7fd0767ae9788214fecccf8fb685a4df537440d9796d57898708ca861b0977c4"
+      }
+    ],
+    "treatment": "Responsive WebP delivery. The source JPEG is retained."
+  },
+  {
     "mediaType": "video",
     "published": "/videos/dispatch-20261110/pallets-by-container.mp4",
     "source": "User-supplied video 3526968bf317955eb4f3b08ad4c243fe.mp4 (2026-11-10)",

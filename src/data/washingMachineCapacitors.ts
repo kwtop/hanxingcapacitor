@@ -1,0 +1,57 @@
+export const washingMachineProduct = {
+  slug: 'washing-machine-capacitors',
+  path: '/products/washing-machine-capacitors/',
+  title: 'Washing Machine Capacitors',
+  image: '/images/real/washing-machine-capacitors/washer-capacitor-lineup.jpg',
+  imageAlt: 'Five cylindrical washing machine capacitors with coloured wire leads.',
+  application: 'appliances-and-small-motors',
+  guide: '/resources/washing-machine-motor-capacitor-selection/',
+};
+
+export const washingMachineSampleRatings = {
+  model: 'CBB60A',
+  voltage: '250 VAC',
+  tolerance: '±5%',
+  frequency: '50/60 Hz',
+};
+
+export const washingMachineSamples = [
+  {
+    id: 'washer-cbb60a-28-14',
+    capacitance: '28 + 14 µF',
+    image: '/images/real/washing-machine-capacitors/washer-cbb60a-28-14.jpg',
+    alt: 'CBB60A capacitor marked 28 + 14 µF, with four wire leads.',
+    label: 'CBB60A 28 + 14 µF label',
+  },
+  {
+    id: 'washer-cbb60a-28',
+    capacitance: '28 µF',
+    image: '/images/real/washing-machine-capacitors/washer-cbb60a-28.jpg',
+    alt: 'CBB60A capacitor marked 28 µF, with two sleeved leads.',
+    label: 'CBB60A 28 µF label',
+  },
+];
+
+export const washingMachineDetails = [
+  {
+    image: '/images/real/washing-machine-capacitors/washer-cylindrical-case.jpg',
+    alt: 'White cylindrical washer capacitor with red, yellow, green and grey leads.',
+    caption: 'Cylindrical case with wire leads',
+  },
+  {
+    image: '/images/real/washing-machine-capacitors/washer-mounting-ears.jpg',
+    alt: 'Grey washer capacitor with two slotted mounting ears and four wire leads.',
+    caption: 'Case with two mounting ears',
+  },
+];
+
+export function washingMachineQuoteHref(configuration?: string) {
+  const params = new URLSearchParams({
+    product: washingMachineProduct.slug,
+    application: washingMachineProduct.application,
+    series: 'unknown',
+    request: 'quote',
+  });
+  if (configuration) params.set('configuration', configuration);
+  return `/contact/?${params}#inquiry-form`;
+}

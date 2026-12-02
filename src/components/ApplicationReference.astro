@@ -10,6 +10,8 @@ import SiteImage from './satechi-preview/SiteImage.astro';
 import ProductPresentation from './satechi-preview/ProductPresentation.astro';
 import { seriesFormats } from '../data/productReference';
 import ApplicationCircuitReview from './ApplicationCircuitReview.astro';
+import WashingMachineProductCard from './WashingMachineProductCard.astro';
+import { washingMachineProduct } from '../data/washingMachineCapacitors';
 import circuitPhotos from '../data/applicationCircuitPhotography.generated.json';
 import FramedImage from './FramedImage.astro';
 import '../styles/hvac-reference.css';
@@ -42,6 +44,8 @@ const compareRows = [
     </section>
 
     <ApplicationCircuitReview title="Motor circuit and capacitor requirements" image={circuitPhoto} paths={content.paths} links={reviewLinks} />
+
+    {application.slug === washingMachineProduct.application && <div class="hvr-section"><WashingMachineProductCard /></div>}
 
     <section class="hvr-section" id="series-comparison" aria-labelledby="comparison-title">
       <h2 id="comparison-title">Compare capacitor series</h2>

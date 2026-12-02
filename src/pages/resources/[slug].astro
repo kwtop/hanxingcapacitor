@@ -11,6 +11,7 @@ const useEditorial = usesEditorialPresentation(Astro.url.pathname);
 import GuideCover from '../../components/satechi-preview/GuideCover.astro';
 import WorkshopPhotoStory from '../../components/sunday/WorkshopPhotoStory.astro';
 import { guideWorkshopStories } from '../../data/workshopPhotos';
+import { washingMachineProduct } from '../../data/washingMachineCapacitors';
 import '../../styles/oem-editorial.css';
 import '../../styles/resource-editorial.css';
 export const prerender = true;
@@ -29,7 +30,10 @@ const defaultSeries = guide.defaultSeries ?? (isOemGuide ? 'unknown' : guide.slu
 const discussHref = `/contact/?guide=${guide.slug}&request=${guide.inquiry.request}#inquiry-form`;
 const sectionId = (heading: string) => heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const relatedInBody = new Set(layout.sections.flatMap(section => (section.links || []).map(link => link.href)));
-const related = guide.related.filter(link => !relatedInBody.has(link.href) && link.href !== '/buying-guide/').slice(0, 3);
+const relatedLinks = `/resources/${guide.slug}/` === washingMachineProduct.guide
+  ? [{ href: washingMachineProduct.path, label: washingMachineProduct.title }, ...guide.related]
+  : guide.related;
+const related = relatedLinks.filter(link => !relatedInBody.has(link.href) && link.href !== '/buying-guide/').slice(0, 3);
 const sourceKey = (href: string) => {
   const url = new URL(href, OFFICIAL_SITE);
   url.hash = '';

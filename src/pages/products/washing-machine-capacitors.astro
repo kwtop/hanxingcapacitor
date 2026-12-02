@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteImage from '../../components/satechi-preview/SiteImage.astro';
+import { zoomImageUrl } from '../../data/imageDelivery';
+import {
+  washingMachineDetails,
+  washingMachineProduct,
+  washingMachineQuoteHref,
+  washingMachineSampleRatings,
+  washingMachineSamples,
+} from '../../data/washingMachineCapacitors';
+import '../../styles/washing-machine-capacitors.css';
+
+const { model, voltage, tolerance, frequency } = washingMachineSampleRatings;
+const quote = washingMachineQuoteHref();
+---
+
+<BaseLayout title="Washing Machine Capacitors | CBB60A" description="See CBB60A washing machine capacitor samples marked 28 µF and 28 + 14 µF at 250 VAC. Send your appliance model and original part details for a quote.">
+  <article class="washer-product container">
+    <nav class="breadcrumbs washer-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span aria-hidden="true">/</span><a href="/products/">Products</a><span aria-hidden="true">/</span><span aria-current="page">{washingMachineProduct.title}</span>
+    </nav>
+
+    <section class="washer-hero" aria-labelledby="washer-title">
+      <figure class="washer-lineup">
+        <SiteImage src={washingMachineProduct.image} alt={washingMachineProduct.imageAlt} sizes="(max-width: 800px) calc(100vw - 40px), (max-width: 1350px) 51vw, 680px" eager />
+      </figure>
+      <div class="washer-hero-copy">
+        <h1 id="washer-title">{washingMachineProduct.title}</h1>
+        <p>Wired capacitors for washing machine motors, with single- and dual-capacitance CBB60A samples shown below. Match the original ratings, wiring and mounting when specifying a replacement.</p>
+        <a class="button" href={quote}>Request a quote</a>
+      </div>
+    </section>
+
+    <section class="washer-section" id="sample-ratings" aria-labelledby="washer-samples-title">
+      <h2 id="washer-samples-title">CBB60A sample ratings</h2>
+      <div class="washer-sample-grid">
+        {washingMachineSamples.map(sample => (
+          <article class="washer-sample" data-configuration={sample.id}>
+            <figure>
+              <a class="washer-sample-photo" href={zoomImageUrl(sample.image)} target="_blank" rel="noopener" aria-label={`Open full photograph: ${sample.label}`}>
+                <SiteImage src={sample.image} alt={sample.alt} sizes="(max-width: 440px) calc(100vw - 40px), (max-width: 800px) 40vw, (max-width: 1120px) 45vw, 320px" />
+                <span aria-hidden="true">View label</span>
+              </a>
+            </figure>
+            <div class="washer-sample-copy">
+              <h3>{model} · {sample.capacitance}</h3>
+              <dl>
+                <div><dt>Rated voltage</dt><dd>{voltage}</dd></div>
+                <div><dt>Tolerance</dt><dd>{tolerance}</dd></div>
+                <div><dt>Frequency</dt><dd>{frequency}</dd></div>
+              </dl>
+              <a class="context-link" href={washingMachineQuoteHref(sample.id)}>Request a sample quote</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="washer-section" aria-labelledby="washer-connections-title">
+      <h2 id="washer-connections-title">Cases and mounting</h2>
+      <div class="washer-detail-grid">
+        {washingMachineDetails.map(detail => (
+          <figure>
+            <SiteImage src={detail.image} alt={detail.alt} sizes="(max-width: 560px) calc(50vw - 30px), (max-width: 1300px) 41vw, 500px" />
+            <figcaption>{detail.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+
+    <section class="washer-section washer-quote" aria-labelledby="washer-quote-title">
+      <div>
+        <h2 id="washer-quote-title">What to send for a quote</h2>
+        <p>Include the washing machine model, the original capacitor label or drawing, the mounting dimensions and the quantity you need.</p>
+        <a class="context-link" href={washingMachineProduct.guide}>Washing machine capacitor selection guide</a>
+      </div>
+      <a class="button" href={quote}>Request a quote</a>
+    </section>
+  </article>
+</BaseLayout>

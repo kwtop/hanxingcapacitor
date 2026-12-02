@@ -21,6 +21,7 @@ import ProductOrderDetails from './ProductOrderDetails.astro';
 import ProductSpecifications from './ProductSpecifications.astro';
 import { applicationVisuals } from '../data/satechiSite';
 import { industrialApplications } from '../data/industrialApplications';
+import { washingMachineProduct } from '../data/washingMachineCapacitors';
 interface Props { product: Product; photos: ReferenceGalleryPhoto[]; others: Product[]; }
 const { product, photos, others } = Astro.props;
 const { code } = product;
@@ -82,7 +83,22 @@ const documents = [
       })}</div>
     </section>
 
-    {useEditorial ? <section class="pdr-section ss-product-applications" id="pdr-applications"><figure><SiteImage src={applicationImage} alt={industrialApplications[applicationSlug].alt} sizes="(max-width: 800px) calc(100vw - 48px), 46vw" /></figure><div><h2>Applications</h2><ul class="pdr-applications">{content.applications.map(application => <li><h3>{application.href ? <a href={application.href}>{application.title}</a> : application.title}</h3><p>{application.examples}</p></li>)}</ul>{code !== 'CBB61' && code !== 'CBB65' && <p class="pdr-note"><a class="context-link" href={product.decisionGuide.href}>{product.decisionGuide.label}</a></p>}</div></section> : <section class="pdr-section" id="pdr-applications"><h2>Applications</h2><ul class="pdr-applications">{content.applications.map(application => <li><h3>{application.href ? <a href={application.href}>{application.title}</a> : application.title}</h3><p>{application.examples}</p></li>)}</ul>{code !== 'CBB61' && code !== 'CBB65' && <p class="pdr-note"><a class="context-link" href={product.decisionGuide.href}>{product.decisionGuide.label}</a></p>}</section>}
+    <section class:list={['pdr-section', { 'ss-product-applications': useEditorial }]} id="pdr-applications">
+      {useEditorial && <figure><SiteImage src={applicationImage} alt={industrialApplications[applicationSlug].alt} sizes="(max-width: 800px) calc(100vw - 48px), 46vw" /></figure>}
+      <div>
+        <h2>Applications</h2>
+        <ul class="pdr-applications">{content.applications.map(application => (
+          <li>
+            <h3>{application.href ? <a href={application.href}>{application.title}</a> : application.title}</h3>
+            <p>{application.examples}</p>
+            {code === 'CBB60' && application.href === `/applications/${washingMachineProduct.application}/` && (
+              <a class="context-link" href={washingMachineProduct.path}>View washing machine capacitors</a>
+            )}
+          </li>
+        ))}</ul>
+        {code !== 'CBB61' && code !== 'CBB65' && <p class="pdr-note"><a class="context-link" href={product.decisionGuide.href}>{product.decisionGuide.label}</a></p>}
+      </div>
+    </section>
 
     <section class="pdr-section pdr-document-section" id="model-documents">
       <div class="pdr-document-intro"><h2>{code} datasheets &amp; drawings</h2><p>Use the full part number and drawing revision to connect the quoted rating, sample and inspection record. Include your destination and any required certification when requesting documents.</p><div class="pdr-resource-actions"><a class="pdr-button" href={'/contact/?series=' + code + '&request=documents#inquiry-form'}>Request model documents</a><a class="pdr-secondary" href="/downloads/model-document-request.txt" download="hanxing-model-document-request.txt">Download document request checklist</a></div></div>

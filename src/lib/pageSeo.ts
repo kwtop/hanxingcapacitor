@@ -11,6 +11,7 @@ import {sourcePhotography} from '../data/sourcePhotography';
 import { oemProcessGallery } from '../data/oemWorkshopPhotography';
 import {resourceGuidePhotography,resourcePhotography} from '../data/resourcePhotography';
 import { comparisonPhotography } from '../data/comparisonPhotography';
+import { washingMachineProduct } from '../data/washingMachineCapacitors';
 
 export function pageSeo(path: string, title: string, description: string, canonical: string) {
   const base = new URL(canonical);
@@ -19,6 +20,7 @@ export function pageSeo(path: string, title: string, description: string, canoni
   const brandId = absolute('/#brand');
   const websiteId = absolute('/#website');
   const product = products.find(p => path === `/products/${p.slug}/`);
+  const washerProduct = path === washingMachineProduct.path ? washingMachineProduct : undefined;
   const application = applications.find(a => path === `/applications/${a.slug}/`);
   const guide = guides.find(g => path === `/resources/${g.slug}/`);
   const gallery = path === '/factory/process-gallery/';
@@ -29,8 +31,8 @@ export function pageSeo(path: string, title: string, description: string, canoni
     : path === '/factory/packing-and-dispatch/' ? oemPhotography['packing-clearance']
     : gallery ? sourcePhotography['film-floor'] : undefined);
   const productPresentation = product?.code === 'CD60' ? comparisonPhotography.CD60 : undefined;
-  const image = displayImageUrl(productPresentation?.src || product?.image || application?.image || editorialImage?.src || '/images/real/batch-products.jpg');
-  const imageAlt = productPresentation?.alt || product?.imageAlt || application?.imageAlt || editorialImage?.alt || 'HAN XING capacitor samples.';
+  const image = displayImageUrl(productPresentation?.src || product?.image || washerProduct?.image || application?.image || editorialImage?.src || '/images/real/batch-products.jpg');
+  const imageAlt = productPresentation?.alt || product?.imageAlt || washerProduct?.imageAlt || application?.imageAlt || editorialImage?.alt || 'HAN XING capacitor samples.';
   const pageType = path === '/about/' ? 'AboutPage' : path === '/contact/' ? 'ContactPage'
     : gallery ? 'ImageGallery'
     : product || ['/products/', '/applications/', '/resources/', '/resources/articles/', '/products/photographs/', '/oem-quality/'].includes(path) ? 'CollectionPage' : 'WebPage';
@@ -69,6 +71,10 @@ export function pageSeo(path: string, title: string, description: string, canoni
       identifier: product.code, name: product.title, description: product.intro,
       url: canonical, image: absolute(image) };
   }
+  if (washerProduct) {
+    graph[2].about = { '@type': 'Thing', '@id': canonical + '#capacitors',
+      name: washerProduct.title, description, url: canonical, image: absolute(image) };
+  }
   if (guide) {
     graph.push({ '@type': 'TechArticle', '@id': canonical + '#article', headline: guide.title,
       description: guide.summary, abstract: guide.answer, url: canonical, inLanguage: 'en',
@@ -88,7 +94,10 @@ export function pageSeo(path: string, title: string, description: string, canoni
       acceptedAnswer: { '@type': 'Answer', text: answer },
     }));
   }
-  const items = path === '/products/' ? products.map(p => ({ name: p.title, path: `/products/${p.slug}/` }))
+  const items = path === '/products/' ? [
+    ...products.map(p => ({ name: p.title, path: `/products/${p.slug}/` })),
+    { name: washingMachineProduct.title, path: washingMachineProduct.path },
+  ]
     : path === '/applications/' ? applications.map(a => ({ name: a.shortName, path: `/applications/${a.slug}/` }))
     : path === '/resources/' ? resourceSections.map(section => ({ name: section.label, path: section.href }))
     : path === '/resources/articles/' ? guides.filter(g => g.slug !== 'motor-capacitor-order-shipment-checklist').map(g => ({ name: g.title, path: `/resources/${g.slug}/` })) : [];
