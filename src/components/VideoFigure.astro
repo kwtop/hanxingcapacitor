@@ -20,7 +20,7 @@ const portrait = frameRatio === '9/16';
       <source src={src} type="video/mp4" />
       Your browser does not support inline video playback.
     </video>
-    {cover && <img class="video-cover" src={cover.src} srcset={cover.srcset} sizes={coverSizes} width={cover.width} height={cover.height} alt="" aria-hidden="true" data-cover-source={cover.provenance} loading="lazy" decoding="async" />}
+    {cover && <img class="video-cover" src={cover.src} srcset={cover.srcset} sizes={coverSizes} width={cover.width} height={cover.height} alt="" aria-hidden="true" loading="lazy" decoding="async" />}
     <button class="video-start" type="button" aria-label={`Play ${label}`}><svg class="video-start-icon" viewBox="0 0 24 24" width="48" height="48" aria-hidden="true"><path d="M9 6.5 18 12l-9 5.5Z" fill="currentColor" /></svg></button>
     <button class="video-cancel button secondary" type="button" hidden>Cancel loading</button>
     <noscript><a href={src}>Open footage</a></noscript>

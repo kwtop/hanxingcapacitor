@@ -9,7 +9,7 @@ const {name, class:className, eager=false, sizes, zoom=false, label} = Astro.pro
 const photo = brochureMedia[name];
 const presentation = getFramedPhotography(photo.src);
 ---
-<figure class:list={['zi-photo',className]} data-brochure-photo={name} data-photo-kind={presentation ? 'illustration' : photo.kind}>
+<figure class:list={['zi-photo',className]} data-brochure-photo={name}>
   {zoom ? <a class="zi-photo-enlarge" href={zoomImageUrl(photo.src)} aria-label={`Enlarge ${label || 'product photograph'}`} data-photo-zoom>
     {presentation ? <FramedImage src={photo.src} alt={photo.alt} eager={eager} sizes={sizes} /> : <SiteImage src={photo.src} alt={photo.alt} eager={eager} sizes={sizes} />}
   </a> : presentation ? <FramedImage src={photo.src} alt={photo.alt} eager={eager} sizes={sizes} /> : <SiteImage src={photo.src} alt={photo.alt} eager={eager} sizes={sizes} />}

@@ -8,7 +8,7 @@ const samples = [
   { image: sourcePhotography['cbb65-dual'], title: 'Dual run' },
 ];
 ---
-<div class="co-dual-samples" data-source-kind="original-product-photographs">
+<div class="co-dual-samples">
   {samples.map(({image,title}) => <figure><SiteImage src={image.src} alt={image.alt} eager={eager} sizes={sizes} /><figcaption>{title}</figcaption></figure>)}
 </div>
 <style>

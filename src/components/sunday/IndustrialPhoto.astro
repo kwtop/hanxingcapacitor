@@ -5,4 +5,4 @@ interface Props {name:keyof typeof sundayIndustrial;class?:string;eager?:boolean
 const {name,class:className,eager=false,sizes}=Astro.props;
 const asset=sundayIndustrial[name];
 ---
-<figure class:list={['su-industrial-photo',className]} data-image-kind="product-illustration" data-industrial-media={name}><SiteImage src={asset.src} alt={asset.alt} eager={eager} sizes={sizes} /></figure>
+<figure class:list={['su-industrial-photo',className]} data-industrial-media={name}><SiteImage src={asset.src} alt={asset.alt} eager={eager} sizes={sizes} /></figure>

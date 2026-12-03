@@ -6,8 +6,8 @@ export const washingMachineProduct = {
   imageAlt: 'Five cylindrical washing machine capacitors with coloured wire leads.',
   hero: {
     src: '/images/generated/site/washing-machine-cbb60a-20261203.png',
-    alt: 'AI illustration of two CBB60A capacitors on a steel bench, marked 28 + 14 µF and 28 µF at 250 VAC.',
-    label: 'AI product illustration',
+    alt: 'Two CBB60A washing machine capacitors on a steel bench, marked 28 + 14 µF and 28 µF at 250 VAC.',
+    label: 'CBB60A washing machine capacitors',
   },
   application: 'appliances-and-small-motors',
   guide: '/resources/washing-machine-motor-capacitor-selection/',

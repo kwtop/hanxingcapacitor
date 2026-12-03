@@ -1,10 +1,8 @@
 ---
 import Action from './Action.astro';
 import { manufacturingStatic } from '../../data/manufacturingStatic';
-import { sourcePhotography } from '../../data/sourcePhotography';
 import factoryExterior from '../../data/factoryExterior.generated.json';
 
-const workshopOriginal = sourcePhotography['05-line-wide'];
 const workshopRetouch = '/images/workshop-retouch-20261104/workshop';
 ---
 <section class="su-factory-overview" id="workshop-moments" aria-labelledby="production-title">
@@ -15,7 +13,7 @@ const workshopRetouch = '/images/workshop-retouch-20261104/workshop';
     </header>
     <p class="su-factory-context">We make CBB60, CBB61, CBB65 and CD60 capacitors at our own factory in Pingxiang County, Xingtai, Hebei. Sales, export and OEM projects are handled by our office in Hangzhou.</p>
     <div class="su-factory-media">
-      <figure class="su-factory-main" data-photo-kind={factoryExterior.kind} data-source-id={factoryExterior.sourceId} data-original-src={factoryExterior.originalSrc}>
+      <figure class="su-factory-main">
         <a class="su-factory-image" href="/about/" aria-label="About the Hanxing factory">
           <img src={factoryExterior.src} srcset={factoryExterior.srcset} sizes="(max-width: 760px) calc(100vw - 48px), (min-width: 1420px) 782px, 56vw" width={factoryExterior.width} height={factoryExterior.height} alt={factoryExterior.alt} loading="lazy" decoding="async" />
         </a>
@@ -26,7 +24,7 @@ const workshopRetouch = '/images/workshop-retouch-20261104/workshop';
           <a class="su-factory-image" href="/factory/#electrical-testing"><img src={manufacturingStatic.testing.src} srcset={manufacturingStatic.testing.srcset} sizes="(max-width: 520px) calc(100vw - 48px), (max-width: 760px) calc((100vw - 72px) / 2), (min-width: 1420px) 562px, calc((100vw - 72px) * .41667)" width={manufacturingStatic.testing.width} height={manufacturingStatic.testing.height} alt={manufacturingStatic.testing.alt} loading="lazy" decoding="async" /></a>
           <figcaption><h3>Electrical testing</h3></figcaption>
         </figure>
-        <figure data-photo-kind="ai-refined-illustration" data-original-src={workshopOriginal.original}>
+        <figure>
           <a class="su-factory-image" href="/factory/process-gallery/">
             <img
               src={`${workshopRetouch}-1280.webp`}

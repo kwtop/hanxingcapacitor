@@ -43,7 +43,7 @@ const { sections } = Astro.props;
         {section.photos.map(photo => {
           const presentation = photo.retouch === false ? undefined : getGuidePhotoRetouch(photo.src);
           const zoomSrc = presentation?.fullSrc ?? (photo.original ? undefined : getFramedPhotography(photo.src)?.fullSrc) ?? zoomImageUrl(photo.src);
-          return <figure class="review-guide-photo" data-source-kind={presentation?.sourceKind}>
+          return <figure class="review-guide-photo">
             <button class="resource-photo-open" type="button" data-resource-photo={zoomSrc} data-photo-zoom aria-label={`Enlarge ${photo.title}`}><PhotoDetail src={photo.src} alt={photo.alt} original={photo.original} presentation={presentation} complete /></button>
             {photo.showLabelDetail && <div class:list={['review-label-detail',{'has-retouched-label':!!presentation}]}><img src={presentation?.src ?? displayImageUrl(photo.src)} alt="Close view of a CBB65 label marked 20 µF ±5%, 450 VAC and 50/60 Hz." width={presentation?.width ?? 2000} height={presentation?.height ?? 2000} loading="lazy" /></div>}
             <figcaption><h3>{photo.title}</h3><p>{photo.text}</p></figcaption>

@@ -16,7 +16,7 @@ const photoSizes=`(max-width:640px) calc(100vw - 48px), (max-width:900px) 80vw, 
   <header class="hvr-review-heading"><h2 id="circuit-title">{title}</h2></header>
   <div class="hvr-review-layout">
     <div class="hvr-review-visual">
-      <figure class="hvr-review-photo" data-image-kind="illustrative-application-view" style={`--review-photo-position:${image.focus??'50% 50%'}`}>
+      <figure class="hvr-review-photo" style={`--review-photo-position:${image.focus??'50% 50%'}`}>
         <img src={image.src} srcset={image.srcset} sizes={photoSizes} alt={image.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
       </figure>
       <div class="hvr-review-actions">{links.map(link=><a class="context-link hvr-review-guide" href={link.href}>{link.label}</a>)}</div>

@@ -5,7 +5,7 @@ interface Props {name:'factory-scene'|'testing-scene'|'packing-scene'; class?:st
 const {name,class:className,eager=false,sizes}=Astro.props;
 const asset=interiorPhotography[name];
 ---
-<figure class:list={['su-interior-scene',className]} data-image-kind="illustrative-environment">
+<figure class:list={['su-interior-scene',className]}>
   <SiteImage src={asset.src} alt={asset.alt} eager={eager} sizes={sizes} />
 </figure>
 <style>
