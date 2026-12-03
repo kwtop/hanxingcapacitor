@@ -122,6 +122,18 @@ body:is(.reference-site,.sunday-inner) #main article.pdr-reference[data-series="
 body:is(.reference-site,.sunday-inner) #main article.pdr-reference[data-series="CBB61"] .pg-main img {
   transform: translateY(-7%) scale(1.24);
 }
+body.sunday-site.sunday-inner #main .pdr-gallery .pg-main[data-photo-framed] img,
+body.sunday-site.sunday-inner #main .pg-filmstrip [data-photo-framed] img {
+  object-fit: contain;
+  object-position: center;
+  transform: scale(var(--pg-frame-scale)) !important;
+  transform-origin: var(--pg-frame-origin);
+}
+body.sunday-site.sunday-inner #main .pdr-reference[data-series="CBB61"] .pg-stage .pg-step {
+  top: auto;
+  bottom: 10px;
+  transform: none;
+}
 @media (max-width: 800px) {
   body:is(.reference-site,.sunday-inner) #main article.pdr-reference .pdr-hero {
     row-gap: 22px;

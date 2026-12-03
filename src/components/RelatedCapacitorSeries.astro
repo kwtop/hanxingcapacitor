@@ -1,0 +1,22 @@
+---
+import { polishedProducts } from '../data/imagePolish';
+import { seriesFormats } from '../data/productReference';
+import type { Product } from '../data/site';
+
+interface Props { products: Product[]; useEditorial: boolean; }
+const { products, useEditorial } = Astro.props;
+---
+
+<section class="pdr-related">
+  <h2>Other capacitor series</h2>
+  <div class="pdr-related-grid">
+    {products.map(product => (
+      <a href={'/products/' + product.slug + '/'}>
+        <img src={useEditorial ? polishedProducts[product.code].thumb : product.image}
+          alt={useEditorial ? polishedProducts[product.code].alt : product.imageAlt}
+          width="240" height="360" loading="lazy" />
+        <div><h3>{product.code}</h3><p>{product.function} duty · {seriesFormats[product.code].case}</p></div>
+      </a>
+    ))}
+  </div>
+</section>

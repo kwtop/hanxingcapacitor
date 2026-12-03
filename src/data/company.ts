@@ -1,3 +1,6 @@
+// Owner-confirmed production address, 2026-11-29: 河北省邢台市平乡县城工业园区东岳大道南段
+const manufacturingStreetAddress = 'South Section of Dongyue Avenue, Pingxiang County Industrial Park';
+
 /** Public identity and locations confirmed by the owner on 2026-11-05. */
 export const companyProfile = {
   brand: { name: 'HAN XING', alternateName: 'Hanxing Capacitor', logo: '/images/hanxing-logo.svg' },
@@ -13,8 +16,8 @@ export const companyProfile = {
   },
   manufacturing: {
     label: 'Manufacturing facility — Hebei',
-    address: 'Jiegu Village, Jiegu Township, Pingxiang County, Xingtai, Hebei, China',
-    postalAddress: { streetAddress: 'Jiegu Village, Jiegu Township, Pingxiang County', addressLocality: 'Xingtai', addressRegion: 'Hebei', addressCountry: 'CN' },
+    address: `${manufacturingStreetAddress}, Xingtai, Hebei, China`,
+    postalAddress: { streetAddress: manufacturingStreetAddress, addressLocality: 'Xingtai', addressRegion: 'Hebei', addressCountry: 'CN' },
   },
   // Owner-confirmed founding year, 2026-11-24. Used in structured data only.
   founded: 2014,

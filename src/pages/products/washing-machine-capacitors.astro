@@ -1,81 +1,147 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import InquiryCallout from '../../components/InquiryCallout.astro';
+import ProductModelDocuments from '../../components/ProductModelDocuments.astro';
+import ProductOrderDetails from '../../components/ProductOrderDetails.astro';
+import ProductReferenceGallery from '../../components/ProductReferenceGallery';
+import ProductSpecificationSheet from '../../components/ProductSpecificationSheet.astro';
+import RelatedCapacitorSeries from '../../components/RelatedCapacitorSeries.astro';
 import SiteImage from '../../components/satechi-preview/SiteImage.astro';
-import { zoomImageUrl } from '../../data/imageDelivery';
+import { getImageDelivery, zoomImageUrl } from '../../data/imageDelivery';
+import { industrialApplications } from '../../data/industrialApplications';
+import { products } from '../../data/site';
+import { usesEditorialPresentation } from '../../lib/visualPreview';
 import {
   washingMachineDetails,
+  washingMachineInquiryHref,
   washingMachineProduct,
-  washingMachineQuoteHref,
   washingMachineSampleRatings,
   washingMachineSamples,
 } from '../../data/washingMachineCapacitors';
+import '../../styles/product-reference.css';
 import '../../styles/washing-machine-capacitors.css';
 
 const { model, voltage, tolerance, frequency } = washingMachineSampleRatings;
-const quote = washingMachineQuoteHref();
+const quote = washingMachineInquiryHref();
+const capacitance = washingMachineSamples.map(sample => sample.capacitance).reverse().join(' / ');
+const useEditorial = usesEditorialPresentation(Astro.url.pathname);
+const application = industrialApplications[washingMachineProduct.application];
+const applicationHref = `/applications/${washingMachineProduct.application}/`;
+const electrical = [
+  ['Capacitance', capacitance],
+  ['Rated voltage', voltage],
+  ['Sample tolerance', tolerance],
+  ['Frequency', frequency],
+] as const;
+const mechanical = [
+  ['Case format', 'Cylindrical case with wire leads'],
+  ['Connection', 'Two or four wire leads on the photographed samples.'],
+  ['Mounting', 'Match case dimensions and fixing points to the original part.'],
+] as const;
+const documents = [
+  ['Current datasheet', 'Exact model number and revision, µF, VAC, tolerance, frequency and operating temperature.'],
+  ['Dimensioned drawing & revision', 'Case diameter and height, fixing points, lead exit, lead length and connector dimensions.'],
+  ['Wiring diagram', 'Lead identification and the capacitance assigned to each section.'],
+  ['Test reports & certificates', 'Tested model or batch, method, conditions and results; certificate holder, issuer, covered ratings, standard edition and validity where certification is required.'],
+] as const;
+const galleryPhotos = [
+  ...washingMachineSamples.map(sample => ({
+    src: sample.image, label: sample.label, alt: sample.alt, inquiryHref: washingMachineInquiryHref({ configuration: sample.id }),
+  })),
+  { src: washingMachineProduct.image, label: 'Washing machine capacitor samples', alt: washingMachineProduct.imageAlt, inquiryHref: quote },
+  ...washingMachineDetails.map(detail => ({
+    src: detail.image, label: detail.caption, alt: detail.alt, inquiryHref: quote,
+  })),
+].map(photo => ({ ...photo, ...getImageDelivery(photo.src) }));
 ---
 
 <BaseLayout title="Washing Machine Capacitors | CBB60A" description="See CBB60A washing machine capacitor samples marked 28 µF and 28 + 14 µF at 250 VAC. Send your appliance model and original part details for a quote.">
-  <article class="washer-product container">
-    <nav class="breadcrumbs washer-breadcrumbs" aria-label="Breadcrumb">
-      <a href="/">Home</a><span aria-hidden="true">/</span><a href="/products/">Products</a><span aria-hidden="true">/</span><span aria-current="page">{washingMachineProduct.title}</span>
-    </nav>
+  <article class="pdr-reference washer-product" data-series={model}>
+    <div class="pdr-wrap">
+      <section class="pdr-hero" aria-labelledby="washer-title">
+        <nav class="pdr-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a><span aria-hidden="true">/</span><a href="/products/">Products</a><span aria-hidden="true">/</span><span aria-current="page">{washingMachineProduct.title}</span>
+        </nav>
+        <div class="pdr-hero-copy">
+          <h1 id="washer-title">{model} <br />washing machine capacitors</h1>
+          <p class="pdr-hero-summary">Wired motor capacitors for washing machines, with single- and dual-capacitance configurations.</p>
+          <dl class="pdr-key-facts" aria-label="CBB60A sample ratings">
+            <div><dt>Capacitance</dt><dd>{capacitance}</dd></div>
+            <div><dt>Rated voltage</dt><dd>{voltage}</dd></div>
+            <div><dt>Tolerance</dt><dd>{tolerance}</dd></div>
+            <div><dt>Frequency</dt><dd>{frequency}</dd></div>
+          </dl>
+          <a class="pdr-button" href={quote}>Request a quote</a>
+        </div>
+        <ProductReferenceGallery client:load photos={galleryPhotos} code={model} display={{ ...washingMachineProduct.hero, inquiryHref: quote }} />
+      </section>
 
-    <section class="washer-hero" aria-labelledby="washer-title">
-      <figure class="washer-lineup">
-        <SiteImage src={washingMachineProduct.image} alt={washingMachineProduct.imageAlt} sizes="(max-width: 800px) calc(100vw - 40px), (max-width: 1350px) 51vw, 680px" eager />
-      </figure>
-      <div class="washer-hero-copy">
-        <h1 id="washer-title">{washingMachineProduct.title}</h1>
-        <p>Wired capacitors for washing machine motors, with single- and dual-capacitance CBB60A samples shown below. Match the original ratings, wiring and mounting when specifying a replacement.</p>
-        <a class="button" href={quote}>Request a quote</a>
-      </div>
-    </section>
+      <ProductSpecificationSheet {electrical} {mechanical}
+        introduction="Electrical ratings are as marked on the photographed CBB60A samples." />
 
-    <section class="washer-section" id="sample-ratings" aria-labelledby="washer-samples-title">
-      <h2 id="washer-samples-title">CBB60A sample ratings</h2>
-      <div class="washer-sample-grid">
-        {washingMachineSamples.map(sample => (
-          <article class="washer-sample" data-configuration={sample.id}>
-            <figure>
-              <a class="washer-sample-photo" href={zoomImageUrl(sample.image)} target="_blank" rel="noopener" aria-label={`Open full photograph: ${sample.label}`}>
-                <SiteImage src={sample.image} alt={sample.alt} sizes="(max-width: 440px) calc(100vw - 40px), (max-width: 800px) 40vw, (max-width: 1120px) 45vw, 320px" />
-                <span aria-hidden="true">View label</span>
-              </a>
-            </figure>
-            <div class="washer-sample-copy">
-              <h3>{model} · {sample.capacitance}</h3>
-              <dl>
-                <div><dt>Rated voltage</dt><dd>{voltage}</dd></div>
-                <div><dt>Tolerance</dt><dd>{tolerance}</dd></div>
-                <div><dt>Frequency</dt><dd>{frequency}</dd></div>
-              </dl>
-              <a class="context-link" href={washingMachineQuoteHref(sample.id)}>Request a sample quote</a>
-            </div>
-          </article>
-        ))}
-      </div>
-    </section>
+      <section class="pdr-section" id="sample-ratings" aria-labelledby="washer-samples-title">
+        <h2 id="washer-samples-title">Sample configurations &amp; fit</h2>
+        <div class="pdr-sample-configurations pdr-sample-pair">
+          {washingMachineSamples.map(sample => (
+            <article class="pdr-sample-configuration" data-configuration={sample.id}>
+              <figure>
+                <a class="pdr-detail-photo" href={zoomImageUrl(sample.image)} target="_blank" rel="noopener" aria-label={`Open full photograph: ${sample.label}`}>
+                  <SiteImage src={sample.image} alt={sample.alt} sizes="(max-width: 800px) calc(100vw - 48px), 46vw" />
+                </a>
+              </figure>
+              <div class="pdr-sample-copy">
+                <h3>{model} · {sample.capacitance}</h3>
+                <dl>
+                  <div><dt>Climatic category</dt><dd>{sample.climaticCategory}</dd></div>
+                  <div><dt>Connection</dt><dd>{sample.connection}</dd></div>
+                  {sample.leadMarkings && <div><dt>Lead markings</dt><dd>{sample.leadMarkings}</dd></div>}
+                </dl>
+                <a class="context-link" href={washingMachineInquiryHref({ configuration: sample.id })}>Request a sample quote</a>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p class="pdr-note"><a href="#sample-photographs">View case and mounting photos</a></p>
+      </section>
 
-    <section class="washer-section" aria-labelledby="washer-connections-title">
-      <h2 id="washer-connections-title">Cases and mounting</h2>
-      <div class="washer-detail-grid">
-        {washingMachineDetails.map(detail => (
-          <figure>
-            <SiteImage src={detail.image} alt={detail.alt} sizes="(max-width: 560px) calc(50vw - 30px), (max-width: 1300px) 41vw, 500px" />
-            <figcaption>{detail.caption}</figcaption>
-          </figure>
-        ))}
-      </div>
-    </section>
+      <section class:list={['pdr-section', { 'ss-product-applications': useEditorial }]} id="pdr-applications">
+        {useEditorial && <figure><SiteImage src={application.src} alt={application.alt} sizes="(max-width: 800px) calc(100vw - 48px), 46vw" /></figure>}
+        <div>
+          <h2>Applications</h2>
+          <ul class="pdr-applications">
+            <li>
+              <h3><a href={applicationHref}>Washing machines</a></h3>
+              <p>Washing machine motors that specify a wired run capacitor.</p>
+            </li>
+            <li>
+              <h3>Wash and spin circuits</h3>
+              <p>Check the washer wiring diagram for each motor. For a dual-capacitance part, match both values and their lead groups.</p>
+            </li>
+          </ul>
+          <p class="pdr-note"><a href={washingMachineProduct.guide}>Washing machine capacitor selection guide</a></p>
+        </div>
+      </section>
 
-    <section class="washer-section washer-quote" aria-labelledby="washer-quote-title">
-      <div>
-        <h2 id="washer-quote-title">What to send for a quote</h2>
-        <p>Include the washing machine model, the original capacitor label or drawing, the mounting dimensions and the quantity you need.</p>
-        <a class="context-link" href={washingMachineProduct.guide}>Washing machine capacitor selection guide</a>
-      </div>
-      <a class="button" href={quote}>Request a quote</a>
-    </section>
+      <ProductModelDocuments code={model} {documents} inquiryHref={washingMachineInquiryHref({ request: 'documents' })} />
+
+      <section class="pdr-section" id="pdr-purchasing">
+        <h2>Ordering &amp; samples</h2>
+        <ProductOrderDetails />
+      </section>
+
+      <InquiryCallout id="prepare-rfq" contained href={quote} chooseSeries={false}
+        heading={`Request a ${model} quote`}
+        description="Send the capacitor label or model number, quantity and delivery destination."
+        buttonLabel={`Ask about ${model}`}>
+        <ul>
+          <li>Washing machine model and original capacitor label</li>
+          <li>Drawing or measurements for the case, mounting and connections</li>
+          <li>Quantity by rating and destination</li>
+        </ul>
+        <a class="card-link" href="/buying-guide/#rfq-template">Quotation checklist</a>
+      </InquiryCallout>
+
+      <RelatedCapacitorSeries products={products.slice(0, 3)} {useEditorial} />
+    </div>
   </article>
 </BaseLayout>

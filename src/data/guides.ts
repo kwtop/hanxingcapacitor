@@ -13,6 +13,10 @@ export type Guide = {
   sources: { label: string; href: string }[];
   defaultSeries?: 'CBB60' | 'CBB61' | 'CBB65' | 'CD60' | 'unknown';
   publishedAt?: string;
+  buyerGuideOrder?: number;
+  buyerCardTitle?: string;
+  buyerGuideOnly?: boolean;
+  alsoInBuyerGuide?: boolean;
   hidePublisherByline?: boolean;
   /** Add only when the author and public credit have been confirmed. */
   author?: { type: 'Person' | 'Organization'; name: string; url?: string };
@@ -29,3 +33,7 @@ export const guides: Guide[] = editorialArticles.map(({guide,layout})=>({
   sections:layout.sections.map(section=>({id:section.id,heading:section.heading,paragraphs:section.paragraphs ?? []})),
 })) as Guide[];
 export const guideHref = (guide: Guide) => `/resources/${guide.slug}/`;
+
+export const buyerGuides = guides
+  .filter(guide => guide.buyerGuideOrder !== undefined || guide.alsoInBuyerGuide)
+  .sort((first, second) => (first.buyerGuideOrder ?? Number.MAX_SAFE_INTEGER) - (second.buyerGuideOrder ?? Number.MAX_SAFE_INTEGER));

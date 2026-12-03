@@ -23,7 +23,7 @@ const supplyPhoto = interiorPhotography.packing;
 
   <section class="zi-section zi-company-section" id="supplier-records">
     <div class="container zi-company-layout">
-      <BrochurePhoto name="lobby" sizes="(max-width: 800px) calc(100vw - 32px), 44vw" />
+      <BrochurePhoto name="reception-visit" sizes="(max-width: 800px) calc(100vw - 32px), 44vw" />
       <div class="zi-company-copy">
         <h2>Company information</h2>
         <dl class="zi-company-records">
@@ -60,7 +60,7 @@ const supplyPhoto = interiorPhotography.packing;
   </section>
 
   <AboutVisitGallery />
-  <InquiryCallout>
+  <InquiryCallout visual={{ ...interiorPhotography['about-inquiry'], sizes: '(max-width: 800px) calc(100vw - 48px), (max-width: 1360px) 44vw, 600px' }}>
     <nav aria-label="Product records">
       <a class="card-link" href="/factory/#model-records">Product document checklist</a>
       <a class="card-link" href="/products/">Compare capacitor series</a>

@@ -1,6 +1,6 @@
 import { workshopStorySets } from './workshopPhotos';
 
-// These presentation images are AI retouches; the supplied photographs stay separate.
+// Responsive WebP copies for the About gallery. Source records are kept separately.
 export const aboutVisitPhotos = workshopStorySets.about.map((photo) => {
   const base = `/images/about-visits-20261030/${photo.slug}`;
   return {
@@ -10,7 +10,6 @@ export const aboutVisitPhotos = workshopStorySets.about.map((photo) => {
     src: `${base}-960.webp`,
     srcset: [480, 720, 960, 1086].map((width) => `${base}-${width}.webp ${width}w`).join(', '),
     fullSrc: `${base}-1086.webp`,
-    originalSrc: `/images/workshop-stories-20261026/${photo.slug}.webp`,
     width: 1086,
     height: 1448,
   };

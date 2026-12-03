@@ -1,0 +1,36 @@
+---
+type SpecificationRows = readonly (readonly [label: string, value: string])[];
+interface Props {
+  introduction?: string;
+  electrical: SpecificationRows;
+  mechanical: SpecificationRows;
+}
+const { introduction, electrical, mechanical } = Astro.props;
+const groups = [
+  { title: 'Electrical', rows: electrical },
+  { title: 'Case & connection', rows: mechanical },
+];
+---
+
+<section class="pdr-section" id="specifications" aria-labelledby="specifications-title">
+  <header class="pdr-spec-heading">
+    <h2 id="specifications-title">Technical specifications</h2>
+    {introduction && <p class="pdr-series-scope">{introduction}</p>}
+  </header>
+  <slot name="variants" />
+  <div class="pdr-spec-groups">
+    {groups.map(({ title, rows }) => (
+      <div>
+        <h3>{title}</h3>
+        <dl class="pdr-specifications">
+          {rows.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+        </dl>
+      </div>
+    ))}
+  </div>
+  <slot name="notes" />
+</section>
+
+<style>
+  .pdr-series-scope { max-width: 68ch; margin: 16px 0 0; line-height: 1.7; }
+</style>

@@ -7,7 +7,7 @@ import { siteVisual } from '../data/satechiSite';
 import { comparisonProduct } from '../data/comparisonPhotography';
 import { polishedProducts } from '../data/imagePolish';
 import { type Product } from '../data/site';
-import { productReference, seriesFormats, type ReferenceGalleryPhoto } from '../data/productReference';
+import { productReference, type ReferenceGalleryPhoto } from '../data/productReference';
 import { sampleConfigurations } from '../data/sampleConfigurations';
 import { configurationPhotography } from '../data/configurationPhotography';
 import { zoomImageUrl } from '../data/imageDelivery';
@@ -18,7 +18,9 @@ import ProductStory from './satechi-preview/ProductStory.astro';
 import BrochurePhoto from './satechi-preview/BrochurePhoto.astro';
 import ConnectionFormats from './satechi-preview/ConnectionFormats.astro';
 import ProductOrderDetails from './ProductOrderDetails.astro';
+import ProductModelDocuments from './ProductModelDocuments.astro';
 import ProductSpecifications from './ProductSpecifications.astro';
+import RelatedCapacitorSeries from './RelatedCapacitorSeries.astro';
 import { applicationVisuals } from '../data/satechiSite';
 import { industrialApplications } from '../data/industrialApplications';
 import { washingMachineProduct } from '../data/washingMachineCapacitors';
@@ -43,7 +45,7 @@ const documents = [
   ['Dimensioned drawing & revision', content.documentDimensions + ' ' + content.documentConnections],
   ['Duty information', content.documentDuty],
   ['Test reports & certificates', 'Tested model or batch, method, conditions and results; certificate holder, issuer, covered ratings, standard edition and validity where certification is required.'],
-];
+] as const;
 ---
 <article class="pdr-reference" data-series={code}>
   <div class="pdr-wrap">
@@ -100,10 +102,7 @@ const documents = [
       </div>
     </section>
 
-    <section class="pdr-section pdr-document-section" id="model-documents">
-      <div class="pdr-document-intro"><h2>{code} datasheets &amp; drawings</h2><p>Use the full part number and drawing revision to connect the quoted rating, sample and inspection record. Include your destination and any required certification when requesting documents.</p><div class="pdr-resource-actions"><a class="pdr-button" href={'/contact/?series=' + code + '&request=documents#inquiry-form'}>Request model documents</a><a class="pdr-secondary" href="/downloads/model-document-request.txt" download="hanxing-model-document-request.txt">Download document request checklist</a></div></div>
-      <dl class="pdr-document-list">{documents.map(([label,value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
-    </section>
+    <ProductModelDocuments {code} {documents} inquiryHref={'/contact/?series=' + code + '&request=documents#inquiry-form'} />
 
     <section class:list={['pdr-section', {'pdr-purchasing--pictured': useEditorial && code === 'CBB65'}]} id="pdr-purchasing"><h2>Ordering &amp; samples</h2>
       {useEditorial && code === 'CBB65' ? <div class="zi-purchase-layout"><BrochurePhoto name="cbb65-packaging" zoom label="CBB65 product and packaging" sizes="(max-width: 800px) calc(100vw - 32px), 46vw" /><div><ProductOrderDetails /></div></div> : <ProductOrderDetails />}
@@ -111,7 +110,7 @@ const documents = [
 
     <InquiryCallout id="prepare-rfq" contained href={rfq} defaultSeries={code} heading={`Request a ${code} quote`} description="Send the capacitor label or model number, quantity and delivery destination." buttonLabel={`Ask about ${code}`}><ul><li>Motor model and capacitor label or specification</li><li>Drawing or measurements for the case, mounting and connections</li>{code === 'CD60' && <li>Starting circuit, switching arrangement and duty limits</li>}<li>Quantity by rating and destination</li></ul><a class="card-link" href="/buying-guide/#rfq-template">Quotation checklist</a></InquiryCallout>
 
-    <section class="pdr-related"><h2>Other capacitor series</h2><div class="pdr-related-grid">{others.map(p => <a href={'/products/' + p.slug + '/'}><img src={useEditorial ? polishedProducts[p.code].thumb : p.image} alt={useEditorial ? polishedProducts[p.code].alt : p.imageAlt} width="240" height="360" loading="lazy" /><div><h3>{p.code}</h3><p>{p.function} duty · {seriesFormats[p.code].case}</p></div></a>)}</div></section>
+    <RelatedCapacitorSeries products={others} {useEditorial} />
   </div>
 </article>
 <style>

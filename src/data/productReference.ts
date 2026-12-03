@@ -5,7 +5,23 @@ import realSources from '../../REAL-MEDIA-SOURCES.json';
 import { productPhotos, type ProductGalleryPhoto } from './productPhotos';
 import { getImageDelivery, zoomImageUrl } from './imageDelivery';
 
-export type ReferenceGalleryPhoto = ProductGalleryPhoto & { id?: string; originalSrc?: string };
+type GalleryFraming = { scale: number; origin: string };
+export type ReferenceGalleryPhoto = ProductGalleryPhoto & { id?: string; originalSrc?: string; framing?: GalleryFraming };
+
+// Frame the individual CBB61 photographs in the product gallery. Their zoom images retain the whole frame.
+const galleryFraming: Partial<Record<string, GalleryFraming>> = {
+  P018: { scale: 1.47, origin: '54% 88%' },
+  P019: { scale: 1.49, origin: '54% 90%' },
+  P020: { scale: 1.34, origin: '50% 100%' },
+  P021: { scale: 1.85, origin: '50% 53%' },
+  P022: { scale: 2.20, origin: '48% 54%' },
+  P023: { scale: 1.48, origin: '48% 76%' },
+  P024: { scale: 1.29, origin: '52% 70%' },
+  P025: { scale: 1.97, origin: '52% 57%' },
+  P026: { scale: 2.74, origin: '52% 42%' },
+  P027: { scale: 1.70, origin: '51% 43%' },
+  P028: { scale: 2.24, origin: '43% 44%' },
+};
 const sourceKey = (source: string) => source.slice(source.indexOf('原始素材')).replaceAll('\\', '/').toLowerCase();
 const byPhotoId = new Map(photoSources.map(photo => [photo.id, photo]));
 const byOriginal = new Map(photoSources.map(photo => [sourceKey(photo.original), photo]));
@@ -38,7 +54,11 @@ export function getProductGallery(code: string): ReferenceGalleryPhoto[] {
     if (used.has(key)) return false;
     used.add(key); return true;
   }).map(photo => ({ ...photo, label: `${photo.id} · ${photo.label}` }));
-  return [...featured, ...remaining];
+  const gallery = [...featured, ...remaining].filter(photo => photo.id !== 'P087');
+  return gallery.map(photo => {
+    const framing = photo.id && galleryFraming[photo.id];
+    return framing ? { ...photo, framing } : photo;
+  });
 }
 
 export const seriesFormats: Record<string, { case: string; connections: string }> = {

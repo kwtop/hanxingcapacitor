@@ -1,0 +1,30 @@
+{
+  "page": "/products/washing-machine-capacitors/",
+  "generatedOn": "2026-12-03",
+  "role": "AI product illustration",
+  "tool": "ImageGen",
+  "references": [
+    {
+      "path": "public/images/real/washing-machine-capacitors/washer-cbb60a-28-14.jpg",
+      "sha256": "e48c45e7cbdb02d04e36d3e26bfb458427ef76125f7b9965761eadf61fd4ceef"
+    },
+    {
+      "path": "public/images/real/washing-machine-capacitors/washer-cbb60a-28.jpg",
+      "sha256": "95c13d9ef0b863e404ef37cfad969eda74efacad8350be0dac5449a8f8e72dd3"
+    }
+  ],
+  "original": {
+    "path": "C:/Users/Administrator/.codex/generated_images/01a0e5c6-faba-7311-a0dd-520e440b5f66/exec-3c8ca587-a0a7-4b7e-ac3c-4b5fdeb74ce7.png",
+    "repositoryCopy": "public/images/generated/site/washing-machine-cbb60a-20261203.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "321f4ba0859596775637730cd9c60cd7315955d3bb262cd997788c8de8a48d15"
+  },
+  "delivery": {
+    "registry": "src/data/imageDelivery.generated.json",
+    "assetKey": "/images/generated/site/washing-machine-cbb60a-20261203.png",
+    "treatment": "Responsive resizing and WebP encoding"
+  },
+  "specificationBasis": "Original product label photographs",
+  "prompt": "Create ONE stand-alone landscape industrial product photograph for a washing-machine capacitor product detail page, using the two attached real photographs strictly as the component-design references. Retain the visibly distinct shapes of the two genuine white/off-white molded cylindrical CBB60A capacitors. On the left is the larger dual-capacitance sample with ribbed/fluted white collar, black potted top and four separate colored wire leads (red, yellow, grey, white). On the right is the shorter and narrower single-capacitance sample with the simpler rounded white collar and two red/yellow leads bundled partly in a black protective sleeve emerging from its black potted top. Do not add any other capacitors, appliance props, circuitry, fasteners, or terminals. Recompose into a high-end photorealistic manufacturing catalogue shot, not an office setting: upright specimens close together beside each other with a small visual gap, a 3/4 front angle just above the tops, neutral cool mid-grey studio sweep, satin brushed steel bench, soft overhead light and credible soft contact shadows. Contrast and tonal separation must make white cases and black potting easy to see. Keep the textured plastic and wires tack-sharp with the cases large, near the center, off-white bodies fully visible. Arrange the flexible leads naturally in neat, shallow arcs so the bodies are prominent and wires never cover the labels. Keep both objects, including wire ends, within the middle 80% of the composition horizontally and within the middle 84% vertically, with modest clean margins around all edges to support a centered 4:3 website crop. Landscape aspect 4:3, no excessive empty space. Print just the following short black engineering markings directly on the curved visible bodies, readable and correctly spelled. Left body has three lines: \"CBB60A\", \"28 + 14 µF\", \"250 VAC\". Right body has three lines: \"CBB60A\", \"28 µF\", \"250 VAC\". NO other lettering, no certification marks, no brand/logo, no schematic, no captions, no overlaid typography, no frame and no website controls. Premium industrial product photography, lifelike proportions, subtle metal reflections, no moody effects or gimmicks."
+}

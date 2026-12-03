@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-02T06:25:15.164Z",
+  "generatedAt": "2026-12-03T01:41:58.633Z",
   "sourceFilesUnchanged": true,
   "records": [
+    {
+      "originalSrc": "/images/generated/site/washing-machine-cbb60a-20261203.png",
+      "sourceSha256": "321f4ba0859596775637730cd9c60cd7315955d3bb262cd997788c8de8a48d15",
+      "sourceBytes": 2054289,
+      "sourceWidth": 1448,
+      "sourceHeight": 1086,
+      "zoomSrc": "/images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-zoom.webp",
+      "zoomBytes": 155300,
+      "lossless": false
+    },
     {
       "originalSrc": "/images/home-selected-20261012/cbb65-feature.png",
       "sourceSha256": "27120b1e3ce9d6024b27ba7a54020aa438f7cd23df06c064d514b8eb5c7822b9",
@@ -363,6 +373,26 @@
       "lossless": false
     },
     {
+      "originalSrc": "/images/real/cbb60-five-wire-lead-samples-20261129.jpg",
+      "sourceSha256": "5ec5c53541bf05fff9c8079788813ade1e337f5ca9f99ed70ab7b35c45bfa84a",
+      "sourceBytes": 90042,
+      "sourceWidth": 1440,
+      "sourceHeight": 933,
+      "zoomSrc": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-zoom.webp",
+      "zoomBytes": 77160,
+      "lossless": false
+    },
+    {
+      "originalSrc": "/images/real/cbb60-five-wire-lead-studs-20261129.jpg",
+      "sourceSha256": "6223a397bef5cc31795d60c82f0fadaaa709ab34e5f7540cc23af7d6da6e3395",
+      "sourceBytes": 97643,
+      "sourceWidth": 1440,
+      "sourceHeight": 1008,
+      "zoomSrc": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-zoom.webp",
+      "zoomBytes": 93540,
+      "lossless": false
+    },
+    {
       "originalSrc": "/images/real/cbb60-hanxing-wired.jpg",
       "sourceSha256": "1e4e671548be5fb2d702ff0c2bd4493d4ef39f9affaf3907a260ccf84bac2b63",
       "sourceBytes": 895155,
@@ -370,6 +400,16 @@
       "sourceHeight": 2000,
       "zoomSrc": "/images/webp-delivery-20261105/cbb60-hanxing-wired-e674d69-zoom.webp",
       "zoomBytes": 61008,
+      "lossless": false
+    },
+    {
+      "originalSrc": "/images/real/cbb60-three-wire-lead-samples-20261129.jpg",
+      "sourceSha256": "36d2d56b3b7ce1a34a464bdf2e41c48160e7b24b9c71841b8e66dbf1808c40a6",
+      "sourceBytes": 82207,
+      "sourceWidth": 1440,
+      "sourceHeight": 1018,
+      "zoomSrc": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-zoom.webp",
+      "zoomBytes": 67432,
       "lossless": false
     },
     {
@@ -402,6 +442,46 @@
       "zoomBytes": 1508382,
       "lossless": true,
       "decodedPixelsMatch": true
+    },
+    {
+      "originalSrc": "/images/real/cbb61-multi-lead-metal-tabs-20261129.jpg",
+      "sourceSha256": "462d66be4b6923e73e446bbf32a88a3231d3280919b6eebb50f087e2550de126",
+      "sourceBytes": 62141,
+      "sourceWidth": 1280,
+      "sourceHeight": 959,
+      "zoomSrc": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-zoom.webp",
+      "zoomBytes": 57472,
+      "lossless": false
+    },
+    {
+      "originalSrc": "/images/real/cbb61-multi-lead-molded-foot-20261129.jpg",
+      "sourceSha256": "daf635850092118d3cc05ee703e6a5329d74b449cc8f33e7ed11e9647793c04f",
+      "sourceBytes": 125590,
+      "sourceWidth": 1280,
+      "sourceHeight": 991,
+      "zoomSrc": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-zoom.webp",
+      "zoomBytes": 72342,
+      "lossless": false
+    },
+    {
+      "originalSrc": "/images/real/cbb61-three-blade-terminal-wide.jpg",
+      "sourceSha256": "72255ffefad6d856df253c764d7aa7341e7ced97f427be3413be43d3a62d5f77",
+      "sourceBytes": 2129920,
+      "sourceWidth": 5168,
+      "sourceHeight": 3448,
+      "zoomSrc": "/images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-zoom.webp",
+      "zoomBytes": 501148,
+      "lossless": false
+    },
+    {
+      "originalSrc": "/images/real/cbb61-two-lead-black-green-20261129.jpg",
+      "sourceSha256": "89108f66a13ba96df10180d845896ee0749df5f235bee90adbea5fba50983fb5",
+      "sourceBytes": 80737,
+      "sourceWidth": 1440,
+      "sourceHeight": 793,
+      "zoomSrc": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-zoom.webp",
+      "zoomBytes": 73820,
+      "lossless": false
     },
     {
       "originalSrc": "/images/real/cbb65-2.jpg",

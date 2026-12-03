@@ -1,4 +1,6 @@
 {
+  "Product: Washing Machine Capacitors": "Producto: Condensadores para lavadoras",
+  "Return to product": "Volver al producto",
   "English": "English",
   "Español": "Español",
   "ES": "ES",
@@ -8,6 +10,15 @@
   "HANXINGcapacitor Ming": "HANXINGcapacitor Ming",
   "HAN XING company tour": "Visita a las instalaciones de HAN XING",
   "Aerial view of the HAN XING facility.": "Vista aérea de las instalaciones de HAN XING.",
+  "Two people in front of the HAN XING capacitor display at an exhibition.": "Dos personas frente a los condensadores expuestos en el estand de HAN XING en una feria.",
+  "Discussing capacitor samples": "Conversación sobre muestras de condensadores",
+  "Two people looking at a metal capacitor case in the workshop.": "Dos personas observan una carcasa metálica de condensador en el taller.",
+  "Open full image: Discussing capacitor samples": "Ampliar imagen: Conversación sobre muestras de condensadores",
+  "Two people standing in the HAN XING reception area.": "Dos personas en la recepción de HAN XING.",
+  "Two people in front of the HAN XING capacitor sign.": "Dos personas frente al letrero de condensadores de HAN XING.",
+  "A visit to HAN XING": "Una visita a HAN XING",
+  "Open full image: A visit to HAN XING": "Ampliar imagen: Una visita a HAN XING",
+  "Hanxing CBB65 capacitor with its blue product box and an open shipping carton holding boxed capacitors.": "Condensador Hanxing CBB65 junto a su caja azul y un embalaje de envío abierto con unidades en cajas individuales.",
   "Close menu": "Cerrar menú",
   "Collapse": "Plegar",
   "Expand": "Desplegar",
@@ -129,7 +140,5 @@
   "All products": "Todos los productos",
   "All applications": "Todas las aplicaciones",
   "OEM & quality overview": "OEM y calidad: información general",
-  "All resources": "Todos los recursos",
-  "Product: Washing Machine Capacitors": "Producto: Condensadores para lavadoras",
-  "Return to product": "Volver al producto"
+  "All resources": "Todos los recursos"
 }

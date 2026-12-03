@@ -24,8 +24,9 @@ const layout = guideLayouts[guide.slug];
 // Keep dispatch context; sample photos are already shown beside the relevant explanation.
 const workshopStory = guide.slug === 'motor-capacitor-order-shipment-checklist' ? guideWorkshopStories[guide.slug] : undefined;
 const isOrderGuide = guide.slug === 'motor-capacitor-order-shipment-checklist';
+const isBuyerGuide = isOrderGuide || guide.buyerGuideOrder !== undefined;
 const isOemGuide = guide.slug === 'oem-capacitor-sample-approval';
-const isProductTechnicalGuide = !isOrderGuide;
+const isProductTechnicalGuide = !isBuyerGuide;
 const defaultSeries = guide.defaultSeries ?? (isOemGuide ? 'unknown' : guide.slug === 'single-vs-dual-run-capacitors' ? 'CBB65' : 'CBB60');
 const discussHref = `/contact/?guide=${guide.slug}&request=${guide.inquiry.request}#inquiry-form`;
 const sectionId = (heading: string) => heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -54,7 +55,7 @@ const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceK
 <BaseLayout title={guide.seoTitle ?? guide.title} description={guide.summary}>
   <div class:list={['review-resource-page resource-suite resource-article',{'co-reading-page':useEditorial,'oem-suite oe-approval-article':isOemGuide,'product-technical-guide':isProductTechnicalGuide}]}>
     <section class="page-hero guide-hero review-guide-hero"><div class="container">
-      <p class="breadcrumbs"><a href="/">Home</a> / <a href="/resources/">Resources</a> / <a href={isOrderGuide ? '/buying-guide/' : '/resources/articles/'}>{isOrderGuide ? 'Buying & shipping' : 'Technical guides'}</a> / {guide.title}</p>
+      <p class="breadcrumbs"><a href="/">Home</a> / <a href="/resources/">Resources</a> / <a href={isBuyerGuide ? '/buying-guide/' : '/resources/articles/'}>{isBuyerGuide ? 'Buying & shipping' : 'Technical guides'}</a> / {guide.title}</p>
       {useEditorial ? <div class="resource-article-intro"><div class="resource-article-heading"><h1>{guide.title}</h1><p>{guide.summary}</p></div><GuideCover slug={guide.slug} class="resource-article-cover" sizes="(max-width: 800px) calc(100vw - 40px), (max-width: 1280px) 48vw, 620px" eager /></div> : <h1>{guide.title}</h1>}
     </div></section>
     <section class="section guide-body review-guide-body"><div class="container review-guide-reading">
@@ -73,8 +74,8 @@ const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceK
           {layout.details.length > 0 && <ul>{layout.details.map(detail => <li>{detail}</li>)}</ul>}
           {layout.inquiryLinks && <nav class="review-guide-section-links" aria-label="Relevant product and application">{layout.inquiryLinks.map(link => <a class="context-link" href={link.href}>{link.label}</a>)}</nav>}
           
-          {!isProductTechnicalGuide && <nav aria-label="Inquiry references">
-            {isOrderGuide && <a class="card-link" href={`/contact/?guide=${guide.slug}&request=after-sales#inquiry-form`}>Ask about an existing order</a>}
+          {isOrderGuide && <nav aria-label="Inquiry references">
+            <a class="card-link" href={`/contact/?guide=${guide.slug}&request=after-sales#inquiry-form`}>Ask about an existing order</a>
           </nav>}
         </InquiryCallout>
         <span id="references" class="review-guide-anchor" aria-hidden="true"></span>

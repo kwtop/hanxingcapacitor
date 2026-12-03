@@ -21,8 +21,8 @@ export type WorkshopPhoto = {
 };
 
 const portraitSlugs = new Set([
-  'box-packing', 'can-handling', 'factory-visit', 'factory-walk', 'forklift',
-  'packing-close', 'pallets-staged', 'sample-discussion', 'sample-review',
+  'box-packing', 'can-handling', 'capacitor-discussion', 'factory-visit', 'factory-walk', 'forklift',
+  'hanxing-visit-portrait', 'packing-close', 'pallets-staged', 'sample-discussion', 'sample-review',
   'terminal-assembly', 'terminal-detail', 'truck-boxes', 'truck-departure', 'truck-loading',
 ]);
 const photo = (slug: string, alt: string, caption: string, options: Partial<Omit<WorkshopPhoto, 'slug' | 'alt' | 'caption'>> = {}): WorkshopPhoto => ({ slug, alt, caption, frame: portraitSlugs.has(slug) ? 'portrait' : 'landscape', ...options });
@@ -57,9 +57,11 @@ export const workshopPhotos = {
   truckBoxes: photo('truck-boxes', 'Cartons stacked on a truck during loading.', 'Cartons on the truck'),
   truckDeparture: photo('truck-departure', 'Red truck outside the warehouse buildings.', 'Truck outside the loading area'),
   sampleDiscussion: photo('sample-discussion', 'Three people discussing sample components at a display table.', 'Discussing samples at the table', { focus: '50% 45%' }),
+  capacitorDiscussion: photo('capacitor-discussion', 'Two people looking at a metal capacitor case in the workshop.', 'Discussing capacitor samples'),
   sampleReview: photo('sample-review', 'Two people examining a component at a worktable.', 'Examining a component'),
   factoryWalk: photo('factory-walk', 'Visitors viewing metal can work at a workshop line.', 'Viewing the workshop line'),
   factoryVisit: photo('factory-visit', 'Two people discussing equipment in the workshop.', 'Discussion beside equipment'),
+  receptionVisit: photo('hanxing-visit-portrait', 'Two people in front of the HAN XING capacitor sign.', 'A visit to HAN XING'),
   reelEquipmentWide: sourceScene('07-reel-equipment', 'Film reels and processing equipment.', 'Film reels on the line'),
   assemblyMachineWide: sourceScene('09-assembly-machine', 'Metal-can assembly station and gloved hands.', 'Assembly station'),
   terminalArrayWide: sourceScene('13-terminal-array', 'Metal cans with terminal groups in a workshop bin.', 'Terminal groups in the bin'),
@@ -104,7 +106,7 @@ export const workshopStorySets = {
   home: [workshopPhotos.filmFloorEditorial, workshopPhotos.boxPacking, workshopPhotos.palletsWide, workshopPhotos.sampleDiscussion, workshopPhotos.canGroupEditorial, processPhoto('03-machine-output'), processPhoto('23-tray-racks')],
   factory: [workshopPhotos.filmFloor, workshopPhotos.filmWeb, workshopPhotos.reelEquipmentWide, processPhoto('03-machine-output'), workshopPhotos.productionLine, processPhoto('14-press-detail'), workshopPhotos.canProcess, workshopPhotos.assemblyMachineWide, workshopPhotos.canHandling, processPhoto('17-empty-cans'), workshopPhotos.testing],
   packing: [workshopPhotos.truckLoadingEditorial, workshopPhotos.boxPacking, workshopPhotos.packingClose, workshopPhotos.palletsWide, workshopPhotos.forklift, workshopPhotos.truckLoading, workshopPhotos.truckBoxes, workshopPhotos.truckDeparture, processPhoto('25-packing-worker'), processPhoto('27-bench-rows'), packingView],
-  about: [workshopPhotos.sampleDiscussion, workshopPhotos.sampleReview, workshopPhotos.factoryWalk, workshopPhotos.factoryVisit, workshopPhotos.canHandling],
+  about: [workshopPhotos.capacitorDiscussion, workshopPhotos.sampleReview, workshopPhotos.factoryWalk, workshopPhotos.receptionVisit, workshopPhotos.canHandling],
   oem: [workshopPhotos.canGroupEditorial, workshopPhotos.terminalArrayWide, workshopPhotos.assemblyMachineWide, workshopPhotos.sampleReview, workshopPhotos.packingClose, processPhoto('17-empty-cans'), oemView],
   quality: [workshopPhotos.filmFloor, processPhoto('09-assembly-machine'), workshopPhotos.boxPacking],
   buying: [workshopPhotos.sampleReview, processPhoto('25-packing-worker'), workshopPhotos.truckLoading],

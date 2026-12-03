@@ -7,11 +7,13 @@ import extra from './es-extra.json';
 import {translatedPaths} from './routes';
 import esMetadata from './es-metadata.json';
 import {localizeSchema,readableKeys} from './localizeSchema';
+import {translatePhotoSelection} from './translatePhotoSelection.mjs';
 const messages:Record<string,string>={...dictionary,...reactUi,...ui,...extra};
 const normalize=(s:string)=>s.replace(/\s+/g,' ').trim();
 export function spanishText(s:string):string {
   const text=normalize(s);
-  const translated=messages[text]??(text.startsWith('/ ')?'/ '+spanishText(text.slice(2)):undefined);
+  const translated=messages[text]??translatePhotoSelection(text,caption=>messages[caption])
+    ??(text.startsWith('/ ')?'/ '+spanishText(text.slice(2)):undefined);
   return translated ? (s.match(/^\s*/)?.[0]||'')+translated+(s.match(/\s*$/)?.[0]||'') : s;
 }
 export function spanishHref(value:string) {

@@ -606,7 +606,8 @@
     "series": "CBB61",
     "label": "Three rectangular samples, wider view",
     "thumb": "/images/product-samples/sample-86-thumb.webp",
-    "src": "/images/product-samples/sample-86.webp"
+    "src": "/images/product-samples/sample-86.webp",
+    "originalSrc": "/images/real/cbb61-three-blade-terminal-wide.jpg"
   },
   {
     "id": "P088",
@@ -678,5 +679,53 @@
     "thumb": "/images/webp-delivery-20261105/cd60-nmd-300uf-250vac-201df24-thumb-240.webp",
     "src": "/images/webp-delivery-20261105/cd60-nmd-300uf-250vac-201df24-1080.webp",
     "originalSrc": "/images/real/cd60-nmd-300uf-250vac.jpg"
+  },
+  {
+    "id": "P098",
+    "series": "CBB60",
+    "label": "Five wire-lead samples with threaded studs",
+    "thumb": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-1280.webp",
+    "originalSrc": "/images/real/cbb60-five-wire-lead-studs-20261129.jpg"
+  },
+  {
+    "id": "P099",
+    "series": "CBB60",
+    "label": "Three cylindrical wire-lead samples",
+    "thumb": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-1280.webp",
+    "originalSrc": "/images/real/cbb60-three-wire-lead-samples-20261129.jpg"
+  },
+  {
+    "id": "P100",
+    "series": "CBB60",
+    "label": "Five cylindrical wire-lead samples",
+    "thumb": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-1280.webp",
+    "originalSrc": "/images/real/cbb60-five-wire-lead-samples-20261129.jpg"
+  },
+  {
+    "id": "P101",
+    "series": "CBB61",
+    "label": "Black and green two-wire samples",
+    "thumb": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-1280.webp",
+    "originalSrc": "/images/real/cbb61-two-lead-black-green-20261129.jpg"
+  },
+  {
+    "id": "P102",
+    "series": "CBB61",
+    "label": "Multi-lead samples with molded mounting foot",
+    "thumb": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-1280.webp",
+    "originalSrc": "/images/real/cbb61-multi-lead-molded-foot-20261129.jpg"
+  },
+  {
+    "id": "P103",
+    "series": "CBB61",
+    "label": "Multi-lead samples with metal mounting tabs",
+    "thumb": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-1280.webp",
+    "originalSrc": "/images/real/cbb61-multi-lead-metal-tabs-20261129.jpg"
   }
 ]

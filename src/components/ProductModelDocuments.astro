@@ -1,0 +1,22 @@
+---
+interface Props {
+  code: string;
+  inquiryHref: string;
+  documents: readonly (readonly [label: string, description: string])[];
+}
+const { code, inquiryHref, documents } = Astro.props;
+---
+
+<section class="pdr-section pdr-document-section" id="model-documents">
+  <div class="pdr-document-intro">
+    <h2>{code} datasheets &amp; drawings</h2>
+    <p>Use the full part number and drawing revision to connect the quoted rating, sample and inspection record. Include your destination and any required certification when requesting documents.</p>
+    <div class="pdr-resource-actions">
+      <a class="pdr-button" href={inquiryHref}>Request model documents</a>
+      <a class="pdr-secondary" href="/downloads/model-document-request.txt" download="hanxing-model-document-request.txt">Download document request checklist</a>
+    </div>
+  </div>
+  <dl class="pdr-document-list">
+    {documents.map(([label, description]) => <div><dt>{label}</dt><dd>{description}</dd></div>)}
+  </dl>
+</section>

@@ -15,6 +15,7 @@ interface Props {
   heading?: string;
   description?: string;
   buttonLabel?: string;
+  visual?: { src: string; alt: string; sizes?: string };
   showVisual?: boolean;
   showDetails?: boolean;
 }
@@ -28,6 +29,7 @@ const {
   heading = 'Send your capacitor requirements',
   description = 'Tell us which capacitor you need, how many, and where the order will go.',
   buttonLabel = 'Start an inquiry',
+  visual,
   showVisual = true,
   showDetails,
 } = Astro.props;
@@ -38,13 +40,13 @@ const context = [...destination.searchParams].filter(([name]) => !chooseSeries |
 if (!destination.searchParams.has('request')) context.push(['request', 'quote']);
 const hasDetails = showDetails ?? Astro.slots.has('default');
 const requestKind = destination.searchParams.get('request');
-const inquiryVisual = requestKind === 'documents' ? sundayIndustrial.technical
+const inquiryVisual = visual ?? (requestKind === 'documents' ? sundayIndustrial.technical
   : requestKind === 'packing' ? sundayIndustrial.packing
-  : requestKind === 'oem' ? sundayIndustrial.connections : sundayIndustrial.catalog;
+  : requestKind === 'oem' ? sundayIndustrial.connections : sundayIndustrial.catalog);
 ---
 <section id={id} class:list={['inquiry-callout', { 'inquiry-callout-contained': contained }]} aria-labelledby={`${id}-title`}>
   <div class:list={['inquiry-callout-inner', { container: !contained }]}>
-    {showVisual && useEditorial && !contained && <figure class="ss-inquiry-visual"><SiteImage src={inquiryVisual.src} alt={inquiryVisual.alt} class="ss-contextual-inquiry" /></figure>}
+    {showVisual && useEditorial && !contained && <figure class="ss-inquiry-visual"><SiteImage src={inquiryVisual.src} alt={inquiryVisual.alt} sizes={visual?.sizes} class="ss-contextual-inquiry" /></figure>}
     <div class="inquiry-callout-layout">
       <div class="inquiry-callout-copy">
         <h2 class="inquiry-callout-heading" id={`${id}-title`}>{heading}</h2>

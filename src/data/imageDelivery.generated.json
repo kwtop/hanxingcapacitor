@@ -1,4 +1,16 @@
 {
+  "/images/generated/site/washing-machine-cbb60a-20261203.png": {
+    "src": "/images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-480.webp 480w, /images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-800.webp 800w, /images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-1280.webp 1280w, /images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-1448.webp 1448w",
+    "width": 1280,
+    "height": 960,
+    "thumb": "/images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-thumb-160.webp 160w, /images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-thumb-240.webp 240w, /images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 180,
+    "zoomSrc": "/images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-zoom.webp",
+    "originalSrc": "/images/generated/site/washing-machine-cbb60a-20261203.png"
+  },
   "/images/home-selected-20261012/cbb65-feature.png": {
     "src": "/images/webp-delivery-20261105/cbb65-feature-969e45d-1254.webp",
     "srcset": "/images/webp-delivery-20261105/cbb65-feature-969e45d-480.webp 480w, /images/webp-delivery-20261105/cbb65-feature-969e45d-800.webp 800w, /images/webp-delivery-20261105/cbb65-feature-969e45d-1254.webp 1254w",
@@ -431,6 +443,30 @@
     "zoomSrc": "/images/webp-delivery-20261105/cbb60-18-7067e24-zoom.webp",
     "originalSrc": "/images/real/cbb60-18.jpg"
   },
+  "/images/real/cbb60-five-wire-lead-samples-20261129.jpg": {
+    "src": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-480.webp 480w, /images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-800.webp 800w, /images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-1280.webp 1280w, /images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-1440.webp 1440w",
+    "width": 1280,
+    "height": 829,
+    "thumb": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-thumb-160.webp 160w, /images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-thumb-240.webp 240w, /images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 156,
+    "zoomSrc": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-zoom.webp",
+    "originalSrc": "/images/real/cbb60-five-wire-lead-samples-20261129.jpg"
+  },
+  "/images/real/cbb60-five-wire-lead-studs-20261129.jpg": {
+    "src": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-480.webp 480w, /images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-800.webp 800w, /images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-1280.webp 1280w, /images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-1440.webp 1440w",
+    "width": 1280,
+    "height": 896,
+    "thumb": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-thumb-160.webp 160w, /images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-thumb-240.webp 240w, /images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 168,
+    "zoomSrc": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-zoom.webp",
+    "originalSrc": "/images/real/cbb60-five-wire-lead-studs-20261129.jpg"
+  },
   "/images/real/cbb60-hanxing-wired.jpg": {
     "src": "/images/webp-delivery-20261105/cbb60-hanxing-wired-e674d69-1280.webp",
     "srcset": "/images/webp-delivery-20261105/cbb60-hanxing-wired-e674d69-480.webp 480w, /images/webp-delivery-20261105/cbb60-hanxing-wired-e674d69-800.webp 800w, /images/webp-delivery-20261105/cbb60-hanxing-wired-e674d69-1280.webp 1280w, /images/webp-delivery-20261105/cbb60-hanxing-wired-e674d69-1536.webp 1536w",
@@ -442,6 +478,18 @@
     "thumbHeight": 240,
     "zoomSrc": "/images/webp-delivery-20261105/cbb60-hanxing-wired-e674d69-zoom.webp",
     "originalSrc": "/images/real/cbb60-hanxing-wired.jpg"
+  },
+  "/images/real/cbb60-three-wire-lead-samples-20261129.jpg": {
+    "src": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-480.webp 480w, /images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-800.webp 800w, /images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-1280.webp 1280w, /images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-1440.webp 1440w",
+    "width": 1280,
+    "height": 905,
+    "thumb": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-thumb-160.webp 160w, /images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-thumb-240.webp 240w, /images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 170,
+    "zoomSrc": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-zoom.webp",
+    "originalSrc": "/images/real/cbb60-three-wire-lead-samples-20261129.jpg"
   },
   "/images/real/cbb61-13.jpg": {
     "src": "/images/webp-delivery-20261105/cbb61-13-bec578c-1280.webp",
@@ -478,6 +526,54 @@
     "thumbHeight": 240,
     "zoomSrc": "/images/webp-delivery-20261105/cbb61-leads-10-fd725e7-zoom.webp",
     "originalSrc": "/images/real/cbb61-leads-10.jpg"
+  },
+  "/images/real/cbb61-multi-lead-metal-tabs-20261129.jpg": {
+    "src": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-480.webp 480w, /images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-800.webp 800w, /images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-1280.webp 1280w",
+    "width": 1280,
+    "height": 959,
+    "thumb": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-thumb-160.webp 160w, /images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-thumb-240.webp 240w, /images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 180,
+    "zoomSrc": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-zoom.webp",
+    "originalSrc": "/images/real/cbb61-multi-lead-metal-tabs-20261129.jpg"
+  },
+  "/images/real/cbb61-multi-lead-molded-foot-20261129.jpg": {
+    "src": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-480.webp 480w, /images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-800.webp 800w, /images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-1280.webp 1280w",
+    "width": 1280,
+    "height": 991,
+    "thumb": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-thumb-160.webp 160w, /images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-thumb-240.webp 240w, /images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 186,
+    "zoomSrc": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-zoom.webp",
+    "originalSrc": "/images/real/cbb61-multi-lead-molded-foot-20261129.jpg"
+  },
+  "/images/real/cbb61-three-blade-terminal-wide.jpg": {
+    "src": "/images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-480.webp 480w, /images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-800.webp 800w, /images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-1280.webp 1280w, /images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-1536.webp 1536w",
+    "width": 1280,
+    "height": 854,
+    "thumb": "/images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-thumb-160.webp 160w, /images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-thumb-240.webp 240w, /images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 160,
+    "zoomSrc": "/images/webp-delivery-20261105/cbb61-three-blade-terminal-wide-73552e5-zoom.webp",
+    "originalSrc": "/images/real/cbb61-three-blade-terminal-wide.jpg"
+  },
+  "/images/real/cbb61-two-lead-black-green-20261129.jpg": {
+    "src": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-1280.webp",
+    "srcset": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-480.webp 480w, /images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-800.webp 800w, /images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-1280.webp 1280w, /images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-1440.webp 1440w",
+    "width": 1280,
+    "height": 705,
+    "thumb": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-thumb-240.webp",
+    "thumbSrcset": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-thumb-160.webp 160w, /images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-thumb-240.webp 240w, /images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-thumb-320.webp 320w",
+    "thumbWidth": 240,
+    "thumbHeight": 132,
+    "zoomSrc": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-zoom.webp",
+    "originalSrc": "/images/real/cbb61-two-lead-black-green-20261129.jpg"
   },
   "/images/real/cbb65-2.jpg": {
     "src": "/images/webp-delivery-20261105/cbb65-2-5bfd673-1280.webp",

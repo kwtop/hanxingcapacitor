@@ -968,5 +968,65 @@
     "original": "D:\\Hangxing\\原始素材\\全系电容照片\\CD60\\cd60-nmd-300uf-250vac-20261110.jpg",
     "sha256": "2925EAC98CD23BBACF49B9F5834F52C61E16A1F05A5669135674C4F7E5E8D948",
     "treatment": "WebP delivery copies resized without retouching. The original NMD marking is visible."
+  },
+  {
+    "id": "P098",
+    "series": "CBB60",
+    "label": "Five wire-lead samples with threaded studs",
+    "thumb": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-1280.webp",
+    "original": "D:\\Hangxing\\原始素材\\全系电容照片\\CBB60\\cbb60-five-wire-lead-studs-20261129.jpg",
+    "sha256": "6223A397BEF5CC31795D60C82F0FADAAA709AB34E5F7540CC23AF7D6DA6E3395",
+    "treatment": "User-supplied sample photograph. Original retained; WebP delivery copies resized without retouching."
+  },
+  {
+    "id": "P099",
+    "series": "CBB60",
+    "label": "Three cylindrical wire-lead samples",
+    "thumb": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-1280.webp",
+    "original": "D:\\Hangxing\\原始素材\\全系电容照片\\CBB60\\cbb60-three-wire-lead-samples-20261129.jpg",
+    "sha256": "36D2D56B3B7CE1A34A464BDF2E41C48160E7B24B9C71841B8E66DBF1808C40A6",
+    "treatment": "User-supplied sample photograph. Original retained; WebP delivery copies resized without retouching."
+  },
+  {
+    "id": "P100",
+    "series": "CBB60",
+    "label": "Five cylindrical wire-lead samples",
+    "thumb": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-1280.webp",
+    "original": "D:\\Hangxing\\原始素材\\全系电容照片\\CBB60\\cbb60-five-wire-lead-samples-20261129.jpg",
+    "sha256": "5EC5C53541BF05FFF9C8079788813ADE1E337F5CA9F99ED70AB7B35C45BFA84A",
+    "treatment": "User-supplied sample photograph. Original retained; WebP delivery copies resized without retouching."
+  },
+  {
+    "id": "P101",
+    "series": "CBB61",
+    "label": "Black and green two-wire samples",
+    "thumb": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-1280.webp",
+    "original": "D:\\Hangxing\\原始素材\\全系电容照片\\CBB61线\\cbb61-two-lead-black-green-20261129.jpg",
+    "sha256": "89108F66A13BA96DF10180D845896EE0749DF5F235BEE90ADBEA5FBA50983FB5",
+    "treatment": "User-supplied sample photograph. Original retained; WebP delivery copies resized without retouching."
+  },
+  {
+    "id": "P102",
+    "series": "CBB61",
+    "label": "Multi-lead samples with molded mounting foot",
+    "thumb": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-1280.webp",
+    "original": "D:\\Hangxing\\原始素材\\全系电容照片\\CBB61线\\cbb61-multi-lead-molded-foot-20261129.jpg",
+    "sha256": "DAF635850092118D3CC05EE703E6A5329D74B449CC8F33E7ED11E9647793C04F",
+    "treatment": "User-supplied sample photograph. Original retained; WebP delivery copies resized without retouching."
+  },
+  {
+    "id": "P103",
+    "series": "CBB61",
+    "label": "Multi-lead samples with metal mounting tabs",
+    "thumb": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-thumb-240.webp",
+    "src": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-1280.webp",
+    "original": "D:\\Hangxing\\原始素材\\全系电容照片\\CBB61线\\cbb61-multi-lead-metal-tabs-20261129.jpg",
+    "sha256": "462D66BE4B6923E73E446BBF32A88A3231D3280919B6EEBB50F087E2550DE126",
+    "treatment": "User-supplied sample photograph. Original retained; WebP delivery copies resized without retouching."
   }
 ]

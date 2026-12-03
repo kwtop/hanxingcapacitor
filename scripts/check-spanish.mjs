@@ -1,11 +1,13 @@
 import {readFile,writeFile,access} from 'node:fs/promises';
 import {load}from'cheerio';
+import {translatePhotoSelection} from '../src/i18n/translatePhotoSelection.mjs';
 const directory='.cloudflare-site';
 const paths=JSON.parse(await readFile('src/i18n/publicPaths.json','utf8'));
 const dictionary={...JSON.parse(await readFile('src/i18n/es.generated.json','utf8')),...JSON.parse(await readFile('src/i18n/es-ui.json','utf8')),...JSON.parse(await readFile('src/i18n/es-extra.json','utf8'))};
 const sourceEntries=JSON.parse(await readFile('docs/spanish-localization-20261106/source-inventory.json','utf8'));
 const normal=s=>s.replace(/\s+/g,' ').trim();
-const tr=s=>dictionary[normal(s)]??(normal(s).startsWith('/ ')?'/ '+tr(normal(s).slice(2)):s);
+const tr=s=>dictionary[normal(s)]??translatePhotoSelection(normal(s),caption=>dictionary[caption])
+  ??(normal(s).startsWith('/ ')?'/ '+tr(normal(s).slice(2)):s);
 const errors=[],unknown=new Map(),numericDifferences=[],rows=[];
 const numbers=s=>[...s.matchAll(/[−-]?\d+(?:[.,]\d+)*/g)].map(m=>m[0].replace(/[.,]/g,'')).sort();
 for(const [en,es]of Object.entries(dictionary)){

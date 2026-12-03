@@ -3,7 +3,7 @@ import { companyProfile } from '../data/company';
 import { displayImageUrl } from '../data/imageDelivery';
 import { aboutHeroFilm } from '../data/aboutHeroFilm';
 import { contentModifiedAt } from '../data/contentRevisions';
-import { guides } from '../data/guides';
+import { buyerGuides, guides, guideHref } from '../data/guides';
 import { buyerQuestions } from '../data/buyerQuestions';
 import oemPhotography from '../data/oemPhotography.generated.json';
 import {interiorPhotography} from '../data/interiorPhotography';
@@ -35,7 +35,7 @@ export function pageSeo(path: string, title: string, description: string, canoni
   const imageAlt = productPresentation?.alt || product?.imageAlt || washerProduct?.imageAlt || application?.imageAlt || editorialImage?.alt || 'HAN XING capacitor samples.';
   const pageType = path === '/about/' ? 'AboutPage' : path === '/contact/' ? 'ContactPage'
     : gallery ? 'ImageGallery'
-    : product || ['/products/', '/applications/', '/resources/', '/resources/articles/', '/products/photographs/', '/oem-quality/'].includes(path) ? 'CollectionPage' : 'WebPage';
+    : product || washerProduct || ['/products/', '/applications/', '/resources/', '/resources/articles/', '/buying-guide/', '/products/photographs/', '/oem-quality/'].includes(path) ? 'CollectionPage' : 'WebPage';
   const graph: Record<string, unknown>[] = [
     { '@type': 'Organization', '@id': organizationId, name: PUBLIC_COMPANY_NAME, brand: { '@id': brandId },
       url: absolute('/'), email: PUBLIC_EMAIL, telephone: PUBLIC_PHONE,
@@ -73,7 +73,8 @@ export function pageSeo(path: string, title: string, description: string, canoni
   }
   if (washerProduct) {
     graph[2].about = { '@type': 'Thing', '@id': canonical + '#capacitors',
-      name: washerProduct.title, description, url: canonical, image: absolute(image) };
+      identifier: washerProduct.slug, name: washerProduct.title, description,
+      url: canonical, image: absolute(image) };
   }
   if (guide) {
     graph.push({ '@type': 'TechArticle', '@id': canonical + '#article', headline: guide.title,
@@ -100,7 +101,8 @@ export function pageSeo(path: string, title: string, description: string, canoni
   ]
     : path === '/applications/' ? applications.map(a => ({ name: a.shortName, path: `/applications/${a.slug}/` }))
     : path === '/resources/' ? resourceSections.map(section => ({ name: section.label, path: section.href }))
-    : path === '/resources/articles/' ? guides.filter(g => g.slug !== 'motor-capacitor-order-shipment-checklist').map(g => ({ name: g.title, path: `/resources/${g.slug}/` })) : [];
+    : path === '/resources/articles/' ? guides.filter(guide => !guide.buyerGuideOnly).map(guide => ({ name: guide.title, path: guideHref(guide) }))
+    : path === '/buying-guide/' ? buyerGuides.map(guide => ({ name: guide.buyerCardTitle ?? guide.title, path: guideHref(guide) })) : [];
   if (items.length) graph[2].mainEntity = { '@type': 'ItemList', itemListElement: items.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.name, url: absolute(item.path) })) };
   if (path === '/oem-quality/') graph[2].mainEntity = { '@type':'ItemList', itemListElement: [
     ['OEM and private label','/oem/'],['Manufacturing and quality','/factory/'],['Workshop process gallery','/factory/process-gallery/'],['Packing and dispatch','/factory/packing-and-dispatch/'],

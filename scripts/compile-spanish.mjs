@@ -1,5 +1,6 @@
 import {readFile,readdir,writeFile} from 'node:fs/promises';
 import ts from 'typescript';
+import {translatePhotoSelection} from '../src/i18n/translatePhotoSelection.mjs';
 const root=new URL('../',import.meta.url);
 const entries=JSON.parse(await readFile(new URL('docs/spanish-localization-20261106/source-inventory.json',root),'utf8'));
 const dictionary={}; const used=new Set();
@@ -24,7 +25,8 @@ function translate(s){
   for(const [pattern,prefix]of [[/^Further reading for (.+)$/,'Más información: '],[/^Enlarge (.+)$/,'Ampliar: '],[/^Open full image: (.+)$/,'Ampliar imagen: '],[/^Open full photograph: (.+)$/,'Ampliar fotografía: ']]){
     if((m=s.match(pattern))){const value=translate(m[1]);if(value)return prefix+value;}
   }
-  if((m=s.match(/^Select photograph (\d+): (.+)$/))){const value=translate(m[2]);if(value)return `Seleccionar fotografía ${m[1]}: ${value}`;}
+  const selection=translatePhotoSelection(s,translate);
+  if(selection)return selection;
   if((m=s.match(/^(CBB6[015]|CD60) capacitor sample: (.+)$/))){const value=translate(m[2]);if(value)return `Muestra de condensador ${m[1]}: ${value}`;}
   if((m=s.match(/^View photograph (P\d+): (.+)$/))){const value=translate(m[2]);if(value)return `Ver fotografía ${m[1]}: ${value}`;}
   if((m=s.match(/^(P\d{3} · )(.+)$/))){const value=translate(m[2]);if(value)return m[1]+value;}
