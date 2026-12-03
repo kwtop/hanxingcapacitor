@@ -12,14 +12,14 @@ export const PUBLIC_OFFICE_MOBILE = companyProfile.contact.officeMobile;
 export const PUBLIC_OFFICE_PHONE = companyProfile.contact.officePhone;
 export const PUBLIC_EMAIL = companyProfile.contact.email;
 export const STANDARD_MOQ_PCS = 5000;
-export const STANDARD_MOQ_DESCRIPTION = `${STANDARD_MOQ_PCS.toLocaleString('en-US')} pieces in total across mixed models. Confirm the quantity for each model in the quotation.`;
+export const STANDARD_MOQ_DESCRIPTION = `${STANDARD_MOQ_PCS.toLocaleString('en-US')} pieces per order, and models can be mixed. The quotation lists the quantity for each model.`;
 export const procurementPolicy = {
-  "leadTime": "Lead time is quoted for your model, quantity, label and packing. Sample preparation and transport have separate dates; the quotation identifies which approval or payment event starts the production period.",
-  "samples": "Free test samples are available for eligible models. Confirm the sample quantity, any customisation charges, freight and preparation date before dispatch.",
-  "warranty": "All models carry a warranty of at least three years. The written quotation or contract specifies the start date, coverage, exclusions and claim procedure.",
-  "payment": "We accept T/T bank transfers and L/C letters of credit. Agree the currency, payment schedule and any letter-of-credit conditions in the written quotation or contract.",
-  "packing": "Packing depends on the model and the agreed factory packing specification. Customer packing requirements can be reviewed; approve unit protection, carton quantities, labels and any pallet requirements before production.",
-  "dispatch": "Shipments can be arranged through Ningbo, Shanghai or Tianjin ports, or with logistics handover in Yiwu. Other routes can be reviewed. Confirm the route, named delivery place and Incoterms rule in the quotation."
+  "leadTime": "Samples are ready in 3–5 days. Bulk production time depends on the order quantity, model, label and packing; we confirm the date in the quotation.",
+  "samples": "Test samples are free for eligible models and ready in 3–5 days. We confirm the quantity, any customisation charge and freight before dispatch.",
+  "warranty": "Every model carries a warranty of at least three years. The quotation or contract sets out the start date, coverage and claim procedure.",
+  "payment": "We accept T/T bank transfer and L/C. The currency and payment schedule are set in the quotation or contract.",
+  "packing": "We pack each model to our factory packing specification or to your requirements. Unit protection, carton quantities, labels and pallets are approved before production.",
+  "dispatch": "We ship through Ningbo, Shanghai or Tianjin, or hand over to your forwarder in Yiwu. Other routes are possible. The quotation names the route, delivery place and Incoterms rule."
 } as const;
 export const PUBLIC_PHONE = companyProfile.contact.whatsapp;
 export const WHATSAPP_NUMBER = PUBLIC_PHONE.replace(/\D/g, '');

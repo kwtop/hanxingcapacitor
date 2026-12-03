@@ -10,7 +10,7 @@ import { sampleEvidence, sampleEvidenceText } from '../data/sampleEvidence';
 import sampleLibrary from '../data/sampleLibrary.json';
 import { getProductGallery } from '../data/productReference';
 import { guides } from '../data/guides';
-import { PUBLIC_HEADQUARTERS_ADDRESS, PUBLIC_FACTORY_ADDRESS, PUBLIC_COMPANY_RELATIONSHIP, PUBLIC_EMAIL, PUBLIC_PHONE, WHATSAPP_NUMBER, WHATSAPP_URL } from '../data/site';
+import { PUBLIC_HEADQUARTERS_ADDRESS, PUBLIC_FACTORY_ADDRESS, PUBLIC_EMAIL, PUBLIC_PHONE, WHATSAPP_NUMBER, WHATSAPP_URL } from '../data/site';
 const photoReferences = Object.fromEntries(sampleLibrary.map(photo => [photo.id, {series:photo.series, text:photo.id+' · '+photo.label}]));
 // A photograph without a library ID still carries its verified caption into the inquiry.
 for (const series of ['CBB60', 'CBB61', 'CBB65', 'CD60']) {
@@ -34,7 +34,7 @@ const previewState = ['validation', 'draft-ready', 'copy-error', 'prepare-error'
         {useEditorial && <EditorialVisual name="contact-desk" alt="HAN XING capacitor samples beside a blank notebook." />}
         <AboutChatContacts />
         <div class="contact-focused-details">
-          <p class="contact-entity-note">{PUBLIC_COMPANY_RELATIONSHIP}</p>
+          <p class="contact-entity-note">Our sales team works from the Hangzhou office of Hangzhou Zebang Refrigeration Equipment Co., Ltd. Orders are made and shipped from our factory in Xingtai, Hebei.</p>
           <a data-contact-email href={`mailto:${PUBLIC_EMAIL}`}><svg class="contact-focused-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>{PUBLIC_EMAIL}</span></a>
           <a data-contact-whatsapp href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label={`WhatsApp ${PUBLIC_PHONE}`}><svg class="contact-focused-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 11.8a8.6 8.6 0 0 1-12.8 7.5L3 20.6l1.3-4.7A8.6 8.6 0 1 1 20.6 11.8Z"/><path d="M8.1 7.5c-.5.6-.6 1.3-.3 2.1 1 2.7 3 4.7 5.7 5.7.8.3 1.5.2 2.1-.3l.9-1-2.3-1.2-.8.8c-1.6-.7-2.8-1.9-3.5-3.5l.8-.8-1.2-2.3Z"/></svg><span>{PUBLIC_PHONE}</span></a>
           <address><svg class="contact-focused-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong>Headquarters — Hangzhou</strong>{PUBLIC_HEADQUARTERS_ADDRESS}<br /><br /><strong>Manufacturing facility — Hebei</strong>{PUBLIC_FACTORY_ADDRESS}</span></address>

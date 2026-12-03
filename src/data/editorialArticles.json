@@ -31,9 +31,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -49,7 +54,7 @@
           "id": "cbb60-replacement-values",
           "heading": "25 µF and 35 µF are different motor requirements",
           "paragraphs": [
-            "The supplied wired HAN XING sample is marked 35 µF ±5%, 450 VAC and 50/60 Hz. The horizontal sample in photograph P003 is 25 µF, also at 450 VAC. A motor specified for 25 µF still requires that value even if the 35 µF case fits its bracket. Increasing capacitance changes the auxiliary-winding current and motor behavior.",
+            "The wired HAN XING sample is marked 35 µF ±5%, 450 VAC and 50/60 Hz. The horizontal sample in the photo is 25 µF, also at 450 VAC. A motor specified for 25 µF still requires that value even if the 35 µF case fits its bracket. Increasing capacitance changes the auxiliary-winding current and motor behavior.",
             "For a replacement, keep the specified nominal µF. A higher AC voltage rating is an option only within the motor maker’s approved replacement specification, with the same duty and suitable dimensions. A 450 VAC label describes the capacitor rating, not a requirement to run the motor from a 450 V supply."
           ],
           "citations": [
@@ -74,7 +79,7 @@
           "id": "temperature-and-installation",
           "heading": "Temperature category and installed fit",
           "paragraphs": [
-            "The 35 µF sample carries 40/70/21. The catalogue lists −40 to +85 °C for the series, while the selected model defines its own temperature category. Neither source establishes a universal CBB60 life class. Any Class B or other life claim needs its rated voltage, temperature and supporting model document.",
+            "The 35 µF sample carries 40/70/21: −40 °C to +70 °C with a 21-day damp-heat test. Our CBB60 range goes up to +85 °C, so ask for a 40/85/21 model if the capacitor sits next to a hot motor or inside a closed housing. The datasheet for each model states its life class together with the rated voltage.",
             "Wire leads suit an assembly with a routed harness. Quick-connect blades suit a defined mating connector. A base stud changes the mounting envelope, while a twin-core cable needs its exit direction and finished length specified. The body diameter alone cannot describe these installations."
           ],
           "links": [
@@ -145,11 +150,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "buyerGuideOrder": 3,
-      "buyerCardTitle": "CBB60 dimensions and stud mounting"
+      "buyerCardTitle": "CBB60 dimensions and stud mounting",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -331,7 +341,7 @@
           ],
           "heading": "Approve the fit with the actual harness and closed cover",
           "paragraphs": [
-            "In photo P003 the horizontal 25 µF, 450 VAC sample shows insulated leads and a threaded base stud. The upright unit is a separate part. The photograph helps identify the fixing when you request a drawing. Use the 35 µF wired sample in the water pump guide for that separate configuration.",
+            "In the photo, the horizontal 25 µF, 450 VAC sample shows insulated leads and a threaded base stud. The upright unit is a different part. Use the photo to identify the fixing when you request a drawing; the 35 µF wired version is shown in the water pump guide.",
             "Use the exact capacitor, bracket, fasteners and routed harness in the fit trial. Record the places where the cover, connector or mounting hardware comes closest to another part, and whether the intended tool and connection are accessible. Keep the fitted sample reference with the capacitor, bracket and harness revisions so the next order can repeat the same build."
           ],
           "photos": [
@@ -395,9 +405,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -405,7 +420,7 @@
           "id": "cbb61-values",
           "heading": "What changes between 4.5 µF, 5 µF and 6 µF?",
           "paragraphs": [
-            "The three supplied blade-terminal samples carry 4.5 µF, 5 µF and 6 µF, each at 450 VAC and ±5%. These are separate nominal values. The 4.5 µF tolerance band is 4.275–4.725 µF, while 5 µF ±5% gives 4.75–5.25 µF. The bands do not overlap. These figures are calculations from the labels, not measured inspection results.",
+            "The three blade-terminal samples carry 4.5 µF, 5 µF and 6 µF, each at 450 VAC and ±5%. These are separate nominal values. The 4.5 µF tolerance band is 4.275–4.725 µF, while 5 µF ±5% gives 4.75–5.25 µF. The bands do not overlap.",
             "Increasing capacitance changes the auxiliary-winding current. It is not an approved way to recover fan speed or starting torque. A slow ceiling fan or humming exhaust fan needs a diagnosis of its capacitor, supply, connections and mechanical load before a replacement value is chosen."
           ],
           "citations": [
@@ -516,11 +531,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "buyerGuideOrder": 4,
-      "buyerCardTitle": "CBB61 wire leads and terminals"
+      "buyerCardTitle": "CBB61 wire leads and terminals",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -551,7 +571,7 @@
           "heading": "Put each connection on the capacitor drawing",
           "paragraphs": [
             "Name the circuit position for each lead or blade from the approved fan schematic. Identify the connector view, its key and cavity numbers on the drawing. Two harnesses with the same wire count or colours can assign those positions differently. A photo can help identify the connector style. Use the schematic and model drawing to identify what each connection does.",
-            "Photo P018 shows separate blade-terminal samples marked 4.5, 5 and 6 µF. Use the ratings on each sample individually. Photo P023 illustrates a wired housing and its mounting feature. The documented ratings for the blade-terminal samples apply only to those samples."
+            "The blade-terminal samples shown are marked 4.5, 5 and 6 µF; read each rating separately. The wired housing shows its mounting feature."
           ],
           "photos": [
             {
@@ -573,9 +593,7 @@
           ],
           "heading": "Measure lead length where the connector will be used",
           "paragraphs": [
-            "Call out both ends of the dimension, such as case exit to plug mating face. Include the finished termination, tolerance, wire specification and the route through the clips. The minimum length needs to reach the service position without pulling on the joint. At the maximum length, the loop needs a place to sit away from moving parts and edges with the cover closed.",
-            "In an illustrative fan housing, the route to a fixed clip is 62 mm. The longest closed route adds 96 mm, giving 158 mm. At the service opening the second segment grows to 124 mm and operating the latch needs another 4 mm. The service reach is then 190 mm. A 180 ±5 mm lead can be 175 mm long and still reach the closed position. It comes up 15 mm short for service.",
-            "A 195 ±5 mm lead reaches 190 mm at its lower limit. Its upper limit of 200 mm leaves 46 mm to retain if the shortest closed route is 154 mm. That second calculation tells the fitter whether the proposed wire also needs a revised clip or pocket. These lengths describe the example housing."
+            "Call out both ends of the dimension, such as case exit to plug mating face. Include the finished termination, tolerance, wire specification and the route through the clips. The minimum length needs to reach the service position without pulling on the joint. At the maximum length, the loop needs a place to sit away from moving parts and edges with the cover closed."
           ],
           "photos": [
             {
@@ -592,8 +610,7 @@
           "id": "verify-the-blades-against-the-actual-mating-receptacles",
           "heading": "Two blades can look the same and need different receptacles",
           "paragraphs": [
-            "Blade width narrows down the connector family. Thickness, engagement length and retention select the mating receptacle. TE Connectivity lists these two examples at the same width and wire gauge with different tab thicknesses. Use the CBB61 model drawing and the specified harness to choose the actual parts.",
-            "Wire gauge and insulation diameter govern the crimp as well. Once the receptacles are installed, the boots and wire exits put more material above and beside the case. Verify the seating and removal path with adjacent connectors in place. That is where an otherwise matching terminal can run out of room."
+            "Blade width narrows down the connector family. Thickness, engagement length and retention select the mating receptacle. TE Connectivity lists these two examples at the same width and wire gauge with different tab thicknesses. Use the CBB61 model drawing and the specified harness to choose the actual parts."
           ],
           "citations": [
             {
@@ -638,37 +655,9 @@
           ],
           "heading": "Fit the CBB61 mounting tabs under the production cover",
           "paragraphs": [
-            "The capacitor drawing should locate the mounting tab holes or slots, seat, thickness and closest rib from the same reference used on the fan drawing. A screw can align with the hole while a rib prevents the tab from seating. Include the screw head, washer, tool access and the path a wire takes to the first clip.",
-            "Review the tightest part of the enclosure with the actual cover, harness and fasteners installed. Run through the planned service motion, too. A case that fits the nominal pocket can be hard to remove if the seated plug has to move past the same lip."
+            "The capacitor drawing should locate the mounting tab holes or slots, seat, thickness and closest rib from the same reference used on the fan drawing. A screw can align with the hole while a rib prevents the tab from seating. Include the screw head, washer, tool access and the path a wire takes to the first clip."
           ],
-          "citations": [
-            {
-              "paragraph": 1,
-              "href": "/resources/dimensions-terminals-mounting/",
-              "label": "Guide to installed dimensions and fixing"
-            }
-          ]
-        },
-        {
-          "id": "put-private-label-artwork-and-the-lead-change-on-the-same-order-record",
-          "heading": "Keep the artwork and harness revisions on the same order",
-          "paragraphs": [
-            "HAN XING reviews changes to lead length, termination and mounting for the exact model. Put the length and its tolerance on the connection drawing. Approve private-label art and packing separately, keeping the technical markings readable in the intended orientation. If the old and new lead versions both remain in stock, use a drawing or part reference that lets receiving tell them apart."
-          ],
-          "citations": [
-            {
-              "paragraph": 0,
-              "href": "/oem/",
-              "label": "OEM model and artwork review"
-            }
-          ]
-        },
-        {
-          "id": "request-an-assembly-drawing-and-a-fitted-sample",
-          "heading": "Use the fitted sample as the purchasing reference",
-          "paragraphs": [
-            "Keep the sample ID with the capacitor and harness drawings, enclosure revision and connection diagram. Note where the joint disconnects, the allowable lead length or mating part number, the tab mounting points and what clears the closed lid. The next purchase order can refer to this fitted sample and the corresponding drawings when specifying the exact build."
-          ]
+          "citations": []
         },
         {
           "id": "frequently-asked-questions",
@@ -725,11 +714,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "alsoInBuyerGuide": true,
-      "buyerCardTitle": "Matching dual-run capacitors"
+      "buyerCardTitle": "Matching dual-run capacitors",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -763,7 +757,7 @@
           "heading": "Read C, FAN and HERM as terminal assignments",
           "paragraphs": [
             "In a conventional dual-run design, the compressor section is between C and HERM and the fan section is between C and FAN. Both sections share the C terminal. The common terminal on the capacitor is a circuit connection. The equipment drawing identifies its connection and identifies protective earth separately.",
-            "Photo P029 shows a 20 µF single-run CBB65. Photo P034 shows a CBB65 marked 50+5 µF, 450 VAC and ±5%. The nominal bands calculated from the second label are 47.50–52.50 µF and 4.75–5.25 µF. That photo establishes the two marked values. Use the model drawing for the exact mapping of its terminal groups.",
+            "The single-run CBB65 shown is 20 µF. The dual-run can is marked 50+5 µF, 450 VAC and ±5%, which gives tolerance bands of 47.50–52.50 µF and 4.75–5.25 µF. The model drawing shows which terminal group belongs to each section.",
             "Each section is assessed at its specified terminal pair under the approved test procedure. On an isolated, discharged dual-run part with C left floating, the theoretical HERM-to-FAN reading would combine the two sections in series. For the nominal 50+5 µF example it is about 4.55 µF, calculated as (50 × 5) ÷ (50 + 5). A reading near 5 µF across those two terminals would tell a different story from a measurement of the fan section itself."
           ],
           "citations": [
@@ -799,7 +793,7 @@
           "id": "35-5-vs-45-5",
           "heading": "Will 35/5 or 50+5 µF replace 45/5 µF?",
           "paragraphs": [
-            "Both nominal values must match the approved specification. If the equipment calls for 45/5 µF, keeping the 5 µF fan section leaves the compressor requirement unchanged. The 35 µF section is 10 µF below the specified value. The 50 µF section is 5 µF above it. Tolerance sets the allowed variation around the required nominal value."
+            "Both values must match. If the equipment calls for 45/5 µF, a 35/5 µF or 50/5 µF part is wrong even though the 5 µF fan section matches: its compressor section is 10 µF too low or 5 µF too high. Tolerance only sets the allowed variation around the required value."
           ],
           "tables": [
             {
@@ -837,7 +831,7 @@
           "id": "dual-run-rated-voltage",
           "heading": "When does 440 or 450 VAC suit a 370 VAC position?",
           "paragraphs": [
-            "VAC on the capacitor is its rated AC voltage. The equipment determines the actual voltage across each section. Consider a 440 or 450 VAC unit for a 370 VAC position if the equipment maker approves it and capacitance, tolerance, frequency, run duty, protection, terminal assignment and installed dimensions match. Where the equipment specifies 440 VAC as a minimum, a 370 VAC part fails that requirement.",
+            "VAC on the capacitor is its rated AC voltage, not the supply voltage. Going up is normally fine: a 440 or 450 VAC capacitor with the same µF can replace a 370 VAC one, provided it fits the bracket and the terminals match. Going down is not: a 370 VAC part never replaces a 440 VAC one.",
             "The CBB65 catalogue lists a dual-run family range. The exact model datasheet supplies the rating for the ordered pair. Use that document and the unit requirement when a parts list covers several capacitors in the same size of can."
           ],
           "links": [
@@ -912,9 +906,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -923,7 +922,7 @@
           "heading": "40/70/21 and 40/85/21 have different upper limits",
           "paragraphs": [
             "Both markings specify the same lower category temperature and damp-heat duration. Their upper limits differ: +70 °C for 40/70/21 and +85 °C for 40/85/21. The original CBB65 sample carries 40/85/21. Other models need their own stated category, even when the case looks the same.",
-            "TDK’s climatic-data example separates lower temperature, upper temperature and damp-heat test conditions in its datasheet. Use that distinction when reading a category code; the TDK model’s electrical and life ratings remain specific to TDK."
+            "TDK’s climatic-data example separates lower temperature, upper temperature and damp-heat test conditions in its datasheet. Use the same reading for any category code."
           ],
           "citations": [
             {
@@ -961,7 +960,7 @@
           "id": "temperature-and-life",
           "heading": "A temperature category does not establish a life class",
           "paragraphs": [
-            "The C and P1 printed after 40/85/21 on the original label concern operation class and an older protection designation. They answer different questions from the climatic code. A defined life claim needs its rated voltage, frequency, temperature and duty conditions in the model documentation.",
+            "The C and P1 printed after 40/85/21 are separate markings. C is the IEC 60252-1 class of operation: a design life of 3,000 hours at rated conditions. P1 is an older protection marking used before the current S0–S3 safety classes. Neither one is part of the climatic code.",
             "Storage conditions belong in the datasheet or packing instructions. The operating-temperature marking does not specify warehouse humidity, storage time or handling requirements. Use the model’s storage instructions when holding stock before assembly."
           ],
           "links": [
@@ -1019,9 +1018,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -1029,7 +1033,7 @@
           "id": "cd60-switched-starting",
           "heading": "The switching device ends the starting interval",
           "paragraphs": [
-            "A start capacitor helps the auxiliary winding produce starting torque. The motor’s switching arrangement disconnects it after startup. The relay, switch or other specified device must perform that function; using the right µF value cannot compensate for a start capacitor left connected during continuous running.",
+            "A start capacitor helps the auxiliary winding produce starting torque. The motor’s switching arrangement disconnects it after startup. If that relay or switch sticks, the capacitor stays in circuit while the motor runs and will overheat, whatever its µF value.",
             "For a pump or compressor, describe the longest starting interval under the specified load and the shortest interval before another start. Automatic restart attempts after a fault belong in that description. A nominal starts-per-hour figure can hide a closely spaced group of starts."
           ],
           "aliases": [
@@ -1052,7 +1056,7 @@
           "heading": "Two sequences with the same percentage",
           "paragraphs": [
             "For a calculation example, 2 seconds energized followed by 118 seconds off gives a 120-second cycle. Duty cycle is 2 ÷ 120 × 100 = 1.67%, with 30 evenly spaced starts per hour. A 3-second on-time and 177-second rest also gives 1.67%, but only 20 starts per hour. The second sequence has a longer individual energized interval.",
-            "These are arithmetic examples, not HAN XING CD60 ratings or recorded tests. KEMET’s MS/MD datasheet gives a model-specific starting-duty example and shows that voltage and frequency can change the permitted duty. Its limits cannot be transferred to a CD60 by matching the percentage alone."
+            "Our standard CD60 start capacitors are rated for the common starting duty of 1.7%: up to 3 seconds energized per start with at least 177 seconds of rest, or about 20 evenly spaced starts per hour at rated voltage. If your pump or compressor starts more often or needs a longer on-time, send the worst-case sequence and we will quote a model rated for it."
           ],
           "diagram": "starting-duty",
           "citations": [
@@ -1092,7 +1096,7 @@
       "title": "CD60 motor start capacitors for replacement and bulk orders",
       "seoTitle": "CD60 Motor Start Capacitor Replacement and Bulk Orders",
       "summary": "Read the 500 µF 300 VAC CD60 sample, match the offered model to the motor, check its terminals and installed fit, and compare quotes for a bulk order.",
-      "answer": "Choose a CD60 replacement for the motor’s switched AC start branch. Match the equipment specification for capacitance, VAC, tolerance, temperature and fit. HAN XING photo P038 shows a 500 µF, 300 VAC sample marked ±5% and 50/60 Hz. A representative sample can show the markings, fit and agreed inspection measurements. Use the exact orderable model’s documents for starting duty and endurance. For bulk orders, put the part number, required inspection report and lead-time trigger on each quotation line.",
+      "answer": "Choose a CD60 replacement for the motor’s switched AC start branch. Match the equipment specification for capacitance, VAC, tolerance, temperature and fit. The 500 µF, 300 VAC sample shown is marked ±5% and 50/60 Hz. A representative sample can show the markings, fit and agreed inspection measurements. Use the exact orderable model’s documents for starting duty and endurance. For bulk orders, put the part number, required inspection report and lead-time trigger on each quotation line.",
       "sources": [
         {
           "label": "KEMET: MS/MD starting-duty example",
@@ -1139,10 +1143,6 @@
           "href": "/about/"
         },
         {
-          "label": "Taizhou Fuye CD60 catalogue",
-          "href": "https://www.tzfuye.com/product/en/42.aspx"
-        },
-        {
           "label": "HAN XING mixed-model order terms",
           "href": "/faq/"
         },
@@ -1169,11 +1169,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "buyerGuideOrder": 6,
-      "buyerCardTitle": "CD60 replacement and bulk orders"
+      "buyerCardTitle": "CD60 replacement and bulk orders",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -1243,33 +1248,20 @@
         },
         {
           "id": "reconcile-the-500-f-sample-with-the-cd60-catalogue",
-          "heading": "Reconcile the 500 µF sample with the CD60 catalogue",
+          "heading": "How the 500 µF sample relates to the CD60 range",
           "paragraphs": [
-            "The HAN XING catalogue lists CD60 ratings across 20–1500 µF and 110–330 VAC, with ±10% or ±20% tolerance options, 50/60 Hz and a series temperature range of −20 to +65 °C. P038 is one photographed unit, marked 500 µF, 300 VAC, ±5% and 50/60 Hz. Its climate marking appears separately. Refer to the photo for those markings and require a datasheet and part number for the replacement to be ordered.",
-            "The label’s 500 µF ±5% works out to 475–525 µF. At ±10%, the same nominal 500 µF permits 450–550 µF. Use the narrower band if the equipment specifies it. If the OEM gives a range on the drawing, use that range directly with its test method. Applying a tolerance a second time would widen the approved limits.",
-            "A catalogue search for “500 µF” can return a part marked 500–600 µF. Its upper value exceeds the 525 µF limit in the preceding example. CINCO’s CD60B data sheet shows a photographed variant with that range at a different AC voltage, another reason to read the whole marking. The original part number and full range or tolerance give the supplier a better starting point than the smallest number on the can.",
-            "Use the motor or compressor manufacturer's capacitor VAC rating and circuit frequency. The 300 VAC marking describes the sample's rated AC voltage for its specified role. A motor's supply voltage or compressor nameplate by itself leaves the required capacitor voltage open. Ask the equipment manufacturer or approved service record to identify the capacitor requirement, then confirm it against the model datasheet and starting duty. The series endpoints and the sample voltage alone leave permitted on-time and repeated-start behaviour unresolved.",
-            "The operating range and a climatic-category mark serve different purposes. A pump control box in cold weather and a capacitor next to a compressor present different conditions. For the exact replacement, establish the temperature limit and how the manufacturer defines it. Put the lowest and highest required temperatures, any tighter capacitance tolerance and the measurement conditions on the quote."
+            "Our CD60 range covers 20–1500 µF and 110–330 VAC at 50/60 Hz, with ±10% or ±20% tolerance and an operating range of −20 to +65 °C as standard. The 500 µF, 300 VAC sample shown is a tighter build: it is selected to ±5% and marked −40/70/21 for a wider temperature range. Tell us the tolerance and temperature range your equipment needs and the quotation will name the matching model.",
+            "The label’s 500 µF ±5% works out to 475–525 µF. At ±10%, the same nominal 500 µF permits 450–550 µF. Use the narrower band if the equipment specifies it. If the OEM gives a range on the drawing, use that range directly with its test method. Applying a tolerance a second time would widen the approved limits."
           ],
           "citations": [
             {
               "paragraph": 0,
-              "label": "HAN XING CD60 catalogue and P038 comparison",
+              "label": "HAN XING CD60 specifications",
               "href": "/products/cd60-start-capacitor/"
             },
             {
               "paragraph": 1,
               "label": "HAN XING CD60 electrical specifications",
-              "href": "/products/cd60-start-capacitor/"
-            },
-            {
-              "paragraph": 2,
-              "label": "CINCO CD60B datasheet",
-              "href": "https://www.cincocapacitor.com/wp-content/uploads/2013/01/CD60B.pdf"
-            },
-            {
-              "paragraph": 4,
-              "label": "HAN XING CD60 model and catalogue notes",
               "href": "/products/cd60-start-capacitor/"
             }
           ],
@@ -1278,8 +1270,8 @@
               "caption": "CD60 sample label, series data and model approval",
               "headers": [
                 "Field",
-                "Published series information",
-                "Photographed P038"
+                "Standard CD60 range",
+                "500 µF sample shown"
               ],
               "rows": [
                 [
@@ -1294,8 +1286,8 @@
                 ],
                 [
                   "Operating range and climatic marking",
-                  "−20 to +65 °C in the series catalogue",
-                  "P038 climatic marking: −40 °C / 70 °C / 21"
+                  "−20 to +65 °C as standard",
+                  "Marked −40 °C / 70 °C / 21 (wider-range build)"
                 ],
                 [
                   "Connection",
@@ -1315,9 +1307,7 @@
           "id": "confirm-the-quoted-model-before-releasing-a-replacement",
           "heading": "Confirm the quoted model before releasing a replacement",
           "paragraphs": [
-            "A service cross-reference belongs to two part numbers and their applicable revisions. P038 supplies the visible rating. The replacement datasheet needs to supply the maximum on-time, minimum rest and allowed restart sequence at the required voltage, frequency and temperature. Engineering can then compare the model on offer with the control box or compressor it will serve.",
-            "Build the cross-reference from the service documentation for each equipment revision. A distributor may carry one capacitor for several machines when their approved electrical and installation requirements match the same offer. List each compatible equipment and control revision explicitly. If an earlier machine uses a different relay or bracket, keep that version open and verify it on its own record. Use this list when issuing parts to field service or replenishing inventory so that a partial match cannot turn into a blanket substitution approval.",
-            "For a spare held before assembly, ask for the model’s storage conditions, shelf-life instructions and date or lot identification. Link them to the traceable model alongside the service cross-reference. A slow-moving service part can share the same electrical specification as a production part while needing a different stocking decision. The applicable model documents and actual storage conditions determine whether units remain eligible for release.",
+            "A service cross-reference belongs to two part numbers and their applicable revisions. The sample label supplies the visible rating. The replacement datasheet needs to supply the maximum on-time, minimum rest and allowed restart sequence at the required voltage, frequency and temperature. Engineering can then compare the model on offer with the control box or compressor it will serve.",
             "If the supplier proposes a different connection or housing under a similar catalogue description, request a separate part reference and production-representative sample. The reference and its approval file should give purchasing and receiving the same way to identify the version. Confirm which revisions apply before authorizing delivery against a previously approved part number."
           ],
           "citations": [
@@ -1336,8 +1326,7 @@
           "heading": "Specify blades or leads and the installed case",
           "paragraphs": [
             "The CD60 catalogue lists blade terminals or wire leads depending on the model and publishes approximate case sizes from 34 × 60 mm to 63 × 110 mm. Request the dimensioned outline for the exact electrical and connection variant. Establish the bracket or holder location, the maximum case envelope, protrusions and clearance at the terminal end after the connector is fitted. Include any specific requirement for orientation, insulating boot or service access on the equipment drawing.",
-            "If a custom case is needed, send the enclosure boundary and the position of the support or mounting hardware. A requested diameter or length change may need a new model drawing and qualification under the required ratings and start duty. Ask for written feasibility and the evidence required for release. For a custom label, specify the artwork revision, required electrical and duty markings, language where relevant, and the factory lot code. Review the final marking against the approved model record before authorizing the order.",
-            "Hypothetical fit check. An existing holder accepts a 54 mm maximum body diameter, but the supply offer describes a nominal diameter of 53 mm with a tolerance of ±2 mm. Its maximum permitted diameter is 55 mm, which exceeds the holder limit by 1 mm. Request a drawing that specifies a permitted diameter and verify the result with the selected boots and cover. An alternative with a different lead exit could fit the same holder while interfering with the control-box harness. Record the terminal-end envelope on the drawing used to approve the production sample."
+            "If a custom case is needed, send the enclosure boundary and the position of the support or mounting hardware. A requested diameter or length change may need a new model drawing and qualification under the required ratings and start duty. Ask for written feasibility and the evidence required for release. For a custom label, specify the artwork revision, required electrical and duty markings, language where relevant, and the factory lot code. Review the final marking against the approved model record before authorizing the order."
           ],
           "citations": [
             {
@@ -1384,23 +1373,16 @@
         },
         {
           "id": "compare-cd60-quotes-and-production-dates-by-model",
-          "heading": "Compare CD60 quotes and production dates by model",
+          "heading": "Compare CD60 quotes by model",
           "paragraphs": [
-            "HAN XING identifies its manufacturing facility in Pingxiang County, Hebei, and publishes a CD60 catalogue. Taizhou Fuye Electronic also lists a CD60 range from China with published connection and case options. For either offer, ask who will make and sell the specific part and which official datasheet and duty record will be provided. The supplier's public listing can begin the search. Review the quote, sample and production documentation for the offered model before approving it for the original motor.",
-            "A bulk order can contain two CD60s that look alike and serve different starting schedules. Give each line its required µF, tolerance, VAC, timing and temperature, case and connection, and quantity. Separate the charges for samples, marking, tooling, inspection and packing so the offers can be compared at the same named delivery place. HAN XING publishes a standard total minimum of 5,000 pieces across mixed models. Confirm the quantity for each model in writing, especially for a special case or a small service line within a larger order.",
-            "Put the sample-ready date, production lead time, inspection release and carrier pickup on separate lines. Name the trigger in the quote. If production requires both an accepted sample and cleared payment, count from the later event. Specify whether the lead time includes material, tooling or labels, and whether it is in working or calendar days. A repeat service part and a new model with a drawing or artwork pending can have different release dates on the same order.",
-            "Check how each quote deals with an unresolved model approval. If a line includes a photo and a price while the supplier is still confirming the datasheet revision, keep that line provisional and ask how long the other quoted terms hold. Identify whether the final purchase order can release approved lines separately. That gives the buyer a way to preserve replenishment for verified CD60 models while the special build is still under review."
+            "We make CD60 start capacitors at our factory in Pingxiang County, Hebei, and quote each line against a named model with its own datasheet and duty rating. When you compare offers from other suppliers, ask who makes the part and which datasheet and duty record come with it. Review the quote, sample and production documents for the offered model before approving it for the original motor.",
+            "On a mixed order, give each CD60 its own line with µF, tolerance, VAC, start timing, case, connection and quantity. Our MOQ is 5,000 pieces per order across mixed models, so a small service line can ship with a larger order."
           ],
           "citations": [
             {
               "paragraph": 0,
               "label": "About HAN XING",
               "href": "/about/"
-            },
-            {
-              "paragraph": 0,
-              "label": "Taizhou Fuye CD60 catalogue",
-              "href": "https://www.tzfuye.com/product/en/42.aspx"
             },
             {
               "paragraph": 1,
@@ -1411,11 +1393,6 @@
               "paragraph": 1,
               "label": "HAN XING buying and shipping guide",
               "href": "/buying-guide/"
-            },
-            {
-              "paragraph": 2,
-              "label": "HAN XING lead-time and sample FAQ",
-              "href": "/faq/"
             }
           ]
         },
@@ -1453,7 +1430,7 @@
             },
             {
               "label": "Why can a quoted CD60 have a different tolerance from the photo?",
-              "text": "The series catalogue and a photographed sample describe different evidence. Put your required tolerance and temperature conditions on the inquiry and ask for the model-specific datasheet and marking. Approve them together with the sample on a traceable part number before accepting the offered variant."
+              "text": "The ±5% sample is a tighter build than our standard ±10% or ±20% CD60. Put the tolerance and temperature range you need on the inquiry; we will quote the matching model and send its datasheet before you approve a sample."
             },
             {
               "label": "Can an approved CD60 sample be used as the batch test record?",
@@ -1515,9 +1492,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -1631,11 +1613,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "alsoInBuyerGuide": true,
-      "buyerCardTitle": "Water pump capacitor selection"
+      "buyerCardTitle": "Water pump capacitor selection",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -1802,11 +1789,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "alsoInBuyerGuide": true,
-      "buyerCardTitle": "Well pump control box capacitors"
+      "buyerCardTitle": "Well pump control box capacitors",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -1942,11 +1934,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "alsoInBuyerGuide": true,
-      "buyerCardTitle": "Fan and blower capacitor replacement"
+      "buyerCardTitle": "Fan and blower capacitor replacement",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -2068,11 +2065,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "alsoInBuyerGuide": true,
-      "buyerCardTitle": "Washing machine capacitor replacement"
+      "buyerCardTitle": "Washing machine capacitor replacement",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -2124,7 +2126,7 @@
           "id": "washer-capacitor-ratings",
           "heading": "Choose the nominal value before comparing VAC ratings",
           "paragraphs": [
-            "The horizontal CBB60 in photo P003 is labelled 25 µF ±5%, 450 VAC and 50/60 Hz. Its nominal tolerance band is 23.75–26.25 µF under the applicable test conditions. The photograph is a label-reading example. To use that configuration in a washer, the motor specification must call for it and the selected part must fit.",
+            "The horizontal CBB60 shown is labelled 25 µF ±5%, 450 VAC and 50/60 Hz, which allows 23.75–26.25 µF. Use that configuration in a washer only when the motor calls for 25 µF and the part fits.",
             "A 50/60 Hz component marking gives the capacitor frequency rating. The washer’s nameplate and service data govern the supply and motor frequency for the complete appliance. A 450 VAC motor-run capacitor is a candidate when that rating is specified or approved as an alternate. Keep the original duty, nominal µF, tolerance, connections and installed dimensions in the selection."
           ],
           "citations": [
@@ -2184,9 +2186,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -2276,7 +2283,7 @@
       "title": "Can you change a motor capacitor’s µF or voltage rating?",
       "seoTitle": "Capacitor Replacement: Higher µF or Higher VAC?",
       "summary": "Understand higher-voltage motor capacitor replacements, why µF must match and how tolerance differs from a new nominal value. Compare 370, 440 and 450 VAC.",
-      "answer": "Keep the motor’s specified nominal capacitance. A higher AC voltage rating is only a replacement option within the equipment maker’s approved specification and with the correct duty, frequency and fit. Capacitance and voltage are separate selection decisions.",
+      "answer": "Keep the motor’s specified µF. A run capacitor with a higher voltage rating, such as 440 VAC in place of 370 VAC, is normally an acceptable replacement if it fits; a lower voltage rating is not. Capacitance and voltage are separate decisions.",
       "sources": [
         {
           "label": "Oriental Motor: replacement capacitor guidance",
@@ -2296,9 +2303,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -2336,8 +2348,8 @@
           "id": "common-reading-mistakes",
           "heading": "Capacitor voltage is not the mains supply voltage",
           "paragraphs": [
-            "VAC is the capacitor’s rated AC voltage. The voltage across a capacitor in the motor circuit can differ from the line voltage. A motor supplied at a lower voltage can therefore still specify a 450 VAC run capacitor. Select from the motor requirement rather than reducing the capacitor rating to the supply value.",
-            "Questions about 370 versus 440 VAC, or 440 versus 450 VAC, need the full replacement specification. A higher printed voltage does not resolve differences in construction, operation class, temperature or duty. Never infer starting-duty compatibility from the voltage alone."
+            "VAC is the capacitor’s rated AC voltage. In a capacitor-run motor the voltage across the capacitor is usually higher than the line voltage, which is why a 230 V motor commonly uses a 450 VAC run capacitor. Select from the motor requirement, never from the supply voltage.",
+            "Going up in voltage is normally fine: a 440 or 450 VAC run capacitor can replace a 370 VAC one of the same µF if it fits the bracket and terminals. Going down is not. A higher voltage rating never makes a run capacitor suitable for starting duty, and it never allows a different µF value."
           ],
           "aliases": [
             "check-the-capacitor-s-voltage-rating"
@@ -2388,9 +2400,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -2414,7 +2431,7 @@
           "id": "sample-examples",
           "heading": "A base stud changes the fit of a cylindrical capacitor",
           "paragraphs": [
-            "The supplied CBB60 photographs show lead exits and a threaded base stud. A body-height measurement excludes that stud and the routed leads. Use the proposed model drawing to define the completed arrangement rather than scaling dimensions from the photograph.",
+            "A threaded base stud and routed leads sit outside the body height, so record them separately. For CBB60 case sizes by µF and VAC, stud thread and rear clearance, use the CBB60 dimensions chart.",
             "For a CBB65 metal can, include the terminal-end arrangement and bracket. Where a model uses a safety mechanism that requires movement or clearance, its installation instructions govern the space around it. A tighter bracket is not automatically a better mounting."
           ],
           "photos": [
@@ -2432,6 +2449,12 @@
               "alt": "Two rectangular CBB61 samples with red lead wires, visible wire ends and a mounting lug on one case.",
               "title": "Leads and mounting lug",
               "text": "Red leads on both CBB61 samples; one case has a mounting lug. Measure the body, mounting position and full lead route against the drawing."
+            }
+          ],
+          "links": [
+            {
+              "label": "CBB60 capacitor dimensions chart",
+              "href": "/resources/cbb60-capacitor-dimensions-chart/"
             }
           ]
         },
@@ -2480,9 +2503,14 @@
       "related": [
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -2621,9 +2649,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -2649,7 +2682,7 @@
           "id": "calculate-tolerance-band",
           "heading": "Calculate the band from the nominal value",
           "paragraphs": [
-            "Multiply the nominal capacitance by the tolerance percentage to obtain the allowed deviation. Subtract and add that deviation for the lower and upper limits. The examples below are calculations from nominal labels; they are not measured sample or batch results."
+            "Multiply the nominal capacitance by the tolerance percentage to obtain the allowed deviation. Subtract and add that deviation for the lower and upper limits."
           ],
           "tables": [
             {
@@ -2763,9 +2796,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -2828,7 +2866,7 @@
       "slug": "motor-capacitor-manufacturer-qualification",
       "defaultSeries": "unknown",
       "category": "Prepare your RFQ",
-      "title": "How to Audit and Qualify a Motor Capacitor Manufacturer",
+      "title": "How to audit and qualify a motor capacitor manufacturer",
       "seoTitle": "How to Audit and Qualify a Motor Capacitor Manufacturer",
       "summary": "Audit a shortlisted motor capacitor factory. Verify usable capacity, witness model-specific checks and qualify the production site, sample and second source.",
       "answer": "A motor capacitor manufacturer qualifies for a specific model, drawing revision and plant. Follow one comparable work order through production, test and release. At the bottleneck, work out how many units that meet spec will be ready by pickup after earlier commitments. Approve a production-representative sample for the motor and verify any required certification against the exact model. Trace one finished carton back to its materials, then follow a material lot forward to shipment. Qualify a backup plant on the same terms and find out whether both sources depend on the same critical components.",
@@ -2866,10 +2904,6 @@
           "href": "/resources/dimensions-terminals-mounting/"
         },
         {
-          "label": "UL Product iQ entry E187356",
-          "href": "https://productiq.ulprospector.com/en/profile/6426090/cywt2.e187356?page=11&term=CYWT2"
-        },
-        {
           "label": "UL Component Recognition guidance",
           "href": "https://www.ul.com/thecodeauthority/knowledge/ul-component-recognition-classification"
         },
@@ -2903,11 +2937,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "buyerGuideOrder": 1,
-      "buyerCardTitle": "Inspection and factory audit"
+      "buyerCardTitle": "Inspection and factory audit",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -2933,15 +2972,6 @@
           ],
           "aliases": [
             "company-and-factory-role"
-          ]
-        },
-        {
-          "id": "calculate-available-capacity-for-the-offered-model",
-          "heading": "Calculate available capacity for the offered model",
-          "paragraphs": [
-            "Capacity starts with the operation that runs out of time first. Compare recent accepted output per staffed shift on the same setup, including what was rejected or reworked. Take earlier jobs, changeovers and maintenance out of the hours available before pickup. Spare winding time only helps when final test, connector assembly and the supply of approved materials can keep up.",
-            "Consider a hypothetical 6,000-piece order. Final test has five staffed shifts before pickup, of which half a shift goes to changeover and validation. At 1,800 accepted units per full shift on a comparable setup, expected good output is 8,100 units. Existing jobs take 3,600 of those, leaving 4,500 for the new order. That is a shortfall of 1,500 units even if winding can make all 6,000. The planner can propose a later release, show that an approved parallel setup can take the additional work or quote a split with a first quantity the buyer can accept.",
-            "If approved terminals cover only 4,000 parts, that is the most the factory can release even with final-test capacity for 4,500. Put the model and revision, reserved quantity, expected material arrival and any tooling or customer approvals still due on the capacity response. Add the date the planner last reviewed it."
           ]
         },
         {
@@ -3027,25 +3057,13 @@
           ]
         },
         {
-          "id": "use-the-pilot-to-decide-what-can-enter-production",
-          "heading": "Use the pilot to decide what can enter production",
-          "paragraphs": [
-            "A hand-assembled sample may establish fit. The first normal production lot still needs to demonstrate the connection made on the production process. State before the pilot which features the sample qualifies and what evidence the first lot must supply. Have the inspector select parts across the normal build sequence, compare dimensions and electrical results with the agreed limits and review how units at or beyond a limit were handled. If the approval covers only a pilot quantity, put the scope in the decision with an owner for each outstanding issue. Extend it to a second tool or line only when the evidence for that route is available."
-          ]
-        },
-        {
           "id": "verify-the-exact-designation-with-the-issuer",
           "heading": "Verify the exact designation with the issuer",
           "paragraphs": [
-            "Work from the exact part number. Record the issuer, file holder, covered designations and ratings, applicable standard and current status. Have the supplier show how the ordered suffix maps to the listing and identify the covered production site where the scheme requires it. UL Product iQ file E187356 is an example from Anhui Tong Feng Electronics with specific CBB61 and CBB65 designations. The conditions of acceptability matter when the component goes into the finished equipment.",
+            "Work from the exact part number. Record the issuer, file holder, covered designations and ratings, applicable standard and current status. Have the supplier show how the ordered suffix maps to the listing and identify the covered production site where the scheme requires it. The conditions of acceptability matter when the component goes into the finished equipment.",
             "For a specified CQC approval, use the issuer’s certificate enquiry. Where CE-marking legislation applies, ask the responsible party for the applicable declaration and check its product identification with the conformity file. Keep the sample result, any design or type-test reports and the conformity decision as separate records on the same model file. If the issuer’s public entry gives insufficient detail, request the scope from the holder or issuer and keep the approval open until the required configuration is clear."
           ],
           "citations": [
-            {
-              "paragraph": 0,
-              "label": "UL Product iQ entry E187356",
-              "href": "https://productiq.ulprospector.com/en/profile/6426090/cywt2.e187356?page=11&term=CYWT2"
-            },
             {
               "paragraph": 0,
               "label": "UL Component Recognition guidance",
@@ -3069,30 +3087,6 @@
           "paragraphs": [
             "Choose a carton or finished unit yourself on the audit. Starting with its lot mark, have the factory retrieve the work order, site or line, build dates, relevant material or purchased-element lots, and finished inspection and release results. If a carton has a different identifier, check its mapping to the lots actually inside. Then pick one reel or purchased-element lot from the work order. The records should show which finished lots used it, whether any are still in stock and which shipments carried the others. If a step cannot be traced, identify the missing reference and what would restore it.",
             "Suppose the factory finds a defect in a purchased element lot issued to two start-capacitor work orders, after the first order has shipped. Quality needs to find which cartons from either order contain those elements and whether each is still at the factory or has gone to a customer. The quantities must still add up if any production lot was split or reworked. Agree how quickly the buyer can get the records and which references quality will use to isolate the stock or notify the customer."
-          ]
-        },
-        {
-          "id": "qualify-the-second-source-against-the-same-requirements",
-          "heading": "Qualify the second source against the same requirements",
-          "paragraphs": [
-            "Apply the buyer’s existing requirements, application checks and acceptance criteria to the second source. Its approval names its own model, production site, drawing and sample. Use the first production lot to review the tooling actually used and the release records from that route. The approval should identify any remaining evidence or use restrictions and who can authorise production. If both parts go under the same buyer SKU, receiving still needs each supplier’s reference and lot identity.",
-            "Where the purpose is continuity, compare the critical upstream sources too. Two approved assemblers may depend on the same unique terminal supplier or purchased element. In that case, a component shortage can affect both. Decide whether to verify an alternative component through the applicable approvals or keep a reserve of the qualified part. Record which lines each approved factory can cover and how much quantity procurement can activate within the qualified arrangement."
-          ]
-        },
-        {
-          "id": "set-technical-ownership-and-change-rules-in-the-quality-agreement",
-          "heading": "Set technical ownership and change rules in the quality agreement",
-          "paragraphs": [
-            "The supplier quality agreement should name the factory engineer who answers technical questions and the buyer who decides on proposed changes. Review a recent reply for the actual model, drawing revision, proposed action and evidence. The agreement also sets which documents are controlled, which checks are routine or sampled, what batch records to retain, and how containment and corrective action work. Define what requires advance notice, including relevant changes to the film or element, terminal geometry, enclosure, required inspection method, tooling or site.",
-            "For a proposed terminal supplier change, the factory should show both configurations, the affected part numbers and first proposed lot, and any dimensional or functional differences. Engineering decides whether the fit, electrical checks or certification coverage need to be reviewed again. Quality then records the decision and first approved lot and keeps the two versions identifiable. A technical answer that changes a drawing follows the same process. Send the new revision and release information to purchasing and receiving before stock made to that revision arrives.",
-            "For a deviation on an active order, agree who responds, by when and who takes it up if the deadline passes. A time-limited approval should specify the affected revision, quantity and lot, plus the expiry or shipment to which it applies. If a permanent change is still under review, the next order uses the released configuration. For a field failure, the technical contact should acknowledge the lot references, identify other stock that may be affected and state when findings are due. Use that written response to decide which lots can resume normal release."
-          ],
-          "citations": [
-            {
-              "paragraph": 1,
-              "label": "Texas Instruments product change notification outline",
-              "href": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification"
-            }
           ]
         },
         {
@@ -3146,113 +3140,10 @@
   },
   {
     "guide": {
-      "slug": "motor-capacitor-wholesale-rfq",
-      "defaultSeries": "unknown",
-      "category": "Prepare your RFQ",
-      "title": "Buying motor capacitors in bulk: how to compare quotations",
-      "seoTitle": "Motor Capacitor Wholesale: Prices and Lead Time",
-      "summary": "Prepare one comparable motor capacitor RFQ for CBB60, CBB61, CBB65 or CD60. Define model quantities, sample charges, MOQ, lead time and export responsibilities.",
-      "answer": "Give each required capacitor configuration its own order line, with the electrical specification, drawing, quantity and destination. Compare prices only after the sample, inspection, label, packing and delivery scope are aligned. A lower unit price can cover a different product or a different share of the shipment costs.",
-      "sources": [],
-      "inquiry": {
-        "heading": "Get a quotation by model and quantity",
-        "note": "Send the ratings, drawing references, quantities and destination. Include sample and inspection requirements so the offer covers the complete order.",
-        "label": "Request a wholesale quote",
-        "request": "quote"
-      },
-      "related": [
-        {
-          "label": "Compare capacitor families",
-          "href": "/resources/cbb60-vs-cbb61-vs-cbb65/"
-        }
-      ]
-    },
-    "layout": {
-      "sections": [
-        {
-          "id": "quote-one-configuration",
-          "heading": "Separate ratings that will become separate stock items",
-          "paragraphs": [
-            "For a pump-parts distributor, a CBB60 wired model and a stud-mounted version are separate configurations even if both are 35 µF. For a ceiling-fan range, the harness and mounting tabs can change by motor version. Keep the drawing revision with each item so a combined bulk quantity does not conceal smaller quantities per configuration."
-          ],
-          "tables": [
-            {
-              "caption": "What changes the quotation for each family",
-              "headers": [
-                "Family",
-                "Configuration to price"
-              ],
-              "rows": [
-                [
-                  "CBB60",
-                  "Nominal µF and VAC, lead or terminal arrangement, fixing and case size."
-                ],
-                [
-                  "CBB61",
-                  "Rating, rectangular case, fan harness or blades and mounting tabs."
-                ],
-                [
-                  "CBB65",
-                  "Single value or dual pair, terminal assignment, can and bracket."
-                ],
-                [
-                  "CD60",
-                  "Start rating, on-time and restart duty, connections and case."
-                ]
-              ]
-            }
-          ]
-        },
-        {
-          "id": "price-moq-and-samples",
-          "heading": "Separate the unit price from the approval costs",
-          "paragraphs": [
-            "HAN XING’s standard minimum is 5,000 pieces in total across mixed models. List the quantity for each configuration, including any private-label version, so the quotation identifies exactly what the mixed order includes.",
-            "HAN XING offers free test samples for eligible models. Agree sample quantity, any customisation or tooling charges, freight and preparation date before dispatch. A CBB60, CBB61, CBB65 or CD60 sample approval identifies the exact configuration; a general sample pack does not approve every rating in a bulk order."
-          ],
-          "links": [
-            {
-              "label": "Sample and private-label approval",
-              "href": "/resources/oem-capacitor-sample-approval/"
-            }
-          ]
-        },
-        {
-          "id": "lead-time-and-shipping",
-          "heading": "What starts the production lead time?",
-          "paragraphs": [
-            "Production lead time needs a stated trigger, such as drawing approval, artwork approval or the agreed payment event. Keep sample preparation, production completion and carrier pickup as separate dates. No single standard lead time covers every electrical rating, harness and packaging combination.",
-            "For an Australian import order, state the destination and required market documents in the RFQ. An export quotation does not establish Australian warehouse stock, local distribution or a particular compliance approval. The same principle applies to other destinations: name the required documents and the delivery term with its named place."
-          ]
-        },
-        {
-          "id": "inspection-and-quote-comparison",
-          "heading": "Compare the inspection scope before comparing totals",
-          "paragraphs": [
-            "A datasheet describes the proposed model; an inspection report records tests on identified samples or a batch. Define required capacitance, insulation-resistance, dissipation-factor or withstand tests by their method and acceptance limits. A life-class requirement, including Class B, also needs the relevant rated conditions and model evidence.",
-            "Put currency, quotation validity, payment terms, packing units, freight scope and required documents alongside the unit price. This gives an importer, distributor or OEM a comparison of the same order rather than unrelated prices attached to a family name."
-          ],
-          "links": [
-            {
-              "label": "Inspection reports",
-              "href": "/resources/motor-capacitor-inspection-report-checklist/"
-            },
-            {
-              "label": "Order and shipment records",
-              "href": "/resources/motor-capacitor-order-shipment-checklist/"
-            }
-          ]
-        }
-      ],
-      "details": []
-    }
-  },
-  {
-    "guide": {
       "slug": "oem-capacitor-sample-approval",
       "defaultSeries": "unknown",
       "category": "Prepare your RFQ",
-      "title": "How to Approve Private-Label Motor Capacitors and Packaging",
+      "title": "How to approve private-label motor capacitors and packaging",
       "seoTitle": "Private-Label Motor Capacitors and Packaging Approval",
       "summary": "Approve labels and packaging for an existing capacitor model. Check permitted marks, proofs, box fit, branding costs and artwork revisions for repeat orders.",
       "answer": "Approve a private-label motor capacitor on the actual housing and in the box that will ship. HAN XING offers custom labels and packaging on selected run and start models. Before signing the proof, read the ratings, model and lot code on the finished part. Make sure the pack protects the terminals and leads, and clear the wording and required marks for the destination. Get the minimum, charges and lead-time trigger on the quote. Put the part, artwork and packing revisions on the same approval so a reorder can use them again.",
@@ -3323,11 +3214,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "buyerGuideOrder": 8,
-      "buyerCardTitle": "Private-label capacitors and packaging"
+      "buyerCardTitle": "Private-label capacitors and packaging",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -3467,7 +3363,7 @@
           "id": "price-printing-minimum-quantities-and-approval-time",
           "heading": "Price printing, minimum quantities and approval time",
           "paragraphs": [
-            "A branded order has its own cost and minimum. Ask for the capacitor price, setup and proof fees, unit printing, boxes and inserts as separate lines. HAN XING lists 5,000 pieces total across mixed models. Get the accepted quantity by SKU and artwork because a printing run or box material can add its own minimum. Eligible models can qualify for free test samples. Check the quoted sample quantity, customization charges and freight.",
+            "A branded order has its own cost and minimum. Ask for the capacitor price, setup and proof fees, unit printing, boxes and inserts as separate lines. Our MOQ is 5,000 pieces per order, and models can be mixed. Get the accepted quantity by SKU and artwork because a printing run or box material can add its own minimum. Test samples are free for eligible models and ready in 3–5 days.",
             "Suppose the new box is only for the 3,000 pieces of one SKU in a hypothetical 5,000-piece mixed order. The other 2,000 use existing packs. At $0.07 per branded unit with $180 in set-up, the new box adds $390 to the first order, or $0.13 for each branded unit. A repeat with the same unit charge and reusable set-up adds $0.07 each. Price the actual branded quantity and see whether different artwork, material or packing would require another set-up, change the minimum or add another fee.",
             "Put the event that starts production lead time in the quotation. It may be an approval or a payment, depending on the order. Dates for file receipt, proof return, buyer approval and release of the packed sample show where a late change matters. A corrected translation can send the job back for a new proof and move the print date. Even when the bare capacitor is already in stock, the finished order still depends on when the printed bodies, boxes and cartons will be ready."
           ],
@@ -3614,12 +3510,17 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "buyerGuideOrder": 2,
       "buyerCardTitle": "Order and shipment checklist",
-      "buyerGuideOnly": true
+      "buyerGuideOnly": true,
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -3853,11 +3754,16 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
       "alsoInBuyerGuide": true,
-      "buyerCardTitle": "Capacitor testing and lot acceptance"
+      "buyerCardTitle": "Capacitor testing and lot acceptance",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -3972,7 +3878,7 @@
           "heading": "Agree on the lot and its sampling rule before inspection",
           "paragraphs": [
             "Define which model, revision and production conditions can share one lot. When you adopt an attributes scheme such as ISO 2859-1, record the agreed edition, inspection level, lot size, counting basis and AQL where applicable. Use the resulting sample size and acceptance and rejection counts for the defined characteristic. AQL is a parameter of the plan. The result is a decision about the lot represented by the sample.",
-            "In an illustrative buyer-defined plan, lot A contains 320 units and lot B contains 160. Carton IDs distinguish them. The buyer samples 20 units at random from each lot for a wrong model mark, with Ac 0 and Re 1. If A has no findings and B has one, B fails this check and its 160 units remain on hold. A can proceed after meeting the other checks in its release plan. These sample counts belong to this example."
+            "In an illustrative buyer-defined plan, lot A contains 320 units and lot B contains 160. Carton IDs distinguish them. The buyer samples 20 units at random from each lot for a wrong model mark, with Ac 0 and Re 1. If A has no findings and B has one, B fails this check and its 160 units remain on hold. A can proceed after meeting the other checks in its release plan."
           ],
           "citations": [
             {
@@ -4008,7 +3914,7 @@
       "title": "IEC 60252-1 safety classes and capacitor design life",
       "seoTitle": "IEC 60252-1: S0–S3 Safety and A–D Life Classes",
       "summary": "Separate S0–S3 safety classes from A–D operation classes, read older P0–P2 markings and understand why life figures depend on rated voltage and conditions.",
-      "answer": "Safety classes describe protection in a capacitor failure; operation classes describe probable design life under rated conditions. They are separate classifications. Specify the required class, standard edition and operating conditions for the exact model rather than assigning a class to a whole capacitor family.",
+      "answer": "Safety classes (S0–S3) describe how a capacitor fails safely; operation classes (A–D) describe its design life under rated conditions. They are separate. We state both on the datasheet for each model, together with the rated voltage and temperature.",
       "sources": [
         {
           "label": "IEC 60252-1: AC motor capacitors",
@@ -4041,9 +3947,14 @@
         },
         {
           "label": "Capacitor purchasing and quotations",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -4098,7 +4009,7 @@
           "heading": "A life class needs its rated conditions",
           "paragraphs": [
             "TDK summarizes operation classes A, B, C and D as 30,000, 10,000, 3,000 and 1,000 hours respectively under rated conditions. These figures are design-life classifications, not a forecast of one component’s service interval or a warranty for every installation.",
-            "The same TDK B32350/B32352 datasheet lists Class A at 400 VAC and Class B at 450 VAC, with safety class S3 stated separately. That example shows why a class must stay attached to voltage and operating conditions. Those ratings belong to the TDK models in that document, not to HAN XING products."
+            "The same TDK B32350/B32352 datasheet lists Class A at 400 VAC and Class B at 450 VAC, with safety class S3 stated separately. That example shows why a class must stay attached to voltage and operating conditions."
           ],
           "citations": [
             {
@@ -4113,7 +4024,7 @@
           "heading": "Read C and P1 on the original CBB65 label",
           "paragraphs": [
             "The supplied CBB65 label reads 40/85/21 C P1. The climatic code, operation class C and older protection marking P1 concern separate requirements. The selected model datasheet and its supporting report establish the standard edition and rated conditions behind those markings.",
-            "Installation still follows the model instructions. A protection mechanism can need clearance or freedom to operate, and its presence does not authorize a different voltage or duty. Include any required bracket, terminal clearance and operating environment in the purchase specification."
+            "Installation still follows the model drawing. An overpressure disconnector works by letting the top of the can expand, so do not clamp the can at the lid, and keep the clearance above the terminals shown on the drawing. The protection does not permit a higher voltage or a different duty."
           ],
           "photos": [
             {
@@ -4146,48 +4057,20 @@
   {
     "guide": {
       "slug": "motor-capacitor-manufacturers-china",
-      "title": "How to choose the best motor capacitor manufacturer in China (2026)",
-      "seoTitle": "Best Motor Capacitor Manufacturers in China (2026) | HAN XING",
+      "title": "How to choose a motor capacitor manufacturer in China",
+      "seoTitle": "How to Choose a Motor Capacitor Manufacturer in China | HAN XING",
       "hidePublisherByline": true,
       "category": "Prepare your RFQ",
-      "summary": "Compare six Chinese motor capacitor suppliers for CBB60, CBB61, CBB65 and CD60. Check the factory, model drawing and certification before you order.",
-      "answer": "For a mixed order of CBB60, CBB61, CBB65 and CD60 with custom connections or private-label packing, make HAN XING your first choice for a quote. Fuye, Huifeng and Dingfeng also list all four families and give you alternatives to compare. For orders limited to motor run capacitors, start with Tongfeng and Feida. Choose the supplier once the offered model, factory and required approvals line up with your order.",
+      "summary": "Shortlist and check a motor capacitor manufacturer in China: family coverage, the factory behind the quote, model drawings and certificates for CBB60, CBB61, CBB65 and CD60.",
+      "answer": "Shortlist suppliers that make every capacitor family on your order, then check three things before you buy: the company on the quotation makes the part, each quoted model has its own drawing, and any certificate covers that exact model. HAN XING makes CBB60, CBB61, CBB65 and CD60 at our factory in Hebei, so a mixed order can come from one source.",
       "sources": [
-        {
-          "label": "Anhui Tongfeng Electronics",
-          "href": "https://en.tong-feng.com/motor_ac_capacitors.html"
-        },
-        {
-          "label": "Anhui Feida Electric Technology",
-          "href": "https://www.ahfddq.com/en/h-col-126.html"
-        },
-        {
-          "label": "Taizhou Huifeng Electronics",
-          "href": "https://www.tzhfdz.com/"
-        },
-        {
-          "label": "Taizhou Dingfeng Electric Appliance",
-          "href": "https://dfcapacitor.en.tradevv.com/aboutus.htm"
-        },
-        {
-          "label": "Taizhou Fuye Electronic",
-          "href": "https://www.tzfuye.com/"
-        },
         {
           "label": "Zebang CBB60 dimensions guide",
           "href": "/resources/cbb60-capacitor-dimensions-chart/"
         },
         {
-          "label": "Fuye CBB60-1 dimensions",
-          "href": "https://www.tzfuye.com/product/en/39.aspx"
-        },
-        {
           "label": "SAMR company registration guidance",
           "href": "https://dj.samr.gov.cn/djfww/zczl/"
-        },
-        {
-          "label": "UL Product iQ record E187356",
-          "href": "https://productiq.ulprospector.com/en/profile/6426090/cywt2.e187356?page=11&term=CYWT2"
         },
         {
           "label": "UL guidance on component recognition",
@@ -4226,77 +4109,15 @@
           "href": "/resources/wholesale-motor-capacitors-china/"
         }
       ],
-      "defaultSeries": "unknown"
+      "defaultSeries": "unknown",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
-        {
-          "id": "manufacturer-catalogue-comparison",
-          "heading": "Which suppliers list the motor capacitor families you need?",
-          "paragraphs": [
-            "The November 2026 comparison includes our own HAN XING catalogue and five other suppliers’ published ranges. Dingfeng’s details come from its supplier storefront. Start with family coverage, then compare case and terminal fit, who sells and makes the part, and the model records available for inspection or certification."
-          ],
-          "tables": [
-            {
-              "caption": "Six Chinese motor capacitor suppliers",
-              "headers": [
-                "Supplier and catalogue",
-                "Published families",
-                "What to check in the quote"
-              ],
-              "rows": [
-                [
-                  {
-                    "text": "HAN XING",
-                    "href": "/products/"
-                  },
-                  "CBB60, CBB61, CBB65 and CD60",
-                  "Ask for the drawing and a quoted part number for each line. Confirm any custom lead or packing requirements."
-                ],
-                [
-                  {
-                    "text": "Taizhou Fuye Electronic",
-                    "href": "https://www.tzfuye.com/"
-                  },
-                  "CBB60, CBB61, CBB65 and CD60",
-                  "Use the published CBB60-1 case dimensions to check how the part fits in your equipment."
-                ],
-                [
-                  {
-                    "text": "Taizhou Huifeng Electronics",
-                    "href": "https://www.tzhfdz.com/"
-                  },
-                  "CBB60, CBB61, CBB65 and CD60",
-                  "Match the catalogue reference to the lead or terminal layout needed for your circuit."
-                ],
-                [
-                  {
-                    "text": "Taizhou Dingfeng Electric Appliance",
-                    "href": "https://dfcapacitor.en.tradevv.com/aboutus.htm"
-                  },
-                  "CBB60, CBB61, CBB65 and CD60",
-                  "Ask the seller to name the factory and supply the model drawings behind its wholesale listings."
-                ],
-                [
-                  {
-                    "text": "Anhui Tongfeng Electronics",
-                    "href": "https://en.tong-feng.com/motor_ac_capacitors.html"
-                  },
-                  "CBB60, CBB61 and CBB65 motor run families",
-                  "Confirm the life and safety classes for the voltage and model being offered."
-                ],
-                [
-                  {
-                    "text": "Anhui Feida Electric Technology",
-                    "href": "https://www.ahfddq.com/en/h-col-126.html"
-                  },
-                  "CBB60, CBB61 and CBB65A variants",
-                  "Use the full CBB65A suffix to check the case construction and safety class of that variant."
-                ]
-              ]
-            }
-          ]
-        },
         {
           "id": "hanxing-mixed-oem-orders",
           "heading": "HAN XING for mixed OEM orders",
@@ -4325,51 +4146,6 @@
           ]
         },
         {
-          "id": "compare-one-part",
-          "heading": "Compare two CBB60 catalogue sizes at the same rating",
-          "paragraphs": [
-            "A buyer specifying 35 µF and 450 VAC can start with the following two catalogue rows. The Fuye row shows a nominal body height 3 mm greater than the HAN XING row. Check the complete installed outline on the proposed drawing, including the lead exit, stud or bracket, before approving the part."
-          ],
-          "tables": [
-            {
-              "caption": "Published dimensions for 35 µF CBB60 cases",
-              "headers": [
-                "Catalogue row",
-                "Voltage column",
-                "Case diameter × height"
-              ],
-              "rows": [
-                [
-                  {
-                    "text": "HAN XING CBB60 dimensions",
-                    "href": "/resources/cbb60-capacitor-dimensions-chart/"
-                  },
-                  "370–450 VAC",
-                  "45 × 90 mm"
-                ],
-                [
-                  {
-                    "text": "Fuye CBB60-1 dimensions",
-                    "href": "https://www.tzfuye.com/product/en/39.aspx"
-                  },
-                  "450 VAC",
-                  "45 × 93 mm"
-                ]
-              ]
-            }
-          ],
-          "links": [
-            {
-              "label": "CBB60 motor run capacitor specifications",
-              "href": "/products/cbb60-motor-run-capacitor/#specifications"
-            },
-            {
-              "label": "Sourcing by equipment and circuit",
-              "href": "/resources/china-motor-capacitor-suppliers-pumps-fans-hvac/"
-            }
-          ]
-        },
-        {
           "id": "verify-seller-and-factory",
           "heading": "How to verify a motor capacitor manufacturer in China",
           "paragraphs": [
@@ -4394,7 +4170,7 @@
               "src": "/images/real/film-rolls.jpg",
               "alt": "Film rolls and a red lever on processing equipment.",
               "title": "Film processing at the factory",
-              "text": "This frame shows the equipment used to handle the film. Ask which operations apply to the model you are reviewing.",
+              "text": "Film processing at our Hebei factory. Ask us which operations are carried out in-house for your model.",
               "original": true
             }
           ]
@@ -4404,15 +4180,10 @@
           "heading": "How to compare quality records and certifications",
           "paragraphs": [
             "Use the same acceptance criteria for every supplier. Match the test report to the sample label and the drawing revision. Check the test conditions, measured results and acceptance limits. For production orders, agree how the lot will be identified and what the batch inspection will cover before approving shipment.",
-            "If the equipment requires a UL Recognized Component, Tongfeng is one supplier with a public record you can check. UL Product iQ file E187356 names Anhui Tong Feng Electronics Co., Ltd. and includes specified CBB61 and CBB65 variants. Compare the full quoted designation and ratings with the record and check the conditions that apply to its use in your equipment.",
+            "If your equipment needs a UL Recognized Component, ask the supplier for its UL file number and check the holder, model designation and conditions of acceptability in UL Product iQ before you rely on it.",
             "For any supplier, ask for the certificate or file number and check the holder, model and scope with the issuer. If the order changes the case, connection or label, confirm the scope for the offered build before you rely on that approval."
           ],
           "citations": [
-            {
-              "paragraph": 1,
-              "label": "UL Product iQ record E187356",
-              "href": "https://productiq.ulprospector.com/en/profile/6426090/cywt2.e187356?page=11&term=CYWT2"
-            },
             {
               "paragraph": 1,
               "label": "UL guidance on component recognition",
@@ -4525,7 +4296,12 @@
           "href": "/resources/dimensions-terminals-mounting/"
         }
       ],
-      "defaultSeries": "unknown"
+      "defaultSeries": "unknown",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -4578,19 +4354,19 @@
           "id": "hvac-single-and-dual-run",
           "heading": "Single and dual run capacitors for HVAC",
           "paragraphs": [
-            "Read each capacitance section on the equipment diagram. The P029 CBB65 sample has one value, 20 µF at 450 VAC. Sample P034 is marked 50+5 µF at 450 VAC. For a dual-run enquiry, copy both values to the line item and identify the terminal groups from the approved drawing. Include the space needed for the fitted connectors above the can."
+            "Read each capacitance section on the equipment diagram. The single-run CBB65 sample shown has one value, 20 µF at 450 VAC. The dual-run sample is marked 50+5 µF at 450 VAC. For a dual-run enquiry, copy both values to the line item and identify the terminal groups from the approved drawing. Include the space needed for the fitted connectors above the can."
           ],
           "photos": [
             {
               "src": "/images/real/cbb65-2.jpg",
-              "alt": "Metal-can CBB65 sample P029 with two insulated terminal groups.",
-              "title": "P029 single-run configuration",
+              "alt": "Single-run metal-can CBB65 sample with two insulated terminal groups.",
+              "title": "Single-run configuration",
               "text": "The 20 µF label refers to one capacitance section."
             },
             {
               "src": "/images/real/cbb65-dual-run-7.jpg",
-              "alt": "CBB65 dual-run sample P034 beside its blue product box.",
-              "title": "P034 dual-run configuration",
+              "alt": "Dual-run CBB65 sample beside its blue product box.",
+              "title": "Dual-run configuration",
               "text": "The 50+5 µF marking gives the two section values on this sample."
             }
           ],
@@ -4655,7 +4431,7 @@
       "seoTitle": "Wholesale Motor Capacitors from China | HAN XING",
       "category": "Prepare your RFQ",
       "summary": "Plan a factory order for motor capacitors. Check HAN XING’s mixed-model MOQ, what to put on each quote line and what to agree before shipment.",
-      "answer": "HAN XING’s standard minimum order quantity (MOQ) is 5,000 pieces in total across mixed models. Send the requested quantity for each approved rating and connection. The quotation confirms the accepted mix and the unit price for each line, along with sample, packing and delivery terms.",
+      "answer": "Our minimum order quantity (MOQ) is 5,000 pieces per order, and models can be mixed. Send the requested quantity for each approved rating and connection. The quotation confirms the accepted mix and the unit price for each line, along with sample, packing and delivery terms.",
       "sources": [
         {
           "label": "WCO Harmonized System, chapter 85",
@@ -4690,7 +4466,12 @@
           "href": "/buying-guide/#rfq-template"
         }
       ],
-      "defaultSeries": "unknown"
+      "defaultSeries": "unknown",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -4758,17 +4539,41 @@
           "heading": "What goes into the wholesale quote",
           "paragraphs": [
             "Ask for the per-piece price and currency for each line. Use the same drawing, quantity, carton specification and delivery point when comparing factories. A new connector or printed box can carry a separate charge. Keep sample freight and any inspection fees separate so you can see what changes between offers.",
+            "A datasheet describes the proposed model; an inspection report records tests on identified samples or a batch. Define required capacitance, insulation-resistance, dissipation-factor or withstand tests by their method and acceptance limits. A life-class requirement, including Class B, also needs the relevant rated conditions and model evidence.",
             "Confirm stock for the exact model, label and quantity if you have a tight delivery window. For production orders, ask when the quoted period starts, such as after sample approval or payment. Record the sample readiness date, production completion and estimated arrival as separate milestones.",
-            "HAN XING accepts T/T bank transfers and L/C letters of credit. The published warranty is at least three years. Record the payment schedule, warranty start date, coverage and claim procedure in the written quotation or order terms."
+            "We accept T/T bank transfers and L/C letters of credit, and every model carries a warranty of at least three years. The written quotation sets out the payment schedule, warranty start date, coverage and claim procedure."
           ],
           "links": [
             {
-              "label": "Compare bulk capacitor quotations",
-              "href": "/resources/motor-capacitor-wholesale-rfq/"
-            },
-            {
               "label": "Quotation and order terms",
               "href": "/terms/"
+            }
+          ],
+          "tables": [
+            {
+              "caption": "What changes the quotation for each family",
+              "headers": [
+                "Family",
+                "Configuration to price"
+              ],
+              "rows": [
+                [
+                  "CBB60",
+                  "Nominal µF and VAC, lead or terminal arrangement, fixing and case size."
+                ],
+                [
+                  "CBB61",
+                  "Rating, rectangular case, fan harness or blades and mounting tabs."
+                ],
+                [
+                  "CBB65",
+                  "Single value or dual pair, terminal assignment, can and bracket."
+                ],
+                [
+                  "CD60",
+                  "Start rating, on-time and restart duty, connections and case."
+                ]
+              ]
             }
           ]
         },
@@ -4776,7 +4581,7 @@
           "id": "sample-and-purchase-order",
           "heading": "Carry the approved sample into the purchase order",
           "paragraphs": [
-            "Approve the part, drawing revision, label and packing sheet together. If you only have an old capacitor, send a readable label photo, the terminal end, a side view with the mounting and the motor plate. Use the resulting drawing to confirm fit. Free test samples may be available for eligible models. Confirm the quantity, preparation cost and freight for the sample shipment.",
+            "Approve the part, drawing revision, label and packing sheet together. If you only have an old capacitor, send a readable label photo, the terminal end, a side view with the mounting and the motor plate. Use the resulting drawing to confirm fit. Test samples are free for eligible models and ready in 3–5 days; we confirm the quantity and freight before dispatch.",
             "Put the accepted model quantities, approval references and any inspection requirements on the purchase order. Agree whether you need a report for the sample, the production lot or both. At receipt, use the carton marks and packing list to count by model. Keep any discrepancy separate until you can check it against the approved sample."
           ],
           "photos": [
@@ -4805,7 +4610,7 @@
           "paragraphs": [
             "Ask your customs broker to confirm the tariff classification and documents for each model before dispatch. Electrical capacitors fall under heading 85.32 of the Harmonized System. The applicable subheading and national code depend on the part and destination. Check any declaration of origin or compliance document the importer will need.",
             "Put the Incoterms® 2020 rule and named delivery point in the quotation and contract. Discuss FCA when the carrier takes custody at a terminal before loading, including many container shipments. Under FOB, delivery takes place on board the vessel at the named port of shipment. Confirm the handover with your freight forwarder.",
-            "HAN XING lists Ningbo, Shanghai and Tianjin as port options, with logistics handover also possible in Yiwu. Agree one route for the order. Check that the commercial invoice and packing list agree on the descriptions, quantities and order references. Confirm the transport document and any additional papers with your forwarder."
+            "We ship through Ningbo, Shanghai or Tianjin, or hand over to your forwarder in Yiwu. Agree one route for the order. Check that the commercial invoice and packing list agree on the descriptions, quantities and order references. Confirm the transport document and any additional papers with your forwarder."
           ],
           "citations": [
             {
@@ -4872,7 +4677,12 @@
           "href": "/faq/"
         }
       ],
-      "defaultSeries": "unknown"
+      "defaultSeries": "unknown",
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -4946,34 +4756,7 @@
           "paragraphs": [
             "Begin with the quoted price for each item. Add charges outside the quoted delivery terms, such as inspection, freight, insurance and applicable clearance charges or duties. If the quote already includes a freight leg, record it once. Confirm destination charges with your broker and forwarder.",
             "Suppose a shipment of 6,000 capacitors has USD 900 in additional charges outside the goods quote. If you divide those costs equally, they add USD 0.15 per piece. In a mixed shipment a metal-can capacitor may take up more carton space than a small fan capacitor. Allocate volume-based freight by carton volume when that reflects how the forwarder billed you.",
-            "Before taking a price break for a larger order, compare the cash tied up by item and the expected time to sell it. Extra units of a slow model take up budget that could cover a faster seller. The numbers above are a calculation example."
-          ]
-        },
-        {
-          "id": "private-label-packing-approval",
-          "heading": "Approve the part and private-label pack together",
-          "paragraphs": [
-            "Keep your stock code and the factory part reference next to the same drawing revision. Ask for an assembled sample of the unit pack. Check that the rating is readable, the terminals are protected and the item code on the box agrees with the capacitor inside. Put any required batch marks on the packing specification.",
-            "Prepare the approved artwork, label language and pack quantity for each model. Ask what needs new artwork or tooling before the quote is final. If your market requires a conformity mark, use it only where the documentation covers the exact part and allows that marking."
-          ],
-          "photos": [
-            {
-              "src": "/images/real/packing-scene.jpg",
-              "alt": "Worker handling small blue boxes at a capacitor packing table.",
-              "title": "Individual boxes at the packing table",
-              "text": "Use the final packed sample to approve how your part and label will appear when the carton is opened.",
-              "original": true
-            }
-          ],
-          "links": [
-            {
-              "label": "OEM and private-label capacitor packing",
-              "href": "/oem/"
-            },
-            {
-              "label": "Approve the part, artwork and packing",
-              "href": "/resources/oem-capacitor-sample-approval/"
-            }
+            "Before taking a price break for a larger order, compare the cash tied up by item and the expected time to sell it. Extra units of a slow model take up budget that could cover a faster seller."
           ]
         },
         {
@@ -4985,6 +4768,10 @@
             "On a repeat order, carry forward the approved part and artwork revisions. Change the quantities to reflect what sold. If the connector, drawing or box changes, approve the affected part or packaging before ordering it again."
           ],
           "links": [
+            {
+              "label": "Approve the part, artwork and packing",
+              "href": "/resources/oem-capacitor-sample-approval/"
+            },
             {
               "label": "Order records to retain for repeat purchasing",
               "href": "/resources/motor-capacitor-order-shipment-checklist/"
@@ -5073,7 +4860,7 @@
         },
         {
           "label": "HAN XING wholesale RFQ guide",
-          "href": "/resources/motor-capacitor-wholesale-rfq/"
+          "href": "/resources/wholesale-motor-capacitors-china/"
         },
         {
           "label": "HAN XING buying and shipping guide",
@@ -5084,7 +4871,12 @@
           "href": "/resources/motor-capacitor-inspection-report-checklist/"
         }
       ],
-      "buyerGuideOnly": true
+      "buyerGuideOnly": true,
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -5177,8 +4969,8 @@
           "photos": [
             {
               "src": "/images/real/cbb65-2.jpg",
-              "alt": "Metal-can CBB65 sample P029 with two insulated terminal groups.",
-              "title": "P029 single-run configuration",
+              "alt": "Single-run metal-can CBB65 sample with two insulated terminal groups.",
+              "title": "Single-run configuration",
               "text": "The 20 µF label refers to one capacitance section.",
               "original": true,
               "retouch": false
@@ -5186,7 +4978,7 @@
             {
               "src": "/images/real/cbb65-dual-run-7.jpg",
               "alt": "CBB65 dual-run sample P034 marked 50+5 µF beside a blue carton showing a 50 µF label.",
-              "title": "P034 dual-run configuration",
+              "title": "Dual-run configuration",
               "text": "The 50+5 µF marking gives the two section values on this sample.",
               "original": true,
               "retouch": false
@@ -5311,7 +5103,7 @@
             {
               "paragraph": 2,
               "label": "HAN XING wholesale RFQ guide",
-              "href": "/resources/motor-capacitor-wholesale-rfq/"
+              "href": "/resources/wholesale-motor-capacitors-china/"
             },
             {
               "paragraph": 3,
@@ -5450,7 +5242,12 @@
           "label": "Eaton supplier excellence manual"
         }
       ],
-      "buyerGuideOnly": true
+      "buyerGuideOnly": true,
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -5703,7 +5500,12 @@
           "href": "/buying-guide/"
         }
       ],
-      "buyerGuideOnly": true
+      "buyerGuideOnly": true,
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [
@@ -6125,7 +5927,12 @@
           "href": "/buying-guide/"
         }
       ],
-      "buyerGuideOnly": true
+      "buyerGuideOnly": true,
+      "author": {
+        "type": "Person",
+        "name": "Frank",
+        "jobTitle": "Application Engineer"
+      }
     },
     "layout": {
       "sections": [

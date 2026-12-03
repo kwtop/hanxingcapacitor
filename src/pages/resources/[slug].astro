@@ -61,7 +61,7 @@ const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceK
     <section class="section guide-body review-guide-body"><div class="container review-guide-reading">
       <article class="editorial review-guide-article">
         {(guide.author || showPublisherByline || modifiedAt) && <div class="guide-editorial-meta">
-          {guide.author && <p><span>By</span> {guide.author.url ? <a href={guide.author.url}>{guide.author.name}</a> : guide.author.name}</p>}
+          {guide.author && <p><span>By</span> {guide.author.url ? <a href={guide.author.url}>{guide.author.name}</a> : guide.author.name}{guide.author.jobTitle && <span class="guide-author-role">{guide.author.jobTitle}</span>}</p>}
           {showPublisherByline && <p><span>Published by</span> <a href="/about/#supplier-records">{PUBLIC_COMPANY_NAME}</a></p>}
           {modifiedAt && <p><span>Updated</span> <time datetime={modifiedAt}>{modifiedAt.slice(0, 10)}</time></p>}
         </div>}
@@ -99,5 +99,6 @@ const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceK
   .guide-editorial-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px;margin:0 0 24px;color:#596167;font-size:14px;line-height:1.6}
   .review-guide-article .guide-editorial-meta p{margin:0!important;font-size:14px!important;line-height:1.6!important}
   .guide-editorial-meta a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+  .guide-author-role::before{content:"·";margin:0 .45em}
   .guide-editorial-meta time{white-space:nowrap;font-variant-numeric:tabular-nums}
 </style>

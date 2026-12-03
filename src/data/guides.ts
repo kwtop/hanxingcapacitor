@@ -19,7 +19,7 @@ export type Guide = {
   alsoInBuyerGuide?: boolean;
   hidePublisherByline?: boolean;
   /** Add only when the author and public credit have been confirmed. */
-  author?: { type: 'Person' | 'Organization'; name: string; url?: string };
+  author?: { type: 'Person' | 'Organization'; name: string; jobTitle?: string; url?: string };
 };
 
 export const motorReference = { label: 'Oriental Motor: AC motor capacitor guidance', href: 'https://www.orientalmotor.com/products/pdfs/F_TecRef/TecAc.pdf' };

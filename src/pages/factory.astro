@@ -9,7 +9,6 @@ import VideoFigure from '../components/VideoFigure.astro';
 import InquiryCallout from '../components/InquiryCallout.astro';
 import { oemWorkshopImages, oemWorkshopPhoto } from '../data/oemWorkshopPhotography';
 import '../styles/oem-editorial.css';
-import { PUBLIC_COMPANY_RELATIONSHIP } from '../data/site';
 const documentRequest='/contact/?request=documents#inquiry-form';
 const inspectionImage = '/images/inspection-two-lead-20261105/inspection-cbb65';
 const records=[
@@ -22,7 +21,7 @@ const records=[
 ---
 <BaseLayout title="Motor Capacitor Manufacturing & Quality" description="Motor capacitor production equipment and component handling, with a checklist for model drawings, capacitance tests and inspection records.">
   <article class="oem-suite oe-factory">
-    <OemPageHero titleId="factory-title" title="Manufacturing and quality" description={PUBLIC_COMPANY_RELATIONSHIP} current="Manufacturing">
+    <OemPageHero titleId="factory-title" title="Manufacturing and quality" description="HAN XING capacitors are made, tested and packed at our factory in Pingxiang County, Xingtai, Hebei. The brand belongs to Hangzhou Zebang Refrigeration Equipment Co., Ltd., based in Hangzhou." current="Manufacturing">
       <a class="button" href={documentRequest}>Request model documents</a>
       <FactoryExteriorPhoto slot="media" eager sizes="(max-width: 800px) calc(100vw - 48px), (min-width: 1360px) 700px, 54vw" />
     </OemPageHero>

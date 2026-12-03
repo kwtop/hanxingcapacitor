@@ -45,7 +45,6 @@ export const resourceGuidePhotography: Record<string, ResourceGuidePhoto> = {
   'washing-machine-motor-capacitor-selection': resourcePhotography.dimensions,
   'motor-capacitor-failure-diagnosis': resourcePhotography.label,
   'motor-capacitor-manufacturer-qualification': image('supplier-qualification', 'White CBB60 and metal CBB65 capacitor samples beside a caliper on an inspection bench.', 'buyer-guides-20261130'),
-  'motor-capacitor-wholesale-rfq': resourcePhotography.series,
   'motor-capacitor-inspection-report-checklist': resourcePhotography.label,
   'motor-capacitor-manufacturers-china': {
     src: '/images/about/hanxing-company-overview-20261110.webp',

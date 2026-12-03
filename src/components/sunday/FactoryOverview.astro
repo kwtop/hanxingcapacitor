@@ -3,7 +3,6 @@ import Action from './Action.astro';
 import { manufacturingStatic } from '../../data/manufacturingStatic';
 import { sourcePhotography } from '../../data/sourcePhotography';
 import factoryExterior from '../../data/factoryExterior.generated.json';
-import { PUBLIC_COMPANY_RELATIONSHIP } from '../../data/site';
 
 const workshopOriginal = sourcePhotography['05-line-wide'];
 const workshopRetouch = '/images/workshop-retouch-20261104/workshop';
@@ -14,7 +13,7 @@ const workshopRetouch = '/images/workshop-retouch-20261104/workshop';
       <h2 id="production-title">Manufacturing &amp; quality</h2>
       <Action href="/factory/" quiet>Explore manufacturing</Action>
     </header>
-    <p class="su-factory-context">{PUBLIC_COMPANY_RELATIONSHIP}</p>
+    <p class="su-factory-context">We make CBB60, CBB61, CBB65 and CD60 capacitors at our own factory in Pingxiang County, Xingtai, Hebei. Sales, export and OEM projects are handled by our office in Hangzhou.</p>
     <div class="su-factory-media">
       <figure class="su-factory-main" data-photo-kind={factoryExterior.kind} data-source-id={factoryExterior.sourceId} data-original-src={factoryExterior.originalSrc}>
         <a class="su-factory-image" href="/about/" aria-label="About the Hanxing factory">

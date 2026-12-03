@@ -82,6 +82,7 @@ export function pageSeo(path: string, title: string, description: string, canoni
       publisher: { '@id': organizationId }, mainEntityOfPage: { '@id': canonical + '#webpage' },
       ...(guide.publishedAt ? { datePublished: guide.publishedAt } : {}),
       ...(guide.author ? { author: { '@type': guide.author.type, name: guide.author.name,
+        ...(guide.author.jobTitle ? { jobTitle: guide.author.jobTitle } : {}),
         ...(guide.author.url ? { url: absolute(guide.author.url) } : {}) } } : {}),
       ...(contentModifiedAt[path] ? { dateModified: contentModifiedAt[path] } : {}),
       citation: guide.sources.map(source => absolute(source.href)), image: absolute(image) });
