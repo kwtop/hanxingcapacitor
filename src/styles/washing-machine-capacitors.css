@@ -1,19 +1,10 @@
-.washer-product h1,
-.washer-product-card h2 {
+.washer-product h1 {
   margin: 0;
   text-wrap: balance;
 }
 
-.washer-product-card figure {
-  margin: 0;
-}
-
 #main .washer-product .pdr-key-facts dd {
   white-space: normal;
-}
-
-#main .washer-product .pg-filmstrip button:not(:first-child) img {
-  object-position: center 78%;
 }
 
 #main .washer-product #sample-photographs {
@@ -24,41 +15,208 @@
   cursor: zoom-in;
 }
 
-body.sunday-site.sunday-inner #main .washer-product .pdr-detail-photo img {
-  object-position: center 78%;
+/* Five equal thumbnails fit the gallery width instead of a clipped scroll strip. */
+body.sunday-site.sunday-inner #main .pdr-reference.washer-product[data-series] .pg-filmstrip {
+  overflow: visible;
 }
 
-.washer-product-card {
+body.sunday-site.sunday-inner #main .pdr-reference.washer-product[data-series] .pg-filmstrip button {
+  flex: 1 1 0;
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+body.sunday-site.sunday-inner #main .pdr-reference.washer-product[data-series] .pg-filmstrip button:not(:first-child) img {
+  object-position: center 70%;
+}
+
+/* Portrait sample photographs: show the whole capacitor beside its ratings. */
+body.sunday-site.sunday-inner #main .washer-product .pdr-sample-pair .pdr-sample-configuration {
+  grid-template-columns: minmax(150px, 0.82fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  padding: 20px;
+  border: 1px solid var(--su-border, #d9e0e7);
+  border-radius: 8px;
+  background: #f2f5f8;
+}
+
+body.sunday-site.sunday-inner #main .washer-product .pdr-sample-pair .pdr-detail-photo {
+  aspect-ratio: 1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+body.sunday-site.sunday-inner #main .washer-product .pdr-detail-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 88%;
+}
+
+body.sunday-site.sunday-inner #main .washer-product .pdr-sample-copy {
+  padding: 4px 0 0;
+}
+
+body.sunday-site.sunday-inner #main .washer-product .pdr-sample-copy dl {
+  margin: 18px 0 22px;
+}
+
+body.sunday-site.sunday-inner #main .washer-product .pdr-sample-copy dl > div + div {
+  margin-top: 16px;
+}
+
+@media (max-width: 800px) {
+  body.sunday-site.sunday-inner #main .washer-product .pdr-sample-pair {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  body.sunday-site.sunday-inner #main .washer-product .pdr-sample-pair .pdr-sample-configuration {
+    grid-template-columns: 118px minmax(0, 1fr);
+    gap: 16px;
+    padding: 14px;
+  }
+
+  body.sunday-site.sunday-inner #main .washer-product .pdr-sample-copy h3 {
+    font-size: 18px;
+  }
+
+  body.sunday-site.sunday-inner #main .washer-product .pdr-sample-copy dl {
+    margin: 12px 0 16px;
+  }
+
+  body.sunday-site.sunday-inner #main .washer-product .pdr-sample-copy dl > div + div {
+    margin-top: 10px;
+  }
+}
+
+/* Product directory and application page card, styled like the series cards. */
+body.sunday-site #main .washer-product-card {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
-  align-items: center;
-  gap: clamp(20px, 4vw, 50px);
-  max-width: 950px;
-  padding: clamp(14px, 2.2vw, 28px);
-  border: 1px solid var(--sp-line, #e4e5e7);
-  border-radius: 16px;
-  background: #f7f8f9;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  overflow: hidden;
+  border: 1px solid var(--su-border, #d9e0e7);
+  border-radius: 8px;
+  background: #f2f5f8;
   color: inherit;
   text-decoration: none;
 }
 
-.catalog-section .washer-product-card {
-  margin-top: clamp(28px, 4vw, 52px);
+body.sunday-site #main .catalog-section .washer-product-card {
+  margin-top: 24px;
 }
 
-.washer-card-copy p {
-  margin: 10px 0 14px;
-  color: var(--su-muted, #586068);
+body.sunday-site #main .washer-card-media {
+  margin: 0;
+  min-height: 100%;
+  aspect-ratio: 4 / 3;
+  background: #e4e8ec;
 }
 
-.washer-card-copy span {
-  color: var(--su-accent, #b24c00);
+body.sunday-site #main .washer-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+body.sunday-site #main .washer-card-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(24px, 4vw, 56px);
+}
+
+body.sunday-site #main .washer-card-title h2 {
+  margin: 0;
+  font-size: clamp(24px, 2.4vw, 32px);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+body.sunday-site #main .washer-card-title span {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--su-muted, #4d545b);
+}
+
+body.sunday-site #main .washer-card-purpose {
+  margin: 14px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--su-muted, #4d545b);
+}
+
+body.sunday-site #main .washer-card-ratings {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, auto));
+  justify-content: start;
+  gap: 8px 40px;
+  margin: 24px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--su-border, #d9e0e7);
+}
+
+body.sunday-site #main .washer-card-ratings dt {
+  margin: 0 0 4px;
+  font-size: 12px;
   font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--su-muted, #4d545b);
 }
 
-.washer-product-card:hover span {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+body.sunday-site #main .washer-card-ratings dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--su-ink, #16181b);
+}
+
+body.sunday-site #main .washer-card-link {
+  margin-top: 28px;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(30, 58, 102);
+}
+
+body.sunday-site #main .washer-card-link::after {
+  content: "\2192";
+  display: inline-block;
+  margin-left: 8px;
+  transition: transform 0.2s;
+}
+
+@media (hover: hover) {
+  body.sunday-site #main .washer-product-card:hover .washer-card-media img {
+    transform: scale(1.03);
+  }
+
+  body.sunday-site #main .washer-product-card:hover .washer-card-link::after {
+    transform: translateX(3px);
+  }
+}
+
+@media (max-width: 700px) {
+  body.sunday-site #main .washer-product-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body.sunday-site #main .washer-card-ratings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 16px;
+  }
+
+  body.sunday-site #main .washer-card-ratings > div:first-child {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 801px) {
@@ -68,11 +226,5 @@ body.sunday-site.sunday-inner #main .washer-product .pdr-detail-photo img {
 
   body.sunday-site.sunday-inner #main .pdr-reference.washer-product[data-series] .pdr-key-facts > div {
     padding-block: 16px !important;
-  }
-}
-
-@media (max-width: 650px) {
-  .washer-product-card {
-    grid-template-columns: minmax(0, 1fr);
   }
 }

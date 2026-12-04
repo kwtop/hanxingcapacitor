@@ -1,11 +1,11 @@
 export const washingMachineProduct = {
   slug: 'washing-machine-capacitors',
   path: '/products/washing-machine-capacitors/',
-  title: 'Washing Machine Capacitors',
+  title: 'Washing machine capacitors',
   image: '/images/real/washing-machine-capacitors/washer-capacitor-lineup.jpg',
   imageAlt: 'Five cylindrical washing machine capacitors with coloured wire leads.',
   hero: {
-    src: '/images/generated/site/washing-machine-cbb60a-20261203.png',
+    src: '/images/generated/site/washing-machine-cbb60a-20261204.png',
     alt: 'Two CBB60A washing machine capacitors on a steel bench, marked 28 + 14 µF and 28 µF at 250 VAC.',
     label: 'CBB60A washing machine capacitors',
   },

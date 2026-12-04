@@ -1,16 +1,26 @@
 ---
-import { washingMachineProduct } from '../data/washingMachineCapacitors';
+import { washingMachineProduct, washingMachineSampleRatings, washingMachineSamples } from '../data/washingMachineCapacitors';
 import SiteImage from './satechi-preview/SiteImage.astro';
 import '../styles/washing-machine-capacitors.css';
+
+const capacitance = washingMachineSamples.map(sample => sample.capacitance).reverse().join(' / ');
 ---
 
 <a class="washer-product-card" href={washingMachineProduct.path} aria-labelledby="washer-card-title">
-  <figure class="washer-lineup">
-    <SiteImage src={washingMachineProduct.image} alt={washingMachineProduct.imageAlt} sizes="(max-width: 650px) calc(100vw - 40px), 360px" />
+  <figure class="washer-card-media">
+    <SiteImage src={washingMachineProduct.hero.src} alt={washingMachineProduct.hero.alt} sizes="(max-width: 700px) calc(100vw - 40px), 520px" />
   </figure>
   <div class="washer-card-copy">
-    <h2 id="washer-card-title">{washingMachineProduct.title}</h2>
-    <p>View wired CBB60A samples marked 28 µF and 28 + 14 µF at 250 VAC.</p>
-    <span>View product</span>
+    <div class="washer-card-title">
+      <h2 id="washer-card-title">{washingMachineProduct.title}</h2>
+      <span>{washingMachineSampleRatings.model} wired run capacitor</span>
+    </div>
+    <p class="washer-card-purpose">Wash and spin motors in washing machines</p>
+    <dl class="washer-card-ratings">
+      <div><dt>Capacitance</dt><dd>{capacitance}</dd></div>
+      <div><dt>Rated voltage</dt><dd>{washingMachineSampleRatings.voltage}</dd></div>
+      <div><dt>Tolerance</dt><dd>{washingMachineSampleRatings.tolerance}</dd></div>
+    </dl>
+    <span class="washer-card-link">View details</span>
   </div>
 </a>

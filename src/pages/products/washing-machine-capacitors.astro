@@ -48,7 +48,6 @@ const galleryPhotos = [
   ...washingMachineSamples.map(sample => ({
     src: sample.image, label: sample.label, alt: sample.alt, inquiryHref: washingMachineInquiryHref({ configuration: sample.id }),
   })),
-  { src: washingMachineProduct.image, label: 'Washing machine capacitor samples', alt: washingMachineProduct.imageAlt, inquiryHref: quote },
   ...washingMachineDetails.map(detail => ({
     src: detail.image, label: detail.caption, alt: detail.alt, inquiryHref: quote,
   })),

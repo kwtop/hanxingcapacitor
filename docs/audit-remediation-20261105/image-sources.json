@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-03T01:41:58.633Z",
+  "generatedAt": "2026-12-04T15:10:28.906Z",
   "sourceFilesUnchanged": true,
   "records": [
     {
-      "originalSrc": "/images/generated/site/washing-machine-cbb60a-20261203.png",
-      "sourceSha256": "321f4ba0859596775637730cd9c60cd7315955d3bb262cd997788c8de8a48d15",
-      "sourceBytes": 2054289,
+      "originalSrc": "/images/generated/site/washing-machine-cbb60a-20261204.png",
+      "sourceSha256": "f36c9e85bbab5130857255ec5bde0614a6302a24ff22777d57b8dcb91b901edc",
+      "sourceBytes": 1928799,
       "sourceWidth": 1448,
       "sourceHeight": 1086,
-      "zoomSrc": "/images/webp-delivery-20261105/washing-machine-cbb60a-20261203-b6cfb15-zoom.webp",
-      "zoomBytes": 155300,
+      "zoomSrc": "/images/webp-delivery-20261105/washing-machine-cbb60a-20261204-f762fdc-zoom.webp",
+      "zoomBytes": 138846,
       "lossless": false
     },
     {

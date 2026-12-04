@@ -1,0 +1,48 @@
+{
+  "page": "/products/washing-machine-capacitors/",
+  "generatedOn": "2026-12-04",
+  "role": "Product presentation image; label printing redrawn to match the original sample labels",
+  "tool": "Amp painter (image edit)",
+  "editOf": {
+    "path": "public/images/generated/site/washing-machine-cbb60a-20261203.png",
+    "sha256": "321f4ba0859596775637730cd9c60cd7315955d3bb262cd997788c8de8a48d15",
+    "record": "docs/washing-machine-capacitors-20261203-asset.json"
+  },
+  "references": [
+    {
+      "path": "public/images/real/washing-machine-capacitors/washer-cbb60a-28-14.jpg",
+      "sha256": "e48c45e7cbdb02d04e36d3e26bfb458427ef76125f7b9965761eadf61fd4ceef"
+    },
+    {
+      "path": "public/images/real/washing-machine-capacitors/washer-cbb60a-28.jpg",
+      "sha256": "95c13d9ef0b863e404ef37cfad969eda74efacad8350be0dac5449a8f8e72dd3"
+    }
+  ],
+  "repositoryCopy": "public/images/generated/site/washing-machine-cbb60a-20261204.png",
+  "width": 1448,
+  "height": 1086,
+  "sha256": "f36c9e85bbab5130857255ec5bde0614a6302a24ff22777d57b8dcb91b901edc",
+  "labelTextSource": {
+    "left": [
+      "CBB60 A + CQC mark",
+      "28+14µF ±5% 250VAC C",
+      "28µF (Red—Yellow)",
+      "14µF (Grey—White)",
+      "SH 25/85/21 50/60Hz",
+      "CE mark, triangle symbol"
+    ],
+    "right": [
+      "28 µF±5% CBB60A",
+      "250VAC C S0 SH",
+      "40/85/21 50/60Hz",
+      "EN60252-1",
+      "CE mark, triangle symbol"
+    ]
+  },
+  "change": "Replaced the bold three-line headline text on both bodies with the small grey vertical label printing transcribed from the two sample photographs. Shapes, leads, lighting and framing unchanged.",
+  "delivery": {
+    "registry": "src/data/imageDelivery.generated.json",
+    "assetKey": "/images/generated/site/washing-machine-cbb60a-20261204.png",
+    "treatment": "Responsive resizing and WebP encoding"
+  }
+}
