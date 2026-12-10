@@ -1,0 +1,44 @@
+---
+import PhotoDetail from './PhotoDetail.astro';
+import {getGuidePhotoRetouch} from '../data/guidePhotoRetouch';
+import {getFramedPhotography} from '../data/framedPhotography';
+import {zoomImageUrl} from '../data/imageDelivery';
+import {markdownGuidePhotography,defaultMarkdownGuidePhotography} from '../data/markdownGuidePhotography';
+import {renderMarkdownArticle} from '../lib/renderMarkdownArticle.mjs';
+import type {GuideSection} from '../data/guideLayouts';
+interface Props {slug:string;legacySections:GuideSection[];series?:string;}
+const {slug,legacySections,series='unknown'}=Astro.props;
+const sources=import.meta.glob('../content/resource-articles/*.md',{query:'?raw',import:'default',eager:true});
+const raw=sources[`../content/resource-articles/${slug}.md`] as string;
+const sections=renderMarkdownArticle(raw,legacySections);
+const placements=markdownGuidePhotography[slug]??defaultMarkdownGuidePhotography[series]??defaultMarkdownGuidePhotography.unknown;
+---
+<div class="markdown-guide-content" data-source-markdown={slug}>
+  {sections.map((section,index)=><section class:list={['markdown-guide-section',{'markdown-guide-faq':section.heading==='Frequently Asked Questions','markdown-guide-sources':section.heading==='Sources'}]}>
+    {section.aliases.map((alias:string)=><span id={alias} class="review-guide-anchor" aria-hidden="true"></span>)}
+    <div class="markdown-guide-copy" set:html={section.html}/>
+    {placements.filter(p=>p.section===index).map(({photo})=>{
+      const presentation=photo.retouch===false?undefined:getGuidePhotoRetouch(photo.src);
+      const zoom=presentation?.fullSrc??(photo.original?undefined:getFramedPhotography(photo.src)?.fullSrc)??zoomImageUrl(photo.src);
+      return <figure class="markdown-guide-photo review-guide-photo">
+        <button class="resource-photo-open" type="button" data-resource-photo={zoom} aria-label={`Enlarge ${photo.title}`}><PhotoDetail src={photo.src} alt={photo.alt} original={photo.original} presentation={presentation} complete/></button>
+        <figcaption><p class="markdown-photo-title">{photo.title}</p><p>{photo.text}</p></figcaption>
+      </figure>;
+    })}
+  </section>)}
+</div>
+<dialog class="resource-photo-dialog" aria-label="Sample photograph">
+  <form method="dialog"><button class="resource-photo-close" type="submit" aria-label="Close photograph">Close</button></form>
+  <img alt="" width="1536" height="1024"/><p class="resource-photo-caption"></p>
+</dialog>
+<script>
+  const dialog=document.querySelector<HTMLDialogElement>('.resource-photo-dialog');
+  if(dialog){
+    const image=dialog.querySelector<HTMLImageElement>('img')!;
+    const caption=dialog.querySelector<HTMLElement>('.resource-photo-caption')!;
+    document.querySelectorAll<HTMLButtonElement>('[data-resource-photo]').forEach(button=>button.addEventListener('click',()=>{
+      const preview=button.querySelector('img');image.src=button.dataset.resourcePhoto!;image.alt=preview?.alt||'Sample photograph';caption.textContent=image.alt;dialog.showModal();
+    }));
+    dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+  }
+</script>

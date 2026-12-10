@@ -29,7 +29,7 @@ globalThis.fetch = async (url) => {
 };
 const config = {
   ADMIN_AUTH_MODE: 'access', ACCESS_TEAM_DOMAIN: 'access-test.cloudflareaccess.com',
-  ACCESS_AUD: 'local-test-audience', ACCESS_ALLOWED_EMAILS: 'operator-1@example.invalid,operator-2@example.invalid',
+  ACCESS_AUD: 'local-test-audience', ACCESS_ALLOWED_EMAILS: 'kwenlsj@163.com,ManuelaMusio570@gmail.com',
   APP_SECRET: 'local-test-secret-that-is-not-a-live-credential',
   DB: { prepare() { throw new Error('Access identity must not read password sessions'); } },
 };
@@ -55,8 +55,8 @@ after(async () => {
 });
 const verify = (name, callback) => test(name, async () => { await callback(); checks.push({ name, passed: true }); });
 
-verify('两个测试白名单邮箱均通过签名验证，邮箱大小写不影响授权', async () => {
-  for (const email of ['operator-1@example.invalid', 'operator-2@example.invalid']) {
+verify('两个已批准邮箱均通过签名验证，邮箱大小写不影响授权', async () => {
+  for (const email of ['kwenlsj@163.com', 'ManuelaMusio570@gmail.com']) {
     const user = await identity(request(await token(email)), config);
     assert.equal(user.email, email.toLowerCase()); assert.equal(user.mode, 'access');
     assert.match(user.csrf, /^[a-f0-9]{64}$/);
@@ -68,24 +68,24 @@ verify('相同组织中未列入白名单的邮箱仍被拒绝', async () => {
 verify('错误应用、错误签发者、过期和无效签名均被拒绝', async () => {
   const otherKey = await generateKeyPair('RS256');
   for (const options of [{ audience: 'different-app' }, { issuer: 'https://another-team.cloudflareaccess.com' }, { expires: 946684800 }, { key: otherKey.privateKey }]) {
-    assert.equal(await identity(request(await token('operator-1@example.invalid', options)), config), null);
+    assert.equal(await identity(request(await token('kwenlsj@163.com', options)), config), null);
   }
 });
 verify('缺少凭证、伪造凭证、旧密码 cookie 和缺少 Access 配置均被拒绝', async () => {
   assert.equal(await identity(request(), config), null);
   assert.equal(await identity(request('forged-token'), config), null);
   assert.equal(await identity(new Request('https://www.hanxingcapacitor.com/admin/', { headers: { Cookie: 'hx_admin=' + 'a'.repeat(64) } }), config), null);
-  assert.equal(await identity(request(await token('operator-1@example.invalid')), { ...config, ACCESS_AUD: undefined }), null);
+  assert.equal(await identity(request(await token('kwenlsj@163.com')), { ...config, ACCESS_AUD: undefined }), null);
 });
 verify('Cookie 凭证可验证，但无效请求头不能借有效 Cookie 绕过', async () => {
-  const value = await token('operator-1@example.invalid');
+  const value = await token('kwenlsj@163.com');
   assert.equal((await identity(request(value, true), config)).mode, 'access');
   const conflict = new Request('https://www.hanxingcapacitor.com/admin/', { headers: { Cookie: `CF_Authorization=${value}`, 'Cf-Access-Jwt-Assertion': 'forged-token' } });
   assert.equal(await identity(conflict, config), null);
 });
 verify('Access 模式关闭旧密码登录，管理写操作继续要求 CSRF', async () => {
   await assert.rejects(login(request(), config, 'admin@hanxing.local', 'unused'), { status: 503 });
-  const user = await identity(request(await token('operator-1@example.invalid')), config);
+  const user = await identity(request(await token('kwenlsj@163.com')), config);
   assert.throws(() => assertCsrf(request(), user), { status: 403 });
   assert.doesNotThrow(() => assertCsrf(new Request('https://www.hanxingcapacitor.com/api/admin/logout/', { headers: { 'X-CSRF-Token': user.csrf } }), user));
 });

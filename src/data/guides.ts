@@ -1,4 +1,5 @@
 import editorialArticles from './editorialArticles.json';
+import markdownArticles from './markdownArticles.generated.json';
 
 export type Guide = {
   slug: string;
@@ -30,7 +31,11 @@ export const dualTerminalReference = { label: 'AmRad: example dual-run terminal 
 /** Reviewed prose shared with the rendered sections and locale translations. */
 export const guides: Guide[] = editorialArticles.map(({guide,layout})=>({
   ...guide,
-  sections:layout.sections.map(section=>({id:section.id,heading:section.heading,paragraphs:section.paragraphs ?? []})),
+  ...((markdownArticles as Record<string,{title:string;answer:string}>)[guide.slug] ? {
+    title:(markdownArticles as Record<string,{title:string}>)[guide.slug].title,
+    answer:(markdownArticles as Record<string,{answer:string}>)[guide.slug].answer,
+  } : {}),
+  sections:(markdownArticles as Record<string,{sections:Guide['sections']}>)[guide.slug]?.sections ?? layout.sections.map(section=>({id:section.id,heading:section.heading,paragraphs:section.paragraphs ?? []})),
 })) as Guide[];
 export const guideHref = (guide: Guide) => `/resources/${guide.slug}/`;
 

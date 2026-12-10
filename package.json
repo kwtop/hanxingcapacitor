@@ -16,7 +16,7 @@
     "test:backend": "node --test tests/backend.test.mjs",
     "test:access": "node --test tests/admin-access.test.mjs",
     "test:pages": "node --test tests/pages-smoke.test.mjs",
-    "test:markdown": "node --test tests/markdown-negotiation.test.mjs",
+    "test:markdown": "node --test tests/markdown-negotiation.test.mjs tests/markdown-article-content.test.mjs",
     "test:i18n": "node --test tests/schema-localization.test.mjs",
     "build": "astro build",
     "preview": "astro preview --host 127.0.0.1",
@@ -24,7 +24,10 @@
     "check": "astro check",
     "check:release": "node scripts/check-release.mjs",
     "prepare:images": "node scripts/prepare-image-delivery.mjs",
-    "check:content": "node scripts/check-audit-content.mjs"
+    "check:content": "node scripts/check-audit-content.mjs",
+    "prepare:articles": "node scripts/prepare-markdown-articles.mjs",
+    "predev": "npm run prepare:articles",
+    "prebuild": "npm run prepare:articles"
   },
   "dependencies": {
     "@astrojs/node": "^11.1.6",
@@ -33,6 +36,7 @@
     "astro": "^7.3.4",
     "cheerio": "^1.2.0",
     "jose": "^6.2.13",
+    "marked": "^18.4.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },

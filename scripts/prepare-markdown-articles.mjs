@@ -1,0 +1,32 @@
+import {readFile, writeFile, mkdir, access} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {marked} from 'marked';
+import {load} from 'cheerio';
+
+const directory='src/content/resource-articles';
+await mkdir(directory,{recursive:true});
+const state=JSON.parse(await readFile('docs/daily-articles/publication-state.json','utf8'));
+const entries={};
+const sources=new Map([...state.sourceRevisions,...state.runs.flatMap(run=>run.articles||[])].map(source=>[source.slug,source]));
+for(const source of sources.values()){
+  const path=`${directory}/${source.slug}.md`;
+  if(process.argv.includes('--import'))await writeFile(path,await readFile(source.sourcePath));
+  try{await access(path);}catch{continue;}
+  const raw=await readFile(path,'utf8');
+  const body=raw.replace(/^\uFEFF?---\r?\n[\s\S]*?\r?\n---\r?\n/,'');
+  const $=load(marked.parse(body),null,false);
+  const title=$('h1').first().text();
+  $('h1').first().remove();
+  const answer=$('h2').first().next('p').text();
+  const sections=[];
+  for(const h of $('h2').toArray()){
+    const heading=$(h).text();const paragraphs=[];
+    let next=$(h).next();
+    while(next.length&&!next.is('h2')){if(!next.is('h3'))paragraphs.push(next.text());next=next.next();}
+    sections.push({heading,paragraphs});
+  }
+  if(!title||!answer||!sections.length)throw new Error('Incomplete Markdown: '+path);
+  entries[source.slug]={path,title,answer,sections,sourcePath:source.sourcePath,sourceSha256:createHash('sha256').update(raw).digest('hex')};
+}
+await writeFile('src/data/markdownArticles.generated.json',JSON.stringify(entries,null,2)+'\n');
+console.log(JSON.stringify({markdownArticles:Object.keys(entries).length}));

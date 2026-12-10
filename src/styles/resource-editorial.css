@@ -1,4 +1,20 @@
 /* Resource routes only. Sunday typography with a readable technical article rhythm. */
+/* Full Markdown articles retain their own heading/FAQ rhythm within a bounded reading column. */
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-content {max-width:840px;margin-inline:auto;min-width:0}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-section {position:relative;padding-block:34px;border-bottom:1px solid var(--su-border);min-width:0}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-copy h2 {font-size:clamp(25px,2.5vw,32px)!important;line-height:1.25!important;margin:0 0 26px!important;max-width:36ch;scroll-margin-top:120px}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-copy h3 {font-size:22px!important;line-height:1.4!important;margin:38px 0 14px!important;scroll-margin-top:120px}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-copy :is(p,li) {font-size:17px;line-height:1.85;max-width:none;overflow-wrap:anywhere}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-copy p {margin:0 0 22px}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-copy :is(ul,ol) {padding-left:24px;margin:20px 0 28px}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-copy li {margin-bottom:12px}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-copy a {color:var(--su-accent);text-decoration:underline;text-underline-offset:3px}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-photo {max-width:640px;margin:32px auto 4px}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-photo .photo-detail.shows-complete-photo {aspect-ratio:3/2;max-height:427px!important}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-photo figcaption {padding-top:16px}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-photo figcaption .markdown-photo-title {font-size:16px;font-weight:600;margin:0 0 6px;color:var(--su-ink)}
+body.sunday-site.sunday-inner #main .resource-article .markdown-guide-sources li {font-size:15px;line-height:1.7}
+@media(max-width:700px){body.sunday-site.sunday-inner #main .resource-article .markdown-guide-section{padding-block:28px}body.sunday-site.sunday-inner #main .resource-article .markdown-guide-copy :is(p,li){font-size:16px;line-height:1.8}body.sunday-site.sunday-inner #main .resource-article .markdown-guide-copy h3{font-size:20px!important}body.sunday-site.sunday-inner #main .resource-article .markdown-guide-photo{max-width:100%}}
 body.sunday-site.sunday-inner #main .resource-suite {
   --resource-gap: 72px;
   --resource-paper: #f2f3f4;
@@ -65,8 +81,6 @@ body.sunday-site.sunday-inner #main .resource-article :is(.review-guide-copy,.re
 body.sunday-site.sunday-inner #main .resource-article .review-guide-copy>p {margin:0 0 24px;max-width:75ch}
 body.sunday-site.sunday-inner #main .resource-article .guide-citation {font-size:inherit;color:var(--su-accent);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 body.sunday-site.sunday-inner #main .resource-article .guide-citation:focus-visible {outline:2px solid var(--su-accent);outline-offset:4px}
-body.sunday-site.sunday-inner #main .resource-article.product-technical-guide .review-label-detail {position:relative;height:240px}
-body.sunday-site.sunday-inner #main .resource-article.product-technical-guide .review-label-detail img {position:absolute;left:50%;top:50%;width:320%;max-width:none;height:auto;object-fit:initial;transform:translate(-50%,-64%);transform-origin:initial}
 body.sunday-site.sunday-inner #main .resource-product-selection .resource-article-list {grid-template-columns:repeat(2,minmax(0,1fr))}
 body.sunday-site.sunday-inner #main .resource-testing-guides .resource-article-list {grid-template-columns:minmax(0,1fr)}
 body.sunday-site.sunday-inner #main .resource-testing-guides .resource-article-list>a {display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px;row-gap:12px;align-content:start}
@@ -92,11 +106,11 @@ body.sunday-site.sunday-inner #main .resource-article .review-guide-table tbody 
 body.sunday-site.sunday-inner #main .resource-article .review-guide-table td {color:#505b64}
 body.sunday-site.sunday-inner #main .resource-article .review-guide-table a {color:var(--su-accent);text-decoration:underline;text-underline-offset:4px}
 
-body.sunday-site.sunday-inner #main .resource-article .review-guide-photos {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin:24px 0 0}
+body.sunday-site.sunday-inner #main .resource-article .review-guide-photos {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;max-width:1000px;margin:24px 0 0}
 body.sunday-site.sunday-inner #main .resource-article .review-guide-photos.has-three-photos {grid-template-columns:repeat(3,minmax(0,1fr))}
 body.sunday-site.sunday-inner #main .resource-article .has-photos:not(.is-label):not(.is-compact-photo):has(.review-guide-photos:not(.has-three-photos)>.review-guide-photo:only-child) .review-guide-section-body {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:start}
 body.sunday-site.sunday-inner #main .resource-article .has-photos:not(.is-label):not(.is-compact-photo):has(.review-guide-photo:only-child) .review-guide-photos {grid-template-columns:1fr;margin:0}
-body.sunday-site.sunday-inner #main .resource-article .review-guide-photo {min-width:0;max-width:none;margin:0}
+body.sunday-site.sunday-inner #main .resource-article .review-guide-photo {min-width:0;width:100%;max-width:480px;margin:0}
 body.sunday-site.sunday-inner #main .resource-article .resource-photo-open {display:block;width:100%;padding:0;margin:0;border:0;background:transparent;cursor:zoom-in;border-radius:16px;overflow:hidden}
 body.sunday-site.sunday-inner #main .resource-article .photo-detail-wrap {width:100%;margin:0}
 body.sunday-site.sunday-inner #main .resource-article .photo-detail.shows-complete-photo {display:block;aspect-ratio:4/3;height:auto!important;max-height:400px;width:100%;background:#f3f4f5;overflow:hidden;border:0;margin:0}
@@ -113,7 +127,8 @@ body.sunday-site.sunday-inner #main .resource-article .is-label .review-guide-co
 body.sunday-site.sunday-inner #main .resource-article .is-label .photo-detail.shows-complete-photo {aspect-ratio:1;max-height:none}
 body.sunday-site.sunday-inner #main .resource-article .is-compact-photo .review-guide-section-body {display:grid;grid-template-columns:1fr .7fr;gap:48px;align-items:start}
 body.sunday-site.sunday-inner #main .resource-article .is-compact-photo .review-guide-photos {grid-template-columns:1fr;margin:0}
-body.sunday-site.sunday-inner #main .resource-article .review-label-detail {height:180px;overflow:hidden;margin-top:16px;border-radius:12px}
+/* A label crop owns its enlarged image, including on Buyer Guide pages. */
+body.sunday-site.sunday-inner #main .resource-article .review-label-detail {position:relative;isolation:isolate;height:clamp(150px,18vw,220px);overflow:hidden;margin-top:16px;border-radius:12px}
 body.sunday-site.sunday-inner #main .resource-article .review-label-detail img {width:100%;height:100%;object-fit:cover;transform:scale(2.4);transform-origin:50% 65%}
 body.sunday-site.sunday-inner #main .resource-article .review-guide-related {display:flex;flex-wrap:wrap;gap:20px 32px;margin-top:48px;padding-top:32px;border-top:1px solid var(--su-border)}
 body.sunday-site.sunday-inner #main .resource-article .review-guide-related h2 {flex-basis:100%;font-size:28px!important;margin:0 0 8px}
@@ -193,7 +208,6 @@ html:has(.resource-photo-dialog[open]) {overflow:hidden}
  body.sunday-site.sunday-inner #main .resource-testing-guides .resource-article-list>a {display:block!important}
  body.sunday-site.sunday-inner #main .resource-testing-guides .resource-article-list figure {margin-bottom:24px!important}
  body.sunday-site.sunday-inner #main .resource-testing-guides .resource-article-list h3 {margin-bottom:12px!important}
- body.sunday-site.sunday-inner #main .resource-article.product-technical-guide .review-label-detail {height:220px}
  body.sunday-site.sunday-inner #main .resource-suite .resource-hub-routes {grid-template-columns:1fr!important;gap:32px}
  body.sunday-site.sunday-inner #main .resource-suite .resource-hub-routes>a {padding-bottom:0!important}
  body.sunday-site.sunday-inner #main .resource-suite .resource-article-list {grid-template-columns:1fr;row-gap:32px}

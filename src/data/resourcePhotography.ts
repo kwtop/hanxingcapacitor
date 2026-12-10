@@ -2,6 +2,8 @@
 import { comparisonPhotography } from './comparisonPhotography';
 import { hanxingPackaging } from './hanxingPackaging';
 import { sourcePhotography } from './sourcePhotography';
+import { getImageDelivery } from './imageDelivery';
+import { washingMachineProduct } from './washingMachineCapacitors';
 
 type ResourceGuidePhoto = {
   src: string;
@@ -25,6 +27,24 @@ export const resourcePhotography = {
   dual: image('dual', 'CBB65 single-run and dual-run capacitors with two and three terminal groups.'),
 };
 export const resourceGuidePhotography: Record<string, ResourceGuidePhoto> = {
+  'motor-run-capacitor-sample-approval-and-ordering': image('motor-run-qualification', 'White cylindrical run capacitor with wire leads beside a small motor and mounting strap.', 'buyer-guides-20261130'),
+  'well-pump-control-box-capacitor-fit-and-sample-approval': comparisonPhotography.CBB60,
+  'fan-blower-capacitor-harness-fit-and-bulk-approval': image('cbb61-fan-factory', 'CBB61 capacitor and fan motor components on an industrial assembly bench.', 'resource-guides-20261105'),
+  'oem-motor-capacitor-specification': image('supplier-qualification', 'White CBB60 and metal CBB65 capacitor samples beside a caliper on an inspection bench.', 'buyer-guides-20261130'),
+  'dual-run-capacitor-bulk-approval-testing': image('cbb65-hvac-specifications', 'Two cylindrical CBB65 capacitors with single-run and dual-run terminal groups.', 'buyer-guides-20261130'),
+  'water-pump-capacitor-fit-sample-and-wholesale-approval': pumpWorkbench,
+  'motor-capacitor-terminals-wire-leads-and-connector-compatibility': image('cbb61-wire-and-spade', 'Red CBB61-style wire-lead case and black quick-connect capacitor on a workbench.', 'buyer-guides-20261130'),
+  'private-label-capacitor-packaging-repeat-orders': hanxingPackaging.station,
+  'industrial-motor-start-capacitor-bulk-approval-storage': image('cd60-replacement', 'Gray and blue CD60 start-capacitor examples with quick-connect and screw terminals.', 'buyer-guides-20261130'),
+  'washing-machine-capacitor-harness-fit-and-bulk-order': {
+    ...getImageDelivery(washingMachineProduct.hero.src)!,
+    alt: washingMachineProduct.hero.alt,
+  },
+  'obsolete-motor-capacitor-cross-reference-and-approval': comparisonPhotography.CBB60,
+  'ceiling-fan-capacitor-sections-and-harnesses': comparisonPhotography.CBB61,
+  'air-conditioner-capacitor-replacement-by-model': image('cbb65-hvac-specifications', 'Two cylindrical CBB65 capacitors with single-run and dual-run terminal groups.', 'buyer-guides-20261130'),
+  'refrigerated-air-dryer-capacitor-replacement': image('cbb65-hvac-factory', 'CBB65 single-run capacitor with protective packing and an HVAC subassembly in an industrial workshop.', 'resource-guides-20261105'),
+  'motor-capacitor-life-class-and-reliability-specification': resourcePhotography.label,
   'cbb60-capacitor-dimensions-chart': image('cbb60-mounted-dimensions', 'Stud-mounted white cylindrical capacitor next to a bracket and caliper.', 'buyer-guides-20261130'),
   'iec-60252-1-capacitor-safety-classes': resourcePhotography.label,
   'cbb60-water-pump-capacitor-selection': pumpWorkbench,

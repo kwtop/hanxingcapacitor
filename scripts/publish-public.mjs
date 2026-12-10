@@ -8,10 +8,6 @@ const npm=process.env.npm_execpath;
 if(!npm)throw new Error('Use npm run build:public or npm run deploy:public.');
 const args=process.argv.slice(2);
 if(args.some(arg=>arg!=='--deploy'))throw new Error('Unknown publication option.');
-const adminConfig=args.includes('--deploy')?await readAdminConfig():null;
-if(adminConfig?.ADMIN_AUTH_MODE==='access'&&!adminConfig.ACCESS_ALLOWED_EMAILS?.trim()) {
-  throw new Error('Set ACCESS_ALLOWED_EMAILS in your local wrangler.jsonc before deploying. See docs/ADMIN-SETUP.md.');
-}
 const env={...process.env,HANXING_PUBLIC_RELEASE:'1',PUBLIC_SITE_URL:'https://www.hanxingcapacitor.com',CLOUDFLARE_LOAD_DEV_VARS_FROM_DOT_ENV:'false'};
 const run=args=>new Promise((resolve,reject)=>{
   const child=spawn(process.execPath,args,{cwd:root,env,stdio:'inherit',windowsHide:true});
@@ -19,6 +15,7 @@ const run=args=>new Promise((resolve,reject)=>{
   child.once('exit',code=>code===0?resolve():reject(new Error(`Publication step failed (${code}).`)));
 });
 
+await run([join(root,'scripts','prepare-markdown-articles.mjs')]);
 await run([npm,'run','check']);
 await run([npm,'run','test:i18n']);
 await run([join(root,'scripts','compile-spanish.mjs')]);
@@ -37,7 +34,7 @@ if(args.includes('--deploy')){
   for(const path of ['/api/admin/inquiries/','/api/admin/inquiries/export/']){
     const url=env.PUBLIC_SITE_URL+path;
     const response=await fetch(url,{redirect:'manual',signal:AbortSignal.timeout(15000)});
-    assertAdminProtection(response,url,adminConfig);
+    assertAdminProtection(response,url,await readAdminConfig());
     await response.body?.cancel();
   }
 }

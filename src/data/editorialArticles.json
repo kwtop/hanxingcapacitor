@@ -101,38 +101,34 @@
     "guide": {
       "slug": "cbb60-capacitor-dimensions-chart",
       "defaultSeries": "CBB60",
-      "title": "CBB60 capacitor dimensions chart for studs, leads and terminals",
-      "seoTitle": "CBB60 Capacitor Dimensions Chart and Installed Fit",
-      "summary": "Look up CBB60 case diameter and height by µF and VAC, then check the stud, wire leads or spade terminals with the production bracket and harness.",
-      "answer": "Use the CBB60 capacitor dimensions chart to shortlist the case, then check the drawing from the surface where the base seats. The HAN XING catalogue gives a nominal Ø45 × 90 mm body for the 35 µF entry in the 370–450 VAC group. The installed part also needs space for the seated connector or wire bend above the mounting surface, plus usable thread engagement and tool clearance behind the bracket. Approve the fit with the actual harness, fasteners and closed cover.",
+      "title": "CBB60 capacitor dimensions chart for studs, leads, and terminals",
+      "seoTitle": "CBB60 Capacitor Dimensions Chart for Studs and Leads",
+      "summary": "Check CBB60 body sizes by capacitance and VAC, calculate lid clearance and stud engagement, and verify wire leads or mated spades with the actual harness.",
+      "answer": "Our catalog lists a nominal Ø45 × 90 mm case for the 35 µF CBB60 in its 370–450 VAC group, but a case size only shortlists the part. Fit is approved from the face where the capacitor seats. Use the CBB60 capacitor dimensions chart to pick candidate cases, then compare the model drawing with your equipment drawing in three directions from that same face: up to the closed cover with the connector seated, behind the bracket for full thread engagement and tool access, and along the harness route. Finish with a fit trial using the real harness, fasteners and closed cover.",
       "sources": [
         {
-          "href": "/products/cbb60-motor-run-capacitor/",
-          "label": "CBB60 product specifications and drawings"
+          "label": "HAN XING: CBB60 series and drawing request",
+          "href": "https://www.hanxingcapacitor.com/products/cbb60-motor-run-capacitor/"
         },
         {
-          "label": "CBB60 ratings and replacement selection",
-          "href": "/resources/cbb60-capacitor-selection/"
+          "label": "HAN XING: Water-pump capacitor guide",
+          "href": "https://www.hanxingcapacitor.com/resources/cbb60-water-pump-capacitor-selection/"
         },
         {
-          "label": "HAN XING connection and terminal guidance",
-          "href": "/resources/dimensions-terminals-mounting/"
+          "label": "HAN XING: Guide to dimensions and mounting",
+          "href": "https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/"
         },
         {
-          "label": "HAN XING water-pump mounting requirements",
-          "href": "/applications/pumps-and-water-systems/"
+          "label": "TE Connectivity: Flag receptacle 2-520128-2",
+          "href": "https://www.te.com/en/product-2-520128-2.html"
         },
         {
-          "label": "HAN XING OEM drawing and sample approval",
-          "href": "/oem/"
+          "label": "TE Connectivity: Straight receptacle 2-520184-2",
+          "href": "https://www.te.com/en/product-2-520184-2.html"
         },
         {
-          "href": "https://www.te.com/en/product-2-520128-2.html",
-          "label": "TE flag receptacle example"
-        },
-        {
-          "href": "https://www.te.com/en/product-2-520184-2.html",
-          "label": "TE straight receptacle example"
+          "label": "HAN XING: OEM drawing and sample process",
+          "href": "https://www.hanxingcapacitor.com/oem/"
         }
       ],
       "category": "Prepare your RFQ",
@@ -154,12 +150,7 @@
         }
       ],
       "buyerGuideOrder": 3,
-      "buyerCardTitle": "CBB60 dimensions and stud mounting",
-      "author": {
-        "type": "Person",
-        "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+      "buyerCardTitle": "CBB60 dimensions and stud mounting"
     },
     "layout": {
       "sections": [
@@ -474,46 +465,30 @@
     "guide": {
       "slug": "cbb61-wire-leads-blade-terminals",
       "defaultSeries": "CBB61",
-      "title": "CBB61 wire leads and blade terminals for fan harnesses",
-      "seoTitle": "CBB61 Wire Leads vs Blade Terminals for Fans",
-      "summary": "Choose CBB61 wire leads or blade terminals by the fan harness disconnect point. Compare lead reach, mating thickness, mounting tabs and cover clearance.",
-      "answer": "Choose between CBB61 wire leads and blade terminals by where the fan harness needs to disconnect. A wired capacitor suits a separate joint along a protected route. Blade terminals suit a harness that connects directly at the case. A lead can reach with the fan assembled and still come up short at the service opening. Check the shortest approved lead in the service position and the longest with the cover closed. For a blade connection, the mating part number, seated boot and tool clearance determine the fit.",
+      "title": "CBB61 wire leads and blade terminals for a serviceable fan harness",
+      "seoTitle": "CBB61 Wire Leads and Blade Terminals for Fan Harnesses",
+      "summary": "Choose the right CBB61 connection for your fan. Check service reach, lead length, quick-connect fit, mounting tabs, and cover clearance on the fitted assembly.",
+      "answer": "Pick between CBB61 wire leads and blade terminals by where your fan harness disconnects. Leads suit a joint away from the case that the fitter reaches along a protected route; blades suit receptacles that seat and release right at the capacitor. A lead that reaches on the assembly line can still be too short to bring the plug out through the service opening, so check the shortest allowed lead in the service position and the longest with the cover closed. For blades, the mating part number, the finished boot and tool access decide whether the joint fits.",
       "sources": [
         {
-          "href": "/products/cbb61-fan-capacitor/",
-          "label": "CBB61 connection options and samples"
+          "label": "HAN XING: CBB61 product page",
+          "href": "https://www.hanxingcapacitor.com/products/cbb61-fan-capacitor/"
         },
         {
-          "label": "CBB61 ratings and replacement selection",
-          "href": "/resources/cbb61-capacitor-ratings-replacement/"
+          "label": "TE Connectivity: Low insertion force FASTON terminals",
+          "href": "https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf#page=2"
         },
         {
-          "label": "TE Connectivity flag receptacle",
-          "href": "https://www.te.com/en/product-2-520128-2.html"
+          "label": "HAN XING: Dimensions and mounting guide",
+          "href": "https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/"
         },
         {
-          "label": "TE Connectivity straight receptacle",
-          "href": "https://www.te.com/en/product-2-520184-2.html"
+          "label": "HAN XING: Fan and blower specifications",
+          "href": "https://www.hanxingcapacitor.com/applications/fans-and-ventilation/"
         },
         {
-          "label": "HAN XING fan and blower connection requirements",
-          "href": "/applications/fans-and-ventilation/"
-        },
-        {
-          "href": "/oem/",
-          "label": "OEM model and artwork review"
-        },
-        {
-          "href": "/resources/dimensions-terminals-mounting/",
-          "label": "Guide to installed dimensions and fixing"
-        },
-        {
-          "label": "HAN XING private-label artwork and sample approval",
-          "href": "/resources/oem-capacitor-sample-approval/"
-        },
-        {
-          "href": "https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf#page=2",
-          "label": "TE FASTON terminal data"
+          "label": "HAN XING: OEM drawing and artwork process",
+          "href": "https://www.hanxingcapacitor.com/oem/"
         }
       ],
       "category": "Compare & select",
@@ -535,12 +510,7 @@
         }
       ],
       "buyerGuideOrder": 4,
-      "buyerCardTitle": "CBB61 wire leads and terminals",
-      "author": {
-        "type": "Person",
-        "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+      "buyerCardTitle": "CBB61 wire leads and terminals"
     },
     "layout": {
       "sections": [
@@ -873,66 +843,74 @@
     "guide": {
       "slug": "cbb65-capacitor-temperature-ratings",
       "defaultSeries": "CBB65",
-      "title": "What does 40/85/21 mean on a CBB65 capacitor?",
-      "seoTitle": "40/85/21 Meaning: CBB65 Temperature Ratings",
-      "summary": "Read 40/85/21 and 40/70/21 capacitor temperature markings. Understand damp-heat categories, installed temperature and the limits of a life-class claim.",
-      "answer": "On the photographed CBB65, 40/85/21 identifies a lower category temperature of −40 °C, an upper category temperature of +85 °C and a 21-day damp-heat test category. The last number describes a test category. It does not specify a service-life period.",
+      "category": "Compare & select",
+      "title": "CBB65 temperature ratings: 40/85/21 and the installed metal can",
+      "seoTitle": "CBB65 Temperature Rating: 40/85/21 and Metal-Can Fit",
+      "summary": "Interpret 40/85/21 and compare installed case temperature, moisture exposure and protection clearance. Keep the metal can, clamp and terminal construction under one model.",
+      "answer": "A CBB65 40/85/21 marking identifies a −40 °C lower category, +85 °C upper category and 21-day damp-heat category. The 21 describes a test severity, not service life. Select the capacitor against its documented operating temperature at the required electrical duty, using temperatures measured at the specified installed points. For a metal-can model, the same arrangement must also meet its mounting, moisture and protection-clearance requirements.",
       "sources": [
         {
-          "label": "TDK: climatic category and operating conditions",
+          "label": "HAN XING CBB65 construction and photographed samples",
+          "href": "/products/cbb65-air-conditioner-capacitor/"
+        },
+        {
+          "label": "TDK climatic-category example",
           "href": "https://www.tdk-electronics.tdk.com/inf/20/25/ds/B32350_B32352.pdf"
         },
         {
-          "label": "TDK: capacitor safety and operation classes",
-          "href": "https://in.tdk-electronics.tdk.com/download/3146718/f510b4914732a9f88af87ed4b3ed65ae/ac-filmcapacitors-po-pdf.pdf"
+          "label": "IEC 60068-2-78: steady damp heat",
+          "href": "https://webstore.iec.ch/en/publication/82357"
         },
         {
-          "label": "HAN XING CBB65",
-          "href": "/products/cbb65-air-conditioner-capacitor/"
+          "label": "IEC 60068-2-30: cyclic damp heat",
+          "href": "https://webstore.iec.ch/en/publication/82356"
+        },
+        {
+          "label": "IEC 60252-1: AC motor capacitors",
+          "href": "https://webstore.iec.ch/en/publication/1154"
         }
       ],
-      "category": "Understand capacitors",
-      "publishedAt": "2026-11-01",
       "inquiry": {
-        "heading": "Get the operating data for your CBB65",
-        "note": "Include the required µF value or pair, VAC and the temperature conditions at the mounting position.",
-        "label": "Request CBB65 model data",
+        "heading": "Review the CBB65 in your cabinet",
+        "note": "Send the required µF or paired values, VAC, duty, model reference, fitted drawing and temperature trace for the same cabinet build.",
+        "label": "Request CBB65 operating data",
         "request": "documents"
       },
       "related": [
         {
-          "label": "Compare capacitor families",
-          "href": "/resources/cbb60-vs-cbb61-vs-cbb65/"
+          "label": "CBB65 product and original sample labels",
+          "href": "/products/cbb65-air-conditioner-capacitor/"
         },
         {
-          "label": "Capacitor purchasing and quotations",
-          "href": "/resources/wholesale-motor-capacitors-china/"
+          "label": "Safety markings and operation classes",
+          "href": "/resources/iec-60252-1-capacitor-safety-classes/"
+        },
+        {
+          "label": "Dimensions, terminals and mounting",
+          "href": "/resources/dimensions-terminals-mounting/"
+        },
+        {
+          "label": "Read an inspection report",
+          "href": "/resources/motor-capacitor-inspection-report-checklist/"
         }
       ],
-      "author": {
-        "type": "Person",
-        "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+      "alsoInBuyerGuide": true,
+      "buyerGuideOrder": 26,
+      "buyerCardTitle": "CBB65 temperature and installed clearance",
+      "publishedAt": "2026-11-01"
     },
     "layout": {
       "sections": [
         {
           "id": "climatic-category-code",
-          "heading": "40/70/21 and 40/85/21 have different upper limits",
-          "paragraphs": [
-            "Both markings specify the same lower category temperature and damp-heat duration. Their upper limits differ: +70 °C for 40/70/21 and +85 °C for 40/85/21. The original CBB65 sample carries 40/85/21. Other models need their own stated category, even when the case looks the same.",
-            "TDK’s climatic-data example separates lower temperature, upper temperature and damp-heat test conditions in its datasheet. Use the same reading for any category code."
-          ],
-          "citations": [
-            {
-              "paragraph": 1,
-              "label": "TDK: climatic category and operating conditions",
-              "href": "https://www.tdk-electronics.tdk.com/inf/20/25/ds/B32350_B32352.pdf"
-            }
-          ],
           "aliases": [
             "original-temperature-label"
+          ],
+          "heading": "Read the three fields separately",
+          "paragraphs": [
+            "Moving from 40/70/21 to 40/85/21 raises the upper climatic category by 15 °C. Both retain −40 °C at the cold end and a 21-day damp-heat category. The code screens candidate models; installation approval still depends on the offered model’s documented limits and test conditions.",
+            "TDK’s B32350/B32352 datasheet separates category temperature and damp-heat duration in its climatic data. Its values belong to that TDK series. The HAN XING photograph below provides label evidence for the pictured CBB65 sample, not a declaration covering every CBB65 construction.",
+            "The photographed single-run sample reads 20 µF ±5%, 450 VAC, 50/60 Hz and 40/85/21. Retain those values together with the model reference. A carton illustration, a second sample or a family-level range cannot replace the offered part’s label and datasheet."
           ],
           "photos": [
             {
@@ -943,38 +921,88 @@
               "original": true,
               "showLabelDetail": true
             }
+          ],
+          "citations": [
+            {
+              "paragraph": 1,
+              "label": "TDK climatic data",
+              "href": "https://www.tdk-electronics.tdk.com/inf/20/25/ds/B32350_B32352.pdf"
+            }
+          ],
+          "tables": [
+            {
+              "caption": "Climatic-code comparison",
+              "headers": [
+                "Field",
+                "40/70/21",
+                "40/85/21"
+              ],
+              "rows": [
+                [
+                  "Lower category",
+                  "−40 °C",
+                  "−40 °C"
+                ],
+                [
+                  "Upper category",
+                  "+70 °C",
+                  "+85 °C"
+                ],
+                [
+                  "Damp-heat duration",
+                  "21 days",
+                  "21 days"
+                ]
+              ]
+            }
           ]
         },
         {
           "id": "installed-thermal-environment",
-          "heading": "Use the temperature at the capacitor location",
-          "paragraphs": [
-            "An outdoor air temperature does not describe the space beside a compressor or inside a closed electrical compartment. Nearby heat sources, airflow and the operating cycle affect that location. For an OEM selection, provide the equipment’s defined operating environment and temperature at the proposed mounting position.",
-            "Leave the clearance required by the model drawing around the can and connections. A bracket must secure the intended body without obstructing any specified safety mechanism. The terminal cover, connector and adjacent wiring are part of the thermal and installation review too."
-          ],
           "aliases": [
             "humidity-and-installation"
+          ],
+          "heading": "Measure the temperature the model limit describes",
+          "paragraphs": [
+            "Outdoor air, air beside the capacitor and the can surface are different measurement points. A compressor and restricted cabinet airflow can raise the local temperatures while outdoor conditions remain unchanged. The CBB65 capacitor operating temperature decision needs the measurement location and basis stated in the model and equipment documents.",
+            "For a case-temperature limit, record the required hot-area sensor location, attachment method and its position relative to the clamp and terminal end. For a local-air limit, identify the air-probe position separately. Keep the cover, load, mounting contact and intended airflow in place. Sensors are fitted or moved with the equipment isolated.",
+            "Cover the operating states in the qualification plan, including any transition that produces a later peak. Cold start needs its own case reading after the defined cold soak. Record voltage, frequency, duty and the cabinet revision beside the trace so a later bracket or airflow change can be assessed against a reproducible result."
+          ]
+        },
+        {
+          "id": "damp-heat-and-condensation",
+          "heading": "Match moisture evidence to the exposure",
+          "paragraphs": [
+            "IEC 60068-2-78 concerns steady high humidity without condensation. IEC 60068-2-30 combines humidity with temperature cycling and generally produces condensation. A 21-day code alone leaves the specimen, actual severity, assessment and model coverage to the report. It does not give the capacitor a waterproof enclosure rating.",
+            "Identify the seal and terminal construction tested, the method and edition, and any recovery conditions before electrical assessment. A revised seal needs a stated relationship to the tested build. Where moisture can form on the connected terminal area, the equipment review must cover that assembly and the installation controls it requires."
+          ]
+        },
+        {
+          "id": "metal-can-and-protection",
+          "heading": "Leave room for the model’s protection mechanism",
+          "paragraphs": [
+            "A CBB65 metal can capacitor shows its body shape and terminal layout from outside. For a CBB65 polypropylene film capacitor, the model construction documents identify the winding, can, insulation, seals and any fill or impregnation. Exterior appearance cannot establish the fill system or protection design required for an OEM approval.",
+            "Where the offered model uses a pressure-operated disconnector, follow its specified mounting band, movement direction and clearance. Show the clamp, liner if specified, seated receptacles, covers and restrained wires on the fitted drawing. The nearest obstruction can be a harness or boot rather than the cabinet wall.",
+            "A cooler mounting position needs a complete mechanical review. A clamp outside its permitted band or a tightly restrained wire over the terminal end can obstruct required movement. Retain the bare-part identification photograph and a fitted view under the same sample and drawing revision."
+          ]
+        },
+        {
+          "id": "heat-and-clearance-example",
+          "heading": "Require one position to pass both decisions",
+          "paragraphs": [
+            "Consider an assumed 85 °C case limit, 1 °C measurement allowance, 3 °C design reserve and 6 mm protection travel. These inputs illustrate a decision, not HAN XING model specifications. Measure the smallest gap with the final connection, cover and wire restraints present.",
+            "Position A reaches 82 °C: 85 − 82 − 1 − 3 = −1 °C of thermal allowance. Its 9 mm gap exceeds the assumed travel by 3 mm. Position B reaches 78 °C, leaving 3 °C thermally, but its 4 mm gap is 2 mm short. Neither position passes both conditions. Redesign and repeat the affected tests on one final arrangement."
           ]
         },
         {
           "id": "temperature-and-life",
-          "heading": "A temperature category does not establish a life class",
-          "paragraphs": [
-            "The C and P1 printed after 40/85/21 are separate markings. C is the IEC 60252-1 class of operation: a design life of 3,000 hours at rated conditions. P1 is an older protection marking used before the current S0–S3 safety classes. Neither one is part of the climatic code.",
-            "Storage conditions belong in the datasheet or packing instructions. The operating-temperature marking does not specify warehouse humidity, storage time or handling requirements. Use the model’s storage instructions when holding stock before assembly."
-          ],
-          "links": [
-            {
-              "label": "Safety classes and design life",
-              "href": "/resources/iec-60252-1-capacitor-safety-classes/"
-            },
-            {
-              "label": "Reading an inspection report",
-              "href": "/resources/motor-capacitor-inspection-report-checklist/"
-            }
-          ],
           "aliases": [
             "thermal-purchase-specification"
+          ],
+          "heading": "Keep temperature, operation class and storage limits distinct",
+          "paragraphs": [
+            "The C and P1 visible beside the climatic code are separate operation and legacy protection markings. Their interpretation and applicable edition belong with the offered model’s current declaration. A climatic category does not establish a life class, warranty period or certification for every model carrying a similar label.",
+            "Give purchasing the required ratings, installed temperature record, moisture exposure and fitted drawing together. Keep measurement uncertainty and design reserve separate in the review. Storage humidity, time and packing conditions need their own model instructions, especially when the parts will remain in stock before assembly."
           ]
         }
       ],
@@ -1093,66 +1121,62 @@
     "guide": {
       "slug": "cd60-capacitor-replacement-specifications",
       "defaultSeries": "CD60",
-      "title": "CD60 motor start capacitors for replacement and bulk orders",
-      "seoTitle": "CD60 Motor Start Capacitor Replacement and Bulk Orders",
-      "summary": "Read the 500 µF 300 VAC CD60 sample, match the offered model to the motor, check its terminals and installed fit, and compare quotes for a bulk order.",
-      "answer": "Choose a CD60 replacement for the motor’s switched AC start branch. Match the equipment specification for capacitance, VAC, tolerance, temperature and fit. The 500 µF, 300 VAC sample shown is marked ±5% and 50/60 Hz. A representative sample can show the markings, fit and agreed inspection measurements. Use the exact orderable model’s documents for starting duty and endurance. For bulk orders, put the part number, required inspection report and lead-time trigger on each quotation line.",
+      "title": "How to specify a CD60 capacitor replacement for a motor start circuit",
+      "seoTitle": "CD60 Capacitor Replacement for a Switched Start Circuit",
+      "summary": "Specify a CD60 capacitor replacement for a pump or compressor. Check the approved cutoff, AC rating, capacitance range, duty, fit, and model documents.",
+      "answer": "A CD60 capacitor replacement has to match the approved AC motor start circuit, including the device that cuts the capacitor out once the motor is up to speed. The fitted motor and its starting switch or controller give you the allowed capacitance range, AC voltage at the capacitor, starting duty and connection. If the position stays connected while the motor runs, it needs the equipment's specified run capacitor, not a CD60.",
       "sources": [
         {
-          "label": "KEMET: MS/MD starting-duty example",
-          "href": "https://yageogroup.com/content/datasheet/asset/file/KEM_A4041_MS_MD"
+          "label": "HAN XING: Pump capacitor applications page",
+          "href": "https://www.hanxingcapacitor.com/applications/pumps-and-water-systems/"
         },
         {
-          "label": "IEC 60252-2: motor start capacitors",
+          "label": "Pentair: Pentek IntelliSafe specifications",
+          "href": "https://www.pentair.com/en-us/products/residential/water-supply-disposal/water-supply-pumps/pentek-intellisafe.html"
+        },
+        {
+          "label": "HAN XING: HVAC application notes",
+          "href": "https://www.hanxingcapacitor.com/applications/hvac-and-refrigeration/"
+        },
+        {
+          "label": "HAN XING: CD60 motor start capacitors",
+          "href": "https://www.hanxingcapacitor.com/products/cd60-start-capacitor/"
+        },
+        {
+          "label": "IEC Webstore: IEC 60252-2",
           "href": "https://webstore.iec.ch/en/publication/1157"
         },
         {
-          "label": "HAN XING catalogue and sample notes",
-          "href": "/products/cd60-start-capacitor/"
+          "label": "IEC Webstore: IEC 60384-4:2016, Edition 5",
+          "href": "https://webstore.iec.ch/en/publication/25648"
         },
         {
-          "label": "HAN XING well-pump control-box selection guide",
-          "href": "/resources/well-irrigation-pump-capacitor-control-box/"
+          "label": "HAN XING: CD60 timing guide",
+          "href": "https://www.hanxingcapacitor.com/resources/cd60-start-capacitor-duty-cycle/"
         },
         {
-          "label": "HAN XING pump selection guide",
-          "href": "/resources/cbb60-water-pump-capacitor-selection/"
+          "label": "HAN XING: Capacitor label guide",
+          "href": "https://www.hanxingcapacitor.com/resources/read-motor-capacitor-label/"
         },
         {
-          "label": "HAN XING HVAC and refrigeration applications",
-          "href": "/applications/hvac-and-refrigeration/"
+          "label": "HAN XING: OEM process",
+          "href": "https://www.hanxingcapacitor.com/oem/"
         },
         {
-          "label": "HAN XING CD60 duty-cycle and restart limits",
-          "href": "/resources/cd60-start-capacitor-duty-cycle/"
+          "label": "HAN XING: Company and factory information",
+          "href": "https://www.hanxingcapacitor.com/about/"
         },
         {
-          "label": "Cornell Dubilier Type PSU datasheet",
-          "href": "https://www.cde.com/resources/catalogs/PSU.pdf"
+          "label": "HAN XING: Chinese motor capacitor manufacturer comparison",
+          "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-manufacturers-china/"
         },
         {
-          "label": "CINCO CD60B datasheet",
-          "href": "https://www.cincocapacitor.com/wp-content/uploads/2013/01/CD60B.pdf"
+          "label": "HAN XING: Buying FAQ",
+          "href": "https://www.hanxingcapacitor.com/faq/"
         },
         {
-          "label": "HAN XING OEM and private-label process",
-          "href": "/oem/"
-        },
-        {
-          "label": "About HAN XING",
-          "href": "/about/"
-        },
-        {
-          "label": "HAN XING mixed-model order terms",
-          "href": "/faq/"
-        },
-        {
-          "label": "HAN XING buying and shipping guide",
-          "href": "/buying-guide/"
-        },
-        {
-          "label": "HAN XING capacitor inspection report guide",
-          "href": "/resources/motor-capacitor-inspection-report-checklist/"
+          "label": "HAN XING: Inspection report guide",
+          "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/"
         }
       ],
       "category": "Compare & select",
@@ -1173,12 +1197,7 @@
         }
       ],
       "buyerGuideOrder": 6,
-      "buyerCardTitle": "CD60 replacement and bulk orders",
-      "author": {
-        "type": "Person",
-        "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+      "buyerCardTitle": "CD60 replacement and bulk orders"
     },
     "layout": {
       "sections": [
@@ -3703,203 +3722,154 @@
       "slug": "motor-capacitor-inspection-report-checklist",
       "defaultSeries": "unknown",
       "category": "Prepare your RFQ",
-      "title": "Motor capacitor quality testing for lot acceptance",
+      "title": "Motor capacitor quality testing: which lot can you release?",
       "seoTitle": "Motor Capacitor Quality Testing and Lot Acceptance",
-      "summary": "Read a motor capacitor batch test report, agree on a sampling plan and tie incoming or pre-shipment inspection to the exact model and lot.",
-      "answer": "Motor capacitor quality testing supports lot acceptance when the inspection report identifies the units covered and applies the limits agreed on the purchase order. Match the model, drawing revision and lot first, then check the sampling rule, test conditions and results. A sample report documents an approval unit. A type or endurance report covers a defined design under stated conditions. The production lot needs its own release evidence. If a result fails or the carton and lot references disagree, hold the affected material until the responsible reviewer determines what the report actually covers.",
+      "summary": "Set inspection requirements before production, read the batch report against the delivered cartons and apply the agreed sampling and failed-lot rules.",
+      "answer": "Release a motor capacitor lot when its model, drawing revision and carton identity match the order, its required results meet the agreed acceptance rules and the authorized reviewer releases it. A sample report supports its named approval unit; a type or endurance report covers the design and conditions stated. The delivered lot needs the production or receiving evidence required by the purchase order. Hold failed or untraceable stock within the boundary that the records can support.",
       "sources": [
         {
-          "label": "IEC 60252-1: AC motor capacitors",
-          "href": "https://webstore.iec.ch/en/publication/1154"
+          "label": "NIST metrological traceability policy",
+          "href": "https://www.nist.gov/calibrations/traceability"
         },
         {
-          "href": "https://webstore.iec.ch/en/publication/1157",
-          "label": "IEC 60252-2 for motor start capacitors"
+          "label": "BIS product manual for IS 2993 Part 1, January 2025",
+          "href": "https://www.bis.gov.in/wp-content/uploads/2025/01/PM-IS-2993-Part-1-approved.pdf#page=8"
         },
         {
-          "label": "IECEE: motor start capacitor test report form",
-          "href": "https://webstore.iec.ch/en/publication/63361"
+          "label": "ISO 2859-1 sampling by attributes",
+          "href": "https://www.iso.org/standard/2859-1"
         },
         {
-          "href": "https://www.ul.com/software/product-sourcing-and-certifications-database",
-          "label": "UL Solutions certification directory"
+          "label": "NIST acceptance sampling",
+          "href": "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm"
         },
         {
-          "href": "/factory/#model-records",
-          "label": "HAN XING model and quality records"
+          "label": "UL Solutions certification directory",
+          "href": "https://www.ul.com/software/product-sourcing-and-certifications-database"
         },
         {
-          "href": "https://www.nist.gov/calibrations/traceability",
-          "label": "NIST metrological traceability policy"
+          "label": "IEC 60252-2 for motor start capacitors",
+          "href": "https://webstore.iec.ch/en/publication/1157"
         },
         {
-          "href": "https://www.bis.gov.in/wp-content/uploads/2025/01/PM-IS-2993-Part-1-approved.pdf#page=8",
-          "label": "BIS scheme of inspection and testing"
-        },
-        {
-          "href": "https://www.iso.org/standard/2859-1",
-          "label": "ISO 2859-1 sampling by attributes"
+          "label": "HAN XING model and quality records",
+          "href": "/factory/#model-records"
         }
       ],
       "inquiry": {
-        "heading": "Request records for the quoted model",
-        "note": "Name the required tests, certificate scope and whether the record must cover an approval sample or the production batch.",
-        "label": "Request model inspection records",
+        "heading": "Specify the records needed for your order",
+        "note": "Send each model and quantity, the controlled quality attachment, sampling and report requirements, and who authorizes dispatch.",
+        "label": "Request model and lot records",
         "request": "documents"
       },
       "related": [
         {
-          "label": "Compare capacitor families",
-          "href": "/resources/cbb60-vs-cbb61-vs-cbb65/"
+          "label": "Tolerance and near-limit measurements",
+          "href": "/resources/motor-capacitor-tolerance-test-results/"
         },
         {
-          "label": "Capacitor purchasing and quotations",
-          "href": "/resources/wholesale-motor-capacitors-china/"
+          "label": "Link the order to the shipment",
+          "href": "/resources/motor-capacitor-order-shipment-checklist/"
+        },
+        {
+          "label": "Packing and dispatch",
+          "href": "/factory/packing-and-dispatch/"
+        },
+        {
+          "label": "Capacitor product families",
+          "href": "/products/"
         }
       ],
       "alsoInBuyerGuide": true,
-      "buyerCardTitle": "Capacitor testing and lot acceptance",
-      "author": {
-        "type": "Person",
-        "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+      "buyerGuideOrder": 27,
+      "buyerCardTitle": "Inspection reports and lot release"
     },
     "layout": {
       "sections": [
         {
           "id": "model-and-report-identity",
-          "heading": "Put inspection requirements on the order before production",
+          "heading": "Put the inspection agreement on the purchase order",
           "paragraphs": [
-            "The purchase order or referenced quality agreement needs the full model and suffix, rating, drawing revision, approved marking and packing specification. Define what a production lot is and decide who signs its release. Include the required results and documents so the buyer, factory and warehouse can compare the same build.",
-            "A batch test report should name the submitted lot, its quantity, the units tested and the accepted or held quantity. For an approval sample, identify the sample and the drawing used to make it. A drawing can appear on both documents. That shared revision does not place the shipped goods inside a sample report’s scope."
-          ],
-          "citations": [
-            {
-              "paragraph": 1,
-              "href": "/factory/#model-records",
-              "label": "HAN XING model and quality records"
-            }
+            "Motor capacitor quality inspection requirements start with the full part number and suffix, operating ratings, drawing revision, approved label and packing specification. A neighboring model can share the nominal capacitance while using a different terminal or protection option. The inspector needs the complete reference to distinguish that variant.",
+            "For every characteristic, define the method, conditions and acceptance limit. A dimensional result needs the drawing and tolerance; a marking result needs the released artwork and workmanship rule. State which reports are due before pickup, whether dispatch waits for approval and who can authorize a deviation. Receiving must have a release procedure for any open checks.",
+            "A motor capacitor batch test report identifies the submitted production lot, quantity and units tested. A sample report names the approval sample and its build revision. If cartons use a shortened model code, retain a controlled mapping to the full orderable part. Hold stock whose marking cannot be mapped to the ordered configuration."
           ]
         },
         {
           "id": "electrical-test-scope",
-          "heading": "Read each measured result next to its method and limit",
+          "heading": "Read the result with its conditions and instrument",
           "paragraphs": [
-            "For capacitance, read the nominal value, tolerance, measurement conditions and actual result together. On a dual-run capacitor, the report needs a result for each specified section. Insulation resistance, dielectric withstand and dissipation factor answer different questions and need their own conditions and limits. Use the model specification and agreed inspection scope to decide what belongs in the report.",
-            "Identify the instrument and its calibration status on the test date. NIST describes metrological traceability as a documented calibration chain for the result that accounts for uncertainty. For a reading near the limit, refer to the agreed decision rule and measurement uncertainty. A calibration record helps trace a result and leaves the suitability of the method to the inspection review."
+            "For capacitance, retain nominal value, tolerance, test frequency and other specified conditions beside the measured value. A dual-run model needs a result for each required section. Insulation resistance, dielectric withstand and dissipation factor need their own test points, conditions and limits; a capacitance pass cannot fill those fields.",
+            "Record instrument ID, function and range used, test date and calibration status. A current sticker does not show that the relevant function was calibrated. If that function lacks coverage, identify results affected by the instrument and date rather than retesting unrelated lots.",
+            "NIST describes traceability through a documented calibration chain that accounts for uncertainty, and distinguishes it from fitness for a measurement task. A near-limit reading needs the agreed decision rule and adequate uncertainty. Keep both the original reading and any documented reassessment."
           ],
           "citations": [
             {
-              "paragraph": 1,
-              "href": "https://www.nist.gov/calibrations/traceability",
-              "label": "NIST metrological traceability policy"
-            }
-          ],
-          "tables": [
-            {
-              "caption": "Information needed to interpret each test",
-              "headers": [
-                "Test",
-                "Conditions and result to retain"
-              ],
-              "rows": [
-                [
-                  "Capacitance",
-                  "Nominal value, tolerance, test frequency, measured value and decision."
-                ],
-                [
-                  "Insulation resistance",
-                  "Applied DC test conditions, duration, measured result and limit."
-                ],
-                [
-                  "Voltage withstand / dielectric strength",
-                  "Test points, voltage, duration and specified acceptance criterion."
-                ],
-                [
-                  "Dissipation factor",
-                  "Frequency, temperature, measured factor and model limit."
-                ]
-              ]
-            }
-          ],
-          "links": [
-            {
-              "href": "/resources/motor-capacitor-tolerance-test-results/",
-              "label": "Tolerance and borderline measurements"
+              "paragraph": 2,
+              "label": "NIST traceability and fitness for purpose",
+              "href": "https://www.nist.gov/calibrations/traceability"
             }
           ]
         },
         {
           "id": "routine-type-endurance",
-          "heading": "Routine, type and endurance tests cover different decisions",
+          "heading": "Separate production evidence from design qualification",
           "paragraphs": [
-            "Routine checks follow the governing standard or purchase agreement for the production units. Type tests evaluate a representative design or construction under defined conditions. An endurance result records the duty, temperature, voltage, duration and acceptance criteria used for that test. If a material or construction changes, review whether the previous type results still cover the revised design.",
-            "The BIS product manual for IS 2993 Part 1 is an example of a scheme that distinguishes recommended routine controls and type tests. Use the governing standard, scheme and purchase agreement for your lot. A buyer sampling plan addresses only the characteristics and population that it defines."
+            "Routine tests cover production under the governing standard, scheme or contract. The report should say whether all units or a sample were tested and which population it represents. Type and endurance reports cover identified constructions and test conditions. A material or design change needs a documented review of whether that qualification still applies.",
+            "The BIS January 2025 product manual for IS 2993 Part 1 gives recommended factory controls under its Indian certification scheme and permits a submitted quality plan. Its recommended control unit is one day’s production of the same rating. That factory definition does not automatically define the buyer’s receiving lot.",
+            "For a withstand result, retain the tested path, applied voltage, duration and acceptance criterion. Terminal-to-terminal and terminal-to-case results cover different paths. These tests require qualified personnel and the specified equipment; receiving staff must not substitute an ordinary meter reading for them."
           ],
           "citations": [
             {
               "paragraph": 1,
-              "href": "https://www.bis.gov.in/wp-content/uploads/2025/01/PM-IS-2993-Part-1-approved.pdf#page=8",
-              "label": "BIS scheme of inspection and testing"
+              "label": "BIS quality assurance plan and control unit",
+              "href": "https://www.bis.gov.in/wp-content/uploads/2025/01/PM-IS-2993-Part-1-approved.pdf#page=8"
             }
           ]
         },
         {
           "id": "start-capacitor-report",
-          "heading": "Read start capacitor results against the agreed duty",
+          "heading": "Retain the start duty behind an endurance result",
           "paragraphs": [
-            "For a switched start model, keep its test duty and limits with the report. Energized and rest times, voltage, temperature and test duration help distinguish a result for the agreed start circuit from one for another application. IEC 60252-2 covers motor start capacitors. Request the record for the actual model and applicable test scope."
-          ],
-          "citations": [
-            {
-              "paragraph": 0,
-              "href": "https://webstore.iec.ch/en/publication/1157",
-              "label": "IEC 60252-2 for motor start capacitors"
-            }
+            "For a switched start capacitor, identify energized and rest intervals, voltage, temperature, test duration and pass criteria. IEC 60252-2 addresses motor start capacitors. An endurance result for another start sequence does not establish compliance with your equipment’s restart requirement, and neither result identifies the cartons received."
           ]
         },
         {
           "id": "certificate-scope",
-          "heading": "Check a certificate against the exact model and scope",
+          "heading": "Keep certification scope beside the lot records",
           "paragraphs": [
-            "Use the issuer’s directory or certificate record to match the holder, model or family, construction, site if specified and conditions. A certificate and a batch test report serve different decisions. The certificate can establish approval coverage. The batch report and the release record link the result to the shipment."
-          ],
-          "citations": [
-            {
-              "paragraph": 0,
-              "href": "https://www.ul.com/software/product-sourcing-and-certifications-database",
-              "label": "UL Solutions certification directory"
-            }
+            "When certification is required, use the issuer’s register to match the holder, model or expressly covered variant, rating and applicable conditions. A certificate establishes its stated approval scope. The batch report establishes the results for the production population it names. Both can be required for one order."
           ]
         },
         {
           "id": "motor-capacitor-inspection-sampling-plan",
-          "heading": "Agree on the lot and its sampling rule before inspection",
+          "heading": "Define the population before drawing the sample",
           "paragraphs": [
-            "Define which model, revision and production conditions can share one lot. When you adopt an attributes scheme such as ISO 2859-1, record the agreed edition, inspection level, lot size, counting basis and AQL where applicable. Use the resulting sample size and acceptance and rejection counts for the defined characteristic. AQL is a parameter of the plan. The result is a decision about the lot represented by the sample.",
-            "Say a buyer’s plan has lot A with 320 units and lot B with 160. Carton IDs distinguish them. The buyer samples 20 units at random from each lot for a wrong model mark, with Ac 0 and Re 1. If A has no findings and B has one, B fails this check and its 160 units remain on hold. A can proceed after meeting the other checks in its release plan."
+            "A motor capacitor inspection sampling plan needs a defined lot, submitted quantity, selection method, defect classes and decision rules. If adopting ISO 2859-1, name the edition and applicable inspection level, counting basis, AQL and switching rules. The published 2026 third edition covers AQL-indexed lot-by-lot attributes schemes; do not describe a buyer-defined example as an ISO table.",
+            "Specify whether the count concerns nonconforming units or individual nonconformities. One capacitor with a bent blade and wrong label gives different totals under those two rules. Random selection must include the defined population, not only the carton already open. AQL is a plan parameter, not a guarantee of the defect percentage in each accepted lot."
           ],
           "citations": [
             {
               "paragraph": 0,
-              "href": "https://www.iso.org/standard/2859-1",
-              "label": "ISO 2859-1 sampling by attributes"
+              "label": "ISO 2859-1 publication and scope",
+              "href": "https://www.iso.org/standard/2859-1"
             }
           ]
         },
         {
           "id": "incoming-and-pre-shipment-inspection",
-          "heading": "Make pre-shipment and incoming inspection traceable",
+          "heading": "Keep carton boundaries through dispatch and receipt",
           "paragraphs": [
-            "Before pickup, match the product markings, lot numbers and actual cartons to the inspection release and packing list. At receipt, compare the carton IDs, condition and quantities with the shipment records before issuing stock. If a lot fails, record the characteristic, limit, result and affected carton or lot. When the packing records leave the boundary unclear, hold all potentially affected stock until the quantities and lot references can be reconciled.",
-            "A retest or rework disposition should state who approved it, which units it covers and how the new result relates to the original. Keep both records and the release decision. The shipment checklist links that decision to the cartons that actually leave the factory."
-          ],
-          "links": [
-            {
-              "href": "/resources/motor-capacitor-order-shipment-checklist/",
-              "label": "Order and shipment checklist"
-            }
+            "Before shipment, match actual packed goods, model marks, lot codes and quantities to the release report and packing list. A motor capacitor incoming inspection checklist then compares those references, package condition and any agreed seal numbers before stock is issued. A changed carton or broken seal requires an affected-package review; it does not by itself establish its contents.",
+            "Motor capacitor lot traceability must survive repacking and substitutions. If the carton map no longer isolates a suspect lot, hold every carton that could contain it until the boundary is reconciled. Record each finding against its unit, carton and lot so accepted stock remains distinguishable."
+          ]
+        },
+        {
+          "id": "failed-lot-disposition",
+          "heading": "Release or hold the quantity the plan actually covers",
+          "paragraphs": [
+            "Assume a buyer-defined marking rule with Ac 0 and Re 1, using 20 randomly selected units per lot. Lot A has 320 pieces in eight identified cartons; lot B has 160 in four. No wrong marks in A’s sample lets A proceed after its remaining checks. One wrong mark in B reaches Re 1, so all 160 pieces remain on hold. The example is not an ISO sampling recommendation.",
+            "Motor capacitor nonconforming batch handling retains the original failure. A retest needs a reason allowed by the procedure, such as a documented setup problem; another convenient sample cannot erase it. Sorting, rework, replacement and reinspection need quantity boundaries and authorized records. A concession names model, lot, quantity and limits on use, and cannot bypass a safety or certification requirement."
           ]
         }
       ],
@@ -6239,6 +6209,1979 @@
         "Start duration, rest intervals and restart conditions",
         "Switching, discharge provision, fitted envelope and order quantity"
       ]
+    }
+  },
+  {
+    "guide": {
+      "slug": "air-conditioner-capacitor-replacement-by-model",
+      "defaultSeries": "CBB65",
+      "category": "Compare & select",
+      "title": "Air conditioner capacitor replacement by model and motor",
+      "seoTitle": "Air Conditioner Capacitor Replacement by Unit and Motor",
+      "summary": "Match an AC capacitor to the full outdoor-unit model and fitted motor. Compare service part numbers, compressor and fan µF, start duty and approved VAC.",
+      "answer": "The correct air conditioner capacitor follows the full outdoor-unit model, serial number and the compressor or fan fitted today. Use those references to find the service part and its circuit position. For a run capacitor, retain the specified nominal µF and tolerance on each section. Match VAC by default, with a higher rating considered only where the equipment maker permits it. A start kit and an inverter power-board component have separate specifications and service references.",
+      "sources": [
+        {
+          "label": "Nortek D3095180 replacement-parts list",
+          "href": "https://assets.reznorhvac.com/download/E7F7BA7D-2E2E-36A9-6535-54E96DF5A67C"
+        },
+        {
+          "label": "Lennox ML18XC2 installation instructions",
+          "href": "https://www.lennox.com/dA/0e6d492f97/100051.pdf"
+        },
+        {
+          "label": "Daikin RMXS48LVJU service manual",
+          "href": "https://cdn.daikincloud.io/PIM/Assets/Documents/SM-SiUS181305E.pdf"
+        },
+        {
+          "label": "HAN XING CBB65 motor run capacitors",
+          "href": "/products/cbb65-air-conditioner-capacitor/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Request an HVAC capacitor quote",
+        "note": "Send the approved service reference or component specification, both section values where applicable, terminal drawing, installed dimensions and quantity.",
+        "label": "Request a capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Single-run and dual-run capacitors",
+          "href": "/resources/single-vs-dual-run-capacitors/"
+        },
+        {
+          "label": "Capacitance and voltage compatibility",
+          "href": "/resources/capacitance-voltage-guide/"
+        }
+      ],
+      "buyerGuideOrder": 12,
+      "buyerGuideOnly": true,
+      "buyerCardTitle": "AC capacitor replacement by model",
+      "publishedAt": "2026-12-05"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "read-the-complete-model",
+          "heading": "Keep the suffix on the outdoor-unit model",
+          "paragraphs": [
+            "The last characters on a model plate can change the capacitor order. Nortek’s D3095180 parts list gives different capacitor and motor references for the WSA2BD4M1SN30K and WSA2BD4M1SN36K. Both use the same listed outdoor coil. A shared cabinet or coil therefore cannot establish which capacitor belongs in the unit.",
+            "The part numbers below identify the original service items for these documented configurations. They do not disclose the capacitor’s electrical rating. A proposed equivalent still needs the applicable component specification. Retain the full model and serial range when a parts supplier names an approved successor."
+          ],
+          "citations": [
+            {
+              "paragraph": 0,
+              "label": "Nortek parts list, page 3",
+              "href": "https://assets.reznorhvac.com/download/E7F7BA7D-2E2E-36A9-6535-54E96DF5A67C#page=3"
+            }
+          ],
+          "tables": [
+            {
+              "caption": "Two model suffixes with different original capacitor references",
+              "headers": [
+                "Outdoor unit",
+                "Capacitor",
+                "Compressor",
+                "Outdoor fan motor"
+              ],
+              "rows": [
+                [
+                  "WSA2BD4M1SN30K",
+                  "01-0084",
+                  "921425",
+                  "621919"
+                ],
+                [
+                  "WSA2BD4M1SN36K",
+                  "01-0271",
+                  "921427",
+                  "621917"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "identify-the-fitted-motor",
+          "heading": "Read the motor plates as well as the cabinet plate",
+          "paragraphs": [
+            "The factory parts list describes the unit as built. An approved replacement condenser fan can bring its own run-capacitor requirement and wiring sheet. Keep that motor model and its service instruction with the cabinet record. Ordering the original can by the outdoor-unit label alone can miss the change made during the earlier repair.",
+            "A cross-reference should connect the old part number, approved successor, motor requirement and applicable serial coverage. Diagram labels such as C12 identify a position in the drawing. The orderable reference comes from the relevant parts list. Keeping both references on the repair ticket makes the next purchase traceable."
+          ]
+        },
+        {
+          "id": "distinguish-run-start-and-drive",
+          "heading": "Distinguish run sections, start assistance and drive components",
+          "paragraphs": [
+            "A single-run capacitor serves one specified motor circuit. A dual-run capacitor contains two run sections, commonly for the compressor and condenser fan, sharing a common terminal. Some equipment uses separately housed run capacitors. The actual drawing determines which arrangement is present and whether a compressor capacitor is required at all.",
+            "A start capacitor operates through the specified switching device and leaves its start branch as the motor accelerates. When an optional start kit is fitted, record the capacitor and relay references together. Its on-time and restart limits come from the selected kit and compressor instructions. Increasing the microfarads on the run position does not create an approved start kit.",
+            "An inverter unit needs a separate parts lookup for the diagnosed drive or motor. Daikin’s RMXS48LVJU service information distinguishes the compressor drive from DC fan connections and power-circuit components. Identify the position and listed service assembly before considering a conventional CBB65. The equipment’s stored-energy discharge procedure also applies to work on the drive."
+          ],
+          "citations": [
+            {
+              "paragraph": 2,
+              "label": "Daikin service information",
+              "href": "https://cdn.daikincloud.io/PIM/Assets/Documents/SM-SiUS181305E.pdf"
+            }
+          ]
+        },
+        {
+          "id": "match-both-section-values",
+          "heading": "Match compressor and fan values separately",
+          "paragraphs": [
+            "Keep the nominal capacitance, tolerance and assigned motor in separate fields for each section. A 50+5 µF can gives two values. Adding them together discards the motor assignments. In the conventional C, HERM and FAN arrangement, the drawing identifies the compressor section between C and HERM and the fan section between C and FAN.",
+            "Our photographed 50+5 µF CBB65 sample is marked ±5%, 450 VAC and 50/60 Hz. Its calculated capacitance bands are 47.50–52.50 µF for the 50 µF section and 4.75–5.25 µF for the 5 µF section, under the specified measurement conditions. Those figures describe that sample label and provide a calculation example. They do not establish the requirement for the Nortek or Daikin units discussed above.",
+            "A 45+10 µF pair also totals 55 µF. In place of 50+5 µF it would remove 5 µF from one branch and add 5 µF to the other. Both assignments would be wrong. If a replacement fan requires a revised value, follow its approved installation instructions for the fan branch while retaining the compressor requirement."
+          ]
+        },
+        {
+          "id": "voltage-and-connected-fit",
+          "heading": "Evaluate 370, 440 and 450 VAC with the installed fit",
+          "paragraphs": [
+            "A 440 or 450 VAC run capacitor is a replacement candidate for a 370 VAC position when the equipment maker allows that rating. Nominal µF, tolerance, run duty and frequency must still match. A 370 VAC part does not meet a position requiring 440 or 450 VAC. The supply voltage on the outdoor-unit plate does not determine the component voltage across the capacitor terminals.",
+            "The installed envelope includes the bracket, connected terminals, sleeves and first lead bend. A taller can can fit the clamp yet interfere with the cover after its connectors are seated. Use the drawing for the exact single-run or dual-run model. Dimensions for another construction in the same family cannot approve that space.",
+            "A qualified technician must isolate the equipment, verify absence of voltage and discharge the capacitor according to the unit maker’s procedure before measurement or replacement. Record each section’s reading and terminal pair separately. A reading within tolerance provides a condition check under that method. The purchase specification continues to use the approved nominal values."
+          ]
+        },
+        {
+          "id": "send-an-orderable-requirement",
+          "heading": "Turn the diagnosis into an orderable requirement",
+          "paragraphs": [
+            "Send the unit and fitted motor plates, the applicable diagram and the approved service part number. Put an optional start kit or drive component on its own order line. For a permitted separate capacitor, HAN XING can review the stated ratings, terminal drawing, mounting dimensions and quantity against its run or start models. An OEM-mandated assembly follows the equipment maker’s service reference."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "refrigerated-air-dryer-capacitor-replacement",
+      "defaultSeries": "CBB65",
+      "category": "Compare & select",
+      "title": "Refrigerated air dryer capacitor replacement by model and circuit",
+      "seoTitle": "Refrigerated Air Dryer Capacitor Replacement by Model",
+      "summary": "Identify a refrigerated air dryer capacitor by model, supply version and motor branch. Compare service references, connected fit and operating limits before ordering.",
+      "answer": "Use the refrigerated air dryer’s full model, serial number and supply version to identify its capacitor or electrical assembly. Then identify the motor branch on the wiring diagram. The dryer’s refrigerant compressor and condenser fan have their own service requirements. If the equipment maker permits a separate capacitor, match its specified µF, tolerance, duty, VAC and frequency, together with the connected fit and temperature limits.",
+      "sources": [
+        {
+          "label": "SMC IDFA refrigerated air dryer manual DOC1090580",
+          "href": "https://www.smcworld.com/upfiles/manual/en-jp/files/DOC1090580.pdf"
+        },
+        {
+          "label": "Sharpe Dryaire 6880 and 6885 instructions and parts",
+          "href": "https://www.graco.com/content/dam/graco/tech_documents/manuals/310/310884/310884EN-E.pdf"
+        },
+        {
+          "label": "HAN XING CBB65 run capacitor catalogue",
+          "href": "/products/cbb65-air-conditioner-capacitor/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Send a dryer capacitor requirement",
+        "note": "Include the dryer model and supply, motor branch, approved component ratings, connected dimensions and quantity. Send the fitted compressor reference if it has been replaced.",
+        "label": "Request a run capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Capacitor dimensions and connections",
+          "href": "/resources/dimensions-terminals-mounting/"
+        },
+        {
+          "label": "Single-run and dual-run arrangements",
+          "href": "/resources/single-vs-dual-run-capacitors/"
+        }
+      ],
+      "buyerGuideOrder": 13,
+      "buyerGuideOnly": true,
+      "buyerCardTitle": "Refrigerated air dryer capacitor replacement",
+      "publishedAt": "2026-12-05"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "identify-the-dryer",
+          "heading": "Start with the dryer’s own identification plate",
+          "paragraphs": [
+            "In a compressed-air installation, the plant air compressor supplies compressed air while the refrigerated dryer uses a separate refrigeration circuit to remove moisture. A service request for the dryer needs its asset number and plate. The plant compressor’s model does not identify the dryer’s refrigerating compressor capacitor.",
+            "Record the complete dryer model and suffix, serial number, volts, phase and frequency. Add the wiring revision and fitted compressor label. Two cabinets with the same model prefix can have different supply versions or options. Where a compressor has been replaced, retain the replacement-kit reference and work order with the original dryer record.",
+            "Before opening the cabinet, the technician must follow the model’s electrical isolation and pressure safety procedures. Capacitors also require the specified discharge and absence-of-voltage verification before handling. A front-panel stop switch can leave the incoming supply energized. The service manual identifies the upstream isolation points."
+          ]
+        },
+        {
+          "id": "use-the-supply-specific-parts-row",
+          "heading": "Use the parts row for the dryer supply version",
+          "paragraphs": [
+            "The Sharpe Dryaire 310884E manual lists a different run capacitor for the 115 V versions of models 6880 and 6885 than for their documented higher-voltage versions. The same table changes the compressor overload between supply versions even where the capacitor reference stays the same. Copy all requested items from the appropriate row.",
+            "For a machine in the documented factory configuration, the original service number helps an authorized outlet identify the current spare or successor. The supply values below describe the dryer. They do not specify the µF, tolerance or capacitor VAC. Comparing a separate alternative requires the component specification and drawing as well."
+          ],
+          "citations": [
+            {
+              "paragraph": 0,
+              "label": "Sharpe parts list, page 13",
+              "href": "https://www.graco.com/content/dam/graco/tech_documents/manuals/310/310884/310884EN-E.pdf#page=13"
+            }
+          ],
+          "tables": [
+            {
+              "caption": "Original run-capacitor references for Sharpe 6880 and 6885",
+              "headers": [
+                "Dryer supply",
+                "Run capacitor reference"
+              ],
+              "rows": [
+                [
+                  "115 V, single phase, 60 Hz",
+                  "5910.103.17"
+                ],
+                [
+                  "208–230 V, single phase, 60 Hz",
+                  "5910.103.18"
+                ],
+                [
+                  "220–240 V, single phase, 50 Hz",
+                  "5910.103.18"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trace-the-compressor-or-fan-branch",
+          "heading": "Locate the compressor or condenser-fan branch",
+          "paragraphs": [
+            "Proximity to the compressor does not identify a capacitor’s circuit. On the SMC IDFA15E1-23 drawing in DOC1090580, C01 denotes the refrigerant compressor capacitor and C11 denotes the fan motor capacitor. These are schematic identifiers. They identify where to investigate. The service parts information supplies the orderable reference.",
+            "Read the symbols actually drawn for the exact model and option. A legend can cover components used elsewhere on the sheet. The standard IDFA6E-20 drawing on that page does not show those capacitor positions. An option-specific diagram can also use different starting equipment. Include the model suffix when requesting the service sheet.",
+            "A fan that stops while the compressor continues running can be part of the dryer’s normal control sequence. For the models covered by DOC1090580, SMC also specifies at least three minutes before restart after stopping. That interval concerns the dryer’s operation. It cannot be used as a capacitor discharge time or as its duty-cycle rating."
+          ],
+          "citations": [
+            {
+              "paragraph": 0,
+              "label": "SMC IDFA diagrams and operation manual",
+              "href": "https://www.smcworld.com/upfiles/manual/en-jp/files/DOC1090580.pdf"
+            }
+          ]
+        },
+        {
+          "id": "allow-for-connected-clearance",
+          "heading": "Allow for the connected part, bracket and cover",
+          "paragraphs": [
+            "Measure the installed envelope from the bracket seat to the nearest obstruction with connectors, insulating covers and lead bends included. A bare can can clear a refrigerant pipe while its seated connector touches it. For a strap mount, the drawing also needs the permitted clamping zone. A diameter match alone does not establish a secure installation.",
+            "A terminal-end view should identify blade width, thickness, spacing and shared electrical nodes. If the replacement arrives as an electrical pack, the quotation should identify which leads, terminal cover, bracket and starting accessories are included. Keep any items supplied separately on their own purchase lines."
+          ]
+        },
+        {
+          "id": "use-the-capacitor-temperature-basis",
+          "heading": "Use the capacitor’s own temperature limit",
+          "paragraphs": [
+            "A dryer’s ambient rating describes its installation environment. The capacitor specification defines the permissible temperature at its stated measurement point. Air entering the cabinet and the surface of a can beside the compressor can have different temperatures. A cold-start room reading cannot approve a part that fails late in a hot shift.",
+            "A qualified technician sets up the measurement under the equipment’s service procedures, then uses the permitted operating conditions with covers and guards fitted. The result needs its sensor position, load and airflow conditions. Preserve those conditions with the replacement drawing so a later relocation of the bracket can be reviewed against the same basis."
+          ]
+        },
+        {
+          "id": "order-the-approved-part",
+          "heading": "Order the approved part or permitted separate capacitor",
+          "paragraphs": [
+            "Use the service outlet for an OEM-specified assembly or an unresolved supersession. For a separate run capacitor the equipment maker permits, send HAN XING the circuit role, component ratings, connected drawing and quantity. Our CBB65 range provides constructions to review against that requirement. A catalogue range does not establish an approved spare for a named dryer.",
+            "Keep the installed revision, batch identity and return-to-service record with the dryer asset. The equipment manual supplies the restart, pressure, drain and leak checks for that model. If the compressor was changed, retain its kit record too so the next parts request describes the machine as it is now."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "ceiling-fan-capacitor-sections-and-harnesses",
+      "defaultSeries": "CBB61",
+      "category": "Compare & select",
+      "title": "How to match ceiling fan capacitors, harnesses and controls",
+      "seoTitle": "Ceiling Fan Capacitors and Replacement Controls by Model",
+      "summary": "Find the correct ceiling fan capacitor or harness by model. Match each speed-control section, wire function, µF, VAC, frequency and installed temperature.",
+      "answer": "Choose a ceiling fan capacitor from the fan’s complete model and wiring diagram. A capacitor-run AC motor needs the specified capacitance and tolerance at the correct circuit position. Multi-section speed controls need every section mapped to its switch contacts. Where the manufacturer supplies a complete harness or receiver, use the listed assembly. An AC supply at the ceiling also powers some DC-motor fans, so establish the motor type before ordering a run capacitor.",
+      "sources": [
+        {
+          "label": "Hunter Fan electrical-component service guidance",
+          "href": "https://support.hunterfan.com/hc/en-us/articles/115001407634-Can-I-purchase-electrical-components-for-my-fan"
+        },
+        {
+          "label": "Hunter Pacific Concept AC parts and controls",
+          "href": "https://hunterpacificinternational.com.au/product/concept-ac/"
+        },
+        {
+          "label": "Oriental Motor capacitor replacement guidance",
+          "href": "https://faq.orientalmotor.com/can-i-use-capacitors-other-than-the-one-that-comes-with-the-ac-motor"
+        },
+        {
+          "label": "HAN XING CBB61 fan capacitors",
+          "href": "/products/cbb61-fan-capacitor/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Specify a ceiling fan capacitor",
+        "note": "Send the fan model, required section values, wiring diagram and quantity. Include the connector view and installed dimensions for a harness-mounted part.",
+        "label": "Request a fan capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "CBB61 leads and blade terminals",
+          "href": "/resources/cbb61-wire-leads-blade-terminals/"
+        },
+        {
+          "label": "CBB61 ratings and replacement",
+          "href": "/resources/cbb61-capacitor-ratings-replacement/"
+        }
+      ],
+      "buyerGuideOrder": 11,
+      "buyerCardTitle": "Ceiling fan capacitors and controls",
+      "buyerGuideOnly": true,
+      "publishedAt": "2026-12-05"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "identify-the-service-assembly",
+          "heading": "Find the service assembly for the fan",
+          "paragraphs": [
+            "A fan’s name and blade span rarely identify its electrical parts. The full model, revision and installed control determine the relevant parts list. A pull-chain fan, a wall-controlled fan and a remote-controlled version can share a housing while using different switches or electrical assemblies. Include the light-kit option when it appears in the model reference.",
+            "Hunter Fan’s service guidance describes a plug-connected electrical kit for covered pull-chain models. The kit includes the capacitor and switches. If the service list specifies that harness, its approved fan-model coverage determines the order. Replacing an individual component inside the kit requires the equipment maker’s permission and component specification.",
+            "On some AC fans, the motor capacitor and the wall-control capacitor are separate service items. Hunter Pacific’s Concept AC information distinguishes these positions. A slow motor and a missing speed therefore lead to different circuit checks. Record the affected position on the fan diagram before matching a replacement."
+          ],
+          "citations": [
+            {
+              "paragraph": 1,
+              "label": "Hunter Fan service guidance",
+              "href": "https://support.hunterfan.com/hc/en-us/articles/115001407634-Can-I-purchase-electrical-components-for-my-fan"
+            }
+          ]
+        },
+        {
+          "id": "ac-supply-and-motor-type",
+          "heading": "AC supply and motor type are separate specifications",
+          "paragraphs": [
+            "A permanent split capacitor motor keeps its run capacitor in the auxiliary-winding circuit during operation. A speed switch or wall control can select additional capacitor sections. The motor diagram identifies the run position and the switching arrangement for that fan.",
+            "A DC ceiling fan receives power through an electronic drive or receiver. Its input can still be AC. The equipment diagram determines whether a fault calls for a receiver, motor or another listed assembly. A capacitor on a power board has its own circuit specification, so a CBB61 motor run capacitor should only be quoted for a position that actually specifies an AC film run component.",
+            "A remote control alone does not identify the motor technology. AC fans can also have receivers. Keep the receiver or wall-control reference alongside the motor reference, especially when the control has been changed during an earlier repair."
+          ]
+        },
+        {
+          "id": "map-each-capacitor-section",
+          "heading": "Map each section to the speed switch",
+          "paragraphs": [
+            "A multi-section ceiling fan capacitor is defined by the value and two endpoints of each section. Several sections can share a common node. Other constructions bring out separate connections. Wire count and insulation colour cannot establish that arrangement. A replacement drawing needs the same electrical functions even when its wire colours differ.",
+            "For a hypothetical control containing 2 µF and 3.5 µF sections, the total becomes 5.5 µF only when both are connected in parallel across the same two nodes. A switch that selects one section at a time uses the separate values. The sum on a purchasing spreadsheet cannot replace the fan’s actual switching diagram.",
+            "Draw a multi-pin connector from its mating face and identify the cavity numbers. The rear view reverses the apparent left-to-right order. Fan harnesses also carry lighting and other circuits, so identify the capacitor endpoints within the complete plug. A shared capacitor node takes its connection from the fan diagram."
+          ]
+        },
+        {
+          "id": "retain-the-specified-capacitance",
+          "heading": "Retain the specified µF at every speed",
+          "paragraphs": [
+            "A larger capacitor changes the electrical conditions in the motor or speed-control circuit. Retain the fan maker’s nominal values and tolerances to restore the designed speeds. Oriental Motor identifies loss of torque, vibration and overheating among the possible effects of mismatched capacitance in its AC motors.",
+            "If one speed is missing, a qualified technician traces that switch position and its capacitor section. If every speed is slow, the diagnosis also covers the supply and motor circuit. Before opening the housing, isolate the supply at the breaker and follow the maker’s discharge and absence-of-voltage procedure. A remote or pull chain does not provide electrical isolation."
+          ],
+          "citations": [
+            {
+              "paragraph": 0,
+              "label": "Oriental Motor replacement guidance",
+              "href": "https://faq.orientalmotor.com/can-i-use-capacitors-other-than-the-one-that-comes-with-the-ac-motor"
+            }
+          ]
+        },
+        {
+          "id": "voltage-frequency-and-temperature",
+          "heading": "Match voltage, frequency and installed temperature",
+          "paragraphs": [
+            "For a 250 VAC versus 450 VAC ceiling fan capacitor comparison, retain the specified VAC as the starting point. A higher voltage rating is a candidate where the equipment maker permits it and every other requirement matches. A lower voltage rating does not satisfy a higher specified rating. The capacitor terminal voltage also differs from the fan’s supply rating, Select from the component specification.",
+            "Frequency affects the electrical load. For an ideal 5 µF capacitor, reactance calculated as 1 ÷ (2π × frequency × capacitance) is about 637 Ω at 50 Hz and 531 Ω at 60 Hz. These calculations describe the capacitor. Approval for either supply frequency still comes from the fan and control specifications, even when the replacement capacitor is marked 50/60 Hz.",
+            "Use the temperature at the measurement point specified for the capacitor. A switch housing can receive heat from the motor or light driver. An optional light kit belongs in the operating configuration used for a temperature assessment. The 40/70/21 marking visible on our CBB61 sample describes its climatic category. The ordered model’s data sheet supplies its actual operating limits and measurement basis."
+          ]
+        },
+        {
+          "id": "prepare-the-replacement-request",
+          "heading": "Prepare a replacement request the supplier can use",
+          "paragraphs": [
+            "Keep the fan model and service diagram with the approved capacitor or harness reference. For a separately specified CBB61, send the section values, connection map, installed dimensions and quantity to HAN XING. Electrical or structural changes are reviewed by model. Where the fan maker specifies a complete control assembly, use that manufacturer’s service reference."
+          ],
+          "tables": [
+            {
+              "caption": "Ceiling fan capacitor replacement information",
+              "headers": [
+                "Item",
+                "Information to retain"
+              ],
+              "rows": [
+                [
+                  "Fan and control",
+                  "Full model, revision, motor type and switch or receiver reference"
+                ],
+                [
+                  "Capacitor sections",
+                  "Each µF value, tolerance, VAC and two circuit endpoints"
+                ],
+                [
+                  "Harness and fit",
+                  "Connector face, pin map, case dimensions, fixing and lead routing"
+                ],
+                [
+                  "Operating conditions",
+                  "Run duty, approved frequency and temperature measurement point"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "motor-capacitor-life-class-and-reliability-specification",
+      "defaultSeries": "CBB65",
+      "category": "Prepare your RFQ",
+      "title": "Motor capacitor life class selection for continuous operation",
+      "seoTitle": "Motor Capacitor Life Class Selection and Reliability",
+      "summary": "Choose a motor capacitor life class from operating hours, rated voltage and installed temperature. Read endurance reports and distinguish design life from warranty.",
+      "answer": "Choose the life class from the hours the capacitor remains energized and the rating that applies at its actual operating conditions. IEC 60252-1 operation classes A, B, C and D correspond to probable lives of 30,000, 10,000, 3,000 and 1,000 hours at the stated rated conditions. A class applies with its voltage, temperature, frequency and duty. The endurance report supports that technical rating, while the written order terms define the warranty.",
+      "sources": [
+        {
+          "label": "IEC 60252-1:2010+A1:2013 consolidated standard excerpt",
+          "href": "https://www.normsplash.com/Samples/IEC/137918879/IEC-60252-1-2010-AMD1-2013-CSV-en-fr-2.pdf"
+        },
+        {
+          "label": "TDK B32350/B32352 motor-run capacitor data sheet",
+          "href": "https://product.tdk.com/system/files/dam/doc/product/capacitor/film/ac-motor/data_sheet/20/25/ds/b32350_b32352.pdf"
+        },
+        {
+          "label": "HAN XING capacitor inspection records",
+          "href": "/resources/motor-capacitor-inspection-report-checklist/"
+        },
+        {
+          "label": "HAN XING quotation and order terms",
+          "href": "/terms/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Specify operating life for your capacitor order",
+        "note": "Send the duty profile, expected energized hours, capacitor terminal voltage, installed temperature and required model documents.",
+        "label": "Request model documents and a quote",
+        "request": "documents"
+      },
+      "related": [
+        {
+          "label": "CBB65 temperature ratings",
+          "href": "/resources/cbb65-capacitor-temperature-ratings/"
+        },
+        {
+          "label": "Safety classes and certification coverage",
+          "href": "/resources/iec-60252-1-capacitor-safety-classes/"
+        }
+      ],
+      "buyerGuideOrder": 14,
+      "buyerGuideOnly": true,
+      "buyerCardTitle": "Life class, endurance and warranty",
+      "publishedAt": "2026-12-05"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "calculate-energized-hours",
+          "heading": "Calculate the hours the capacitor stays energized",
+          "paragraphs": [
+            "Use the operating schedule of the capacitor circuit. Cabinet power-on hours can include periods when a controller or protective device has stopped the motor. If production has different seasonal or shift patterns, calculate those periods separately. Keep the schedule with the hour target so it can be revised when the equipment duty changes.",
+            "Consider a fan capacitor energized for 12 hours a day on 200 days each season. It accumulates 2,400 hours per season and 12,000 hours over five seasons. The 10,000-hour Class B rating is 2,000 hours below that target. A documented Class A rating covers the hour requirement when its rated electrical and temperature conditions cover the application.",
+            "A continuously energized capacitor reaches 8,760 hours in a non-leap year. A seasonal machine can take much longer in calendar time to accumulate the same hours. Operation class describes probable life under rated conditions. An individual capacitor’s replacement interval still belongs in the equipment’s maintenance plan."
+          ],
+          "tables": [
+            {
+              "caption": "IEC 60252-1 operation-class hours at rated conditions",
+              "headers": [
+                "Operation class",
+                "Probable operating life"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "30,000 h"
+                ],
+                [
+                  "B",
+                  "10,000 h"
+                ],
+                [
+                  "C",
+                  "3,000 h"
+                ],
+                [
+                  "D",
+                  "1,000 h"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "read-the-life-rating-at-voltage",
+          "heading": "Read life at the voltage row you will use",
+          "paragraphs": [
+            "A capacitor can have different life ratings at different voltages. TDK’s B32350/B32352 data sheet, for example, states 30,000 hours at 400 VAC and 10,000 hours at 450 VAC for the listed series conditions. This illustrates why a family’s highest voltage and longest advertised life must be read with their corresponding rows. Those TDK ratings do not establish a rating for a HAN XING part.",
+            "For the exact orderable model, retain the life class together with capacitor terminal voltage, temperature basis, frequency and continuous or intermittent duty. A lower-voltage Class A entry cannot support a purchase requiring a different voltage row. Where service falls between published entries, obtain the manufacturer’s applicable rating instead of interpolating a longer life.",
+            "The motor supply is another separate field. The auxiliary-winding circuit determines the stress across the capacitor. Use the motor or equipment specification for the required capacitor rating and give the supplier the intended operating profile, including hot periods and relevant load states."
+          ],
+          "citations": [
+            {
+              "paragraph": 0,
+              "label": "TDK voltage and life entries, page 3",
+              "href": "https://product.tdk.com/system/files/dam/doc/product/capacitor/film/ac-motor/data_sheet/20/25/ds/b32350_b32352.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "id": "read-the-endurance-evidence",
+          "heading": "Read what the endurance test actually covered",
+          "paragraphs": [
+            "The operation-class hours and the endurance-test duration describe different quantities. The test report needs the standard and edition, applied voltage, temperature, frequency, duty and completed duration. It also needs the tested model or a documented construction group that includes the proposed part. A report for another capacitance or case requires a stated basis for its coverage.",
+            "Read the initial and final capacitance values alongside the permitted drift and the other required results. A percentage change from each specimen’s initial reading differs from deviation against nominal capacitance. Recording the baseline avoids comparing a drift criterion with a delivery-tolerance limit. Include failed or interrupted specimens in the record used to judge the test.",
+            "An incoming capacitance test can identify a wrong part or establish a baseline for the shipment. Qualification of a changed dielectric, electrode pattern, winding, fill or case needs the appropriate technical evidence. Link the accepted report and construction revision to the model and lot on the purchase order."
+          ]
+        },
+        {
+          "id": "climatic-category-and-installation",
+          "heading": "Relate 40/85/21 to the installed conditions",
+          "paragraphs": [
+            "The 40/85/21 marking on our photographed CBB65 sample gives a −40 °C lower category temperature, a +85 °C upper category temperature and a 21-day damp-heat test category. A 40/70/21 marking has a different upper category temperature. Use The ordered model’s documented category and temperature measurement basis. Another sample photograph cannot fill a missing rating.",
+            "The damp-heat duration describes a test category under defined conditions. Describe the operating humidity and any condensation expected in the actual enclosure. A cold component moved into warm humid air can collect condensation before it reaches ambient temperature. Storage and transport conditions belong on the order separately from operating limits.",
+            "Measure temperature at the point named by the capacitor specification with the actual bracket, enclosure and airflow under the equipment’s permitted test conditions. Record the load and sensor location. A later move next to a motor or hot discharge stream can invalidate the earlier thermal assessment even when the capacitor model stays the same."
+          ]
+        },
+        {
+          "id": "life-class-and-warranty",
+          "heading": "Put the life rating and warranty on separate order lines",
+          "paragraphs": [
+            "The life-class specification establishes the technical operating requirement. The quotation or contract establishes the warranty period, start event, coverage, exclusions and claim procedure. A longer probable operating life does not automatically extend those commercial terms. Stock held between shipment and installation can also affect the usable warranty period when coverage starts at shipment.",
+            "Before releasing an order, keep the exact model and revision, selected life row, endurance-report reference and warranty terms in the same file. A later claim can then be matched to the order, batch and agreed service conditions. Send HAN XING the duty profile, required hours, capacitor voltage and installed temperature to identify the model documentation to review."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "obsolete-motor-capacitor-cross-reference-and-approval",
+      "defaultSeries": "unknown",
+      "category": "Compare & select",
+      "title": "Obsolete motor capacitor replacement by part number and fitted motor",
+      "seoTitle": "Obsolete Motor Capacitor Replacement and Cross-Reference",
+      "summary": "Identify a capacitor with a missing label, distinguish an OEM successor from a proposed equivalent, and price the complete approved repair before buying stock.",
+      "answer": "For an obsolete motor capacitor replacement, use the equipment maker’s current service part when its listing covers the machine and fitted motor. An unreadable label makes the equipment model, serial number, motor code and circuit position essential. If no official successor exists, qualify an exact candidate against the fitted motor’s requirements and installed drawing before buying stock. A reseller cross-reference identifies a possibility; it does not establish equipment approval or the contents of a replacement kit.",
+      "sources": [
+        {
+          "label": "Industrial Air parts manual 200-2697, revision J",
+          "href": "https://www.industrialairusa.com/pdfs/200-2697.pdf"
+        },
+        {
+          "label": "GE Appliances WH12X29017 supersession",
+          "href": "https://www.geapplianceparts.com/store/parts/spec/WH12X29017"
+        },
+        {
+          "label": "HAN XING motor capacitor range",
+          "href": "/products/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Request a candidate against your replacement specification",
+        "note": "Send the equipment and fitted motor codes, original service reference, approved ratings, mounting drawing and quantities by required date.",
+        "label": "Discuss a replacement capacitor",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Read the surviving label markings",
+          "href": "/resources/read-motor-capacitor-label/"
+        },
+        {
+          "label": "Replacement capacitance and voltage requirements",
+          "href": "/resources/capacitance-voltage-guide/"
+        },
+        {
+          "label": "Inspect the sample and production lot",
+          "href": "/resources/motor-capacitor-inspection-report-checklist/"
+        },
+        {
+          "label": "Motor capacitor products",
+          "href": "/products/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 19,
+      "buyerCardTitle": "Obsolete capacitor cross-reference and approval",
+      "publishedAt": "2026-12-06"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "missing-label",
+          "heading": "Recover the requirement from the fitted motor",
+          "paragraphs": [
+            "When a capacitor label has worn away, keep photographs of the equipment plate, motor plate, terminal end and mounting position on the same service ticket. The machine model locates the parts book; the fitted motor code selects the relevant configuration. Photograph and remove parts only under the equipment’s isolation and discharge procedure.",
+            "Industrial Air manual 200-2697 revision J lists start capacitor 166-0055 and run capacitor 166-0018 specifically for LA1953054 with motor 160-0330. Another A.O. Smith row lists 166-0143 and 166-0144. The motor qualifier therefore matters even within one maker’s table; a shared badge does not identify the capacitor.",
+            "A failed component’s measured capacitance cannot recover its original nominal value, tolerance or duty reliably. Likewise, CBB60 or CD60 identifies a family rather than a complete ordering code. If the fitted motor has changed, retrieve its service requirements instead of automatically reordering from the machine’s original build list."
+          ],
+          "citations": [
+            {
+              "paragraph": 1,
+              "label": "Industrial Air capacitor table, page 3",
+              "href": "https://www.industrialairusa.com/pdfs/200-2697.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "id": "official-supersession",
+          "heading": "An official successor can be a complete kit",
+          "paragraphs": [
+            "The equipment maker establishes an official replacement path for the covered model or serial range. GE Appliances’ lookup for WH12X29017 currently directs buyers to WH12X27614, described as a bracket-capacitor kit, and calls for model compatibility verification. Retain the kit description with the old-to-new number.",
+            "If a seller puts that kit number in a motor capacitor cross reference but quotes a loose can, the two offers have different contents. Identify the manufacturer, actual orderable number and included bracket, connector or fitting instruction. A motor capacitor equivalent part number in a catalogue is a lead for evaluation until the relevant authority accepts it for your assembly.",
+            "Store the original number, approved successor, diagram position and coverage together. Separate equipment versions if a bulletin limits the successor or requires an accessory. A current part sold through an authorized channel still needs the correct application reference; it is not a universal substitute for every machine carrying the old description."
+          ],
+          "citations": [
+            {
+              "paragraph": 0,
+              "label": "GE official supersession and kit description",
+              "href": "https://www.geapplianceparts.com/store/parts/spec/WH12X29017"
+            }
+          ]
+        },
+        {
+          "id": "candidate-documentation",
+          "heading": "Require a defined model before comparing alternatives",
+          "paragraphs": [
+            "A replacement motor capacitor datasheet should identify the manufacturer’s ordering code, revision, required capacitance and tolerance, rated AC voltage, frequency, duty and temperature basis. The drawing adds maximum case dimensions, mounting references and the connected outline. For a start part, the approved switching and restart conditions remain part of the requirement.",
+            "Keep a candidate quote labelled as a sample or proposed alternate until engineering releases it. The outgoing OEM number remains a reference, not a claim that HAN XING manufactures the genuine kit or that the proposed component is already interchangeable. A family sheet can shortlist a series; the exact model documentation supports the purchase decision."
+          ],
+          "tables": [
+            {
+              "caption": "Three replacement purchasing routes",
+              "headers": [
+                "Route",
+                "Useful when",
+                "Record to retain"
+              ],
+              "rows": [
+                [
+                  "Equipment parts channel",
+                  "A current original or official successor covers the machine",
+                  "Service reference, coverage and kit contents"
+                ],
+                [
+                  "Fitted motor maker",
+                  "The motor has changed from the original build",
+                  "Full motor code and accessory requirement"
+                ],
+                [
+                  "Qualified component alternate",
+                  "Engineering permits an independently approved substitute",
+                  "Candidate model, drawing, sample and approval scope"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sample-approval-scope",
+          "heading": "Approve the fitted repair, with its actual hardware",
+          "paragraphs": [
+            "Fit the candidate with the service bracket, receptacles, wire route and cover. A can that measures correctly can still leave a connector against the enclosure. Identify the sample and drawing revision, then record the fit observations and the electrical methods, limits and results required by the approval plan.",
+            "Qualified personnel perform powered or electrical safety tests using the authorized procedure. A successful trial on one motor supports that reviewed configuration. To extend approval to a fleet, document which equipment and motor versions the evidence covers. A revised lead or bracket calls for review of the requirements it changes.",
+            "Carry the accepted model, sample and drawing references into the first production order. Receiving then compares the delivered lot and report against a defined build. An unexplained revision change remains on hold even when its capacitance reading is inside the agreed band."
+          ]
+        },
+        {
+          "id": "qualification-cost",
+          "heading": "Calculate savings on the repairs that can wait",
+          "paragraphs": [
+            "Motor capacitor replacement by motor model can split one stock description into several approved lines. Count only verified positions that can wait for qualification when estimating demand for an alternate. Compare the complete ready-to-install cost at the same delivery point, including accessories and one-time engineering, sample and test costs.",
+            "The following prices are hypothetical. Of 80 repairs, 12 need immediate OEM kits at $40 each, a common $480 cost. For the other 68, kits cost $2,720. An approved alternate at $22 each plus $900 qualification costs $2,396, saving $324 if 68 pieces can be purchased. The break-even quantity is $900 ÷ ($40 − $22) = 50 usable pieces.",
+            "A 100-piece minimum changes the purchase to $3,100 including qualification, $380 above the 68 kits, with 32 pieces unassigned. Surplus is useful only where future demand and application coverage are established. Price a smaller approved call-off if available, or retain the verified service kit for the current work."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "private-label-capacitor-packaging-repeat-orders",
+      "defaultSeries": "CBB65",
+      "category": "Prepare your RFQ",
+      "title": "Branded motor capacitor packaging: box costs and repeat orders",
+      "seoTitle": "Branded Motor Capacitor Packaging and Repeat Orders",
+      "summary": "Compare protective boxes, print minimums and cost per delivered capacitor. Control partial cartons, unused packaging and artwork changes on repeat orders.",
+      "answer": "A branded capacitor order needs a protective pack as well as a print file. Compare quotes for the same complete capacitor, insert, box and carton counts, then approve a packed sample. HAN XING’s standard minimum is 5,000 capacitors across mixed models, with the model quantities agreed in the quotation. A printer can require a different minimum for each artwork or box size. Charge unused boxes to the correct order and retain their revision before treating them as stock for a repeat purchase.",
+      "sources": [
+        {
+          "label": "HAN XING packing and dispatch",
+          "href": "/factory/packing-and-dispatch/"
+        },
+        {
+          "label": "Order quantities and production timing",
+          "href": "/faq/"
+        },
+        {
+          "label": "Quotation and order terms",
+          "href": "/terms/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Price your branded capacitor pack",
+        "note": "Send quantities by model and artwork, the proposed box and insert, carton counts and any usable packaging already held for your account.",
+        "label": "Request a packaging quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Approve private-label markings and samples",
+          "href": "/resources/oem-capacitor-sample-approval/"
+        },
+        {
+          "label": "Wholesale capacitor assortment and landed cost",
+          "href": "/resources/wholesale-motor-capacitors-resale-private-label/"
+        },
+        {
+          "label": "CBB65 capacitor configurations",
+          "href": "/products/cbb65-air-conditioner-capacitor/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 16,
+      "buyerCardTitle": "Branded packaging and repeat orders",
+      "publishedAt": "2026-12-06"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "protect-the-complete-part",
+          "heading": "Design the box around the complete part",
+          "paragraphs": [
+            "Motor capacitor terminal protective packaging should support the body and leave the connections unloaded. Include the seated connector, mounting nut, projecting stud and natural lead bend in the packed outline. A box sized around the bare cylinder can close against a blade or pinch a wire once those items are fitted.",
+            "Specify inside dimensions after allowing for the insert, folds and flaps. Keep the closed outside dimensions separately for carton layout, shelf space and freight. During the packed-sample review, remove the capacitor by its body and close the box again without pressing on the terminal end. Where two models share a box, repeat that review for both complete assemblies.",
+            "For motor capacitor retail box customization, the flat print proof establishes face placement and wording. The physical packed sample establishes how the board, insert and capacitor fit together. Give the artwork and packing drawing separate revision references so a logo correction cannot silently authorize a different insert."
+          ]
+        },
+        {
+          "id": "full-and-partial-cartons",
+          "heading": "Give partial cartons their actual counts",
+          "paragraphs": [
+            "Write the packout as pieces per unit box, unit boxes per inner pack and inner packs per full outer carton. Then define how incomplete inners and cartons are supported. Empty space needs the agreed divider or filler; the remaining boxes should stay in their intended orientation without transferring load to the leads.",
+            "Use the same carton identifier on the shipping mark and packing list. Add the model, actual quantity and required lot reference. Keep each carton to one model unless mixed contents have an agreed declaration. A preprinted capacity of 40 pieces is not the shipped quantity when that carton contains only 10."
+          ]
+        },
+        {
+          "id": "print-minimum-and-cost",
+          "heading": "Divide the packaging charge by delivered capacitors",
+          "paragraphs": [
+            "A private label capacitor minimum order and a packaging print minimum answer different questions. The capacitor quote fixes the accepted quantity by model. The packaging quote fixes how many boxes must be produced for each artwork, size or print specification. Compare the incremental charge above the same standard pack, including setup and any agreed credit for packaging it replaces.",
+            "The following USD figures are hypothetical, not a quotation. An accepted mixed order contains 3,250 pieces of model A and 1,750 of B. Each has separate artwork. Printing requires at least 2,000 boxes per design, at an incremental $0.16 per box plus $80 setup per design. Model B therefore needs 250 more boxes than the shipment uses.",
+            "The extra cost is $1,000 across 5,000 delivered capacitors, or $0.20 each. The 250 spare B boxes are packaging inventory. They do not increase the B quantity on the packing list. If a shared design with separately applied model identification is acceptable, price it with the same protective construction before choosing between the two print arrangements."
+          ],
+          "tables": [
+            {
+              "caption": "Illustrative packaging surcharge by model",
+              "headers": [
+                "Model",
+                "Delivered pieces",
+                "Boxes printed",
+                "Added cost",
+                "Per delivered piece"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "3,250",
+                  "3,250",
+                  "$600",
+                  "$0.185"
+                ],
+                [
+                  "B",
+                  "1,750",
+                  "2,000",
+                  "$400",
+                  "$0.229"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "production-trigger",
+          "heading": "Start the schedule from the agreed approval",
+          "paragraphs": [
+            "The quotation should name the event that starts production: artwork approval, packed-sample acceptance, payment or the last of several conditions. For an illustrative order requiring all three, a proof signed on day 2 and payment received on day 3 do not start production while the packed sample remains open. If that acceptance is acknowledged on day 4, day 4 is the trigger.",
+            "Keep sample preparation, production completion, inspection release and carrier handover on separate dates. A corrected insert can leave the print proof valid while changing the physical-pack approval and ready date. Record that revised sample and its effect on the schedule before planning the incoming stock."
+          ]
+        },
+        {
+          "id": "repeat-order-stock",
+          "heading": "Reuse only the packaging revision the next order accepts",
+          "paragraphs": [
+            "Private label capacitor repeat order consistency depends on the capacitor drawing, artwork, insert and carton remaining aligned. Record who owns surplus printed boxes, where they are held and whether their cost has already been paid. Reconcile opening stock, boxes issued, damage and usable balance before subtracting old stock from a fresh print run.",
+            "A new logo, barcode or model description can make sound boxes unusable for the next customer order. Name the first purchase order or lot using the revision and state which earlier stock remains authorized. A change to box size can also alter carton counts and freight dimensions, even when the capacitor itself is unchanged.",
+            "Send HAN XING one packing brief per approved configuration: complete-part outline, box and insert revisions, full and partial counts, artwork, quantities and destination. For a reorder, add the usable balance of boxes already held. Those details let the quote show what must be made, what can be reused and which approval starts the production period."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "industrial-motor-start-capacitor-bulk-approval-storage",
+      "defaultSeries": "CD60",
+      "category": "Prepare your RFQ",
+      "title": "Industrial motor start capacitors: bulk approval and spare stock",
+      "seoTitle": "Industrial Motor Start Capacitors for Bulk and Spares",
+      "summary": "Approve the exact CD60 build, distinguish sample and endurance reports, and keep stored start-capacitor lots available only within their documented conditions.",
+      "answer": "For a motor start capacitor bulk purchase, give each approved model its own order line and retain the fitted sample, drawing and required reports. The series range cannot identify an orderable part. At receiving, release the delivered lot against the agreed inspection plan. At later issue, also use its age and storage history. A lot with missing records or an exceeded model limit needs an authorized disposition before it becomes available for service.",
+      "sources": [
+        {
+          "label": "HAN XING CD60 catalogue and sample ratings",
+          "href": "/products/cd60-start-capacitor/"
+        },
+        {
+          "label": "IEC 60252-2 motor-start capacitor scope",
+          "href": "https://webstore.iec.ch/en/publication/1157"
+        },
+        {
+          "label": "HAN XING quotation and order terms",
+          "href": "/terms/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Specify a CD60 production and spare-stock order",
+        "note": "Send the approved start duty, model drawing, quantities, required lot documents and storage instructions needed by your depots.",
+        "label": "Request a CD60 quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Qualify the start circuit and switching duty",
+          "href": "/resources/motor-start-capacitor-duty-switching-qualification/"
+        },
+        {
+          "label": "Read a capacitor inspection report",
+          "href": "/resources/motor-capacitor-inspection-report-checklist/"
+        },
+        {
+          "label": "CD60 start capacitors",
+          "href": "/products/cd60-start-capacitor/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 17,
+      "buyerCardTitle": "Start-capacitor bulk approval and storage",
+      "publishedAt": "2026-12-06"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "orderable-model",
+          "heading": "Buy an orderable CD60 model, not a series range",
+          "paragraphs": [
+            "HAN XING’s CD60 catalogue spans 20–1500 µF and 110–330 VAC across the family. Those endpoints do not identify a capacitance-and-voltage combination available in every case. The offered ordering code and current datasheet must identify the capacitance range or nominal value, tolerance, VAC, frequency, temperature and intermittent starting duty.",
+            "The photographed P038 sample reads 500 µF, 300 VAC, 50/60 Hz and ±5%. The catalogue gives different family-level tolerance and temperature entries. Retain the exact offered model’s specification rather than combining the sample’s tolerance with the family’s other limits. A distributor stock code should point to that same manufacturer model and drawing revision.",
+            "Put the equipment reference, required start sequence and quantity beside each model. Include the switching device and any specified discharge component in the assembly record. The standard HAN XING minimum is 5,000 pieces across mixed models; the quotation still needs to accept each line quantity and state any additional requirements for a special case or connector."
+          ]
+        },
+        {
+          "id": "sample-fit",
+          "heading": "Make sample testing represent the shipped assembly",
+          "paragraphs": [
+            "Motor start capacitor sample testing includes the parts around the can. Fit the actual receptacle, insulating boot, resistor where specified and mounting hardware in an isolated, discharged assembly. The body can fit while the connector prevents the cover from closing or leaves no room for removal during service.",
+            "A nominal diameter does not establish maximum size. In a hypothetical fit, a holder allows 54 mm, while a proposed case is 53 mm ±2 mm. Its permitted maximum is 55 mm, which exceeds the holder by 1 mm. Specify the permissible maximum and revise the drawing before approving that build. Lead exit, finished length and connector engagement need their own dimensions."
+          ]
+        },
+        {
+          "id": "report-scope",
+          "heading": "Keep sample, lot and endurance evidence distinct",
+          "paragraphs": [
+            "Each report needs the model, revision and specimens it covers. A motor start capacitor endurance test also needs the applied voltage, frequency, temperature, energized interval, rest interval, completed cycles or duration, and acceptance measurements. An incoming capacitance result answers a narrower question about the delivered lot.",
+            "IEC 60252-2 covers motor-start capacitors within its stated construction and application scope. Naming the standard is not evidence that the offered model has been tested or certified. Obtain the applicable report and any required certification for the exact construction; a changed terminal or case needs a documented basis for retaining the earlier coverage."
+          ],
+          "citations": [
+            {
+              "paragraph": 1,
+              "label": "IEC 60252-2 public scope",
+              "href": "https://webstore.iec.ch/en/publication/1157"
+            }
+          ],
+          "tables": [
+            {
+              "caption": "What each approval can establish",
+              "headers": [
+                "Record",
+                "Coverage",
+                "Still required"
+              ],
+              "rows": [
+                [
+                  "Sample report",
+                  "Identified submitted pieces and agreed fit or measurements",
+                  "Production-lot acceptance"
+                ],
+                [
+                  "Lot report",
+                  "Named batch and its agreed sampling and tests",
+                  "Design endurance evidence"
+                ],
+                [
+                  "Endurance report",
+                  "Tested construction and defined starting conditions",
+                  "Fit and lot conformity of the supplied build"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "production-dates",
+          "heading": "Name the production trigger before reserving service stock",
+          "paragraphs": [
+            "If production requires both sample acceptance and cleared payment, count from the later event. For example dates, acceptance on 3 March and payment on 7 March give a 7 March start. State working or calendar days and whether material preparation, labels and tooling are included. An unapproved connector keeps the associated line conditional.",
+            "Production completion, inspection release, packing, carrier handover and arrival are separate milestones. Keep them against the accepted configuration so a maintenance planner does not reserve stock that is still awaiting a fitted sample or a lot report."
+          ]
+        },
+        {
+          "id": "storage-and-issue",
+          "heading": "Separate physical stock from stock available to issue",
+          "paragraphs": [
+            "Motor start capacitor storage conditions belong to the exact model: temperature, humidity, packaging, handling, permitted storage period and any review or retest instructions. Record whether the time limit begins at manufacture, packing or another defined event. A receipt date cannot substitute for a manufacturing date when the instructions use the latter.",
+            "Consider an illustrative stock balance of 240 accepted pieces, split equally between lots A and B. After a warehouse move, A has complete records within its model limits. B has a gap that triggers review under the agreed plan. There are 240 pieces physically present, but only A’s 120 pieces are available for issue.",
+            "Issuing 96 from A leaves 24 available and 120 held: 144 physically remaining. Lot B becomes available only after the authorized reviewer accepts its disposition and any required results under the manufacturer’s instructions. The original receiving pass does not resolve the later storage gap.",
+            "When a depot breaks a carton into individual spares, preserve the lot and date reference on the issued units or their controlled records. Carry the approved storage instructions through transfers. Record cleared quantities and remaining holds separately after a partial reinspection, so the next service order reserves only usable stock."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "washing-machine-capacitor-harness-fit-and-bulk-order",
+      "defaultSeries": "CBB60",
+      "category": "Prepare your RFQ",
+      "title": "Washing machine capacitor sample approval: harness, mounting and movement",
+      "seoTitle": "Washing Machine Capacitor Sample Approval for Bulk Orders",
+      "summary": "Approve a washer capacitor with its actual connector, mount and moving-tub clearance. Link the fitted sample and electrical results to the bulk-order drawing.",
+      "answer": "Washing machine capacitor sample approval should cover the part installed in the production cabinet, with the actual bracket, harness clips, connector, hoses and panels. Retain the specified electrical ratings and map the internal nodes to the appliance wiring. The shortest lead must reach at the farthest permitted tub position; the longest must stay clear at the nearest. Keep the sample ID and drawing revision with both the fit record and electrical test results before releasing a bulk order.",
+      "sources": [
+        {
+          "label": "Maytag MVWP585GW0 parts list, W11655281 Rev. A",
+          "href": "https://www.maytag.com/content/dam/global/documents/202212/repair-parts-list-w11655281-reva.pdf"
+        },
+        {
+          "label": "HAN XING washing machine capacitor samples",
+          "href": "/products/washing-machine-capacitors/"
+        },
+        {
+          "label": "HAN XING inspection and manufacturing",
+          "href": "/factory/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Quote the washer capacitor as it will be fitted",
+        "note": "Send the washer and motor references, approved ratings, terminal map, mounting and harness drawings, and quantities by configuration.",
+        "label": "Request a washer capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Identify wash and spin capacitor requirements",
+          "href": "/resources/washing-machine-motor-capacitor-selection/"
+        },
+        {
+          "label": "Dimensions, terminals and mounting",
+          "href": "/resources/dimensions-terminals-mounting/"
+        },
+        {
+          "label": "Washing machine capacitors",
+          "href": "/products/washing-machine-capacitors/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 18,
+      "buyerCardTitle": "Washer capacitor fit and sample approval",
+      "publishedAt": "2026-12-06"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "define-the-assembly",
+          "heading": "Identify the washer, motor and supplied assembly",
+          "paragraphs": [
+            "Start with the appliance model and serial range. Maytag’s W11655281 Rev. A parts list for MVWP585GW0 identifies motor run capacitor W10625042 and drive motor W10850134 as separate items. These references establish which listed components to investigate; the capacitor’s current service availability and any supersession still belong to the appliance parts lookup.",
+            "For an engineer-approved component purchase, add the required µF, tolerance, VAC, frequency, duty and temperature basis to the cabinet and harness revisions. A parts number alone will not define the proposed connector or mount. List the bracket, fastener, plug and sleeve included in the supplier’s price so the sample represents what will arrive.",
+            "Our photographed CBB60A washer samples include 28 µF and 28 + 14 µF configurations marked 250 VAC and ±5%. Those are different electrical assemblies. They illustrate available sample formats, not universal values for Maytag or other washers. Use the appliance requirement to select each section and its connections."
+          ],
+          "citations": [
+            {
+              "paragraph": 0,
+              "label": "Maytag parts list, page 9",
+              "href": "https://www.maytag.com/content/dam/global/documents/202212/repair-parts-list-w11655281-reva.pdf#page=9"
+            }
+          ],
+          "links": [
+            {
+              "label": "View the CBB60A sample labels",
+              "href": "/products/washing-machine-capacitors/"
+            }
+          ]
+        },
+        {
+          "id": "terminal-node-map",
+          "heading": "Four terminals do not necessarily mean four nodes",
+          "paragraphs": [
+            "A washing machine capacitor with four terminals can have paired blades on two electrical nodes. A multi-section design can use a different arrangement, with or without a shared node. The exact component drawing must identify the endpoints and capacitance of each section. Terminal count and wire colour do not establish that map.",
+            "Put the latch and cavity numbers on a mating-face drawing. A view from the wire-entry side can reverse left and right. Match the harness paths to the component nodes before approving the connection. An isolated continuity fixture can establish the populated harness paths using the agreed method; capacitance needs its own measurement procedure."
+          ]
+        },
+        {
+          "id": "mount-and-connected-outline",
+          "heading": "Measure the mount and connected outline together",
+          "paragraphs": [
+            "For a washing machine capacitor mounting stud, record thread diameter, pitch, usable length and the bracket stack. The washer and nut consume part of the projecting thread. The opposite side of the bracket also needs room for the remaining stud. A cylinder held by a band needs its defined clamping zone and protection against rotation.",
+            "Cases with mounting ears or clips use different fixing geometry. Compare maximum dimensions, slot or hole positions, connector orientation and the approved removal movement. A shorter body with a side-exit lead can still put the harness closer to a hose or suspension member. Review the complete outline with the production guard and panel fitted."
+          ]
+        },
+        {
+          "id": "moving-tub-clearance",
+          "heading": "A lead loop can clear at rest and interfere during movement",
+          "paragraphs": [
+            "Define finished lead length between two drawing references, such as case exit and connector mating face, with its tolerance. Identify which clips move with the drive and which remain fixed to the cabinet. Evaluate the shortest allowed lead at the farthest tub position and the longest at the closest position. Keep the specified sleeves and hose routing present.",
+            "For a hypothetical geometry, the tub is 37 mm from a fixed mounting plane at rest and 24 mm away at its nearest permitted position. A lead loop projecting 28 mm leaves 9 mm at rest but interferes by 4 mm at the nearest position. Reducing the approved projection to 18 mm would leave 6 mm there. The appliance specification decides whether that clearance is adequate.",
+            "This is a dimensional example, not a test result or a universal washer clearance. An equipment engineer must define the required movement, loads and acceptance limits. Fit work starts with power isolated and the capacitor discharged according to the appliance service procedure. Required powered trials use the authorized procedure and fitted protections."
+          ]
+        },
+        {
+          "id": "sample-and-lot-release",
+          "heading": "Link the fitted sample to the acceptance results",
+          "paragraphs": [
+            "Washing machine capacitor acceptance testing needs the sample ID, orderable model and drawing revision on the report. Record actual readings, methods, conditions and limits for capacitance and any specified insulation or withstand test. State whether the connector, leads and sleeve were included. The fit record identifies the cabinet, hardware, panel and hose versions used.",
+            "A signed sample establishes the reviewed build. The production lot still needs its agreed sampling, results and traceability. If a sleeve, crimp, clip or case changes, review the affected electrical or fit requirements against the new revision. Keep conforming and held quantities identifiable so receiving can release only the covered stock."
+          ]
+        },
+        {
+          "id": "comparable-quotes",
+          "heading": "Compare the same finished assembly at the same destination",
+          "paragraphs": [
+            "A washer capacitor quotation should identify the complete supplied build and quantity per model. Price the bare and connector-equipped versions separately. Show first-order sample, tooling or additional test charges alongside recurring unit, packing and inspection costs. Use one currency basis and the same named receiving point when adding the freight and import costs the buyer still pays.",
+            "HAN XING’s 5,000-piece mixed-model minimum does not settle every configuration’s accepted quantity or setup cost. Put the approved sample and drawing reference on the corresponding purchase line, with the required lot documents. A later quote can then reproduce the assembly your production team actually accepted."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "motor-capacitor-terminals-wire-leads-and-connector-compatibility",
+      "defaultSeries": "CBB61",
+      "category": "Compare & select",
+      "title": "Motor capacitor connectors: blades, pin maps and finished lead lengths",
+      "seoTitle": "Motor Capacitor Connector Compatibility and Lead Length",
+      "summary": "Match blade geometry, receptacles, circuit nodes and pin views. Define finished lead length and the correct crimp contact before approving a capacitor harness.",
+      "answer": "Motor capacitor connector compatibility requires both the original circuit mapping and a fully seated, retained physical connection. Individual receptacles need the specified blade width, thickness, insertion and retention geometry. A multiway plug also needs the correct housing, contact parts and cavity view. Define custom leads by finished length between named references. Approve the connection using the actual mating components and routed harness; matching pitch or wire count alone cannot establish compatibility.",
+      "sources": [
+        {
+          "label": "Molex 39-01-2040 housing drawing",
+          "href": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/555/5557/039012040_sd.pdf"
+        },
+        {
+          "label": "Molex 39-00-0039 crimp contact drawing",
+          "href": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/555/5556/039000039_sd.pdf?inline="
+        },
+        {
+          "label": "Oriental Motor HM-9447-3E connection instructions",
+          "href": "https://www.orientalmotor.com/products/pdfs/opmanuals/HM-9447-3E.pdf#page=21"
+        },
+        {
+          "label": "HAN XING OEM interfaces",
+          "href": "/oem/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Review the capacitor against your retained harness",
+        "note": "Send capacitor and mating part numbers, terminal-node and cavity maps, blade dimensions, finished lead references and the equipment fit limits.",
+        "label": "Request a connection review",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "CBB61 wire leads and blade-terminal formats",
+          "href": "/resources/cbb61-wire-leads-blade-terminals/"
+        },
+        {
+          "label": "Single-run and dual-run electrical groups",
+          "href": "/resources/single-vs-dual-run-capacitors/"
+        },
+        {
+          "label": "Set the complete OEM specification",
+          "href": "/resources/oem-motor-capacitor-specification/"
+        },
+        {
+          "label": "CBB61 fan capacitors",
+          "href": "/products/cbb61-fan-capacitor/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 23,
+      "buyerCardTitle": "Connector compatibility and lead design",
+      "publishedAt": "2026-12-07"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "retained-mating-part",
+          "heading": "Identify the mating part already on the machine",
+          "paragraphs": [
+            "Start with the retained harness part number. A loose push-on receptacle engages one blade; a housing locates several contacts in a fixed pattern. Record the contact and housing separately, together with any boot or secondary lock. Colour and an approximate pitch are insufficient to select the mate.",
+            "Molex’s 39-01-2040 Mini-Fit Jr. housing drawing identifies a four-circuit configuration with 4.20 mm nominal pitch and specified mating families. It also requires wire routing that leaves the contacts free to float in their pockets. That drawing illustrates why the housing reference and dressed harness matter alongside pitch; it does not approve the connector for every capacitor installation."
+          ],
+          "citations": [
+            {
+              "paragraph": 1,
+              "label": "Molex housing geometry and routing notes",
+              "href": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/555/5557/039012040_sd.pdf"
+            }
+          ]
+        },
+        {
+          "id": "blade-geometry",
+          "heading": "Match blade width, thickness and retention together",
+          "paragraphs": [
+            "A receptacle needs a blade within its permitted width and thickness, sufficient engagement length and the specified hole or detent geometry. With a rigid plug, blade spacing and orientation must also fall inside the mating drawing. With individual receptacles, leave room for the insulating sleeves and the direction in which each wire must leave.",
+            "Measure motor capacitor terminal spacing from the same datum and distinguish centre-to-centre pitch from outside-edge separation. A sample can mate where two tolerance ranges overlap while other permitted parts fail. In a hypothetical comparison, a connector accepts a blade position of 9.8–10.2 mm, but the capacitor drawing allows 9.6–10.0 mm. The permitted 9.6 mm position is 0.2 mm outside the accepted range.",
+            "Resolve that drawing mismatch before treating the sample as representative of production. Fit both receptacles with the actual boots and wires present. The assembly must allow full seating and normal disconnection without pulling on the conductor or fouling the neighbouring sleeve."
+          ]
+        },
+        {
+          "id": "nodes-and-views",
+          "heading": "Map electrical nodes before counting blades or wires",
+          "paragraphs": [
+            "In Oriental Motor’s HM-9447-3E example, four physical blades form two electrical nodes: A–B are connected internally, as are C–D. The manual specifies FASTON 187 when crimp terminals are used, one lead per individual terminal and the included insulating cap. Those instructions apply to the installation described in that manual.",
+            "A conventional dual-run capacitor has another arrangement: two capacitance sections sharing a common node, commonly marked C with HERM and FAN. Extra blades on a group do not create extra sections. Motor capacitor terminal group identification should therefore connect each physical contact or cavity to the node, section endpoints and far-end circuit connection on the approved diagram.",
+            "Show the latch, cavity numbering and viewing direction on both connector drawings. A mating-face view and a wire-entry view can appear mirrored. Use the manufacturer’s mating map and a traceable harness drawing to carry the assignments through the assembly. A plug that latches can still contain a reversed wire assignment."
+          ],
+          "citations": [
+            {
+              "paragraph": 0,
+              "label": "Oriental Motor capacitor connections, page 21",
+              "href": "https://www.orientalmotor.com/products/pdfs/opmanuals/HM-9447-3E.pdf#page=21"
+            }
+          ]
+        },
+        {
+          "id": "finished-lead",
+          "heading": "Specify the finished lead, including its termination",
+          "paragraphs": [
+            "When ordering a capacitor with a custom lead length, define the start and end references. Case exit to stripped tip, crimp shoulder and connector mating face are different dimensions. State tolerance and whether measurement uses a gently straightened, unloaded lead or the installed route. The supplier derives raw cut length from the finished requirement.",
+            "Identify conductor gauge, insulation diameter, exit direction, sleeve and end processing. For a crimped assembly, give the contact, housing and lock part numbers. A terminal suitable for one conductor is not automatically suitable for a splice or double crimp, even where the two wires belong to the same circuit node.",
+            "The Molex drawing lists 39-00-0039 for a single 18–24 AWG wire and 1.30–3.10 mm insulation diameter. Its 39-00-0059 entry includes a 22+22 AWG two-wire option. These examples demonstrate the need to select the exact contact and documented conductor combination under the maker’s application requirements; they are not permission to double-crimp the single-wire part."
+          ],
+          "citations": [
+            {
+              "paragraph": 2,
+              "label": "Molex contact and wire-range table, sheet 2",
+              "href": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/555/5556/039000039_sd.pdf?inline=#page=2"
+            }
+          ]
+        },
+        {
+          "id": "sample-connection-approval",
+          "heading": "Verify the three different retention joints",
+          "paragraphs": [
+            "Wire-to-contact pull strength, contact retention inside the housing and latch retention between mating housings are different tests. Apply the specified method and limit to each required joint. Include the intended secondary lock and routed wire bundle. A successful crimp pull test cannot establish that the contact will stay seated when the plug is inserted.",
+            "Qualified personnel establish isolation and safe discharge before continuity or capacitance measurements under the equipment procedure. Link the node map, full seating, release access and specified electrical results to the same sample and drawing revisions. If a later revision moves a cavity or changes the contact, review the affected tests before releasing that variant for production."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "dual-run-capacitor-bulk-approval-testing",
+      "defaultSeries": "CBB65",
+      "category": "Prepare your RFQ",
+      "title": "Dual-run capacitor sample approval: fitted clearance and two test results",
+      "seoTitle": "Dual Run Capacitor Sample and Bulk Order Approval",
+      "summary": "Approve both capacitance sections and the complete fitted can. Compare round and oval cases, protection clearance, lot reports and per-model production timing.",
+      "answer": "Approve a dual-run capacitor OEM sample against its complete fitted drawing and a separate capacitance result for each section. The can, clamp, seated connectors and closed cover must fit, including any movement required by the specified protective mechanism. A passing larger section cannot clear a discrepancy on the smaller one. Retain the sample, drawing, rated-condition evidence and agreed test plan before setting the production start for that exact capacitance pair.",
+      "sources": [
+        {
+          "label": "HAN XING CBB65 configurations and label samples",
+          "href": "/products/cbb65-air-conditioner-capacitor/"
+        },
+        {
+          "label": "IEC 60252-1 scope",
+          "href": "https://webstore.iec.ch/en/publication/1154"
+        },
+        {
+          "label": "Model inspection and manufacturing records",
+          "href": "/factory/"
+        },
+        {
+          "label": "Written quotation and delivery terms",
+          "href": "/terms/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Quote the approved capacitance pair and fitted can",
+        "note": "Send both values and tolerances, VAC, terminal layout, bracket and closed-cover dimensions, required reports and quantity.",
+        "label": "Request a dual-run capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Select the two run-capacitor sections",
+          "href": "/resources/single-vs-dual-run-capacitors/"
+        },
+        {
+          "label": "Read capacitance results and tolerance",
+          "href": "/resources/motor-capacitor-tolerance-test-results/"
+        },
+        {
+          "label": "Temperature markings on a CBB65",
+          "href": "/resources/cbb65-capacitor-temperature-ratings/"
+        },
+        {
+          "label": "CBB65 motor run capacitors",
+          "href": "/products/cbb65-air-conditioner-capacitor/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 21,
+      "buyerCardTitle": "Dual-run samples and lot approval",
+      "publishedAt": "2026-12-07"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "one-line-per-build",
+          "heading": "Keep the capacitance pair and case on one quote line",
+          "paragraphs": [
+            "A paired-capacitance quote needs both nominal µF values and tolerances, rated AC voltage, frequency, terminal assignment and the equipment reference. Add the exact case, fixing, drawing revision and quantity. If either a round or oval can is acceptable, price each proposed model separately so the bracket and cover work remain visible.",
+            "Our photographed P034 dual-run sample reads 50+5 µF, ±5%, 450 VAC and 50/60 Hz. Those markings describe that sample. The offered ordering code and its model drawing establish the production configuration. The published series range does not establish that every capacitance pair is available in both shapes.",
+            "HAN XING’s standard order minimum is 5,000 capacitors across mixed models. The accepted quantity for each pair, any additional configuration requirement and the supplied mounting hardware belong in the written offer. An electrically suitable can that requires an unpriced bracket change is a different purchase."
+          ]
+        },
+        {
+          "id": "case-and-cover-clearance",
+          "heading": "Approve the installed envelope from a common support face",
+          "paragraphs": [
+            "A dual-run capacitor mechanical drawing should locate the maximum case and clamp, terminal arrangement, seated boots and nearest inside cover surface from the same datum. Include the room needed to insert and remove the connectors. A lid rib or wire anchor can control the gap even where the main cover surface appears clear.",
+            "For an assumed pocket measuring at least 52 × 78 mm, a round candidate measuring 54 mm at the controlling plane exceeds the narrow side by 2 mm. An oval candidate limited to 49 × 76 mm leaves total dimensional allowances of 3 mm and 2 mm in that plane. Its clamp, seam and projections still need to remain inside the approved envelope.",
+            "Where a pressure-operated interrupter requires movement, use the quoted model’s specified moving surface, direction and free space. In a hypothetical design requiring 8 mm above its highest moving point, a 90 mm fitted height under a 97 mm cover leaves only 7 mm. Fit remains open. A revised arrangement at 87 mm leaves 10 mm, subject to the full movement path and other clearances."
+          ]
+        },
+        {
+          "id": "rated-evidence",
+          "heading": "Read temperature, life and protection as separate requirements",
+          "paragraphs": [
+            "The CBB65 climatic marking 40/85/21 describes a −40 °C lower category temperature, +85 °C upper category temperature and a 21-day damp-heat test category. It does not specify operating life. Read the model’s operation class or endurance evidence with its voltage, frequency, temperature basis and duty.",
+            "Self-healing describes local fault clearing in metallized film. Protection against a major fault in the complete can is a separate design requirement. If the purchase requires a declared safety class or certification, the document must cover the exact dual-run construction and rating. IEC 60252-1 provides the relevant scope; its name alone is not model approval.",
+            "Measure installed temperature at the point named in the model documentation, under the agreed equipment duty with normal airflow and the enclosure closed. Record whether both sections were operating. An outdoor weather reading or a cold bench measurement does not describe that installation."
+          ]
+        },
+        {
+          "id": "two-results-per-unit",
+          "heading": "Keep two capacitance results for each inspected unit",
+          "paragraphs": [
+            "A dual-run capacitor inspection report should identify the sample or lot, model and revision, measured terminal pair, nominal value, tolerance and reading for each section. Retain the measurement method, frequency, conditioning and agreed decision rule. Keep the two results paired by specimen so a good small section from another unit cannot resolve a discrepancy on this one.",
+            "The following readings are hypothetical, not factory test results. For 50+5 µF at ±5% per section, 50.80 µF lies within the larger section’s band. The 4.68 µF reading is 0.07 µF below the smaller section’s lower limit. Hold electrical approval while the agreed treatment of measurement uncertainty or retesting resolves the discrepancy. A passing large section does not release the complete sample."
+          ],
+          "tables": [
+            {
+              "caption": "Calculated tolerance bands and illustrative readings",
+              "headers": [
+                "Section",
+                "Allowed band",
+                "Example reading"
+              ],
+              "rows": [
+                [
+                  "50 µF ±5%",
+                  "47.50–52.50 µF",
+                  "50.80 µF"
+                ],
+                [
+                  "5 µF ±5%",
+                  "4.75–5.25 µF",
+                  "4.68 µF"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lot-and-dates",
+          "heading": "Release the production lot separately from the sample",
+          "paragraphs": [
+            "The sample decision covers the submitted configuration. The shipment needs its own agreed inspection scope and lot traceability. Insulation resistance, dielectric withstand and dissipation factor have their own results where specified. The approved procedure identifies test points, limits and safe discharge before handling.",
+            "Dual-run capacitor order lead time runs from the event named in the offer, such as accepted sample, artwork or payment. List the report due date and handover milestone for each pair. A mixed order should state whether an approved line can proceed separately while another waits for a bracket revision. Keep the accepted sample and drawing references on the purchase line used for every later lot."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "oem-motor-capacitor-specification",
+      "defaultSeries": "unknown",
+      "category": "Prepare your RFQ",
+      "title": "OEM motor capacitor specifications: standard part or custom build?",
+      "seoTitle": "OEM Motor Capacitor Specification and Feasibility",
+      "summary": "Define duty, electrical ratings, fitted space and connections together. Compare a released capacitor, a configured variant and a custom build before tooling.",
+      "answer": "An OEM motor capacitor specification should define the duty, electrical ratings, complete installed envelope and connection interface for one equipment configuration. First look for a released supplier model that meets them together. Separate fixed equipment limits from preferences so an unnecessary finish or case change does not force new tooling. Where a change is needed, the feasibility reply should identify the base model, proposed drawing and unresolved qualification work before samples or production are authorized.",
+      "sources": [
+        {
+          "label": "HAN XING OEM configurations and ordering",
+          "href": "/oem/"
+        },
+        {
+          "label": "HAN XING CBB61 product and sample ratings",
+          "href": "/products/cbb61-fan-capacitor/"
+        },
+        {
+          "label": "IEC 60252-1 public scope",
+          "href": "https://webstore.iec.ch/en/publication/1154"
+        },
+        {
+          "label": "IEC 60252-2 public scope",
+          "href": "https://webstore.iec.ch/en/publication/1157"
+        }
+      ],
+      "inquiry": {
+        "heading": "Send the limits that define your OEM part",
+        "note": "Include the circuit duty, rating targets, dimensioned installation and mating drawings, first-order quantity, repeat forecast and destination.",
+        "label": "Request an OEM feasibility review",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Control changes after a model is approved",
+          "href": "/resources/motor-capacitor-engineering-change-approval/"
+        },
+        {
+          "label": "Connector compatibility and finished leads",
+          "href": "/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/"
+        },
+        {
+          "label": "Private-label marking and sample approval",
+          "href": "/resources/oem-capacitor-sample-approval/"
+        },
+        {
+          "label": "Run and start capacitor products",
+          "href": "/products/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 20,
+      "buyerCardTitle": "OEM specifications and feasibility",
+      "publishedAt": "2026-12-07"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "fixed-limits-and-preferences",
+          "heading": "Separate equipment limits from preferences",
+          "paragraphs": [
+            "The motor defines the electrical requirement. The cabinet and bracket define the space. The released harness defines the mating connection. One orderable model has to satisfy all three at the same time. Two family sheets that separately cover the voltage and case size do not establish that the combination is available.",
+            "Mark the released connector and maximum case dimensions as fixed where the equipment requires them. Keep a cosmetic preference open if the material, marking and assembly requirements allow it. A custom motor capacitor manufacturer can then distinguish an existing solution from a change that adds drawing review, samples or tooling."
+          ],
+          "tables": [
+            {
+              "caption": "Choose the review that matches the change",
+              "headers": [
+                "Proposed build",
+                "Approval basis"
+              ],
+              "rows": [
+                [
+                  "Released model meets the complete requirement",
+                  "Exact ordering code, current drawing and model documents"
+                ],
+                [
+                  "Existing construction with revised branding or packing",
+                  "Permitted markings, artwork and complete packed sample"
+                ],
+                [
+                  "Revised lead, plug or fixing",
+                  "Interface drawing and affected fit or electrical verification"
+                ],
+                [
+                  "Changed rating or housing",
+                  "Combined design feasibility and applicable qualification"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "combined-electrical-rating",
+          "heading": "Put the rating and its conditions on one model specification",
+          "paragraphs": [
+            "State nominal µF or the required range, tolerance, measurement conditions, rated AC voltage and frequency. Identify continuous run duty or a switched start position. For a start capacitor, add the longest energized interval, shortest rest and worst restart sequence. For a dual-run part, retain the two values and their terminal assignments separately.",
+            "The photographed 5 µF CBB61 sample is marked ±5%, giving a calculated band of 4.75–5.25 µF under the specified measurement conditions. A request for tighter tolerance needs the required limit and its equipment reason. The feasibility decision must cover the selected capacitance, voltage, case and production measurement together; the sample photograph does not establish a custom rating.",
+            "IEC 60252-1 and IEC 60252-2 have different scopes, with the latter addressing motor-start capacitors. Identify the applicable edition and the evidence required for the proposed construction. A standard reference on a drawing does not itself establish that a model is certified."
+          ]
+        },
+        {
+          "id": "installed-conditions",
+          "heading": "Describe conditions at the capacitor position",
+          "paragraphs": [
+            "Give the expected temperature range and the operating state that produces it. Air outside the machine can be cooler than the space beside the motor. The model documentation should identify whether its limit applies to case temperature or local air and where that temperature is measured.",
+            "State humidity, condensation or exposure requirements where relevant to the installation. Keep operating limits, storage limits and requested endurance evidence distinct. If a smaller case or changed position alters thermal conditions, the earlier model documents need a stated basis before they can support the revised build."
+          ]
+        },
+        {
+          "id": "outline-and-interface",
+          "heading": "Use common datums for the equipment, capacitor and harness",
+          "paragraphs": [
+            "Dimension the complete fitted envelope from the bracket seat. Include the maximum body, stud and fastening stack, seated connector, lead bend and room for installation tools. A matching body height can hide interference below the bracket or above the terminal. The closed enclosure and any permitted component movement belong on the equipment view.",
+            "The OEM capacitor connection drawing should map circuit nodes to physical blades, cavities or leads. Show the mating face, latch and pin numbering. Specify finished lead length between named points, its tolerance, exit direction and end processing. Wire cut length and case-exit-to-mating-face length are different dimensions.",
+            "Cite the capacitor, equipment and harness drawing revisions in the feasibility request. Give each permitted interface variant an orderable reference. That prevents two electrically identical parts with different connectors from being booked under one ambiguous stock description."
+          ]
+        },
+        {
+          "id": "tooling-and-schedule",
+          "heading": "Price the first build and the repeat order separately",
+          "paragraphs": [
+            "An OEM motor capacitor feasibility review should return the base model, proposed changes, accepted limits and remaining verification. Then the quotation can separate recurring unit cost from sample preparation, setup and custom motor capacitor tooling cost. Identify who owns a dedicated tool, what a revision costs and what work is already included elsewhere.",
+            "For a hypothetical USD comparison, 6,000 pieces at $0.80 plus a $1,500 crimp fixture total $6,300, or $1.05 per piece. A repeat at the same quantity and unit price totals $4,800 if the fixture charge does not recur. These are calculation inputs, not HAN XING prices. The accepted quantity, tool reuse and recurring charges come from the written offer.",
+            "HAN XING publishes a 5,000-piece total minimum across mixed models, with model quantities agreed in the quote. Keep forecast repeat demand separate from an authorized order. Date drawing review, sample preparation and production from their respective agreed triggers. Approval to prepare a sample is a narrower decision than release of the production quantity."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "water-pump-capacitor-fit-sample-and-wholesale-approval",
+      "defaultSeries": "CBB60",
+      "category": "Prepare your RFQ",
+      "title": "Water pump capacitor sample approval under the production cover",
+      "seoTitle": "Water Pump Capacitor Sample Approval and Fitted Leads",
+      "summary": "Evaluate mounting projection, finished lead tolerance and pressure-switch wiring on a complete pump. Tie sample results and quote contents to the same drawing.",
+      "answer": "Water pump capacitor sample approval should cover the complete assembly with the real mount, fasteners, seated connector, routed wiring and closed covers. Evaluate both ends of each dimensional tolerance. A case that clears the lid can still interfere with the motor casting below its bracket, and a lead that reaches the connector can leave trapped slack. Retain the pump and capacitor drawing revisions with the fitted result and electrical report before authorizing the corresponding production line.",
+      "sources": [
+        {
+          "label": "Grundfos SCALA1 service instructions",
+          "href": "https://api.grundfos.com/literature/Grundfosliterature-6820959.pdf"
+        },
+        {
+          "label": "HAN XING CBB60 photographed samples",
+          "href": "/products/cbb60-motor-run-capacitor/"
+        },
+        {
+          "label": "Pump applications and component requirements",
+          "href": "/applications/pumps-and-water-systems/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Quote the capacitor fitted to your pump",
+        "note": "Send the pump and motor references, approved ratings, bracket and closed-cover drawing, finished lead limits, mating connector and quantities.",
+        "label": "Request a pump capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Choose the pump motor’s electrical rating",
+          "href": "/resources/cbb60-water-pump-capacitor-selection/"
+        },
+        {
+          "label": "CBB60 case and stud dimensions",
+          "href": "/resources/cbb60-capacitor-dimensions-chart/"
+        },
+        {
+          "label": "Review the OEM specification before samples",
+          "href": "/resources/oem-motor-capacitor-specification/"
+        },
+        {
+          "label": "CBB60 motor run capacitors",
+          "href": "/products/cbb60-motor-run-capacitor/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 22,
+      "buyerCardTitle": "Pump capacitor fit and sample approval",
+      "publishedAt": "2026-12-07"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "assembled-pump",
+          "heading": "Use the assembled pump as the fit reference",
+          "paragraphs": [
+            "The fit drawing needs the pump and motor revisions, capacitor position, bracket seat and every nearby feature that limits space. Include internal ribs, screw bosses, cable glands, adjacent wiring and any sealing surface. If the pump has both a terminal-box lid and an outer cover, both belong in the review.",
+            "Grundfos’s SCALA1 service instructions show capacitor 161 retained by a clip beneath control-box cover 164, which is held by six screws. The instructions also show the pressure-switch connection and outer cover 403 with a locking tab. The capacitor spare is selected for the pump’s 230 V or 115 V version. These are service references for SCALA1, not mounting instructions for a HAN XING replacement.",
+            "For an OEM pump build, settle the electrical requirement before sampling the mount. Our P003 CBB60 photograph shows a lead-wire sample with a base stud, marked 25 µF ±5%, 450 VAC and 50/60 Hz. Its model drawing, rather than a family photograph, must establish the dimensions and tolerances of the part offered for your pump."
+          ],
+          "citations": [
+            {
+              "paragraph": 1,
+              "label": "SCALA1 service instructions, pages 8 and 11",
+              "href": "https://api.grundfos.com/literature/Grundfosliterature-6820959.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "id": "both-sides-of-bracket",
+          "heading": "Measure above and below the mounting face",
+          "paragraphs": [
+            "Pump capacitor mounting dimensions should use a datum the supplier and fitter can both locate. Above it, the maximum body and connected terminals must clear the minimum enclosure dimensions. Below it, the stud, washer and nut must clear the nearest casting. Record thread size and usable engagement as well as total projection.",
+            "In a hypothetical assembly, a maximum Ø46 × 71 mm body goes through a 48 mm opening and sits beneath a lid 82 mm from the seating face. That leaves 2 mm of total width allowance and 11 mm axially for the bare body. The connected terminals and lead route still need their own space.",
+            "If the casting is 12 mm below the seat and the complete stud-and-hardware projection is 13 mm, the assembly interferes by 1 mm. Reducing the approved complete projection to 10 mm leaves 2 mm. Any changed nut or washer must still meet the equipment’s thread-engagement and fixing requirements and become part of the accepted drawing."
+          ]
+        },
+        {
+          "id": "lead-tolerance",
+          "heading": "Fit the shortest and longest permitted lead",
+          "paragraphs": [
+            "Specify pump capacitor wire lead length between two defined references, such as case exit and connector mating face. Add the tolerance, exit direction, insulation, terminal or plug and sleeve. A raw wire cut length is not the finished assembly length. Fit the actual boot and connector so the lid can close without pulling the plug or trapping slack.",
+            "For the assumed pump route below, acceptable finished lengths are 178–188 mm. A 190 ±5 mm drawing permits a maximum 7 mm beyond that window. A proposed 183 ±4 mm stays inside by 1 mm at each end. This supports a revised sample on that route, not a universal lead-length recommendation.",
+            "Retain the production clips and pressure-switch connection where fitted. The lead must reach before closing, remain in its channel afterward and leave sealing faces undisturbed. If closing the lid pulls a neighbouring connector sideways, keep fit approval open and revise the route or termination."
+          ],
+          "tables": [
+            {
+              "caption": "Illustrative finished-lead ranges for one pump route",
+              "headers": [
+                "Drawing",
+                "Permitted range",
+                "Compared with 178–188 mm"
+              ],
+              "rows": [
+                [
+                  "190 ±5 mm",
+                  "185–195 mm",
+                  "Maximum exceeds route by 7 mm"
+                ],
+                [
+                  "183 ±4 mm",
+                  "179–187 mm",
+                  "1 mm inside each limit"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "acceptance-and-lot",
+          "heading": "Keep electrical results and the fitted decision on the same revision",
+          "paragraphs": [
+            "Pump capacitor acceptance testing needs the offered model, drawing revision and sample ID, with actual readings, conditions and limits for the specified tests. Capacitance, insulation resistance and voltage withstand have separate methods. Qualified personnel use the authorized isolation and discharge procedure before fitting or handling a tested capacitor.",
+            "The pump team records mount retention, connector seating, lead routing, minimum gaps and cover closure. Pressure-control or enclosure tests required by the equipment plan use the specified assembly and operating procedure. Keep the approved sample as a reference. The first production lot still needs its own inspection results and lot identification."
+          ]
+        },
+        {
+          "id": "pump-quote",
+          "heading": "Compare the supplied connector and hardware in the price",
+          "paragraphs": [
+            "Pump capacitor quotation requirements should identify the part and revision, quantity, supplied hardware, finished connection, packaging, reports and delivery point. A plain-lead part and a plug-equipped part leave different work for the assembly line. Separate recurring charges from samples, setup and additional testing.",
+            "Using hypothetical USD prices, 5,000 pieces at $1.20 plus a $300 test charge total $6,300. An offer at $1.15 plus $0.10 per connector and the same test charge totals $6,550. The lower headline price costs $250 more for the supplied assembly. Compare freight and import costs to the same destination before selecting an offer."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "fan-blower-capacitor-harness-fit-and-bulk-approval",
+      "defaultSeries": "CBB61",
+      "category": "Prepare your RFQ",
+      "title": "Approving a fan capacitor sample in the finished blower",
+      "seoTitle": "Fan Motor Capacitor OEM Sample and Bulk Approval",
+      "summary": "Evaluate connected clearance, finished leads and boot temperature in the production blower. Keep fitted trials and electrical results with each quoted build.",
+      "answer": "A fan motor capacitor OEM sample is ready for approval when its connected outline fits the production blower, the connector can be fitted and released in the allowed service position, and each component stays within its documented temperature limit. Use the actual bracket, harness, boot and closed access panel for the trial. Keep the electrical report and installed results under the same sample and drawing revision, then order that configuration by its own part reference.",
+      "sources": [
+        {
+          "label": "TE Connectivity FASTON interfaces and temperature distinctions",
+          "href": "https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf"
+        },
+        {
+          "label": "HAN XING fan and blower applications",
+          "href": "/applications/fans-and-ventilation/"
+        },
+        {
+          "label": "HAN XING OEM configuration review",
+          "href": "/oem/"
+        },
+        {
+          "label": "HAN XING model and inspection records",
+          "href": "/factory/#model-records"
+        },
+        {
+          "label": "HAN XING quotation terms",
+          "href": "/terms/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Quote the capacitor and connection your blower uses",
+        "note": "Send motor and equipment references, mounting and mating drawings, required reports, quantity per build and destination.",
+        "label": "Request a fan capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Select the electrical rating for a fan motor",
+          "href": "/resources/fan-blower-motor-capacitor-selection/"
+        },
+        {
+          "label": "CBB61 wire leads and blade terminals",
+          "href": "/resources/cbb61-wire-leads-blade-terminals/"
+        },
+        {
+          "label": "CBB61 capacitor samples and ratings",
+          "href": "/products/cbb61-fan-capacitor/"
+        },
+        {
+          "label": "CBB60 motor run capacitors",
+          "href": "/products/cbb60-motor-run-capacitor/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 25,
+      "buyerCardTitle": "Fan and blower sample approval",
+      "publishedAt": "2026-12-08"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "assembly-being-ordered",
+          "heading": "Define what arrives at the assembly station",
+          "paragraphs": [
+            "The equipment parts list establishes whether the service item is a capacitor, a capacitor with leads or a larger harness assembly. Retain equipment and motor references, drawing revision and any serial-dependent parts information. An original service assembly is sourced through its parts channel; an independently specified OEM capacitor needs its own approved component drawing.",
+            "For a component purchase, rectangular CBB61 and cylindrical CBB60 formats are candidates only where they meet the motor’s approved specification. A body-format change also changes the mounting features and connected envelope. The quotation should state whether the proposed build includes the specified leads, receptacles, boot and fixing hardware."
+          ]
+        },
+        {
+          "id": "blower-and-panel-clearance",
+          "heading": "Fit the sample with the blower and panel in place",
+          "paragraphs": [
+            "Fan capacitor mounting clearance includes the case, tabs or bracket, fasteners, seated connector and wire bend. Measure from the defined mounting surface to the access panel, blower frame and nearest restraint. The real blower must be present because its carrier or scroll can obstruct the approach even when the body itself clears.",
+            "Mechanical work is performed by qualified personnel on an isolated, locked-off unit. Discharge any fitted capacitor by the maker’s method and verify zero voltage before handling it. Trial the permitted assembly sequence, including full connector seating and release. Record any operations required before the blower carrier is finally installed.",
+            "Where a fixed capacitor connects to a removable carrier, the lead route must accommodate the movement the equipment drawing permits. Identify the clips on both sides and the final restrained route. A loop that reaches the motor on the bench still needs to stay clear of the scroll, panel edge and screws in the cabinet."
+          ]
+        },
+        {
+          "id": "mating-interface-and-leads",
+          "heading": "Specify tab thickness and finished lead length",
+          "paragraphs": [
+            "TE’s FASTON guide lists 1742883-1 for a 4.75 × 0.81 mm tab and 1742841-1 for a 4.75 × 0.51 mm tab. The width matches; the thickness does not. Fan capacitor blade terminals need the approved receptacle reference as well as blade width, thickness, spacing and orientation.",
+            "A fan capacitor lead length specification names its measurement endpoints, such as case exit and connector mating face, and the permitted tolerance. Include wire insulation, exit direction, sleeve and clip positions. A plug drawing also needs cavity numbering, mating face, key and latch. Cut-wire length alone does not describe the finished routed harness."
+          ],
+          "citations": [
+            {
+              "paragraph": 0,
+              "label": "TE FASTON mating dimensions",
+              "href": "https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf"
+            }
+          ],
+          "tables": [
+            {
+              "caption": "Assumed fit trial: each revision must clear in both directions",
+              "headers": [
+                "Build",
+                "Panel clearance",
+                "Lateral clearance"
+              ],
+              "rows": [
+                [
+                  "Straight connection",
+                  "38 mm fitted height in 36 mm: 2 mm interference",
+                  "Not approved"
+                ],
+                [
+                  "Proposed flag and boot",
+                  "34 mm fitted height: 2 mm gap",
+                  "22 mm bend in 20 mm: 2 mm interference"
+                ],
+                [
+                  "Flag with revised clip position",
+                  "2 mm gap",
+                  "22 mm bend in 25 mm: 3 mm gap"
+                ]
+              ]
+            }
+          ],
+          "note": "These dimensions are illustrative. Approval still depends on the equipment’s required clearances and permitted assembly and service motions."
+        },
+        {
+          "id": "case-and-boot-temperature",
+          "heading": "Measure the case and termination under production airflow",
+          "paragraphs": [
+            "The capacitor, receptacle, housing and wire insulation can have different temperature limits. TE’s guide distinguishes selected high-temperature metal contacts from their pre-insulated housings. Apply the documented limit for each exact part, at its specified measurement point, rather than assigning one terminal-family value to the entire connection.",
+            "Suppose the case reaches 63 °C against an assumed 70 °C case limit, while a boot reaches 79 °C against its assumed 75 °C limit. The case has 7 °C before its limit; the boot exceeds its limit by 4 °C. These are calculation inputs, not HAN XING ratings or test results. Changing the boot or its position requires another fit review.",
+            "Record the operating mode that produces the maximum at each point. Keep the production cover, mounting contact, airflow and restrained harness in their intended positions. Sensors are installed or moved while isolated. Probe leads must not prop open the panel or pull wiring away from a hot surface, since either changes the configuration being assessed."
+          ]
+        },
+        {
+          "id": "electrical-approval-and-lot",
+          "heading": "Order the configuration supported by the reports",
+          "paragraphs": [
+            "Fan capacitor insulation test requirements come from the selected model and equipment specification. Where required, insulation resistance and dielectric withstand need separate conditions, test points and acceptance criteria. A bare-body test, a plug test and an equipment test cover different interfaces. The report must identify which connection and insulation were present.",
+            "Use one sample ID and drawing revision for the electrical report and installed trial. For a mixed rating fan capacitor order, give each rating, case, termination and lead arrangement its own orderable line. Receiving then compares the first lot’s boot, lead exit and fixing features with the approved build and sampling plan.",
+            "For a fan motor capacitor bulk quote, retain quantity per configuration, included hardware, packing and destination. HAN XING’s published minimum is 5,000 pieces total across mixed models; per-model quantities are agreed in the offer. Compare unit prices plus setup, samples, special testing and transport in the same currency and on the same delivery basis."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "well-pump-control-box-capacitor-fit-and-sample-approval",
+      "defaultSeries": "unknown",
+      "category": "Prepare your RFQ",
+      "title": "Will the capacitor fit your well pump control box?",
+      "seoTitle": "Well Pump Control Box Capacitor Fit and Approval",
+      "summary": "Review the populated panel, connector approach and closing door. Match humidity evidence and sample records, then compare a component with a complete service kit.",
+      "answer": "Approve well pump control box capacitor fit in the exact panel revision, with its clamp, relay, terminal covers and connected harness present. The assembly needs room for connector insertion and door movement as well as its final installed position. Use the selected model’s humidity limits for the conditions inside that box. A component quote and an equipment-maker service kit should be compared by the complete material needed for each repair.",
+      "sources": [
+        {
+          "label": "Xylem CentriPro panel revisions and wiring, pages 30 and 31",
+          "href": "https://www.xylem.com/siteassets/brand/centripro/resources/manual/bmaid.pdf#page=30"
+        },
+        {
+          "label": "TE Connectivity straight and flag FASTON interfaces",
+          "href": "https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf"
+        },
+        {
+          "label": "IEC 60068-2-78: steady damp heat",
+          "href": "https://webstore.iec.ch/en/publication/82357"
+        },
+        {
+          "label": "IEC 60068-2-30: cyclic damp heat",
+          "href": "https://webstore.iec.ch/en/publication/82356"
+        },
+        {
+          "label": "HAN XING quotation and order terms",
+          "href": "/terms/"
+        }
+      ],
+      "inquiry": {
+        "heading": "Send the populated control-box drawing",
+        "note": "Include the box and motor references, panel revision, approved rating, terminal hardware, quantities and destination.",
+        "label": "Request a pump capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Match the capacitor to the well pump and control box",
+          "href": "/resources/well-irrigation-pump-capacitor-control-box/"
+        },
+        {
+          "label": "Read the lot inspection report",
+          "href": "/resources/motor-capacitor-inspection-report-checklist/"
+        },
+        {
+          "label": "Pump capacitor applications",
+          "href": "/applications/pumps-and-water-systems/"
+        },
+        {
+          "label": "Run and start capacitor products",
+          "href": "/products/"
+        }
+      ],
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 24,
+      "buyerCardTitle": "Well pump control-box fit",
+      "publishedAt": "2026-12-08"
+    },
+    "layout": {
+      "sections": [
+        {
+          "id": "populated-panel",
+          "heading": "Begin with the panel that will receive the part",
+          "paragraphs": [
+            "Once the motor and box references have identified the electrical requirement, obtain a drawing of the populated panel. Show the capacitor carrier, clamp, relay, overload, partitions and terminal strip. A body dimension measured on an empty backplate leaves out the parts that obstruct the finished connection.",
+            "CentriPro’s service manual distinguishes quick-disconnect panels built before and after June 2009. It shows changes to relay orientation and capacitor retention. This is a reason to retain the actual panel revision in the stock record; a matching horsepower and supply voltage cannot identify every piece of mounting hardware.",
+            "A qualified technician performs the mechanical trial with the supply isolated and locked off. Any fitted capacitor is discharged by the equipment maker’s procedure and verified at zero volts with a suitable meter before handling or measurement. Keep the relay and its specified orientation in place during the trial."
+          ],
+          "citations": [
+            {
+              "paragraph": 1,
+              "label": "CentriPro control-box repair table",
+              "href": "https://www.xylem.com/siteassets/brand/centripro/resources/manual/bmaid.pdf#page=30"
+            }
+          ]
+        },
+        {
+          "id": "connected-envelope",
+          "heading": "Allow for seating the connector and closing the door",
+          "paragraphs": [
+            "Well pump capacitor terminal connections need a node map and a physical terminal view. The CentriPro PumpSaver example uses a dual-lug capacitor terminal. Where two receptacles share a node, the fitted drawing must include both sleeves and wire bends. Tab count alone does not establish the circuit.",
+            "TE lists straight receptacle 1742198-1 and flag receptacle 1742543-1 for a 6.35 × 0.81 mm mating interface. Their wire exits occupy different space. Specify the approved receptacle, wire range, sleeve and mating direction; equal blade dimensions do not make the connected outlines interchangeable.",
+            "Use the backplate or carrier seat as a common datum. Record the seated envelope, the straight approach needed for full insertion and the path of the door edge. Include the service position allowed by the equipment instructions. A connector that fits only after an unauthorized panel change has not passed the intended installation."
+          ],
+          "citations": [
+            {
+              "paragraph": 1,
+              "label": "TE FASTON dimensions and orientation",
+              "href": "https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf"
+            }
+          ],
+          "tables": [
+            {
+              "caption": "Illustrative control-box clearance calculation",
+              "headers": [
+                "Position or operation",
+                "Dimensions",
+                "Result"
+              ],
+              "rows": [
+                [
+                  "Door fully shut",
+                  "75 mm to door; assembly projects 67 mm",
+                  "8 mm gap"
+                ],
+                [
+                  "Door edge during closure",
+                  "Edge passes at 64 mm; assembly projects 67 mm",
+                  "3 mm interference"
+                ],
+                [
+                  "Connector approach",
+                  "19 mm seated outline + 8 mm travel; 24 mm available",
+                  "27 mm needed; 3 mm short"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "moisture-at-the-part",
+          "heading": "Assess moisture at the terminal area",
+          "paragraphs": [
+            "The example dimensions above are assumptions, not a drawing for a named box. The same distinction applies to environmental evidence: an outdoor enclosure rating describes the enclosure assembly. The well pump capacitor humidity rating and operating limits belong to the particular component and its location inside it.",
+            "IEC 60068-2-78 addresses steady high humidity without condensation. IEC 60068-2-30 uses humidity and temperature cycling that generally produces surface condensation. A report needs the method, edition, specimen and acceptance criteria required for the installation; a non-condensing test does not establish performance with droplets on the terminals.",
+            "Record cool-down as well as running conditions. An assumed backplate temperature of 14 °C against a simultaneous internal dew point of 16 °C places that surface 2 °C below dew point. If the component permits only non-condensing use, the equipment engineer must resolve the moisture controls before approval. Fit sensors with the equipment isolated."
+          ]
+        },
+        {
+          "id": "fitted-sample-record",
+          "heading": "Keep electrical results and the fitted trial under one revision",
+          "paragraphs": [
+            "Well pump capacitor sample testing should identify the sample, model, drawing revision and test date. Each electrical result needs its method, conditions and acceptance limit. The mechanical sheet records the clamp, complete connection, smallest closing clearance and service approach, with photographs of the populated panel.",
+            "Identify whether environmental testing covered a bare capacitor or the proposed terminal assembly. When production uses a different boot, crimp setup or case, review the affected approval. A boot moving 4 mm into a previously approved 4 mm allowance consumes the entire allowance. The first-production record needs the actual lot and fitted measurement."
+          ]
+        },
+        {
+          "id": "component-and-kit-cost",
+          "heading": "Compare the complete material for each repair",
+          "paragraphs": [
+            "Original service kits and superseded service references come through the equipment maker’s parts channel. A bulk component offer should name the approved capacitor revision and say whether terminal insulation, mounting hardware and other specified accessories are included. Keep a complete replacement box on a separate quote line when that is the service decision.",
+            "For well pump capacitor replacement cost, add the capacitor and the separate approved pieces needed per repair, then include agreed setup, inspection and freight charges on a common delivery basis. Divide the delivered material total by the number of complete repairs it supports. Field labor and travel remain separate cost items.",
+            "HAN XING publishes a 5,000-piece total minimum across mixed models, with quantities per model agreed in the offer. Send the box and motor references, approved panel and terminal drawings, acceptance requirements and quantity per configuration. Keep sample preparation, transport and production dates tied to their respective written terms."
+          ]
+        }
+      ],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "motor-run-capacitor-sample-approval-and-ordering",
+      "defaultSeries": "unknown",
+      "category": "Prepare your RFQ",
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 28,
+      "publishedAt": "2026-12-10",
+      "inquiry": {
+        "heading": "Approve the run capacitor before production",
+        "note": "Send the motor reference, ratings, connection drawing, quantities by model and the sample or test items still open.",
+        "label": "Request a motor run capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Continuous-duty motor run capacitor specifications",
+          "href": "/resources/motor-run-capacitor-specifications-oem-approval/"
+        },
+        {
+          "label": "Motor capacitor dimensions and mounting",
+          "href": "/resources/dimensions-terminals-mounting/"
+        },
+        {
+          "label": "Lot inspection reports and acceptance",
+          "href": "/resources/motor-capacitor-inspection-report-checklist/"
+        },
+        {
+          "label": "CBB60, CBB61 and CBB65 run capacitor products",
+          "href": "/products/"
+        }
+      ],
+      "title": "Motor run capacitor bulk order approval from sample to production",
+      "seoTitle": "Motor Run Capacitor Bulk Order and Sample Approval Guide",
+      "summary": "Match motor run capacitor quotes to exact models, fitted connectors, and test reports. See how sample approval and written terms set production timing.",
+      "answer": "Release a motor run capacitor bulk order one line at a time, once that line's exact model, datasheet, drawing, fitted sample and required test reports agree. The sample has to carry the connection you will actually receive, and each report has to use the agreed method and conditions. A receptacle that mates with the blade can still hit the cover or reject your wire insulation, and a low dissipation-factor reading taken at the wrong frequency proves nothing against your limit. You can keep the quote open while those items close. Production on each line starts from the event the quote names for that model.",
+      "sources": [
+        {
+          "label": "HAN XING: OEM order process",
+          "href": "https://www.hanxingcapacitor.com/oem/"
+        },
+        {
+          "label": "HAN XING: Product catalog",
+          "href": "https://www.hanxingcapacitor.com/products/"
+        },
+        {
+          "label": "HAN XING: Buying guide",
+          "href": "https://www.hanxingcapacitor.com/buying-guide/"
+        },
+        {
+          "label": "HAN XING: Manufacturing and quality page",
+          "href": "https://www.hanxingcapacitor.com/factory/"
+        },
+        {
+          "label": "HAN XING: Dimensions and mounting guide",
+          "href": "https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/"
+        },
+        {
+          "label": "TE Connectivity: Straight receptacle 1742883-1",
+          "href": "https://www.te.com/en/product-1742883-1.html"
+        },
+        {
+          "label": "TE Connectivity: Flag receptacle 2238041-1",
+          "href": "https://www.te.com/en/product-2238041-1.html"
+        },
+        {
+          "label": "HAN XING: Inspection report guide",
+          "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/"
+        },
+        {
+          "label": "HAN XING: IEC 60252-1 safety-class guide",
+          "href": "https://www.hanxingcapacitor.com/resources/iec-60252-1-capacitor-safety-classes/"
+        },
+        {
+          "label": "HAN XING: Buyer FAQ",
+          "href": "https://www.hanxingcapacitor.com/faq/"
+        },
+        {
+          "label": "HAN XING: Written order terms",
+          "href": "https://www.hanxingcapacitor.com/terms/"
+        }
+      ],
+      "buyerCardTitle": "Motor run capacitor samples and bulk release"
+    },
+    "layout": {
+      "sections": [],
+      "details": []
     }
   }
 ]

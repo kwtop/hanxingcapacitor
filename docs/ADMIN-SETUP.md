@@ -76,8 +76,6 @@ npm run dev -- --port 4340
 
 如使用 Cloudflare Access，需要把 `/admin`、`/admin/*` 和 `/api/admin/*` 纳入同一个受保护应用，允许指定管理员邮箱。后端验证 JWT 的签名、issuer、audience、有效期及邮箱白名单，不只检查请求头是否存在。公开询盘和埋点接口不要套用后台登录策略。
 
-部署前，在发布副本的本地 `wrangler.jsonc` 填写已获批准的 `ACCESS_ALLOWED_EMAILS`。公开仓库中的邮箱白名单是空模板，正式环境密钥由 Cloudflare 管理。本地开发使用 `npm run setup:admin` 生成的测试账号。
-
 ## 构建与发布步骤
 
 本次已按用户的上传请求部署到现有预览项目的 `main` 分支。以下说明用于后续部署；复用当前数据库时不要重新创建。

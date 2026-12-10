@@ -1,6 +1,6 @@
 # Hanxing independent site
 
-An English and Spanish Astro 7 + React 19 site for HAN XING motor capacitors, with an inquiry and visitor admin backed by Cloudflare Pages Functions and D1.
+An English and Spanish Astro 7 + React 19 site for HAN XING motor capacitors, with a Chinese inquiry and visitor admin backed by Cloudflare Pages Functions and D1.
 
 ## Run locally
 
@@ -11,7 +11,9 @@ npm ci
 npm run dev
 ```
 
-Open the local URL printed by Astro. Use Node.js 22.12 or newer. Run `npm run build:public` to validate and build the English and Spanish public pages.
+Open the local URL printed by Astro. Use Node.js 22.12 or newer. `npm run check` validates Astro/TypeScript. `npm run build:public` validates and builds the English and Spanish public pages without uploading; `npm run build` creates a Node standalone build, served with `npm run start`.
+
+Imported resource articles retain their full Markdown source in `src/content/resource-articles/`. `npm run prepare:articles` regenerates article data before development and builds. `npm run test:markdown` verifies that prose, headings, FAQ, tables and links survive rendering. Each imported article uses 2–4 images, including its cover, with matching English and Spanish structure.
 
 ### Current visual preview
 
@@ -57,9 +59,9 @@ Anonymous activity records contain paths and interaction metadata, not keystroke
 
 ## Publication status
 
-The public and canonical target is `https://www.hanxingcapacitor.com`, as clarified on 2026-11-05. Cloudflare publication is initiated separately from a Git push. The existing Cloudflare Pages project `hanxing-capacitor-preview`, production branch `main`, serves both custom domains and its Pages preview hostname. It retains the existing `hanxing-site` D1 binding. Public pages allow anonymous visitors and crawlers; authenticated admin and inquiry/CSV data remain protected. Pages preview hostnames retain `noindex`.
+The public and canonical target is `https://www.hanxingcapacitor.com`, as clarified on 2026-11-05. Keep changes local until the user explicitly requests publication. Cloudflare publication is initiated separately from a Git push. The existing Cloudflare Pages project `hanxing-capacitor-preview`, production branch `main`, serves both custom domains and its Pages preview hostname. It retains the existing `hanxing-site` D1 binding. Public pages allow anonymous visitors and crawlers; authenticated admin and inquiry/CSV data remain protected. Pages preview hostnames retain `noindex`.
 
-`npm run build:public` checks the project and prepares the public `.cloudflare-site` artifact with matching canonical, sitemap and indexing settings; it does not upload. `npm run deploy:public` additionally runs the isolated local Pages/D1 smoke check, deploys that artifact and the existing `functions/` backend to the production branch, then verifies the live public release, backend health and unauthenticated admin API rejection. `npm run build:cloudflare` remains the low-level exporter; public mode requires `HANXING_PUBLIC_RELEASE=1` and `PUBLIC_SITE_URL=https://www.hanxingcapacitor.com`. Public legal identity, certificates and model records retain their source-evidence boundary.
+`npm run build:public` checks the project and prepares the public `.cloudflare-site` artifact with matching canonical, sitemap and indexing settings; it does not upload. `npm run deploy:public` additionally runs the isolated local Pages/D1 smoke check, deploys that artifact and the existing `functions/` backend to the production branch, then verifies the live public release, backend health and unauthenticated admin API rejection. `npm run build:cloudflare` remains the low-level exporter; public mode requires `HANXING_PUBLIC_RELEASE=1` and `PUBLIC_SITE_URL=https://www.hanxingcapacitor.com`. The ordinary `npm run build` creates the Node standalone artifact. Public legal identity, certificates and model records retain their source-evidence boundary.
 
 The 2026-11-05 production release and live access checks are recorded in [public-release-20261105](docs/public-release-20261105/README.md).
 

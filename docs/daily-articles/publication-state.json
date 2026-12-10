@@ -1,0 +1,1685 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Shanghai",
+  "site": "https://www.hanxingcapacitor.com",
+  "locales": [
+    "en",
+    "es"
+  ],
+  "sourceRoot": "D:/关键词研究汇总/hanxing/文章",
+  "inventoryPath": "docs/daily-articles/source-inventory.json",
+  "selectionLimit": 4,
+  "sourceRevisions": [
+    {
+      "theme": "17 Air Conditioner Capacitors",
+      "sourceId": "17/正文-01-空调按机型交叉查件与额定匹配.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\17 Air Conditioner Capacitors\\正文-01-空调按机型交叉查件与额定匹配.md",
+      "sourceSha256": "f5353f3459b5d14a58aad490993e1fd91a6107feb378b3993e9b1fcccecc5285",
+      "slug": "air-conditioner-capacitor-replacement-by-model",
+      "keywords": [
+        "air conditioner capacitor replacement by model",
+        "air conditioner capacitor part number cross reference",
+        "air conditioner start vs run capacitor",
+        "air conditioner capacitor compressor fan values",
+        "inverter air conditioner motor capacitor compatibility"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/air-conditioner-capacitor-replacement-by-model/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/air-conditioner-capacitor-replacement-by-model/",
+      "status": "published",
+      "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+      "publishedAt": "2026-12-05T02:17:08.838Z",
+      "liveVerified": true
+    },
+    {
+      "theme": "18 Refrigeration Compressor Capacitors",
+      "sourceId": "18/正文-02-冷干机整机与压缩机备件识别.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\18 Refrigeration Compressor Capacitors\\正文-02-冷干机整机与压缩机备件识别.md",
+      "sourceSha256": "0681198bd8513a96d4ed85c2aba79021058cdb9960e15d29c0d471e605ff3568",
+      "slug": "refrigerated-air-dryer-capacitor-replacement",
+      "keywords": [
+        "refrigerated air dryer capacitor replacement",
+        "refrigerated air dryer capacitor",
+        "dryer supply version",
+        "refrigerating compressor capacitor",
+        "condenser fan capacitor"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/refrigerated-air-dryer-capacitor-replacement/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/refrigerated-air-dryer-capacitor-replacement/",
+      "status": "published",
+      "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+      "publishedAt": "2026-12-05T02:17:08.838Z",
+      "liveVerified": true
+    },
+    {
+      "theme": "14 Ceiling Fan Capacitors",
+      "sourceId": "14/正文-01-吊扇的电容分段和电机类型.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\14 Ceiling Fan Capacitors\\正文-01-吊扇的电容分段和电机类型.md",
+      "sourceSha256": "5e39d9666f29b24a8ded24b1ea83957636c94a74993fbc4f60f0cdf65aaf043a",
+      "slug": "ceiling-fan-capacitor-sections-and-harnesses",
+      "keywords": [
+        "ceiling fan capacitors",
+        "ceiling fan capacitor replacement",
+        "ceiling fan capacitor multiple sections",
+        "ceiling fan capacitor 250V vs 450V",
+        "ceiling fan capacitor AC vs DC motor"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+      "status": "published",
+      "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+      "publishedAt": "2026-12-05T02:17:08.838Z",
+      "liveVerified": true
+    },
+    {
+      "theme": "22 Motor Capacitor Safety and Life Classes",
+      "sourceId": "22/正文-02-持续运行寿命等级与保修条件.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\22 Motor Capacitor Safety and Life Classes\\正文-02-持续运行寿命等级与保修条件.md",
+      "sourceSha256": "e864b1f640753a74cf2e0efe4bee6f2425f896617d4e58c796ed1d2f03231fab",
+      "slug": "motor-capacitor-life-class-and-reliability-specification",
+      "keywords": [
+        "motor capacitor life class selection",
+        "motor capacitor life at rated voltage",
+        "motor capacitor endurance test documentation",
+        "motor capacitor climatic category 40/85/21",
+        "motor capacitor design life vs warranty"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "status": "published",
+      "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+      "publishedAt": "2026-12-05T02:17:08.838Z",
+      "liveVerified": true
+    },
+    {
+      "theme": "19 Motor Capacitor Replacement",
+      "sourceId": "19/正文-02-停产和模糊标签替换件采购.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\19 Motor Capacitor Replacement\\正文-02-停产和模糊标签替换件采购.md",
+      "sourceSha256": "9077a256c786e12ec5d5c3ff18851c1aa28e047149700c40e0986c41f6e577dd",
+      "slug": "obsolete-motor-capacitor-cross-reference-and-approval",
+      "keywords": [
+        "obsolete motor capacitor replacement",
+        "motor capacitor cross reference",
+        "replacement motor capacitor datasheet",
+        "motor capacitor equivalent part number",
+        "motor capacitor replacement by motor model"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+      "status": "published",
+      "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+      "publishedAt": "2026-12-06T02:11:09.014Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "08 Private Label Motor Capacitors",
+      "sourceId": "08/正文-02-贴牌包装 起订量与复购.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\08 Private Label Motor Capacitors\\正文-02-贴牌包装 起订量与复购.md",
+      "sourceSha256": "df0a36775a126516cc69fb13e52517c8138b01512fabccebb2b3993a42c5d612",
+      "slug": "private-label-capacitor-packaging-repeat-orders",
+      "keywords": [
+        "branded motor capacitor packaging",
+        "motor capacitor retail box customization",
+        "private label capacitor minimum order",
+        "motor capacitor terminal protective packaging",
+        "private label capacitor repeat order consistency"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/private-label-capacitor-packaging-repeat-orders/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/private-label-capacitor-packaging-repeat-orders/",
+      "status": "published",
+      "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+      "publishedAt": "2026-12-06T02:11:09.014Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "10 Motor Start Capacitors",
+      "sourceId": "10/正文-02-启动电容的批采检验与储存.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\10 Motor Start Capacitors\\正文-02-启动电容的批采检验与储存.md",
+      "sourceSha256": "31287ec424b1e807a5ff7b69cec44bb724ea217a549ff145f8f97c6195b5ad0d",
+      "slug": "industrial-motor-start-capacitor-bulk-approval-storage",
+      "keywords": [
+        "industrial motor start capacitors",
+        "motor start capacitor bulk purchase",
+        "motor start capacitor sample testing",
+        "motor start capacitor endurance test",
+        "motor start capacitor storage conditions"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+      "status": "published",
+      "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+      "publishedAt": "2026-12-06T02:11:09.014Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "16 Washing Machine Capacitors",
+      "sourceId": "16/正文-02-洗衣机电容样件到批量放行.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\16 Washing Machine Capacitors\\正文-02-洗衣机电容样件到批量放行.md",
+      "sourceSha256": "4d2ee818d10ec4dab0fc3c2bbb5a2a083d11c7e7ddaefdb5c2b85d5d26609c2f",
+      "slug": "washing-machine-capacitor-harness-fit-and-bulk-order",
+      "keywords": [
+        "washing machine capacitor sample approval",
+        "washing machine capacitor four terminals",
+        "washing machine capacitor mounting stud",
+        "washing machine capacitor acceptance testing",
+        "washer capacitor quotation"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+      "status": "published",
+      "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+      "publishedAt": "2026-12-06T02:11:09.014Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "20 Motor Capacitor Dimensions and Connections",
+      "sourceId": "20/正文-02-电容端子节点和线束接口确认.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\20 Motor Capacitor Dimensions and Connections\\正文-02-电容端子节点和线束接口确认.md",
+      "sourceSha256": "1d4fb7dfba268f68ae3535cf873ec8ac33e69ae84fb149f634df9b54a0021845",
+      "slug": "motor-capacitor-terminals-wire-leads-and-connector-compatibility",
+      "keywords": [
+        "motor capacitor connector compatibility",
+        "motor capacitor blade width and thickness",
+        "motor capacitor terminal spacing",
+        "motor capacitor with custom lead length",
+        "motor capacitor terminal group identification"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+      "status": "published",
+      "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+      "publishedAt": "2026-12-07T02:08:52.690Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "11 Dual Run Capacitors",
+      "sourceId": "11/正文-02-双运行电容样件 批验和交期.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\11 Dual Run Capacitors\\正文-02-双运行电容样件 批验和交期.md",
+      "sourceSha256": "29c0dd941b9a815f475433949a1151b94494e8a9b9570d05da959ab1dee9a606",
+      "slug": "dual-run-capacitor-bulk-approval-testing",
+      "keywords": [
+        "dual run capacitor OEM sample",
+        "dual run capacitor mechanical drawing",
+        "dual run capacitor inspection report",
+        "dual run capacitor paired capacitance quote",
+        "dual run capacitor order lead time"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/dual-run-capacitor-bulk-approval-testing/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/dual-run-capacitor-bulk-approval-testing/",
+      "status": "published",
+      "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+      "publishedAt": "2026-12-07T02:08:52.690Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "07 OEM Motor Capacitors",
+      "sourceId": "07/正文-01-OEM 电容设计规格与可行性.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\07 OEM Motor Capacitors\\正文-01-OEM 电容设计规格与可行性.md",
+      "sourceSha256": "eff828bddb366d2fcd8e32162e69a64cc9420de7b7f562be57eaeb5275128a60",
+      "slug": "oem-motor-capacitor-specification",
+      "keywords": [
+        "OEM motor capacitor specification",
+        "custom motor capacitor manufacturer",
+        "OEM motor capacitor feasibility review",
+        "OEM capacitor connection drawing",
+        "custom motor capacitor tooling cost"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/oem-motor-capacitor-specification/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/oem-motor-capacitor-specification/",
+      "status": "published",
+      "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+      "publishedAt": "2026-12-07T02:08:52.690Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "12 Water Pump Capacitors",
+      "sourceId": "12/正文-02-水泵电容装机 样品和报价.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\12 Water Pump Capacitors\\正文-02-水泵电容装机 样品和报价.md",
+      "sourceSha256": "e67710351d1b8635a33b28b895142630910e4e8aecbdc6ba3fa9a1b57d4e58d3",
+      "slug": "water-pump-capacitor-fit-sample-and-wholesale-approval",
+      "keywords": [
+        "water pump capacitor sample approval",
+        "pump capacitor mounting dimensions",
+        "pump capacitor wire lead length",
+        "pump capacitor acceptance testing",
+        "pump capacitor quotation requirements"
+      ],
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+      "status": "published",
+      "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+      "publishedAt": "2026-12-07T02:08:52.690Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "15 Fan and Blower Motor Capacitors",
+      "sourceId": "15/正文-02-鼓风机电容装配样件与混款报价.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\15 Fan and Blower Motor Capacitors\\正文-02-鼓风机电容装配样件与混款报价.md",
+      "sourceSha256": "299420f1dbfc2c31dfd0c4a63932ce563ecfa2ae0854752e6d0308b0a5ed0500",
+      "slug": "fan-blower-capacitor-harness-fit-and-bulk-approval",
+      "keywords": [
+        "fan motor capacitor OEM sample",
+        "fan capacitor mounting clearance",
+        "fan capacitor lead length specification",
+        "fan capacitor insulation test requirements",
+        "mixed rating fan capacitor order",
+        "fan motor capacitor bulk quote"
+      ],
+      "action": "new",
+      "expectedPublishedAt": "2026-12-08",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+      "status": "published",
+      "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+      "publishedAt": "2026-12-08T02:19:06.686Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "05 CBB65 Capacitors",
+      "sourceId": "05/正文-02-CBB65 温度和金属罐结构.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\05 CBB65 Capacitors\\正文-02-CBB65 温度和金属罐结构.md",
+      "sourceSha256": "a782f64dc83f05b6bea0285c10a66643ed15dd7205428522f7fe4673fa6e010b",
+      "slug": "cbb65-capacitor-temperature-ratings",
+      "keywords": [
+        "CBB65 capacitor temperature rating",
+        "CBB65 capacitor 40/85/21",
+        "CBB65 capacitor operating temperature",
+        "CBB65 metal can capacitor",
+        "CBB65 polypropylene film capacitor"
+      ],
+      "action": "update",
+      "updateReason": "Retain the existing temperature-guide URL and publication date. Expand the short climatic-code explanation into installed case-temperature, moisture and protection-clearance decisions, preserving the original label photograph and anchor aliases.",
+      "expectedPublishedAt": "2026-11-01",
+      "previousContentSha256": "fb0c0e49d6ae71dca6013aa2b1cbc331fac230d403d70d577f52edd6d86d9344",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/cbb65-capacitor-temperature-ratings/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/cbb65-capacitor-temperature-ratings/",
+      "status": "published",
+      "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+      "publishedAt": "2026-12-08T02:19:06.686Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "21 Motor Capacitor Quality Testing",
+      "sourceId": "21/正文-01-采购抽检与生产批次放行.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\21 Motor Capacitor Quality Testing\\正文-01-采购抽检与生产批次放行.md",
+      "sourceSha256": "b6c1d4b4232041d5f904a69c487144ae1c5d952453e4fd0d4b2aea2bd6d5e25a",
+      "slug": "motor-capacitor-inspection-report-checklist",
+      "keywords": [
+        "motor capacitor quality testing",
+        "motor capacitor quality inspection requirements",
+        "motor capacitor batch test report",
+        "motor capacitor incoming inspection checklist",
+        "motor capacitor inspection sampling plan",
+        "motor capacitor lot traceability",
+        "motor capacitor nonconforming batch handling"
+      ],
+      "action": "update",
+      "updateReason": "Keep the existing inspection-report URL and historical section IDs. Extend its brief sampling example with carton boundaries, function-specific calibration, disposition authority and failed-lot handling from the current source version.",
+      "expectedPublishedAt": null,
+      "previousContentSha256": "80fc098381a49bcb8fe9eee079893510f01994bbf1e03980e93454d14f43496c",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-inspection-report-checklist/",
+      "status": "published",
+      "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+      "publishedAt": "2026-12-08T02:19:06.686Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "13 Well Pump Capacitors",
+      "sourceId": "13/正文-02-井泵控制箱电容装机和采购审核.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\13 Well Pump Capacitors\\正文-02-井泵控制箱电容装机和采购审核.md",
+      "sourceSha256": "da1e47995f1e28ece88f423593a5121b933849e3bc987465de73debbb1c2c9c1",
+      "slug": "well-pump-control-box-capacitor-fit-and-sample-approval",
+      "keywords": [
+        "well pump control box capacitor fit",
+        "well pump capacitor mounting clearance",
+        "well pump capacitor terminal connections",
+        "well pump capacitor humidity rating",
+        "well pump capacitor sample testing",
+        "well pump capacitor replacement cost"
+      ],
+      "action": "new",
+      "expectedPublishedAt": "2026-12-08",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+      "status": "published",
+      "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+      "publishedAt": "2026-12-08T02:19:06.686Z",
+      "publicationTimeBasis": "first successful production verification",
+      "liveVerified": true
+    },
+    {
+      "theme": "03 CBB60 Capacitors",
+      "sourceId": "03/正文-02-CBB60 尺寸与实装.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\03 CBB60 Capacitors\\正文-02-CBB60 尺寸与实装.md",
+      "sourceSha256": "f2ff597a4feb398538bdebe7bfc7f2ba7ed3c6d175f56ec6a13b95f8066456d2",
+      "slug": "cbb60-capacitor-dimensions-chart",
+      "keywords": [
+        "CBB60 capacitor dimensions",
+        "CBB60 capacitor dimensions chart",
+        "CBB60 capacitor with mounting stud",
+        "CBB60 capacitor with wire leads",
+        "CBB60 capacitor with spade terminals"
+      ],
+      "action": "update",
+      "updateReason": "Retain the existing dimensions URL, original publication date and historical anchors. Restore the full 16-row source chart, bracket thread stack, connected-cover calculations, assembly path and all original FAQ.",
+      "expectedPublishedAt": "2026-11-05",
+      "previousContentSha256": "e2d096e3fd0e5cceba023c471fc46ca11c863b47a49c37e4f71bf710104015eb",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/cbb60-capacitor-dimensions-chart/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/cbb60-capacitor-dimensions-chart/",
+      "status": "published",
+      "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+      "publishedAt": "2026-12-10T02:19:27.866Z",
+      "liveVerified": true,
+      "publishedMarkdownSha256": "f2ff597a4feb398538bdebe7bfc7f2ba7ed3c6d175f56ec6a13b95f8066456d2"
+    },
+    {
+      "theme": "04 CBB61 Capacitors",
+      "sourceId": "04/正文-02-CBB61 引线端子和风机线束.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\04 CBB61 Capacitors\\正文-02-CBB61 引线端子和风机线束.md",
+      "sourceSha256": "25a23c1c0a0c44c0848306b15f1a64487bc8559646f5594e3429d635ec78e93d",
+      "slug": "cbb61-wire-leads-blade-terminals",
+      "keywords": [
+        "CBB61 wire leads and blade terminals",
+        "CBB61 capacitor with wire leads",
+        "CBB61 capacitor with blade terminals",
+        "CBB61 capacitor mounting tabs",
+        "CBB61 capacitor drawing"
+      ],
+      "action": "update",
+      "updateReason": "Keep the existing connection URL and publication date. Restore the full source on service reach at both lead tolerances, crimp insulation limits, mounting-tab seating and distinct harness/artwork revisions.",
+      "expectedPublishedAt": "2026-11-01",
+      "previousContentSha256": "3caf8ee59fe7f81938f2649bcf23e32745e9bf70df71371ee81dc28b7cf27751",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/cbb61-wire-leads-blade-terminals/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/cbb61-wire-leads-blade-terminals/",
+      "status": "published",
+      "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+      "publishedAt": "2026-12-10T02:19:27.866Z",
+      "liveVerified": true,
+      "publishedMarkdownSha256": "25a23c1c0a0c44c0848306b15f1a64487bc8559646f5594e3429d635ec78e93d"
+    },
+    {
+      "theme": "06 CD60 Capacitors",
+      "sourceId": "06/正文-01-CD60 启动件规格和替换.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\06 CD60 Capacitors\\正文-01-CD60 启动件规格和替换.md",
+      "sourceSha256": "c8e44c0544d077cdf4ba8a5acbf25dbca342c6438c3d0388913dfcccf64f97f3",
+      "slug": "cd60-capacitor-replacement-specifications",
+      "keywords": [
+        "CD60 capacitor replacement",
+        "CD60 AC motor start capacitor",
+        "CD60 500 µF 300 VAC",
+        "CD60 tolerance and temperature",
+        "CD60 capacitor production lead time"
+      ],
+      "action": "update",
+      "updateReason": "Retain the original CD60 replacement URL and date. Restore full source separating AC starting service from DC electrolytics, actual P038 label from series limits, capacitance interval calculations and dated purchase approval.",
+      "expectedPublishedAt": null,
+      "previousContentSha256": "079bbfb5bf84fb00f9806ea081d7f27196ab1b90a72f0e3f7bd2173dd5c3659e",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/cd60-capacitor-replacement-specifications/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/cd60-capacitor-replacement-specifications/",
+      "status": "published",
+      "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+      "publishedAt": "2026-12-10T02:19:27.866Z",
+      "liveVerified": true,
+      "publishedMarkdownSha256": "ff99fe7981d83f5446c86fff98b81b016319a9ee7ca005d87d0f34db6e58e4af"
+    },
+    {
+      "theme": "09 Motor Run Capacitors",
+      "sourceId": "09/正文-02-运行电容样件批准及批采.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\09 Motor Run Capacitors\\正文-02-运行电容样件批准及批采.md",
+      "sourceSha256": "d93c5937c7769023c71449794973e9b534cf6aec561eea79cb2797f5d02fbbc4",
+      "slug": "motor-run-capacitor-sample-approval-and-ordering",
+      "keywords": [
+        "motor run capacitor bulk order",
+        "motor run capacitor datasheet request",
+        "motor run capacitor sample approval",
+        "motor run capacitor lead time",
+        "motor run capacitor with quick connect terminals"
+      ],
+      "action": "new",
+      "expectedPublishedAt": "2026-12-10",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-run-capacitor-sample-approval-and-ordering/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-run-capacitor-sample-approval-and-ordering/",
+      "status": "published",
+      "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+      "publishedAt": "2026-12-10T02:19:27.866Z",
+      "liveVerified": true,
+      "publishedMarkdownSha256": "d93c5937c7769023c71449794973e9b534cf6aec561eea79cb2797f5d02fbbc4"
+    }
+  ],
+  "runs": [
+    {
+      "date": "2026-12-05",
+      "status": "published",
+      "preparedAt": "2026-12-05T02:12:58.969Z",
+      "articles": [
+        {
+          "theme": "17 Air Conditioner Capacitors",
+          "sourceId": "17/正文-01-空调按机型交叉查件与额定匹配.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\17 Air Conditioner Capacitors\\正文-01-空调按机型交叉查件与额定匹配.md",
+          "sourceSha256": "f5353f3459b5d14a58aad490993e1fd91a6107feb378b3993e9b1fcccecc5285",
+          "slug": "air-conditioner-capacitor-replacement-by-model",
+          "keywords": [
+            "air conditioner capacitor replacement by model",
+            "air conditioner capacitor part number cross reference",
+            "air conditioner start vs run capacitor",
+            "air conditioner capacitor compressor fan values",
+            "inverter air conditioner motor capacitor compatibility"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/air-conditioner-capacitor-replacement-by-model/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/air-conditioner-capacitor-replacement-by-model/",
+          "status": "published",
+          "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+          "publishedAt": "2026-12-05T02:17:08.838Z",
+          "liveVerified": true
+        },
+        {
+          "theme": "18 Refrigeration Compressor Capacitors",
+          "sourceId": "18/正文-02-冷干机整机与压缩机备件识别.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\18 Refrigeration Compressor Capacitors\\正文-02-冷干机整机与压缩机备件识别.md",
+          "sourceSha256": "0681198bd8513a96d4ed85c2aba79021058cdb9960e15d29c0d471e605ff3568",
+          "slug": "refrigerated-air-dryer-capacitor-replacement",
+          "keywords": [
+            "refrigerated air dryer capacitor replacement",
+            "refrigerated air dryer capacitor",
+            "dryer supply version",
+            "refrigerating compressor capacitor",
+            "condenser fan capacitor"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/refrigerated-air-dryer-capacitor-replacement/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/refrigerated-air-dryer-capacitor-replacement/",
+          "status": "published",
+          "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+          "publishedAt": "2026-12-05T02:17:08.838Z",
+          "liveVerified": true
+        },
+        {
+          "theme": "14 Ceiling Fan Capacitors",
+          "sourceId": "14/正文-01-吊扇的电容分段和电机类型.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\14 Ceiling Fan Capacitors\\正文-01-吊扇的电容分段和电机类型.md",
+          "sourceSha256": "5e39d9666f29b24a8ded24b1ea83957636c94a74993fbc4f60f0cdf65aaf043a",
+          "slug": "ceiling-fan-capacitor-sections-and-harnesses",
+          "keywords": [
+            "ceiling fan capacitors",
+            "ceiling fan capacitor replacement",
+            "ceiling fan capacitor multiple sections",
+            "ceiling fan capacitor 250V vs 450V",
+            "ceiling fan capacitor AC vs DC motor"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+          "status": "published",
+          "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+          "publishedAt": "2026-12-05T02:17:08.838Z",
+          "liveVerified": true
+        },
+        {
+          "theme": "22 Motor Capacitor Safety and Life Classes",
+          "sourceId": "22/正文-02-持续运行寿命等级与保修条件.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\22 Motor Capacitor Safety and Life Classes\\正文-02-持续运行寿命等级与保修条件.md",
+          "sourceSha256": "e864b1f640753a74cf2e0efe4bee6f2425f896617d4e58c796ed1d2f03231fab",
+          "slug": "motor-capacitor-life-class-and-reliability-specification",
+          "keywords": [
+            "motor capacitor life class selection",
+            "motor capacitor life at rated voltage",
+            "motor capacitor endurance test documentation",
+            "motor capacitor climatic category 40/85/21",
+            "motor capacitor design life vs warranty"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-capacitor-life-class-and-reliability-specification/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-life-class-and-reliability-specification/",
+          "status": "published",
+          "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+          "publishedAt": "2026-12-05T02:17:08.838Z",
+          "liveVerified": true
+        }
+      ],
+      "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+      "publishedAt": "2026-12-05T02:17:08.838Z",
+      "verification": {
+        "checkedAt": "2026-12-05T02:17:08.838Z",
+        "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
+        "pages": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/air-conditioner-capacitor-replacement-by-model/",
+            "title": "Air conditioner capacitor replacement by model and motor",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/air-conditioner-capacitor-replacement-by-model/",
+            "title": "Sustitución de condensadores de aire acondicionado por modelo y motor",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/refrigerated-air-dryer-capacitor-replacement/",
+            "title": "Refrigerated air dryer capacitor replacement by model and circuit",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/refrigerated-air-dryer-capacitor-replacement/",
+            "title": "Sustitución de condensadores de secadores frigoríficos por modelo y circuito",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+            "title": "How to match ceiling fan capacitors, harnesses and controls",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+            "title": "Cómo elegir condensadores, mazos de cables y controles para ventiladores de techo",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/motor-capacitor-life-class-and-reliability-specification/",
+            "title": "Motor capacitor life class selection for continuous operation",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-life-class-and-reliability-specification/",
+            "title": "Selección de la clase de vida de condensadores para servicio continuo",
+            "language": "es"
+          }
+        ],
+        "sitemapCount": 124,
+        "imagesVerified": 4,
+        "buyerGuideListings": true,
+        "healthReady": true,
+        "formReady": true,
+        "guideContextVerified": true,
+        "adminProtected": true
+      },
+      "gsc": {
+        "status": "complete",
+        "total": 8,
+        "requested": 5,
+        "alreadyIndexed": 3,
+        "remaining": 0,
+        "results": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/air-conditioner-capacitor-replacement-by-model/",
+            "language": "en",
+            "inspection": "Google 无法识别此网址",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-05T02:21:54.019Z",
+            "status": "requested",
+            "confirmedAt": "2026-12-05T02:22:00.451Z",
+            "confirmation": "已请求编入索引"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/air-conditioner-capacitor-replacement-by-model/",
+            "language": "es",
+            "inspection": "网址已收录到 Google",
+            "status": "indexed",
+            "observedAt": "2026-12-06T02:12:55.598Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/refrigerated-air-dryer-capacitor-replacement/",
+            "language": "en",
+            "inspection": "Google 无法识别此网址",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-06T02:13:34.741Z",
+            "status": "requested",
+            "confirmedAt": "2026-12-06T02:13:41.200Z",
+            "confirmation": "已请求编入索引"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/refrigerated-air-dryer-capacitor-replacement/",
+            "language": "es",
+            "inspection": "Google 无法识别此网址",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-06T02:14:28.436Z",
+            "status": "requested",
+            "confirmedAt": "2026-12-06T02:14:37.474Z",
+            "confirmation": "已请求编入索引"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+            "language": "en",
+            "inspection": "Google 无法识别此网址",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-06T02:18:49.029Z",
+            "status": "requested",
+            "confirmedAt": "2026-12-06T02:18:59.597Z",
+            "confirmation": "已请求编入索引"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+            "language": "es",
+            "inspection": "Google 无法识别此网址",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-06T02:19:45.994Z",
+            "status": "requested",
+            "confirmedAt": "2026-12-06T02:19:48.242Z",
+            "confirmation": "已请求编入索引"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/motor-capacitor-life-class-and-reliability-specification/",
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:14:24.303Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-life-class-and-reliability-specification/",
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:14:50.431Z"
+          }
+        ],
+        "checkedAt": "2026-12-08T02:23:30.571Z"
+      },
+      "sitemapSubmission": {
+        "url": "https://www.hanxingcapacitor.com/sitemap-index.xml",
+        "confirmation": "已成功提交站点地图",
+        "observedAt": "2026-12-05T02:18:40.549Z",
+        "displayedLastRead": "2026-12-05",
+        "displayedStatus": "成功",
+        "displayedDiscovered": 234,
+        "freshArticleDiscoveryConfirmed": false
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "status": "published",
+      "preparedAt": "2026-12-06T02:06:21.882Z",
+      "articles": [
+        {
+          "theme": "19 Motor Capacitor Replacement",
+          "sourceId": "19/正文-02-停产和模糊标签替换件采购.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\19 Motor Capacitor Replacement\\正文-02-停产和模糊标签替换件采购.md",
+          "sourceSha256": "9077a256c786e12ec5d5c3ff18851c1aa28e047149700c40e0986c41f6e577dd",
+          "slug": "obsolete-motor-capacitor-cross-reference-and-approval",
+          "keywords": [
+            "obsolete motor capacitor replacement",
+            "motor capacitor cross reference",
+            "replacement motor capacitor datasheet",
+            "motor capacitor equivalent part number",
+            "motor capacitor replacement by motor model"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+          "status": "published",
+          "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+          "publishedAt": "2026-12-06T02:11:09.014Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        },
+        {
+          "theme": "08 Private Label Motor Capacitors",
+          "sourceId": "08/正文-02-贴牌包装 起订量与复购.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\08 Private Label Motor Capacitors\\正文-02-贴牌包装 起订量与复购.md",
+          "sourceSha256": "df0a36775a126516cc69fb13e52517c8138b01512fabccebb2b3993a42c5d612",
+          "slug": "private-label-capacitor-packaging-repeat-orders",
+          "keywords": [
+            "branded motor capacitor packaging",
+            "motor capacitor retail box customization",
+            "private label capacitor minimum order",
+            "motor capacitor terminal protective packaging",
+            "private label capacitor repeat order consistency"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/private-label-capacitor-packaging-repeat-orders/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/private-label-capacitor-packaging-repeat-orders/",
+          "status": "published",
+          "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+          "publishedAt": "2026-12-06T02:11:09.014Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        },
+        {
+          "theme": "10 Motor Start Capacitors",
+          "sourceId": "10/正文-02-启动电容的批采检验与储存.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\10 Motor Start Capacitors\\正文-02-启动电容的批采检验与储存.md",
+          "sourceSha256": "31287ec424b1e807a5ff7b69cec44bb724ea217a549ff145f8f97c6195b5ad0d",
+          "slug": "industrial-motor-start-capacitor-bulk-approval-storage",
+          "keywords": [
+            "industrial motor start capacitors",
+            "motor start capacitor bulk purchase",
+            "motor start capacitor sample testing",
+            "motor start capacitor endurance test",
+            "motor start capacitor storage conditions"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+          "status": "published",
+          "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+          "publishedAt": "2026-12-06T02:11:09.014Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        },
+        {
+          "theme": "16 Washing Machine Capacitors",
+          "sourceId": "16/正文-02-洗衣机电容样件到批量放行.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\16 Washing Machine Capacitors\\正文-02-洗衣机电容样件到批量放行.md",
+          "sourceSha256": "4d2ee818d10ec4dab0fc3c2bbb5a2a083d11c7e7ddaefdb5c2b85d5d26609c2f",
+          "slug": "washing-machine-capacitor-harness-fit-and-bulk-order",
+          "keywords": [
+            "washing machine capacitor sample approval",
+            "washing machine capacitor four terminals",
+            "washing machine capacitor mounting stud",
+            "washing machine capacitor acceptance testing",
+            "washer capacitor quotation"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+          "status": "published",
+          "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+          "publishedAt": "2026-12-06T02:11:09.014Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        }
+      ],
+      "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+      "publishedAt": "2026-12-06T02:11:09.014Z",
+      "verification": {
+        "checkedAt": "2026-12-06T02:11:09.014Z",
+        "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
+        "mode": "production",
+        "pages": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+            "title": "Obsolete motor capacitor replacement by part number and fitted motor",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+            "title": "Sustitución de condensadores obsoletos por referencia y motor instalado",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/private-label-capacitor-packaging-repeat-orders/",
+            "title": "Branded motor capacitor packaging: box costs and repeat orders",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/private-label-capacitor-packaging-repeat-orders/",
+            "title": "Embalaje de condensadores con marca propia: costes y pedidos repetidos",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+            "title": "Industrial motor start capacitors: bulk approval and spare stock",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+            "title": "Condensadores de arranque industriales: aprobación de lotes y repuestos",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+            "title": "Washing machine capacitor sample approval: harness, mounting and movement",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+            "title": "Aprobación de condensadores de lavadora: cableado, montaje y movimiento",
+            "language": "es"
+          }
+        ],
+        "sitemapCount": 132,
+        "imagesVerified": 4,
+        "buyerGuideListings": true,
+        "guideContextVerified": true,
+        "healthReady": true,
+        "adminProtected": true
+      },
+      "gsc": {
+        "status": "complete",
+        "total": 8,
+        "requested": 0,
+        "alreadyIndexed": 8,
+        "remaining": 0,
+        "results": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:15:07.872Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:15:29.562Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/private-label-capacitor-packaging-repeat-orders/",
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:15:46.512Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/private-label-capacitor-packaging-repeat-orders/",
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:16:12.956Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:16:55.401Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:17:11.121Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:17:24.714Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-07T02:17:40.676Z"
+          }
+        ],
+        "checkedAt": "2026-12-08T02:23:30.571Z"
+      },
+      "sitemapSubmission": {
+        "url": "https://www.hanxingcapacitor.com/sitemap-index.xml",
+        "confirmation": "已成功提交站点地图",
+        "observedAt": "2026-12-06T02:12:26.667Z",
+        "freshArticleDiscoveryConfirmed": false,
+        "displayedSubmitted": "2026-12-06",
+        "displayedLastRead": "2026-12-05",
+        "displayedStatus": "成功",
+        "displayedDiscovered": 234,
+        "freshReadPending": true
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "status": "published",
+      "preparedAt": "2026-12-07T02:04:37.974Z",
+      "articles": [
+        {
+          "theme": "20 Motor Capacitor Dimensions and Connections",
+          "sourceId": "20/正文-02-电容端子节点和线束接口确认.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\20 Motor Capacitor Dimensions and Connections\\正文-02-电容端子节点和线束接口确认.md",
+          "sourceSha256": "1d4fb7dfba268f68ae3535cf873ec8ac33e69ae84fb149f634df9b54a0021845",
+          "slug": "motor-capacitor-terminals-wire-leads-and-connector-compatibility",
+          "keywords": [
+            "motor capacitor connector compatibility",
+            "motor capacitor blade width and thickness",
+            "motor capacitor terminal spacing",
+            "motor capacitor with custom lead length",
+            "motor capacitor terminal group identification"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+          "status": "published",
+          "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+          "publishedAt": "2026-12-07T02:08:52.690Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        },
+        {
+          "theme": "11 Dual Run Capacitors",
+          "sourceId": "11/正文-02-双运行电容样件 批验和交期.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\11 Dual Run Capacitors\\正文-02-双运行电容样件 批验和交期.md",
+          "sourceSha256": "29c0dd941b9a815f475433949a1151b94494e8a9b9570d05da959ab1dee9a606",
+          "slug": "dual-run-capacitor-bulk-approval-testing",
+          "keywords": [
+            "dual run capacitor OEM sample",
+            "dual run capacitor mechanical drawing",
+            "dual run capacitor inspection report",
+            "dual run capacitor paired capacitance quote",
+            "dual run capacitor order lead time"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/dual-run-capacitor-bulk-approval-testing/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/dual-run-capacitor-bulk-approval-testing/",
+          "status": "published",
+          "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+          "publishedAt": "2026-12-07T02:08:52.690Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        },
+        {
+          "theme": "07 OEM Motor Capacitors",
+          "sourceId": "07/正文-01-OEM 电容设计规格与可行性.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\07 OEM Motor Capacitors\\正文-01-OEM 电容设计规格与可行性.md",
+          "sourceSha256": "eff828bddb366d2fcd8e32162e69a64cc9420de7b7f562be57eaeb5275128a60",
+          "slug": "oem-motor-capacitor-specification",
+          "keywords": [
+            "OEM motor capacitor specification",
+            "custom motor capacitor manufacturer",
+            "OEM motor capacitor feasibility review",
+            "OEM capacitor connection drawing",
+            "custom motor capacitor tooling cost"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/oem-motor-capacitor-specification/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/oem-motor-capacitor-specification/",
+          "status": "published",
+          "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+          "publishedAt": "2026-12-07T02:08:52.690Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        },
+        {
+          "theme": "12 Water Pump Capacitors",
+          "sourceId": "12/正文-02-水泵电容装机 样品和报价.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\12 Water Pump Capacitors\\正文-02-水泵电容装机 样品和报价.md",
+          "sourceSha256": "e67710351d1b8635a33b28b895142630910e4e8aecbdc6ba3fa9a1b57d4e58d3",
+          "slug": "water-pump-capacitor-fit-sample-and-wholesale-approval",
+          "keywords": [
+            "water pump capacitor sample approval",
+            "pump capacitor mounting dimensions",
+            "pump capacitor wire lead length",
+            "pump capacitor acceptance testing",
+            "pump capacitor quotation requirements"
+          ],
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+          "status": "published",
+          "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+          "publishedAt": "2026-12-07T02:08:52.690Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        }
+      ],
+      "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+      "publishedAt": "2026-12-07T02:08:52.690Z",
+      "verification": {
+        "checkedAt": "2026-12-07T02:08:52.690Z",
+        "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
+        "mode": "production",
+        "pages": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+            "title": "Motor capacitor connectors: blades, pin maps and finished lead lengths",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+            "title": "Conectores de condensadores: lengüetas, pines y longitudes terminadas",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/dual-run-capacitor-bulk-approval-testing/",
+            "title": "Dual-run capacitor sample approval: fitted clearance and two test results",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/dual-run-capacitor-bulk-approval-testing/",
+            "title": "Aprobación de condensadores dobles: espacio instalado y dos resultados",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/oem-motor-capacitor-specification/",
+            "title": "OEM motor capacitor specifications: standard part or custom build?",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/oem-motor-capacitor-specification/",
+            "title": "Especificaciones OEM: ¿condensador estándar o construcción a medida?",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+            "title": "Water pump capacitor sample approval under the production cover",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+            "title": "Aprobación del condensador de bomba bajo la cubierta de producción",
+            "language": "es"
+          }
+        ],
+        "sitemapCount": 140,
+        "imagesVerified": 4,
+        "buyerGuideListings": true,
+        "guideContextVerified": true,
+        "healthReady": true,
+        "adminProtected": true
+      },
+      "gsc": {
+        "status": "complete",
+        "total": 8,
+        "requested": 4,
+        "alreadyIndexed": 4,
+        "remaining": 0,
+        "results": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+            "language": "en",
+            "inspection": "网址尚未收录到 Google；Google 无法识别此网址",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-07T02:18:21.822Z",
+            "status": "requested",
+            "confirmedAt": "2026-12-07T02:18:37.780Z",
+            "confirmation": "已请求编入索引"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+            "language": "es",
+            "inspection": "网址尚未收录到 Google；Google 无法识别此网址",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-07T02:19:16.190Z",
+            "status": "requested",
+            "confirmedAt": "2026-12-07T02:19:25.672Z",
+            "confirmation": "已请求编入索引"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/dual-run-capacitor-bulk-approval-testing/",
+            "language": "en",
+            "inspection": "网址尚未收录到 Google；Google 无法识别此网址",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-07T02:20:26.132Z",
+            "status": "requested",
+            "confirmedAt": "2026-12-07T02:20:41.244Z",
+            "confirmation": "已请求编入索引"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/dual-run-capacitor-bulk-approval-testing/",
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "resolvesPreviousUnknown": true,
+            "observedAt": "2026-12-08T02:16:17.786Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/oem-motor-capacitor-specification/",
+            "language": "en",
+            "inspection": "已发现 - 尚未编入索引",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-08T02:17:19.063Z",
+            "status": "requested",
+            "confirmedAt": "2026-12-08T02:17:35.494Z",
+            "confirmation": "已请求编入索引"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/oem-motor-capacitor-specification/",
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-08T02:18:06.643Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-08T02:20:47.144Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-08T02:20:57.526Z"
+          }
+        ],
+        "checkedAt": "2026-12-08T02:23:30.571Z"
+      },
+      "sitemapSubmission": {
+        "url": "https://www.hanxingcapacitor.com/sitemap-index.xml",
+        "confirmation": "已成功提交站点地图",
+        "observedAt": "2026-12-07T02:10:04.982Z",
+        "freshArticleDiscoveryConfirmed": false,
+        "displayedSubmitted": "2026-12-07",
+        "displayedLastRead": "2026-12-07",
+        "displayedStatus": "成功",
+        "displayedDiscovered": 250,
+        "displayedChildPageCount": 132,
+        "newChildProcessingPending": true
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "status": "published",
+      "preparedAt": "2026-12-08T02:12:19.981Z",
+      "articles": [
+        {
+          "theme": "15 Fan and Blower Motor Capacitors",
+          "sourceId": "15/正文-02-鼓风机电容装配样件与混款报价.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\15 Fan and Blower Motor Capacitors\\正文-02-鼓风机电容装配样件与混款报价.md",
+          "sourceSha256": "299420f1dbfc2c31dfd0c4a63932ce563ecfa2ae0854752e6d0308b0a5ed0500",
+          "slug": "fan-blower-capacitor-harness-fit-and-bulk-approval",
+          "keywords": [
+            "fan motor capacitor OEM sample",
+            "fan capacitor mounting clearance",
+            "fan capacitor lead length specification",
+            "fan capacitor insulation test requirements",
+            "mixed rating fan capacitor order",
+            "fan motor capacitor bulk quote"
+          ],
+          "action": "new",
+          "expectedPublishedAt": "2026-12-08",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+          "status": "published",
+          "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+          "publishedAt": "2026-12-08T02:19:06.686Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        },
+        {
+          "theme": "05 CBB65 Capacitors",
+          "sourceId": "05/正文-02-CBB65 温度和金属罐结构.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\05 CBB65 Capacitors\\正文-02-CBB65 温度和金属罐结构.md",
+          "sourceSha256": "a782f64dc83f05b6bea0285c10a66643ed15dd7205428522f7fe4673fa6e010b",
+          "slug": "cbb65-capacitor-temperature-ratings",
+          "keywords": [
+            "CBB65 capacitor temperature rating",
+            "CBB65 capacitor 40/85/21",
+            "CBB65 capacitor operating temperature",
+            "CBB65 metal can capacitor",
+            "CBB65 polypropylene film capacitor"
+          ],
+          "action": "update",
+          "updateReason": "Retain the existing temperature-guide URL and publication date. Expand the short climatic-code explanation into installed case-temperature, moisture and protection-clearance decisions, preserving the original label photograph and anchor aliases.",
+          "expectedPublishedAt": "2026-11-01",
+          "previousContentSha256": "fb0c0e49d6ae71dca6013aa2b1cbc331fac230d403d70d577f52edd6d86d9344",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/cbb65-capacitor-temperature-ratings/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/cbb65-capacitor-temperature-ratings/",
+          "status": "published",
+          "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+          "publishedAt": "2026-12-08T02:19:06.686Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        },
+        {
+          "theme": "21 Motor Capacitor Quality Testing",
+          "sourceId": "21/正文-01-采购抽检与生产批次放行.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\21 Motor Capacitor Quality Testing\\正文-01-采购抽检与生产批次放行.md",
+          "sourceSha256": "b6c1d4b4232041d5f904a69c487144ae1c5d952453e4fd0d4b2aea2bd6d5e25a",
+          "slug": "motor-capacitor-inspection-report-checklist",
+          "keywords": [
+            "motor capacitor quality testing",
+            "motor capacitor quality inspection requirements",
+            "motor capacitor batch test report",
+            "motor capacitor incoming inspection checklist",
+            "motor capacitor inspection sampling plan",
+            "motor capacitor lot traceability",
+            "motor capacitor nonconforming batch handling"
+          ],
+          "action": "update",
+          "updateReason": "Keep the existing inspection-report URL and historical section IDs. Extend its brief sampling example with carton boundaries, function-specific calibration, disposition authority and failed-lot handling from the current source version.",
+          "expectedPublishedAt": null,
+          "previousContentSha256": "80fc098381a49bcb8fe9eee079893510f01994bbf1e03980e93454d14f43496c",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-inspection-report-checklist/",
+          "status": "published",
+          "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+          "publishedAt": "2026-12-08T02:19:06.686Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        },
+        {
+          "theme": "13 Well Pump Capacitors",
+          "sourceId": "13/正文-02-井泵控制箱电容装机和采购审核.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\13 Well Pump Capacitors\\正文-02-井泵控制箱电容装机和采购审核.md",
+          "sourceSha256": "da1e47995f1e28ece88f423593a5121b933849e3bc987465de73debbb1c2c9c1",
+          "slug": "well-pump-control-box-capacitor-fit-and-sample-approval",
+          "keywords": [
+            "well pump control box capacitor fit",
+            "well pump capacitor mounting clearance",
+            "well pump capacitor terminal connections",
+            "well pump capacitor humidity rating",
+            "well pump capacitor sample testing",
+            "well pump capacitor replacement cost"
+          ],
+          "action": "new",
+          "expectedPublishedAt": "2026-12-08",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+          "status": "published",
+          "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+          "publishedAt": "2026-12-08T02:19:06.686Z",
+          "publicationTimeBasis": "first successful production verification",
+          "liveVerified": true
+        }
+      ],
+      "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+      "publishedAt": "2026-12-08T02:19:06.686Z",
+      "verification": {
+        "checkedAt": "2026-12-08T02:19:06.686Z",
+        "deployment": "b0874f19-b48f-4967-9084-275d5153092f",
+        "mode": "production",
+        "pages": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+            "title": "Approving a fan capacitor sample in the finished blower",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+            "title": "Aprobación de una muestra de condensador en el ventilador terminado",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/cbb65-capacitor-temperature-ratings/",
+            "title": "CBB65 temperature ratings: 40/85/21 and the installed metal can",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/cbb65-capacitor-temperature-ratings/",
+            "title": "Temperatura CBB65: 40/85/21 y montaje de la carcasa metálica",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/",
+            "title": "Motor capacitor quality testing: which lot can you release?",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-inspection-report-checklist/",
+            "title": "Ensayos de condensadores de motor: ¿qué lote puede liberar?",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+            "title": "Will the capacitor fit your well pump control box?",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+            "title": "¿Cabe el condensador en su cuadro de control de bomba de pozo?",
+            "language": "es"
+          }
+        ],
+        "sitemapCount": 144,
+        "imagesVerified": 5,
+        "buyerGuideListings": true,
+        "guideContextVerified": true,
+        "healthReady": true,
+        "adminProtected": true
+      },
+      "gsc": {
+        "status": "complete",
+        "total": 8,
+        "requested": 0,
+        "alreadyIndexed": 8,
+        "remaining": 0,
+        "results": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+            "language": "en",
+            "inspection": "网址尚未收录到 Google；Google 无法识别此网址",
+            "liveTest": "网址可编入 Google 索引",
+            "requestAt": "2026-12-08T02:22:05.007Z",
+            "status": "quota_exceeded",
+            "confirmation": "超出了配额",
+            "error": "Google 显示今天已超出每日配额，要求明天再提交此网址。",
+            "observedAt": "2026-12-08T02:22:38.672Z"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+            "position": 83,
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-09T04:03:16.968Z",
+            "source": "12:00 scheduled GSC"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+            "position": 84,
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-09T04:03:22.487Z",
+            "source": "12:00 scheduled GSC"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/cbb65-capacitor-temperature-ratings/",
+            "position": 69,
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-09T04:03:28.131Z",
+            "source": "12:00 scheduled GSC"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/cbb65-capacitor-temperature-ratings/",
+            "position": 70,
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-09T04:03:33.632Z",
+            "source": "12:00 scheduled GSC"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/",
+            "position": 95,
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-09T04:03:39.173Z",
+            "source": "12:00 scheduled GSC"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-inspection-report-checklist/",
+            "position": 96,
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-09T04:03:43.981Z",
+            "source": "12:00 scheduled GSC"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+            "position": 137,
+            "language": "en",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-09T04:03:48.895Z",
+            "source": "12:00 scheduled GSC"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+            "position": 138,
+            "language": "es",
+            "status": "indexed",
+            "inspection": "网址已收录到 Google",
+            "observedAt": "2026-12-09T04:03:55.543Z",
+            "source": "12:00 scheduled GSC"
+          }
+        ],
+        "checkedAt": "2026-12-09T04:04:27.2653253+00:00",
+        "stop": null,
+        "nextUrl": null
+      },
+      "sitemapSubmission": {
+        "url": "https://www.hanxingcapacitor.com/sitemap-index.xml",
+        "confirmation": "已成功提交站点地图",
+        "observedAt": "2026-12-08T02:20:14.088Z",
+        "freshArticleDiscoveryConfirmed": false,
+        "displayedSubmitted": "2026-12-08",
+        "displayedLastRead": "2026-12-07",
+        "displayedStatus": "成功",
+        "displayedDiscovered": 272,
+        "displayedChildPageCount": 132,
+        "newChildProcessingPending": true,
+        "freshReadPending": true
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "status": "published",
+      "preparedAt": "2026-12-10T02:07:40.558Z",
+      "articles": [
+        {
+          "theme": "03 CBB60 Capacitors",
+          "sourceId": "03/正文-02-CBB60 尺寸与实装.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\03 CBB60 Capacitors\\正文-02-CBB60 尺寸与实装.md",
+          "sourceSha256": "f2ff597a4feb398538bdebe7bfc7f2ba7ed3c6d175f56ec6a13b95f8066456d2",
+          "slug": "cbb60-capacitor-dimensions-chart",
+          "keywords": [
+            "CBB60 capacitor dimensions",
+            "CBB60 capacitor dimensions chart",
+            "CBB60 capacitor with mounting stud",
+            "CBB60 capacitor with wire leads",
+            "CBB60 capacitor with spade terminals"
+          ],
+          "action": "update",
+          "updateReason": "Retain the existing dimensions URL, original publication date and historical anchors. Restore the full 16-row source chart, bracket thread stack, connected-cover calculations, assembly path and all original FAQ.",
+          "expectedPublishedAt": "2026-11-05",
+          "previousContentSha256": "e2d096e3fd0e5cceba023c471fc46ca11c863b47a49c37e4f71bf710104015eb",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/cbb60-capacitor-dimensions-chart/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/cbb60-capacitor-dimensions-chart/",
+          "status": "published",
+          "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+          "publishedAt": "2026-12-10T02:19:27.866Z",
+          "liveVerified": true,
+          "publishedMarkdownSha256": "f2ff597a4feb398538bdebe7bfc7f2ba7ed3c6d175f56ec6a13b95f8066456d2"
+        },
+        {
+          "theme": "04 CBB61 Capacitors",
+          "sourceId": "04/正文-02-CBB61 引线端子和风机线束.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\04 CBB61 Capacitors\\正文-02-CBB61 引线端子和风机线束.md",
+          "sourceSha256": "25a23c1c0a0c44c0848306b15f1a64487bc8559646f5594e3429d635ec78e93d",
+          "slug": "cbb61-wire-leads-blade-terminals",
+          "keywords": [
+            "CBB61 wire leads and blade terminals",
+            "CBB61 capacitor with wire leads",
+            "CBB61 capacitor with blade terminals",
+            "CBB61 capacitor mounting tabs",
+            "CBB61 capacitor drawing"
+          ],
+          "action": "update",
+          "updateReason": "Keep the existing connection URL and publication date. Restore the full source on service reach at both lead tolerances, crimp insulation limits, mounting-tab seating and distinct harness/artwork revisions.",
+          "expectedPublishedAt": "2026-11-01",
+          "previousContentSha256": "3caf8ee59fe7f81938f2649bcf23e32745e9bf70df71371ee81dc28b7cf27751",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/cbb61-wire-leads-blade-terminals/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/cbb61-wire-leads-blade-terminals/",
+          "status": "published",
+          "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+          "publishedAt": "2026-12-10T02:19:27.866Z",
+          "liveVerified": true,
+          "publishedMarkdownSha256": "25a23c1c0a0c44c0848306b15f1a64487bc8559646f5594e3429d635ec78e93d"
+        },
+        {
+          "theme": "06 CD60 Capacitors",
+          "sourceId": "06/正文-01-CD60 启动件规格和替换.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\06 CD60 Capacitors\\正文-01-CD60 启动件规格和替换.md",
+          "sourceSha256": "c8e44c0544d077cdf4ba8a5acbf25dbca342c6438c3d0388913dfcccf64f97f3",
+          "slug": "cd60-capacitor-replacement-specifications",
+          "keywords": [
+            "CD60 capacitor replacement",
+            "CD60 AC motor start capacitor",
+            "CD60 500 µF 300 VAC",
+            "CD60 tolerance and temperature",
+            "CD60 capacitor production lead time"
+          ],
+          "action": "update",
+          "updateReason": "Retain the original CD60 replacement URL and date. Restore full source separating AC starting service from DC electrolytics, actual P038 label from series limits, capacitance interval calculations and dated purchase approval.",
+          "expectedPublishedAt": null,
+          "previousContentSha256": "079bbfb5bf84fb00f9806ea081d7f27196ab1b90a72f0e3f7bd2173dd5c3659e",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/cd60-capacitor-replacement-specifications/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/cd60-capacitor-replacement-specifications/",
+          "status": "published",
+          "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+          "publishedAt": "2026-12-10T02:19:27.866Z",
+          "liveVerified": true,
+          "publishedMarkdownSha256": "ff99fe7981d83f5446c86fff98b81b016319a9ee7ca005d87d0f34db6e58e4af"
+        },
+        {
+          "theme": "09 Motor Run Capacitors",
+          "sourceId": "09/正文-02-运行电容样件批准及批采.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\09 Motor Run Capacitors\\正文-02-运行电容样件批准及批采.md",
+          "sourceSha256": "d93c5937c7769023c71449794973e9b534cf6aec561eea79cb2797f5d02fbbc4",
+          "slug": "motor-run-capacitor-sample-approval-and-ordering",
+          "keywords": [
+            "motor run capacitor bulk order",
+            "motor run capacitor datasheet request",
+            "motor run capacitor sample approval",
+            "motor run capacitor lead time",
+            "motor run capacitor with quick connect terminals"
+          ],
+          "action": "new",
+          "expectedPublishedAt": "2026-12-10",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-run-capacitor-sample-approval-and-ordering/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-run-capacitor-sample-approval-and-ordering/",
+          "status": "published",
+          "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+          "publishedAt": "2026-12-10T02:19:27.866Z",
+          "liveVerified": true,
+          "publishedMarkdownSha256": "d93c5937c7769023c71449794973e9b534cf6aec561eea79cb2797f5d02fbbc4"
+        }
+      ],
+      "editorialCorrections": [
+        {
+          "slug": "cd60-capacitor-replacement-specifications",
+          "original": "Two quotes that both say \"30 days\" can end 12 days apart: 30 business days is six weeks, 30 calendar days is just over four.",
+          "replacement": "Two quotes that both say \"30 days\" can span different periods. Under a five-day working week, 30 business days spans roughly six calendar weeks before holidays, while 30 calendar days is just over four weeks.",
+          "reason": "Working-day to calendar-day conversion depends on starting weekday, holidays and counting convention; retain the comparison as an approximate planning example rather than an unconditional 12-day difference."
+        }
+      ],
+      "translationReview": {
+        "locale": "es",
+        "draftMethod": "Google Translate initial draft for new public text segments",
+        "reviewMethod": "Source-aligned terminology, selected full-paragraph rewrites, preserved numeric and model values, structural and rendered-page checks. No external human reviewer claimed.",
+        "newDraftSegments": 403,
+        "technicalSourceSegmentsReviewed": 208
+      },
+      "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+      "publishedAt": "2026-12-10T02:19:27.866Z",
+      "verification": {
+        "checkedAt": "2026-12-10T02:19:27.866Z",
+        "deployment": "7f4751a3-c689-48cc-bd4c-93b447903535",
+        "mode": "production",
+        "pages": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/cbb60-capacitor-dimensions-chart/",
+            "title": "CBB60 capacitor dimensions chart for studs, leads, and terminals",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/cbb60-capacitor-dimensions-chart/",
+            "title": "Tabla de dimensiones CBB60 para espárragos, cables y terminales",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/cbb61-wire-leads-blade-terminals/",
+            "title": "CBB61 wire leads and blade terminals for a serviceable fan harness",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/cbb61-wire-leads-blade-terminals/",
+            "title": "CBB61 con cables o terminales de lengüeta para un arnés reparable",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/cd60-capacitor-replacement-specifications/",
+            "title": "How to specify a CD60 capacitor replacement for a motor start circuit",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/cd60-capacitor-replacement-specifications/",
+            "title": "Cómo especificar un CD60 de repuesto para un circuito de arranque",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/motor-run-capacitor-sample-approval-and-ordering/",
+            "title": "Motor run capacitor bulk order approval from sample to production",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/motor-run-capacitor-sample-approval-and-ordering/",
+            "title": "Aprobación de pedidos de condensadores de marcha desde la muestra hasta producción",
+            "language": "es"
+          }
+        ],
+        "sitemapCount": 146,
+        "imagesVerified": 9,
+        "buyerGuideListings": true,
+        "guideContextVerified": true,
+        "healthReady": true,
+        "adminProtected": true
+      }
+    }
+  ],
+  "pendingGsc": [],
+  "notes": "No scheduled articles published during setup. Daily selection uses four different theme folders and records each source revision only after live verification.",
+  "manualGscRuns": [
+    {
+      "date": "2026-12-04",
+      "results": [
+        {
+          "url": "https://www.hanxingcapacitor.com/products/washing-machine-capacitors/",
+          "language": "en",
+          "inspection": "Google 无法识别此网址",
+          "liveTest": "网址可编入 Google 索引",
+          "requestAt": "2026-12-04T15:54:07.516Z",
+          "confirmedAt": "2026-12-04T15:54:32.665Z",
+          "status": "requested",
+          "confirmation": "已请求编入索引"
+        },
+        {
+          "url": "https://www.hanxingcapacitor.com/es/products/washing-machine-capacitors/",
+          "language": "es",
+          "inspection": "已发现 - 尚未编入索引",
+          "liveTest": "网址可编入 Google 索引",
+          "requestAt": "2026-12-04T15:55:11.029Z",
+          "confirmedAt": "2026-12-04T15:55:28.392Z",
+          "status": "requested",
+          "confirmation": "已请求编入索引"
+        },
+        {
+          "url": "https://www.hanxingcapacitor.com/resources/cbb60-capacitor-dimensions-chart/",
+          "language": "en",
+          "status": "indexed",
+          "inspection": "网址已收录到 Google",
+          "observedAt": "2026-12-04T15:56:20.738Z"
+        },
+        {
+          "url": "https://www.hanxingcapacitor.com/es/resources/cbb60-capacitor-dimensions-chart/",
+          "language": "es",
+          "status": "indexed",
+          "inspection": "网址已收录到 Google",
+          "observedAt": "2026-12-04T15:56:36.224Z"
+        },
+        {
+          "url": "https://www.hanxingcapacitor.com/resources/cbb61-wire-leads-blade-terminals/",
+          "language": "en",
+          "status": "indexed",
+          "inspection": "网址已收录到 Google",
+          "observedAt": "2026-12-04T15:56:53.604Z"
+        },
+        {
+          "url": "https://www.hanxingcapacitor.com/es/resources/cbb61-wire-leads-blade-terminals/",
+          "language": "es",
+          "status": "indexed",
+          "inspection": "网址已收录到 Google",
+          "observedAt": "2026-12-04T15:57:11.100Z"
+        },
+        {
+          "url": "https://www.hanxingcapacitor.com/resources/cd60-capacitor-replacement-specifications/",
+          "language": "en",
+          "status": "indexed",
+          "inspection": "网址已收录到 Google",
+          "observedAt": "2026-12-04T15:57:33.226Z"
+        },
+        {
+          "url": "https://www.hanxingcapacitor.com/es/resources/cd60-capacitor-replacement-specifications/",
+          "language": "es",
+          "status": "indexed",
+          "inspection": "网址已收录到 Google",
+          "observedAt": "2026-12-04T15:57:49.534Z"
+        }
+      ],
+      "sitemap": {
+        "url": "https://www.hanxingcapacitor.com/sitemap-index.xml",
+        "submittedAt": "2026-12-04T15:53:25.766Z",
+        "confirmation": "已成功提交站点地图",
+        "displayedStatus": "成功",
+        "displayedLastRead": "2026-12-01",
+        "freshReadPending": true
+      },
+      "summary": {
+        "topics": 4,
+        "urls": 8,
+        "requested": 2,
+        "alreadyIndexed": 6,
+        "complete": true
+      }
+    }
+  ]
+}

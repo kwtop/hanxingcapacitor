@@ -1,5 +1,7 @@
 ---
 import ReviewGuideContent from '../../components/ReviewGuideContent.astro';
+import MarkdownGuideContent from '../../components/MarkdownGuideContent.astro';
+import markdownArticles from '../../data/markdownArticles.generated.json';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import InquiryCallout from '../../components/InquiryCallout.astro';
 import { guides, type Guide } from '../../data/guides';
@@ -21,6 +23,7 @@ const { guide } = Astro.props;
 const showPublisherByline = !guide.author && !guide.hidePublisherByline;
 const modifiedAt = contentModifiedAt[`/resources/${guide.slug}/`];
 const layout = guideLayouts[guide.slug];
+const isMarkdownArticle=Object.hasOwn(markdownArticles,guide.slug);
 // Keep dispatch context; sample photos are already shown beside the relevant explanation.
 const workshopStory = guide.slug === 'motor-capacitor-order-shipment-checklist' ? guideWorkshopStories[guide.slug] : undefined;
 const isOrderGuide = guide.slug === 'motor-capacitor-order-shipment-checklist';
@@ -65,8 +68,7 @@ const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceK
           {showPublisherByline && <p><span>Published by</span> <a href="/about/#supplier-records">{PUBLIC_COMPANY_NAME}</a></p>}
           {modifiedAt && <p><span>Updated</span> <time datetime={modifiedAt}>{modifiedAt.slice(0, 10)}</time></p>}
         </div>}
-        <p class="article-overview">{guide.answer}</p>
-        <ReviewGuideContent sections={layout.sections} />
+        {isMarkdownArticle ? <MarkdownGuideContent slug={guide.slug} legacySections={layout.sections} series={defaultSeries}/> : <><p class="article-overview">{guide.answer}</p><ReviewGuideContent sections={layout.sections} /></>}
         {workshopStory && <WorkshopPhotoStory id="guide-workshop-photos" eyebrow={workshopStory.eyebrow} title={workshopStory.title} intro="See how individual packing and loading fit into the dispatch process." photos={workshopStory.photos.slice(0,3)} compact />}
         <span id={sectionId(guide.inquiry.heading)} class="review-guide-anchor" aria-hidden="true"></span>
         <InquiryCallout id="details-to-send" contained href={discussHref} heading={guide.inquiry.heading} description={guide.inquiry.note} buttonLabel={guide.inquiry.label} defaultSeries={defaultSeries} showDetails={layout.details.length > 0 || !!layout.inquiryLinks?.length || isOrderGuide}>
@@ -79,7 +81,7 @@ const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceK
           </nav>}
         </InquiryCallout>
         <span id="references" class="review-guide-anchor" aria-hidden="true"></span>
-        {referenceLinks.length > 0 && <nav class="review-guide-related" aria-label="Technical references"><h2>Technical references</h2>
+        {!isMarkdownArticle && referenceLinks.length > 0 && <nav class="review-guide-related" aria-label="Technical references"><h2>Technical references</h2>
           {referenceLinks.map(source => <a class="context-link" href={source.href}>{source.label}</a>)}
         </nav>}
         <nav class="review-guide-related" aria-label="Related resources"><h2>Related resources</h2>
