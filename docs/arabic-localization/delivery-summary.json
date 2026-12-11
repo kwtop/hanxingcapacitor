@@ -9,12 +9,16 @@
   "articlesPerLanguage": 50,
   "sitemapPages": 228,
   "imageSitemapPages": 228,
-  "remoteChanges": false,
+  "remoteChanges": true,
   "localPreview": "http://127.0.0.1:4341/ar/",
-  "gscPause": "active",
+  "gscPause": {
+    "ar": "exempt_by_user_on_2026-12-11",
+    "en": "through_2026-12-20",
+    "es": "through_2026-12-20"
+  },
   "localContentUpdated": "2026-12-11",
-  "sourceAlignedEditorialOverrides": 121,
-  "editorialLabels": 445,
+  "sourceAlignedEditorialOverrides": 224,
+  "editorialLabels": 460,
   "validation": {
     "arabicTemplates": 9,
     "viewportCases": 36,
@@ -24,6 +28,28 @@
     "englishSpanishRegressionChecks": 20,
     "finalLocalBuild": "passed",
     "staticArabicPages": 76,
-    "emptyRichTextLinks": 0
+    "emptyRichTextLinks": 0,
+    "productionPages": 228,
+    "productionLinksAndImages": 494,
+    "productionErrors": 0,
+    "finalPublicDeploy": "passed",
+    "updatedManufacturerPassage": "verified_in_production",
+    "productionMobileSpotCheck": "390 CSS px, no horizontal overflow, RTL and Noto Sans Arabic rendered"
+  },
+  "productionUrl": "https://www.hanxingcapacitor.com/ar/",
+  "productionDeployment": "https://223e9521.hanxing-capacitor-preview.pages.dev",
+  "sourceCommit": "12967afa61d19a00bddd01593bfcc53021870d4c",
+  "githubBranch": "main",
+  "githubPushed": true,
+  "gsc": {
+    "dailyMaximum": 10,
+    "schedule": "12:00 Asia/Shanghai",
+    "confirmedToday": 10,
+    "date": "2026-12-11",
+    "sitemapSubmission": "confirmed",
+    "discoveryCountsRefreshed": false,
+    "remainingArabic": 66,
+    "nextUrl": "https://www.hanxingcapacitor.com/ar/applications/",
+    "receipts": "docs/arabic-localization/gsc-runs/2026-12-11.json"
   }
 }

@@ -12,52 +12,62 @@
     {
       "position": 1,
       "url": "https://www.hanxingcapacitor.com/ar/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T10:56:44.857Z"
     },
     {
       "position": 2,
       "url": "https://www.hanxingcapacitor.com/ar/products/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T11:00:07.105Z"
     },
     {
       "position": 3,
       "url": "https://www.hanxingcapacitor.com/ar/products/cbb60-motor-run-capacitor/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T11:02:56.806Z"
     },
     {
       "position": 4,
       "url": "https://www.hanxingcapacitor.com/ar/products/cbb61-fan-capacitor/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T11:09:30.671Z"
     },
     {
       "position": 5,
       "url": "https://www.hanxingcapacitor.com/ar/products/cbb65-air-conditioner-capacitor/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T11:09:30.671Z"
     },
     {
       "position": 6,
       "url": "https://www.hanxingcapacitor.com/ar/products/cd60-start-capacitor/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T11:11:13.213Z"
     },
     {
       "position": 7,
       "url": "https://www.hanxingcapacitor.com/ar/products/washing-machine-capacitors/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T11:12:30.752Z"
     },
     {
       "position": 8,
       "url": "https://www.hanxingcapacitor.com/ar/about/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T11:13:45.840Z"
     },
     {
       "position": 9,
       "url": "https://www.hanxingcapacitor.com/ar/factory/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T11:15:13.294Z"
     },
     {
       "position": 10,
       "url": "https://www.hanxingcapacitor.com/ar/resources/",
-      "status": "pending"
+      "status": "requested",
+      "lastObservedAt": "2026-12-11T11:16:43.701Z"
     },
     {
       "position": 11,
@@ -390,9 +400,122 @@
       "status": "pending"
     }
   ],
-  "results": [],
-  "productionDeployment": "https://6f38e3f3.hanxing-capacitor-preview.pages.dev",
+  "results": [
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引：网页会自动重定向（旧抓取记录）",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，18:54",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T10:56:44.857Z",
+      "requestAt": "2026-12-11T10:56:44.857Z"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引：网页会自动重定向（旧记录）",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，18:58",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T11:00:07.105Z",
+      "requestAt": "2026-12-11T11:00:07.105Z"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/cbb60-motor-run-capacitor/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引：网页会自动重定向（旧记录）",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，19:01",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T11:02:56.806Z",
+      "requestAt": "2026-12-11T11:02:56.806Z"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/cbb61-fan-capacitor/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引：网页会自动重定向（旧记录）",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，19:03",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T11:09:30.671Z",
+      "requestAt": "2026-12-11T11:09:30.671Z"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/cbb65-air-conditioner-capacitor/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引：网页会自动重定向（旧记录）",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，19:07",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T11:09:30.671Z",
+      "requestAt": "2026-12-11T11:09:30.671Z"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/cd60-start-capacitor/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引：旧抓取记录声明英文规范网址",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，19:09",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T11:11:13.213Z",
+      "requestAt": "2026-12-11T11:11:13.213Z"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/washing-machine-capacitors/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引（首次处理新阿语页）",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，19:10",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T11:12:30.752Z",
+      "requestAt": "2026-12-11T11:12:30.752Z"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/about/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引：旧抓取记录声明英文规范网址",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，19:12",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T11:13:45.840Z",
+      "requestAt": "2026-12-11T11:13:45.840Z"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/factory/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引：旧抓取记录声明英文规范网址",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，19:13",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T11:15:13.294Z",
+      "requestAt": "2026-12-11T11:15:13.294Z"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/",
+      "language": "ar",
+      "status": "requested",
+      "inspection": "网页未编入索引：旧抓取记录声明英文规范网址",
+      "liveTest": "网址可编入 Google 索引",
+      "liveTestDisplayedAt": "2026年12月11日，19:14",
+      "confirmation": "已请求编入索引",
+      "confirmedAt": "2026-12-11T11:16:43.701Z",
+      "requestAt": "2026-12-11T11:16:43.701Z"
+    }
+  ],
+  "productionDeployment": "https://223e9521.hanxing-capacitor-preview.pages.dev",
   "coreValidation": "docs/arabic-localization/production-core-validation.json",
   "accountVerifiedAt": "2026-12-11T10:53:21.384Z",
-  "accountVerification": "Visible Google account w17670743808@gmail.com and hanxingcapacitor.com domain property in Chrome"
+  "accountVerification": "Visible Google account w17670743808@gmail.com and hanxingcapacitor.com domain property in Chrome",
+  "nextUrl": "https://www.hanxingcapacitor.com/ar/applications/",
+  "updatedAt": "2026-12-11T11:16:43.752Z"
 }

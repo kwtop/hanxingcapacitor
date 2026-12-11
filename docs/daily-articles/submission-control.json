@@ -17,11 +17,12 @@
     "articlePublishing": "unchanged",
     "resumeCoordinatorAutomation": "4-gsc",
     "pausedAutomation": "hanxing-search-console-url",
-    "resumeInstruction": "4-gsc restores the dedicated GSC automation before its original 12:00 run on December 21; existing login and approval holds remain in effect.",
+    "resumeInstruction": "The dedicated GSC automation is already ACTIVE for Arabic at 12:00. Do not overwrite its Arabic-priority prompt on December 21; en/es become eligible only after the Arabic queue is empty and within the same site-wide daily maximum of 10. Account, approval and CAPTCHA holds remain in effect.",
     "exemptLanguages": [
       "ar"
     ],
-    "latestUserOverride": "2026-12-11: Arabic release sitemap and Arabic URL inspection/live tests/request indexing authorized, up to 10 successful distinct URLs per site per Asia/Shanghai date; en/es remain paused through 2026-12-20."
+    "latestUserOverride": "2026-12-11: Arabic release sitemap and Arabic URL inspection/live tests/request indexing authorized, up to 10 successful distinct URLs per site per Asia/Shanghai date; en/es remain paused through 2026-12-20.",
+    "automationStatus": "ACTIVE for Arabic; en/es remain paused by language scope"
   },
   "arabicDailyPlan": {
     "authorizedAt": "2026-12-11",

@@ -1,0 +1,27 @@
+{
+  "verifiedAt": "2026-12-11T11:15:34.330Z",
+  "gsc": {
+    "automationId": "hanxing-search-console-url",
+    "status": "ACTIVE",
+    "schedule": "12:00 Asia/Shanghai daily",
+    "priorityQueue": "docs/arabic-localization/gsc-queue.json",
+    "maximumSuccessfulRequestsPerSitePerDay": 10,
+    "requiresLiveTestAndVisibleConfirmation": true
+  },
+  "articles": {
+    "automationId": "4-gsc",
+    "status": "ACTIVE",
+    "schedule": "10:00 Asia/Shanghai daily",
+    "locales": [
+      "en",
+      "es",
+      "ar"
+    ],
+    "gscBehavior": "Enqueue; do not consume separate quota while Arabic queue remains"
+  },
+  "pause": {
+    "englishSpanishThrough": "2026-12-20",
+    "arabicExemptByUser": "2026-12-11"
+  },
+  "evidence": "automation_update view rendered both existing cards; current automation.toml fields verified without changing job identity or schedule"
+}

@@ -1,0 +1,3608 @@
+{
+  "checkedAt": "2026-12-11T11:04:52.420Z",
+  "base": "https://www.hanxingcapacitor.com",
+  "expectedOrigin": "https://www.hanxingcapacitor.com",
+  "checkedPages": 228,
+  "checkedLinksAndImages": 494,
+  "migrationRedirects": 11,
+  "pages": [
+    {
+      "path": "/",
+      "title": "Motor Capacitor Manufacturer | HAN XING",
+      "descriptionLength": 139,
+      "initialTextLength": 1328,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/",
+      "title": "Fabricante de condensadores de motor | HAN XING",
+      "descriptionLength": 129,
+      "initialTextLength": 1571,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/",
+      "title": "مُصنّع مكثفات المحركات | HAN XING",
+      "descriptionLength": 127,
+      "initialTextLength": 1367,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/about/",
+      "title": "About HAN XING | Company & Contact Information",
+      "descriptionLength": 150,
+      "initialTextLength": 2235,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "AboutPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/about/",
+      "title": "Sobre HAN XING | Empresa y contacto",
+      "descriptionLength": 164,
+      "initialTextLength": 2473,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "AboutPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/about/",
+      "title": "عن HAN XING | الشركة وبيانات التواصل",
+      "descriptionLength": 133,
+      "initialTextLength": 2156,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "AboutPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/applications/",
+      "title": "Motor capacitors by application | Hanxing Capacitor",
+      "descriptionLength": 149,
+      "initialTextLength": 716,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/applications/",
+      "title": "Condensadores para motores por aplicación | Hanxing Capacitor",
+      "descriptionLength": 143,
+      "initialTextLength": 834,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/applications/",
+      "title": "اختيار مكثفات المحركات حسب الاستخدام | HAN XING",
+      "descriptionLength": 118,
+      "initialTextLength": 597,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/applications/appliances-and-small-motors/",
+      "title": "Washing machine capacitors | CBB60 & CBB61 | Hanxing Capacitor",
+      "descriptionLength": 163,
+      "initialTextLength": 3049,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/applications/appliances-and-small-motors/",
+      "title": "Condensadores para lavadoras | CBB60 y CBB61 | Hanxing Capacitor",
+      "descriptionLength": 181,
+      "initialTextLength": 3537,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/applications/appliances-and-small-motors/",
+      "title": "مكثفات الغسالات | استخدامات CBB60 وCBB61 | HAN XING",
+      "descriptionLength": 119,
+      "initialTextLength": 2616,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/applications/fans-and-ventilation/",
+      "title": "Fan and blower capacitors | CBB61 | Hanxing Capacitor",
+      "descriptionLength": 144,
+      "initialTextLength": 3216,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/applications/fans-and-ventilation/",
+      "title": "Condensadores para ventiladores | CBB61 | Hanxing Capacitor",
+      "descriptionLength": 163,
+      "initialTextLength": 4070,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/applications/fans-and-ventilation/",
+      "title": "مكثفات المراوح والنافخات | CBB61 وCBB60 | HAN XING",
+      "descriptionLength": 120,
+      "initialTextLength": 2985,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/applications/hvac-and-refrigeration/",
+      "title": "HVAC capacitors | CBB65 & CD60 | Hanxing Capacitor",
+      "descriptionLength": 122,
+      "initialTextLength": 3488,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/applications/hvac-and-refrigeration/",
+      "title": "Condensadores para climatización | CBB65 y CD60 | Hanxing Capacitor",
+      "descriptionLength": 168,
+      "initialTextLength": 4323,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/applications/hvac-and-refrigeration/",
+      "title": "مكثفات التكييف والتبريد | CBB65 وCD60 | HAN XING",
+      "descriptionLength": 114,
+      "initialTextLength": 3146,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/applications/pumps-and-water-systems/",
+      "title": "Water pump capacitors | CBB60 & CD60 | Hanxing Capacitor",
+      "descriptionLength": 129,
+      "initialTextLength": 3004,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/applications/pumps-and-water-systems/",
+      "title": "Condensadores para bombas de agua | CBB60 y CD60 | Hanxing Capacitor",
+      "descriptionLength": 150,
+      "initialTextLength": 3647,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/applications/pumps-and-water-systems/",
+      "title": "مكثفات مضخات المياه | CBB60 وCD60 | HAN XING",
+      "descriptionLength": 114,
+      "initialTextLength": 2697,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/buying-guide/",
+      "title": "Motor Capacitor Buying & Shipping Guide | HAN XING",
+      "descriptionLength": 148,
+      "initialTextLength": 10290,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/buying-guide/",
+      "title": "Guía de compra y envío de condensadores | HAN XING",
+      "descriptionLength": 139,
+      "initialTextLength": 11313,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/buying-guide/",
+      "title": "دليل شراء مكثفات المحركات وشحنها | HAN XING",
+      "descriptionLength": 122,
+      "initialTextLength": 9474,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/contact/",
+      "title": "Contact Hanxing Capacitor | Motor Capacitor Inquiries",
+      "descriptionLength": 119,
+      "initialTextLength": 1899,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "ContactPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/contact/",
+      "title": "Contactar con Hanxing Capacitor | Consultas sobre condensadores",
+      "descriptionLength": 135,
+      "initialTextLength": 2090,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "ContactPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/contact/",
+      "title": "تواصل مع HAN XING | طلب مكثفات المحركات",
+      "descriptionLength": 126,
+      "initialTextLength": 1899,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "ContactPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/factory/",
+      "title": "Motor Capacitor Manufacturing & Quality | Hanxing Capacitor",
+      "descriptionLength": 139,
+      "initialTextLength": 3366,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/factory/",
+      "title": "Fabricación y calidad de condensadores | Hanxing Capacitor",
+      "descriptionLength": 145,
+      "initialTextLength": 3947,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/factory/",
+      "title": "تصنيع مكثفات المحركات وفحص الجودة | HAN XING",
+      "descriptionLength": 119,
+      "initialTextLength": 2926,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/factory/packing-and-dispatch/",
+      "title": "Motor Capacitor Packing & Dispatch | Hanxing Capacitor",
+      "descriptionLength": 127,
+      "initialTextLength": 4010,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/factory/packing-and-dispatch/",
+      "title": "Embalaje y expedición de condensadores | Hanxing Capacitor",
+      "descriptionLength": 137,
+      "initialTextLength": 4562,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/factory/packing-and-dispatch/",
+      "title": "تعبئة مكثفات المحركات وتجهيز الشحن | HAN XING",
+      "descriptionLength": 114,
+      "initialTextLength": 3465,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/factory/process-gallery/",
+      "title": "Capacitor Production Process Gallery | Hanxing Capacitor",
+      "descriptionLength": 137,
+      "initialTextLength": 2079,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "ImageGallery",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/factory/process-gallery/",
+      "title": "Galería de fabricación de condensadores | Hanxing Capacitor",
+      "descriptionLength": 158,
+      "initialTextLength": 2374,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "ImageGallery",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/factory/process-gallery/",
+      "title": "صور تصنيع المكثفات وتجهيز الشحن | HAN XING",
+      "descriptionLength": 114,
+      "initialTextLength": 1881,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "ImageGallery",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/faq/",
+      "title": "Motor Capacitor Buyer FAQ | Hanxing Capacitor",
+      "descriptionLength": 139,
+      "initialTextLength": 6480,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "FAQPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/faq/",
+      "title": "Preguntas de compradores de condensadores | Hanxing Capacitor",
+      "descriptionLength": 178,
+      "initialTextLength": 7684,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "FAQPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/faq/",
+      "title": "أسئلة شراء مكثفات المحركات | HAN XING",
+      "descriptionLength": 116,
+      "initialTextLength": 5487,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "FAQPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/oem-quality/",
+      "title": "Motor Capacitor OEM, Manufacturing & Quality | Hanxing Capacitor",
+      "descriptionLength": 153,
+      "initialTextLength": 1125,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/oem-quality/",
+      "title": "OEM, fabricación y calidad de condensadores | Hanxing Capacitor",
+      "descriptionLength": 153,
+      "initialTextLength": 1233,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/oem-quality/",
+      "title": "تصنيع المكثفات حسب الطلب والجودة | HAN XING",
+      "descriptionLength": 111,
+      "initialTextLength": 939,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/oem/",
+      "title": "Custom Motor Run Capacitor Manufacturer | Hanxing Capacitor",
+      "descriptionLength": 143,
+      "initialTextLength": 4213,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/oem/",
+      "title": "Fabricante de condensadores de marcha personalizados | Hanxing",
+      "descriptionLength": 159,
+      "initialTextLength": 4937,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/oem/",
+      "title": "مكثفات محركات بعلامتك التجارية | تصنيع OEM | HAN XING",
+      "descriptionLength": 116,
+      "initialTextLength": 3651,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/privacy-policy/",
+      "title": "Privacy Notice & Contact Information | Hanxing Capacitor",
+      "descriptionLength": 92,
+      "initialTextLength": 2770,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/privacy-policy/",
+      "title": "Aviso de privacidad y contacto | Hanxing Capacitor",
+      "descriptionLength": 103,
+      "initialTextLength": 3317,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/privacy-policy/",
+      "title": "إشعار الخصوصية وبيانات التواصل | HAN XING",
+      "descriptionLength": 120,
+      "initialTextLength": 2503,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/products/",
+      "title": "CBB60, CBB61, CBB65 & CD60 Capacitors | Hanxing Capacitor",
+      "descriptionLength": 122,
+      "initialTextLength": 1660,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/products/",
+      "title": "Condensadores CBB60, CBB61, CBB65 y CD60 | Hanxing Capacitor",
+      "descriptionLength": 142,
+      "initialTextLength": 2023,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/products/",
+      "title": "مكثفات CBB60 وCBB61 وCBB65 وCD60 | HAN XING",
+      "descriptionLength": 112,
+      "initialTextLength": 1645,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/products/cbb60-motor-run-capacitor/",
+      "title": "CBB60 motor run capacitors | Hanxing Capacitor",
+      "descriptionLength": 156,
+      "initialTextLength": 4441,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/products/cbb60-motor-run-capacitor/",
+      "title": "Condensadores de marcha CBB60 | Hanxing Capacitor",
+      "descriptionLength": 165,
+      "initialTextLength": 5312,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/products/cbb60-motor-run-capacitor/",
+      "title": "مكثفات CBB60 لتشغيل المحركات والمضخات | HAN XING",
+      "descriptionLength": 124,
+      "initialTextLength": 4036,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/products/cbb61-fan-capacitor/",
+      "title": "CBB61 fan capacitors | Hanxing Capacitor",
+      "descriptionLength": 153,
+      "initialTextLength": 4288,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/products/cbb61-fan-capacitor/",
+      "title": "Condensadores CBB61 para ventiladores | Hanxing Capacitor",
+      "descriptionLength": 161,
+      "initialTextLength": 5274,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/products/cbb61-fan-capacitor/",
+      "title": "مكثفات CBB61 للمراوح | أسلاك وأطراف مسطحة | HAN XING",
+      "descriptionLength": 122,
+      "initialTextLength": 3942,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/products/cbb65-air-conditioner-capacitor/",
+      "title": "CBB65 Air Conditioner Capacitors: Single & Dual Run | Hanxing Capacitor",
+      "descriptionLength": 154,
+      "initialTextLength": 4424,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/products/cbb65-air-conditioner-capacitor/",
+      "title": "Condensadores CBB65 para aire acondicionado: marcha simple y doble | Hanxing Capacitor",
+      "descriptionLength": 157,
+      "initialTextLength": 5321,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/products/cbb65-air-conditioner-capacitor/",
+      "title": "مكثفات CBB65 للمكيفات | أحادية ومزدوجة السعة | HAN XING",
+      "descriptionLength": 118,
+      "initialTextLength": 4073,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/products/cd60-start-capacitor/",
+      "title": "CD60 motor start capacitors | Hanxing Capacitor",
+      "descriptionLength": 160,
+      "initialTextLength": 4609,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/products/cd60-start-capacitor/",
+      "title": "Condensadores de arranque CD60 | Hanxing Capacitor",
+      "descriptionLength": 175,
+      "initialTextLength": 5555,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/products/cd60-start-capacitor/",
+      "title": "مكثفات CD60 لبدء تشغيل المحركات | HAN XING",
+      "descriptionLength": 126,
+      "initialTextLength": 4163,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/products/photographs/",
+      "title": "Product sample photographs | Hanxing Capacitor",
+      "descriptionLength": 148,
+      "initialTextLength": 605,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/products/photographs/",
+      "title": "Fotografías de muestras de producto | Hanxing Capacitor",
+      "descriptionLength": 174,
+      "initialTextLength": 684,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/products/photographs/",
+      "title": "صور عينات مكثفات المحركات وملصقاتها | HAN XING",
+      "descriptionLength": 123,
+      "initialTextLength": 583,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/products/washing-machine-capacitors/",
+      "title": "Washing Machine Capacitors | CBB60A | Hanxing Capacitor",
+      "descriptionLength": 149,
+      "initialTextLength": 3349,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/products/washing-machine-capacitors/",
+      "title": "Condensadores para lavadoras | CBB60A | Hanxing Capacitor",
+      "descriptionLength": 165,
+      "initialTextLength": 3965,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/products/washing-machine-capacitors/",
+      "title": "مكثفات الغسالات CBB60A | 28 و28 + 14 µF | HAN XING",
+      "descriptionLength": 123,
+      "initialTextLength": 2920,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/",
+      "title": "Motor Capacitor Guides & Resources | Hanxing Capacitor",
+      "descriptionLength": 144,
+      "initialTextLength": 1139,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/",
+      "title": "Guías y recursos sobre condensadores | Hanxing Capacitor",
+      "descriptionLength": 143,
+      "initialTextLength": 1227,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/",
+      "title": "أدلة اختيار مكثفات المحركات وشرائها | HAN XING",
+      "descriptionLength": 110,
+      "initialTextLength": 1061,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "title": "Air Conditioner Capacitor Sample Approval and Bulk Stock | Hanxing Capacitor",
+      "descriptionLength": 155,
+      "initialTextLength": 17740,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "title": "Condensadores de aire acondicionado: muestras e inventario | Hanxing Capacitor",
+      "descriptionLength": 147,
+      "initialTextLength": 20641,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "title": "اعتماد عينات مكثفات المكيفات وشراء الكميات | HAN XING",
+      "descriptionLength": 131,
+      "initialTextLength": 15585,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/air-conditioner-capacitor-replacement-by-model/",
+      "title": "Air Conditioner Capacitor Replacement by Unit and Motor | Hanxing Capacitor",
+      "descriptionLength": 152,
+      "initialTextLength": 17219,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/air-conditioner-capacitor-replacement-by-model/",
+      "title": "Condensador de aire acondicionado por modelo y motor | Hanxing Capacitor",
+      "descriptionLength": 161,
+      "initialTextLength": 20646,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/air-conditioner-capacitor-replacement-by-model/",
+      "title": "اختيار بديل مكثف المكيف حسب الوحدة والمحرك | HAN XING",
+      "descriptionLength": 126,
+      "initialTextLength": 15082,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/articles/",
+      "title": "Motor Capacitor Technical Guides | HAN XING",
+      "descriptionLength": 146,
+      "initialTextLength": 6304,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/articles/",
+      "title": "Guías técnicas de condensadores para motores | HAN XING",
+      "descriptionLength": 158,
+      "initialTextLength": 6615,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/articles/",
+      "title": "أدلة فنية لمكثفات المحركات | HAN XING",
+      "descriptionLength": 117,
+      "initialTextLength": 5850,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/capacitance-voltage-guide/",
+      "title": "Capacitor Replacement: Higher µF or Higher VAC? | Hanxing Capacitor",
+      "descriptionLength": 155,
+      "initialTextLength": 3095,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/capacitance-voltage-guide/",
+      "title": "Repuesto de condensador: ¿más µF o más VAC? | Hanxing Capacitor",
+      "descriptionLength": 141,
+      "initialTextLength": 3190,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/capacitance-voltage-guide/",
+      "title": "استبدال المكثف: زيادة µF أم زيادة VAC؟ | HAN XING",
+      "descriptionLength": 117,
+      "initialTextLength": 2802,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cbb60-capacitor-dimensions-chart/",
+      "title": "CBB60 Capacitor Dimensions Chart for Studs and Leads | Hanxing Capacitor",
+      "descriptionLength": 154,
+      "initialTextLength": 17742,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cbb60-capacitor-dimensions-chart/",
+      "title": "Dimensiones CBB60 para espárragos y cables | Hanxing Capacitor",
+      "descriptionLength": 156,
+      "initialTextLength": 20453,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cbb60-capacitor-dimensions-chart/",
+      "title": "جدول أبعاد مكثفات CBB60 والأسلاك ومسمار التثبيت | HAN XING",
+      "descriptionLength": 123,
+      "initialTextLength": 15403,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cbb60-capacitor-selection/",
+      "title": "CBB60 Capacitor Ratings and Replacement Selection | Hanxing Capacitor",
+      "descriptionLength": 138,
+      "initialTextLength": 3139,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cbb60-capacitor-selection/",
+      "title": "Valores y selección de repuestos CBB60 | Hanxing Capacitor",
+      "descriptionLength": 152,
+      "initialTextLength": 3412,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cbb60-capacitor-selection/",
+      "title": "اختيار بديل مكثف CBB60 حسب السعة والجهد | HAN XING",
+      "descriptionLength": 111,
+      "initialTextLength": 2679,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cbb60-vs-cbb61-vs-cbb65/",
+      "title": "CBB60 vs CBB61 vs CBB65, Compared with CD60 | Hanxing Capacitor",
+      "descriptionLength": 158,
+      "initialTextLength": 3780,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cbb60-vs-cbb61-vs-cbb65/",
+      "title": "CBB60, CBB61 y CBB65 comparados con CD60 | Hanxing Capacitor",
+      "descriptionLength": 138,
+      "initialTextLength": 3758,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cbb60-vs-cbb61-vs-cbb65/",
+      "title": "الفرق بين CBB60 وCBB61 وCBB65 ومقارنتها بـCD60 | HAN XING",
+      "descriptionLength": 117,
+      "initialTextLength": 3364,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cbb60-water-pump-capacitor-selection/",
+      "title": "Water Pump Capacitor Selection by Motor and Duty | Hanxing Capacitor",
+      "descriptionLength": 138,
+      "initialTextLength": 5757,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cbb60-water-pump-capacitor-selection/",
+      "title": "Selección de condensadores para bombas de agua | Hanxing Capacitor",
+      "descriptionLength": 146,
+      "initialTextLength": 6445,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cbb60-water-pump-capacitor-selection/",
+      "title": "اختيار مكثف مضخة المياه حسب المحرك ونمط التشغيل | HAN XING",
+      "descriptionLength": 129,
+      "initialTextLength": 5182,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cbb61-capacitor-ratings-replacement/",
+      "title": "CBB61 Replacement: 4.5 µF, 5 µF and Voltage | Hanxing Capacitor",
+      "descriptionLength": 155,
+      "initialTextLength": 3220,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cbb61-capacitor-ratings-replacement/",
+      "title": "Repuesto CBB61: 4.5 µF, 5 µF y tensión | Hanxing Capacitor",
+      "descriptionLength": 153,
+      "initialTextLength": 3457,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cbb61-capacitor-ratings-replacement/",
+      "title": "بديل مكثف CBB61: مقارنة 4.5 و5 µF والجهد | HAN XING",
+      "descriptionLength": 112,
+      "initialTextLength": 2878,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cbb61-wire-leads-blade-terminals/",
+      "title": "CBB61 Wire Leads and Blade Terminals for Fan Harnesses | Hanxing Capacitor",
+      "descriptionLength": 159,
+      "initialTextLength": 16543,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cbb61-wire-leads-blade-terminals/",
+      "title": "CBB61 con cables y terminales para arneses de ventilador | Hanxing Capacitor",
+      "descriptionLength": 160,
+      "initialTextLength": 19270,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cbb61-wire-leads-blade-terminals/",
+      "title": "مكثف CBB61 بأسلاك أم أطراف مسطحة؟ | HAN XING",
+      "descriptionLength": 121,
+      "initialTextLength": 14565,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cbb65-capacitor-specifications-bulk-order/",
+      "title": "CBB65 Capacitor Specifications for Bulk HVAC Orders | Hanxing Capacitor",
+      "descriptionLength": 153,
+      "initialTextLength": 14948,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cbb65-capacitor-specifications-bulk-order/",
+      "title": "Especificaciones del condensador CBB65 para pedidos de climatización al por mayor | Hanxing Capacitor",
+      "descriptionLength": 181,
+      "initialTextLength": 14546,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cbb65-capacitor-specifications-bulk-order/",
+      "title": "مواصفات مكثف CBB65 لطلبات كميات التكييف | HAN XING",
+      "descriptionLength": 122,
+      "initialTextLength": 13001,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cbb65-capacitor-temperature-ratings/",
+      "title": "CBB65 Temperature Rating: 40/85/21 and Metal-Can Fit | Hanxing Capacitor",
+      "descriptionLength": 171,
+      "initialTextLength": 17235,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cbb65-capacitor-temperature-ratings/",
+      "title": "Temperatura CBB65: 40/85/21 y montaje de carcasa metálica | Hanxing Capacitor",
+      "descriptionLength": 156,
+      "initialTextLength": 19928,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cbb65-capacitor-temperature-ratings/",
+      "title": "درجة حرارة مكثف CBB65 ومعنى 40/85/21 | HAN XING",
+      "descriptionLength": 115,
+      "initialTextLength": 15261,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cd60-capacitor-replacement-specifications/",
+      "title": "CD60 Capacitor Replacement for a Switched Start Circuit | Hanxing Capacitor",
+      "descriptionLength": 151,
+      "initialTextLength": 17763,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cd60-capacitor-replacement-specifications/",
+      "title": "Repuesto CD60 para un circuito de arranque con desconexión | Hanxing Capacitor",
+      "descriptionLength": 167,
+      "initialTextLength": 20822,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cd60-capacitor-replacement-specifications/",
+      "title": "مواصفات بديل مكثف CD60 لدائرة البدء | HAN XING",
+      "descriptionLength": 115,
+      "initialTextLength": 15423,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/cd60-start-capacitor-duty-cycle/",
+      "title": "CD60 Duty Cycle: On-Time and Restart Limits | Hanxing Capacitor",
+      "descriptionLength": 157,
+      "initialTextLength": 3421,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/cd60-start-capacitor-duty-cycle/",
+      "title": "Ciclo CD60: conexión y límites de rearranque | Hanxing Capacitor",
+      "descriptionLength": 150,
+      "initialTextLength": 3862,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/cd60-start-capacitor-duty-cycle/",
+      "title": "دورة تشغيل مكثف CD60 وزمن البدء وإعادة التشغيل | HAN XING",
+      "descriptionLength": 104,
+      "initialTextLength": 3118,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "title": "Ceiling Fan Capacitor Sample Approval for Bulk Orders | Hanxing Capacitor",
+      "descriptionLength": 154,
+      "initialTextLength": 18016,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "title": "Condensadores de ventilador de techo: muestras y pedidos | Hanxing Capacitor",
+      "descriptionLength": 157,
+      "initialTextLength": 21862,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "title": "اعتماد عينة مكثف مروحة السقف لطلبات الكميات | HAN XING",
+      "descriptionLength": 126,
+      "initialTextLength": 16021,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+      "title": "Ceiling Fan Capacitors and Replacement Controls by Model | Hanxing Capacitor",
+      "descriptionLength": 154,
+      "initialTextLength": 18437,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+      "title": "Condensadores de ventilador de techo por modelo y circuito | Hanxing Capacitor",
+      "descriptionLength": 166,
+      "initialTextLength": 22281,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+      "title": "مكثفات مراوح السقف وضفائر السرعات حسب الطراز | HAN XING",
+      "descriptionLength": 129,
+      "initialTextLength": 16388,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/china-motor-capacitor-suppliers-pumps-fans-hvac/",
+      "title": "Motor Capacitors from China for Pumps, Fans & HVAC | HAN XING",
+      "descriptionLength": 144,
+      "initialTextLength": 4564,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/china-motor-capacitor-suppliers-pumps-fans-hvac/",
+      "title": "Condensadores de China para bombas, ventiladores y climatización | HAN XING",
+      "descriptionLength": 153,
+      "initialTextLength": 5158,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/china-motor-capacitor-suppliers-pumps-fans-hvac/",
+      "title": "توريد مكثفات المحركات من الصين للمضخات والمراوح | HAN XING",
+      "descriptionLength": 121,
+      "initialTextLength": 4145,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/dimensions-terminals-mounting/",
+      "title": "Motor Capacitor Dimensions and Connections | Hanxing Capacitor",
+      "descriptionLength": 147,
+      "initialTextLength": 3930,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/dimensions-terminals-mounting/",
+      "title": "Dimensiones y conexiones del condensador de motor | Hanxing Capacitor",
+      "descriptionLength": 133,
+      "initialTextLength": 4041,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/dimensions-terminals-mounting/",
+      "title": "أبعاد مكثفات المحركات وأطرافها وتثبيتها | HAN XING",
+      "descriptionLength": 118,
+      "initialTextLength": 3412,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/dual-run-capacitor-bulk-approval-testing/",
+      "title": "Dual Run Capacitor Sample and Bulk Order Approval | Hanxing Capacitor",
+      "descriptionLength": 159,
+      "initialTextLength": 17380,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/dual-run-capacitor-bulk-approval-testing/",
+      "title": "Condensadores dobles: aprobación de muestras y lotes | Hanxing Capacitor",
+      "descriptionLength": 140,
+      "initialTextLength": 20483,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/dual-run-capacitor-bulk-approval-testing/",
+      "title": "اعتماد مكثف مزدوج السعة قبل شراء الكميات | HAN XING",
+      "descriptionLength": 117,
+      "initialTextLength": 15461,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+      "title": "Fan Motor Capacitor OEM Sample and Bulk Approval | Hanxing Capacitor",
+      "descriptionLength": 157,
+      "initialTextLength": 18633,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+      "title": "Muestra OEM de condensador de ventilador y aprobación | Hanxing Capacitor",
+      "descriptionLength": 172,
+      "initialTextLength": 22198,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+      "title": "اعتماد عينة مكثف محرك المروحة وطلبات OEM | HAN XING",
+      "descriptionLength": 136,
+      "initialTextLength": 16378,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/fan-blower-motor-capacitor-selection/",
+      "title": "Fan and Blower Motor Capacitor Replacement | Hanxing Capacitor",
+      "descriptionLength": 140,
+      "initialTextLength": 4748,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/fan-blower-motor-capacitor-selection/",
+      "title": "Repuesto de condensadores para ventiladores y sopladores | Hanxing Capacitor",
+      "descriptionLength": 151,
+      "initialTextLength": 5074,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/fan-blower-motor-capacitor-selection/",
+      "title": "اختيار بديل مكثف محرك المروحة أو النافخة | HAN XING",
+      "descriptionLength": 111,
+      "initialTextLength": 4254,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/iec-60252-1-capacitor-safety-classes/",
+      "title": "IEC 60252-1: S0–S3 Safety and A–D Life Classes | Hanxing Capacitor",
+      "descriptionLength": 155,
+      "initialTextLength": 3510,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/iec-60252-1-capacitor-safety-classes/",
+      "title": "IEC 60252-1: seguridad S0–S3 y vida A–D | Hanxing Capacitor",
+      "descriptionLength": 135,
+      "initialTextLength": 3461,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/iec-60252-1-capacitor-safety-classes/",
+      "title": "IEC 60252-1: فئات الأمان S0–S3 والعمر A–D | HAN XING",
+      "descriptionLength": 117,
+      "initialTextLength": 3056,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+      "title": "Industrial Motor Start Capacitors for Bulk and Spares | Hanxing Capacitor",
+      "descriptionLength": 159,
+      "initialTextLength": 19368,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+      "title": "Condensadores de arranque industriales: compra y repuestos | Hanxing Capacitor",
+      "descriptionLength": 147,
+      "initialTextLength": 22980,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+      "title": "مكثفات بدء المحركات الصناعية: الاعتماد والتخزين | HAN XING",
+      "descriptionLength": 118,
+      "initialTextLength": 17022,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-capacitor-engineering-change-approval/",
+      "title": "OEM Capacitor Engineering Change Control | Hanxing Capacitor",
+      "descriptionLength": 151,
+      "initialTextLength": 9000,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-capacitor-engineering-change-approval/",
+      "title": "Control de cambios de ingeniería en condensadores OEM | Hanxing Capacitor",
+      "descriptionLength": 150,
+      "initialTextLength": 9574,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-engineering-change-approval/",
+      "title": "إدارة التعديلات الهندسية لمكثفات OEM | HAN XING",
+      "descriptionLength": 122,
+      "initialTextLength": 7644,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-capacitor-failure-diagnosis/",
+      "title": "Motor Capacitor Failure Symptoms and Diagnosis | Hanxing Capacitor",
+      "descriptionLength": 159,
+      "initialTextLength": 3562,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-capacitor-failure-diagnosis/",
+      "title": "Síntomas y diagnóstico del condensador de motor | Hanxing Capacitor",
+      "descriptionLength": 158,
+      "initialTextLength": 3428,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-failure-diagnosis/",
+      "title": "أعراض عطل مكثف المحرك وكيفية تشخيصها | HAN XING",
+      "descriptionLength": 112,
+      "initialTextLength": 3175,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-capacitor-inspection-report-checklist/",
+      "title": "Motor Capacitor Quality Testing and Lot Acceptance | Hanxing Capacitor",
+      "descriptionLength": 150,
+      "initialTextLength": 18412,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-capacitor-inspection-report-checklist/",
+      "title": "Ensayos de condensadores de motor y aceptación de lotes | Hanxing Capacitor",
+      "descriptionLength": 160,
+      "initialTextLength": 21247,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-inspection-report-checklist/",
+      "title": "اختبارات جودة مكثفات المحركات وقبول الدفعات | HAN XING",
+      "descriptionLength": 125,
+      "initialTextLength": 15960,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "title": "Motor Capacitor Life Class Selection and Reliability | Hanxing Capacitor",
+      "descriptionLength": 164,
+      "initialTextLength": 17436,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "title": "Clase de vida y fiabilidad de condensadores de motor | Hanxing Capacitor",
+      "descriptionLength": 162,
+      "initialTextLength": 20350,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "title": "اختيار فئة عمر مكثف المحرك والاعتمادية | HAN XING",
+      "descriptionLength": 124,
+      "initialTextLength": 15311,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-capacitor-manufacturer-qualification/",
+      "title": "Motor Capacitor Supplier Audit and Factory Qualification | Hanxing Capacitor",
+      "descriptionLength": 145,
+      "initialTextLength": 17808,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-capacitor-manufacturer-qualification/",
+      "title": "Auditoría de proveedores y fábricas de condensadores | Hanxing Capacitor",
+      "descriptionLength": 142,
+      "initialTextLength": 20770,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-manufacturer-qualification/",
+      "title": "تدقيق مورّد مكثفات المحركات وتأهيل المصنع | HAN XING",
+      "descriptionLength": 115,
+      "initialTextLength": 15706,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-capacitor-manufacturers-china/",
+      "title": "How to Choose a Motor Capacitor Manufacturer in China | HAN XING",
+      "descriptionLength": 173,
+      "initialTextLength": 4943,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-capacitor-manufacturers-china/",
+      "title": "Cómo elegir un fabricante de condensadores para motor en China | HAN XING",
+      "descriptionLength": 193,
+      "initialTextLength": 5614,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-manufacturers-china/",
+      "title": "كيف تختار مصنع مكثفات محركات في الصين؟ | HAN XING",
+      "descriptionLength": 107,
+      "initialTextLength": 4394,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-capacitor-order-shipment-checklist/",
+      "title": "Motor Capacitor Order and Shipment Checklist | Hanxing Capacitor",
+      "descriptionLength": 154,
+      "initialTextLength": 10269,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-capacitor-order-shipment-checklist/",
+      "title": "Lista de verificación de pedidos y envíos de condensadores | Hanxing Capacitor",
+      "descriptionLength": 152,
+      "initialTextLength": 11318,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-order-shipment-checklist/",
+      "title": "متابعة طلب المكثفات ومستندات الشحن | HAN XING",
+      "descriptionLength": 120,
+      "initialTextLength": 9223,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+      "title": "Motor Capacitor Connector Compatibility and Lead Length | Hanxing Capacitor",
+      "descriptionLength": 159,
+      "initialTextLength": 16943,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+      "title": "Compatibilidad de conectores y cables de condensadores | Hanxing Capacitor",
+      "descriptionLength": 160,
+      "initialTextLength": 19331,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+      "title": "توافق موصلات المكثفات وطول أسلاك التوصيل | HAN XING",
+      "descriptionLength": 127,
+      "initialTextLength": 14965,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-capacitor-tolerance-test-results/",
+      "title": "Motor Capacitor Test: Readings and Tolerance | Hanxing Capacitor",
+      "descriptionLength": 148,
+      "initialTextLength": 3496,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-capacitor-tolerance-test-results/",
+      "title": "Medición del condensador: lectura y tolerancia | Hanxing Capacitor",
+      "descriptionLength": 150,
+      "initialTextLength": 3477,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-tolerance-test-results/",
+      "title": "فحص سعة مكثف المحرك وقراءة حدود التفاوت | HAN XING",
+      "descriptionLength": 119,
+      "initialTextLength": 2992,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-run-capacitor-sample-approval-and-ordering/",
+      "title": "Motor Run Capacitor Bulk Order and Sample Approval Guide | Hanxing Capacitor",
+      "descriptionLength": 151,
+      "initialTextLength": 17103,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-run-capacitor-sample-approval-and-ordering/",
+      "title": "Pedidos de condensadores de marcha y aprobación de muestras | Hanxing Capacitor",
+      "descriptionLength": 161,
+      "initialTextLength": 19892,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-run-capacitor-sample-approval-and-ordering/",
+      "title": "اعتماد عينة مكثف التشغيل وطلب الكميات | HAN XING",
+      "descriptionLength": 116,
+      "initialTextLength": 15090,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-run-capacitor-specifications-oem-approval/",
+      "title": "Motor Run Capacitors for Continuous Duty and OEM Approval | Hanxing Capacitor",
+      "descriptionLength": 151,
+      "initialTextLength": 17405,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-run-capacitor-specifications-oem-approval/",
+      "title": "Condensadores de marcha para servicio continuo y aprobación OEM | Hanxing Capacitor",
+      "descriptionLength": 154,
+      "initialTextLength": 15874,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-run-capacitor-specifications-oem-approval/",
+      "title": "مواصفات مكثفات التشغيل المستمر واعتماد OEM | HAN XING",
+      "descriptionLength": 116,
+      "initialTextLength": 14713,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/motor-start-capacitor-duty-switching-qualification/",
+      "title": "Motor Start Capacitor Duty, Relay Fit and OEM Approval | Hanxing Capacitor",
+      "descriptionLength": 156,
+      "initialTextLength": 17065,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/motor-start-capacitor-duty-switching-qualification/",
+      "title": "Condensadores de arranque, servicio, relé y aprobación OEM | Hanxing Capacitor",
+      "descriptionLength": 168,
+      "initialTextLength": 15589,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/motor-start-capacitor-duty-switching-qualification/",
+      "title": "مكثف بدء المحرك: الفصل والمرحل واعتماد OEM | HAN XING",
+      "descriptionLength": 126,
+      "initialTextLength": 14852,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+      "title": "Obsolete Motor Capacitor Replacement and Cross-Reference | Hanxing Capacitor",
+      "descriptionLength": 159,
+      "initialTextLength": 17359,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+      "title": "Sustitución y equivalencias de condensadores obsoletos | Hanxing Capacitor",
+      "descriptionLength": 168,
+      "initialTextLength": 20079,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+      "title": "اختيار بديل لمكثف قديم أو بملصق مفقود | HAN XING",
+      "descriptionLength": 127,
+      "initialTextLength": 15137,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/oem-capacitor-sample-approval/",
+      "title": "Private-Label Motor Capacitors and Packaging Approval | Hanxing Capacitor",
+      "descriptionLength": 157,
+      "initialTextLength": 14029,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/oem-capacitor-sample-approval/",
+      "title": "Aprobación de condensadores y embalajes de marca privada | Hanxing Capacitor",
+      "descriptionLength": 155,
+      "initialTextLength": 13071,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/oem-capacitor-sample-approval/",
+      "title": "اعتماد ملصقات المكثفات وتعبئتها بعلامتك التجارية | HAN XING",
+      "descriptionLength": 129,
+      "initialTextLength": 12862,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/oem-motor-capacitor-specification/",
+      "title": "OEM Motor Capacitor Specification and Feasibility | Hanxing Capacitor",
+      "descriptionLength": 157,
+      "initialTextLength": 19370,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/oem-motor-capacitor-specification/",
+      "title": "Especificación y viabilidad de condensadores OEM | Hanxing Capacitor",
+      "descriptionLength": 170,
+      "initialTextLength": 22762,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/oem-motor-capacitor-specification/",
+      "title": "مواصفات مكثفات OEM ودراسة إمكانية التصنيع | HAN XING",
+      "descriptionLength": 133,
+      "initialTextLength": 15165,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/private-label-capacitor-packaging-repeat-orders/",
+      "title": "Branded Motor Capacitor Packaging and Repeat Orders | Hanxing Capacitor",
+      "descriptionLength": 154,
+      "initialTextLength": 17331,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/private-label-capacitor-packaging-repeat-orders/",
+      "title": "Embalaje de condensadores con marca propia y reposiciones | Hanxing Capacitor",
+      "descriptionLength": 165,
+      "initialTextLength": 20298,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/private-label-capacitor-packaging-repeat-orders/",
+      "title": "تعبئة المكثفات بعلامتك التجارية وإعادة الطلب | HAN XING",
+      "descriptionLength": 135,
+      "initialTextLength": 16236,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/read-motor-capacitor-label/",
+      "title": "Motor Capacitor Markings: µF, MFD and VAC | Hanxing Capacitor",
+      "descriptionLength": 153,
+      "initialTextLength": 3619,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/read-motor-capacitor-label/",
+      "title": "Marcas del condensador de motor: µF, MFD y VAC | Hanxing Capacitor",
+      "descriptionLength": 136,
+      "initialTextLength": 3709,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/read-motor-capacitor-label/",
+      "title": "قراءة رموز المكثف: µF وMFD وVAC | HAN XING",
+      "descriptionLength": 121,
+      "initialTextLength": 3137,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/refrigerated-air-dryer-capacitor-replacement/",
+      "title": "Refrigerated Air Dryer Capacitor Replacement by Model | Hanxing Capacitor",
+      "descriptionLength": 166,
+      "initialTextLength": 17427,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/refrigerated-air-dryer-capacitor-replacement/",
+      "title": "Condensador de secador frigorífico por modelo | Hanxing Capacitor",
+      "descriptionLength": 163,
+      "initialTextLength": 20357,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/refrigerated-air-dryer-capacitor-replacement/",
+      "title": "اختيار بديل مكثف مجفف الهواء بالتبريد | HAN XING",
+      "descriptionLength": 120,
+      "initialTextLength": 15317,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/refrigeration-compressor-capacitor-selection/",
+      "title": "Refrigeration Compressor Capacitors by Sales Code and Duty | Hanxing Capacitor",
+      "descriptionLength": 155,
+      "initialTextLength": 19238,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/refrigeration-compressor-capacitor-selection/",
+      "title": "Condensadores de compresores frigoríficos por código | Hanxing Capacitor",
+      "descriptionLength": 155,
+      "initialTextLength": 23282,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/refrigeration-compressor-capacitor-selection/",
+      "title": "اختيار مكثف ضاغط التبريد حسب رمز البيع والدائرة | HAN XING",
+      "descriptionLength": 121,
+      "initialTextLength": 16762,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/single-vs-dual-run-capacitors/",
+      "title": "Dual Run Capacitors for Compressors and Fans | Hanxing Capacitor",
+      "descriptionLength": 135,
+      "initialTextLength": 5476,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/single-vs-dual-run-capacitors/",
+      "title": "Condensadores dobles de marcha para compresores y ventiladores | Hanxing Capacitor",
+      "descriptionLength": 150,
+      "initialTextLength": 6072,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/single-vs-dual-run-capacitors/",
+      "title": "المكثف مزدوج السعة للضاغط والمروحة | HAN XING",
+      "descriptionLength": 98,
+      "initialTextLength": 4701,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/start-vs-run-capacitors/",
+      "title": "Start vs Run Capacitors: Function and Replacement | Hanxing Capacitor",
+      "descriptionLength": 149,
+      "initialTextLength": 3350,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/start-vs-run-capacitors/",
+      "title": "Condensadores de arranque y marcha: función y repuesto | Hanxing Capacitor",
+      "descriptionLength": 150,
+      "initialTextLength": 3541,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/start-vs-run-capacitors/",
+      "title": "الفرق بين مكثف البدء ومكثف التشغيل | HAN XING",
+      "descriptionLength": 108,
+      "initialTextLength": 2813,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+      "title": "Washing Machine Capacitor Sample Approval for Bulk Orders | Hanxing Capacitor",
+      "descriptionLength": 158,
+      "initialTextLength": 17912,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+      "title": "Aprobación de condensadores de lavadora para pedidos | Hanxing Capacitor",
+      "descriptionLength": 163,
+      "initialTextLength": 20789,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+      "title": "اعتماد عينة مكثف الغسالة لطلب الكميات | HAN XING",
+      "descriptionLength": 117,
+      "initialTextLength": 15620,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/washing-machine-motor-capacitor-selection/",
+      "title": "Washing Machine Motor Capacitor Replacement | Hanxing Capacitor",
+      "descriptionLength": 141,
+      "initialTextLength": 4857,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/washing-machine-motor-capacitor-selection/",
+      "title": "Repuesto del condensador de motor de lavadora | Hanxing Capacitor",
+      "descriptionLength": 153,
+      "initialTextLength": 5296,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/washing-machine-motor-capacitor-selection/",
+      "title": "اختيار مكثف محرك الغسالة للغسيل أو العصر | HAN XING",
+      "descriptionLength": 111,
+      "initialTextLength": 4187,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+      "title": "Water Pump Capacitor Sample Approval and Fitted Leads | Hanxing Capacitor",
+      "descriptionLength": 159,
+      "initialTextLength": 17831,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+      "title": "Aprobación de condensadores de bomba y cables montados | Hanxing Capacitor",
+      "descriptionLength": 153,
+      "initialTextLength": 21186,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+      "title": "اعتماد عينة مكثف مضخة المياه وأسلاكها | HAN XING",
+      "descriptionLength": 124,
+      "initialTextLength": 15386,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/well-irrigation-pump-capacitor-control-box/",
+      "title": "Well Pump Capacitors by Control Box and Relay | Hanxing Capacitor",
+      "descriptionLength": 152,
+      "initialTextLength": 4732,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/well-irrigation-pump-capacitor-control-box/",
+      "title": "Condensadores para bombas de pozo por caja de control y relé | Hanxing Capacitor",
+      "descriptionLength": 146,
+      "initialTextLength": 5150,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/well-irrigation-pump-capacitor-control-box/",
+      "title": "مكثفات مضخات الآبار حسب صندوق التحكم والمرحل | HAN XING",
+      "descriptionLength": 128,
+      "initialTextLength": 4313,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+      "title": "Well Pump Control Box Capacitor Fit and Approval | Hanxing Capacitor",
+      "descriptionLength": 162,
+      "initialTextLength": 18365,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+      "title": "Condensador para cuadro de bomba: montaje y aprobación | Hanxing Capacitor",
+      "descriptionLength": 172,
+      "initialTextLength": 21607,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+      "title": "تركيب مكثف صندوق تحكم مضخة البئر واعتماد العينة | HAN XING",
+      "descriptionLength": 126,
+      "initialTextLength": 15736,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/wholesale-motor-capacitors-china/",
+      "title": "Wholesale Motor Capacitors from China | HAN XING",
+      "descriptionLength": 142,
+      "initialTextLength": 5759,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/wholesale-motor-capacitors-china/",
+      "title": "Condensadores para motor al por mayor en China | HAN XING",
+      "descriptionLength": 166,
+      "initialTextLength": 6312,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/wholesale-motor-capacitors-china/",
+      "title": "مكثفات محركات بالجملة من مصنع في الصين | HAN XING",
+      "descriptionLength": 115,
+      "initialTextLength": 5115,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/resources/wholesale-motor-capacitors-resale-private-label/",
+      "title": "Wholesale Motor Capacitors for Resale & Private Label | HAN XING",
+      "descriptionLength": 147,
+      "initialTextLength": 4915,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/resources/wholesale-motor-capacitors-resale-private-label/",
+      "title": "Condensadores para reventa y marca propia | HAN XING",
+      "descriptionLength": 148,
+      "initialTextLength": 5626,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/resources/wholesale-motor-capacitors-resale-private-label/",
+      "title": "مكثفات بالجملة لإعادة البيع بعلامتك التجارية | HAN XING",
+      "descriptionLength": 128,
+      "initialTextLength": 4578,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "TechArticle",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/terms/",
+      "title": "Quotation & Order Terms | HAN XING",
+      "descriptionLength": 134,
+      "initialTextLength": 2515,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/es/terms/",
+      "title": "Condiciones de cotización y pedido | HAN XING",
+      "descriptionLength": 139,
+      "initialTextLength": 2911,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    },
+    {
+      "path": "/ar/terms/",
+      "title": "شروط عرض السعر والطلب | HAN XING",
+      "descriptionLength": 121,
+      "initialTextLength": 2113,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Brand",
+        "Place",
+        "BreadcrumbList"
+      ],
+      "indexable": true
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "/es/products/cbb65-air-conditioner-capacitor/: title length 86",
+    "/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/: title length 76",
+    "/es/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/: title length 78",
+    "/es/resources/cbb61-wire-leads-blade-terminals/: title length 76",
+    "/es/resources/cbb65-capacitor-specifications-bulk-order/: title length 101",
+    "/es/resources/cbb65-capacitor-temperature-ratings/: title length 77",
+    "/es/resources/cd60-capacitor-replacement-specifications/: title length 78",
+    "/es/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/: title length 76",
+    "/resources/ceiling-fan-capacitor-sections-and-harnesses/: title length 76",
+    "/es/resources/ceiling-fan-capacitor-sections-and-harnesses/: title length 78",
+    "/es/resources/fan-blower-motor-capacitor-selection/: title length 76",
+    "/es/resources/industrial-motor-start-capacitor-bulk-approval-storage/: title length 78",
+    "/resources/motor-capacitor-manufacturer-qualification/: title length 76",
+    "/es/resources/motor-capacitor-order-shipment-checklist/: title length 78",
+    "/resources/motor-run-capacitor-sample-approval-and-ordering/: title length 76",
+    "/es/resources/motor-run-capacitor-sample-approval-and-ordering/: title length 79",
+    "/resources/motor-run-capacitor-specifications-oem-approval/: title length 77",
+    "/es/resources/motor-run-capacitor-specifications-oem-approval/: title length 83",
+    "/es/resources/motor-start-capacitor-duty-switching-qualification/: title length 78",
+    "/resources/obsolete-motor-capacitor-cross-reference-and-approval/: title length 76",
+    "/es/resources/oem-capacitor-sample-approval/: title length 76",
+    "/es/resources/private-label-capacitor-packaging-repeat-orders/: title length 77",
+    "/resources/refrigeration-compressor-capacitor-selection/: title length 78",
+    "/es/resources/single-vs-dual-run-capacitors/: title length 82",
+    "/resources/washing-machine-capacitor-harness-fit-and-bulk-order/: title length 77",
+    "/es/resources/well-irrigation-pump-capacitor-control-box/: title length 80"
+  ],
+  "deployment": "https://223e9521.hanxing-capacitor-preview.pages.dev",
+  "sourceCommit": "12967afa61d19a00bddd01593bfcc53021870d4c"
+}
