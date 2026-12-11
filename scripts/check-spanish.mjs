@@ -13,17 +13,26 @@ const numbers=s=>[...s.matchAll(/[−-]?\d+(?:[.,]\d+)*/g)].map(m=>m[0].replace(
 for(const [en,es]of Object.entries(dictionary)){
  if(JSON.stringify(numbers(en))!==JSON.stringify(numbers(es)))numericDifferences.push({en,es});
 }
-function texts($){const values=[];function walk(n){if(n.type==='text'&&!['script','style'].includes(n.parent?.name)){if(normal(n.data))values.push(n.data);}for(const c of n.children||[])walk(c);}walk($.root()[0]);return values;}
+function texts($){const values=[];function walk(n){if(n.type==='text'&&!['script','style'].includes(n.parent?.name)){if(normal(n.data))values.push({text:n.data,languageCurrent:n.parent?.attribs?.['data-language-current']!==undefined});}for(const c of n.children||[])walk(c);}walk($.root()[0]);return values;}
 for(const path of [...paths,'/thank-you/']){
  const en=load(await readFile(directory+path+'index.html','utf8'),{scriptingEnabled:false}),es=load(await readFile(directory+'/es'+path+'index.html','utf8'),{scriptingEnabled:false});
  if(es('html').attr('lang')!=='es')errors.push(path+': document language');
  const enTexts=texts(en),esTexts=texts(es);
  if(enTexts.length!==esTexts.length)errors.push(path+': text nodes differ '+enTexts.length+'/'+esTexts.length);
  for(let i=0;i<Math.min(enTexts.length,esTexts.length);i++){
-  const source=enTexts[i],expected=normal(source.split('\n').map(tr).join('\n')),actual=normal(esTexts[i]);
+  const source=enTexts[i].text,expected=normal(source.split('\n').map(tr).join('\n')),actual=normal(esTexts[i].text);
+  // The trigger names the current locale; language options remain native names.
+  if(enTexts[i].languageCurrent||esTexts[i].languageCurrent){
+   if(!enTexts[i].languageCurrent||!esTexts[i].languageCurrent||normal(source)!=='EN'||actual!=='ES')errors.push({path,source:normal(source),expected:'ES',actual,context:'current language trigger'});
+   continue;
+  }
   const optionLabels={'CBB60 · Motor run':'CBB60 · Marcha','CBB61 · Fan run':'CBB61 · Ventiladores','CBB65 · HVAC run':'CBB65 · Climatización','CD60 · Motor start':'CD60 · Arranque'};
   if(expected!==actual&&optionLabels[normal(source)]!==actual)errors.push({path,source:normal(source),expected,actual});
   if(/[a-z]{3}/i.test(normal(source))&&!dictionary[normal(source)]&&normal(source)===actual&&source!=='English'&&source!=='Español'&&!/^[\w.-]+@[\w.-]+$/.test(normal(source)))unknown.set(normal(source),path);
+ }
+ for(const control of es('[data-language-switch]').toArray()){
+  const selected=es(control).find('a[aria-current=page]');
+  if(selected.length!==1||selected.attr('hreflang')!=='es')errors.push(path+': language switch selected locale');
  }
  for(const attr of ['alt','aria-label','placeholder','title','data-label']){
   const a=en('['+attr+']').toArray(),b=es('['+attr+']').toArray();if(a.length!==b.length)errors.push(path+': '+attr+' count');

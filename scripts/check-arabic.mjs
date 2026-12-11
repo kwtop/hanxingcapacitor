@@ -15,6 +15,9 @@ for(const path of paths){
   const [en,ar]=await Promise.all([get(path),get('/ar'+path)]),$=load(ar,{scriptingEnabled:false}),source=load(en,{scriptingEnabled:false});
   const fail=message=>errors.push({path,message});
   if($('html').attr('lang')!=='ar'||$('html').attr('dir')!=='rtl')fail('Document language/direction');
+  if($('[data-language-current]').length!==source('[data-language-current]').length)fail('Language trigger count');
+  $('[data-language-current]').each((_,node)=>{if($(node).text().trim()!=='العربية'||$(node).attr('lang')!=='ar')fail('Current language trigger');});
+  $('[data-language-switch]').each((_,node)=>{const selected=$(node).find('a[aria-current=page]');if(selected.length!==1||selected.attr('hreflang')!=='ar')fail('Language switch selected locale');});
   if($('link[rel="canonical"]').attr('href')!==origin+'/ar'+path)fail('Canonical');
   const alternatives=$('link[rel="alternate"][hreflang]');
   for(const language of ['en','es','ar','x-default'])if(alternatives.filter((_,node)=>$(node).attr('hreflang')===language&&$(node).attr('href')===origin+(['es','ar'].includes(language)?'/'+language:'')+path).length!==1)fail('Alternate '+language);
