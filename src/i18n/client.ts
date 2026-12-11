@@ -49,6 +49,31 @@ export function localHref(value:string):string {
   return paths.has(source)?'/'+currentLocale()+source+url.search+url.hash:value;
 }
 export function initLanguageLinks(){
+  const disclosures = [...document.querySelectorAll<HTMLDetailsElement>('.hx-language-disclosure')];
+  disclosures.forEach(disclosure => {
+    const trigger = disclosure.querySelector<HTMLElement>('summary')!;
+    const options = [...disclosure.querySelectorAll<HTMLAnchorElement>('a')];
+    disclosure.addEventListener('toggle', () => {
+      if (disclosure.open) disclosures.forEach(other => { if (other !== disclosure) other.open = false; });
+    });
+    disclosure.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && disclosure.open) {
+        event.preventDefault(); disclosure.open = false; trigger.focus();
+      }
+      const index = options.indexOf(document.activeElement as HTMLAnchorElement);
+      if (event.target === trigger && ['ArrowDown', 'ArrowUp'].includes(event.key)) {
+        event.preventDefault(); disclosure.open = true;
+        options[event.key === 'ArrowDown' ? 0 : options.length - 1]?.focus();
+      } else if (index >= 0 && ['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) {
+        event.preventDefault();
+        options[event.key === 'Home' ? 0 : event.key === 'End' ? options.length - 1 : (index + (event.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length]?.focus();
+      }
+    });
+    disclosure.addEventListener('focusout', event => { if (!disclosure.contains(event.relatedTarget as Node | null)) disclosure.open = false; });
+    disclosure.addEventListener('click', event => { if ((event.target as Element).closest('a')) disclosure.open = false; });
+    document.addEventListener('pointerdown', event => { if (!disclosure.contains(event.target as Node)) disclosure.open = false; });
+  });
+
   document.addEventListener('click',event=>{
     const link=event.target instanceof Element?event.target.closest<HTMLAnchorElement>('[data-language-switch] a[href]'):null;
     if(!link)return;

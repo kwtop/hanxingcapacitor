@@ -59,6 +59,7 @@ export function localizeArabicHtml(html:string,sourcePath:string){
   }
   $('meta[property="og:url"]').attr('content',canonical);$('meta[property="og:locale"]').remove();
   $('[data-language-switch] a').each((_,node)=>{if($(node).attr('hreflang')==='ar')$(node).attr('aria-current','page');else $(node).removeAttr('aria-current');});
+  $('[data-language-current]').text('العربية').attr('lang','ar');
   const runtime:Record<string,string>={};
   for(const key of new Set([...Object.keys(esUi),...Object.keys(reactUi),...Object.keys(ui)]))if(messages[key])runtime[key]=messages[key];
   function remember(value:unknown,key=''){

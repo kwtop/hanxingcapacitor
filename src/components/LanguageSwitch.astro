@@ -1,14 +1,19 @@
 ---
-import {alternates} from '../i18n/routes';
-const links=alternates(Astro.url.pathname,'https://www.hanxingcapacitor.com').filter(link=>link.lang!=='x-default');
+import {alternates, localeLabels} from '../i18n/routes';
+const links = alternates(Astro.url.pathname, 'https://www.hanxingcapacitor.com').filter(link => link.lang !== 'x-default');
 ---
-{links.length>0&&<nav class="hx-language" data-language-switch aria-label="Language">{links.map(link=><a href={new URL(link.href).pathname} hreflang={link.lang} lang={link.lang} aria-current={link.lang==='en'?'page':undefined}>{link.lang==='ar'?'العربية':link.lang.toUpperCase()}</a>)}</nav>}
-<style>
-  .hx-language{display:flex;gap:2px;align-items:center;flex-shrink:0;font:500 12px/1.2 var(--su-font,inherit)}
-  .hx-language a{display:inline-flex;align-items:center;justify-content:center;min-width:30px;min-height:36px;border-radius:5px;text-decoration:none}
-  .hx-language a[aria-current=page]{text-decoration:underline;text-underline-offset:4px;font-weight:700}
-  .hx-language a:hover{background:#8882}
-  .hx-language a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
-  :global(.su-header-actions) .hx-language{margin-right:4px}
-  @media(max-width:1169px){:global(.su-header-actions) .hx-language{display:none}}
-</style>
+{links.length > 0 && <nav class="hx-language" data-language-switch aria-label="Language">
+  <details class="hx-language-disclosure">
+    <summary class="hx-language-trigger" aria-label="Language">
+      <svg class="hx-language-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 1 0 18 17 17 0 0 1 0-18Z"/></svg>
+      <span data-language-current lang="en">EN</span>
+      <svg class="hx-language-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </summary>
+    <div class="hx-language-options">
+      {links.map(link => <a class="hx-language-option" href={new URL(link.href).pathname} hreflang={link.lang} lang={link.lang} aria-current={link.lang === 'en' ? 'page' : undefined}>
+        <bdi data-language-name>{localeLabels[link.lang as keyof typeof localeLabels]}</bdi>
+        <svg class="hx-language-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg>
+      </a>)}
+    </div>
+  </details>
+</nav>}

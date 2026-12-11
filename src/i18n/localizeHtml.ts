@@ -57,6 +57,7 @@ export function localizeHtml(html:string,sourcePath:string) {
   $('[data-language-switch] a').each((_,el)=>{
     if($(el).attr('hreflang')==='es')$(el).attr('aria-current','page');else $(el).removeAttr('aria-current');
   });
+  $('[data-language-current]').text('ES').attr('lang','es');
   const runtime:Record<string,string>={...reactUi,...ui};
   function remember(value:unknown,key='') {
     if(typeof value==='string'&&readableKeys.has(key)){const text=normalize(value);if(messages[text])runtime[text]=messages[text];}

@@ -16,15 +16,12 @@ html[lang="ar"] :is(.brand-wordmark,.hx-technical) {font-family:"Noto Sans Arabi
 html[lang="ar"] .hx-technical {font-variant-numeric:tabular-nums;white-space:nowrap}
 html[lang="ar"] :is(a[href^="mailto:"],a[href^="tel:"],input[type="email"],input[type="tel"]) {direction:ltr;unicode-bidi:isolate;text-align:left}
 html[lang="ar"] .desktop-nav {gap:20px}
-html[lang="ar"] .hx-language {direction:ltr;font-size:12px}
-html[lang="ar"] .hx-language a[lang="ar"] {padding-inline:6px;font-size:13px}
+html[lang="ar"] .hx-language {direction:rtl;font-size:13px}
 html[lang="ar"] .nav-dropdown {left:auto;right:0;text-align:start}
 html[lang="ar"] .nav-link {white-space:nowrap}
 html[lang="ar"] .su-header-actions {margin-left:0!important}
 html[lang="ar"] .su-header-actions .header-cta {font-size:14px;white-space:nowrap}
 html[lang="ar"] :is(.mobile-menu,.mobile-submenu,.mobile-menu-primary) {text-align:start}
-html[lang="ar"] .mobile-language-switch {display:flex;flex-wrap:wrap;gap:20px}
-html[lang="ar"] .mobile-language-switch a {min-height:44px;display:inline-flex;align-items:center}
 html[lang="ar"] :is(.button,.su-action) {line-height:1.5;min-height:44px;white-space:normal}
 html[lang="ar"] .su-inquiry :is(select,option) {text-align:start;direction:rtl}
 html[lang="ar"] .su-inquiry select {padding-inline:16px 28px}

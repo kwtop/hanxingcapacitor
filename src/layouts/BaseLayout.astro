@@ -1,5 +1,6 @@
 ---
 import selectedLayoutCss from '../styles/layout-selected.css?inline';
+import languageSwitchCss from '../styles/language-switch.css?inline';
 import legacyLayoutCss from '../styles/layout-legacy.css?inline';
 import { indexablePaths as indexedStylePaths } from '../lib/seoRoutes';
 import interCss from '@fontsource-variable/inter/index.css?url';
@@ -78,6 +79,7 @@ const breadcrumbs = noindex || seo.schema['@graph'].some(node => node['@type'] =
     {useSelectedLayout ? <style is:inline set:html={interactionInlineCss}></style> : <link rel="stylesheet" href={interactionCss} />}
     {!useSelectedLayout && <link rel="stylesheet" href={interCss} />}
     {sundayTheme && <><link rel="preload" href="/fonts/sunday/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/fonts/sunday/geist-latin.woff2" as="font" type="font/woff2" crossorigin />{useSelectedLayout ? <style is:inline set:html={sundayInlineCss}></style> : <link rel="stylesheet" href={sundayCss} />}{!homeDesign && (useSelectedLayout ? <style is:inline set:html={sundayInnerInlineCss}></style> : <link rel="stylesheet" href={sundayInnerCss} />)}{useSelectedLayout ? <style is:inline set:html={sundayRefinementInlineCss}></style> : <link rel="stylesheet" href={sundayRefinementCss} />}</>}
+    {sundayTheme && <style is:inline set:html={languageSwitchCss}></style>}
     <style is:inline data-layout-styles={useSelectedLayout ? 'selected' : 'legacy'} set:html={useSelectedLayout ? selectedLayoutCss : legacyLayoutCss}></style>
   </head>
   <body class:list={[homeDesign ? 'sunday-home sunday-site' : sundayTheme ? 'sunday-site sunday-inner' : isSatechiPreview ? 'satechi-preview satechi-site' : 'porcelain-site reference-site', {'is-home': isSatechiPreview && Astro.url.pathname === '/', 'has-collection-cover':!homeDesign && ['/products/','/applications/'].includes(Astro.url.pathname)}]}>
