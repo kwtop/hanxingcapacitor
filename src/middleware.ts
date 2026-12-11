@@ -1,7 +1,8 @@
 import {defineMiddleware} from 'astro:middleware';
 import {translatedPaths} from './i18n/routes';
 import {localizeHtml} from './i18n/localizeHtml';
-import {indexablePaths,utilityPaths} from './lib/seoRoutes';
+import {localizeArabicHtml} from './i18n/localizeArabicHtml';
+import {utilityPaths} from './lib/seoRoutes';
 import {publicSiteReady} from './lib/publicSite';
 import {localBackendProxy} from './server/localProxy';
 export const onRequest=defineMiddleware(async(context,next)=>{
@@ -15,14 +16,14 @@ export const onRequest=defineMiddleware(async(context,next)=>{
   if(localized){
     const raw=localized[2]||'/';source=raw.endsWith('/')?raw:raw+'/';
     const alias=source==='/request-a-quote/'?'/contact/':retired[source];
-    if(alias){const target=new URL((localized[1]==='es'?'/es':'')+alias,context.url);target.search=context.url.search;return context.redirect(target.pathname+target.search+target.hash,301);}
-    if(localized[1]==='ar'&&indexablePaths.has(source))return context.redirect(source+context.url.search,301);
-    if(localized[1]==='es'&&translatedPaths.has(source)){
+    if(alias){const target=new URL('/'+localized[1]+alias,context.url);target.search=context.url.search;return context.redirect(target.pathname+target.search+target.hash,301);}
+    if(translatedPaths.has(source)){
       const target=new URL(context.url);target.pathname=source;
       response=await next(target);
-      if(response.status===200&&response.headers.get('content-type')?.includes('text/html')){
-        const headers=new Headers(response.headers);headers.delete('content-length');headers.set('Content-Language','es');
-        response=new Response(localizeHtml(await response.text(),source),{status:response.status,headers});
+      if([200,404].includes(response.status)&&response.headers.get('content-type')?.includes('text/html')){
+        const locale=localized[1];
+        const headers=new Headers(response.headers);headers.delete('content-length');headers.set('Content-Language',locale);
+        response=new Response(locale==='ar'?localizeArabicHtml(await response.text(),source):localizeHtml(await response.text(),source),{status:response.status,headers});
       }
     }else response=await next();
   }else response=await next();

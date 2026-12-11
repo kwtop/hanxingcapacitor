@@ -10,9 +10,11 @@ const docs = path.resolve('docs/audit-remediation-20261105');
 const sitemap = await fs.readFile(path.join(output, 'sitemap.xml'), 'utf8');
 const revisions = JSON.parse(await fs.readFile('src/data/contentRevisions.json', 'utf8'));
 const esMetadata = JSON.parse(await fs.readFile('src/i18n/es-metadata.json', 'utf8'));
+const arMetadata = JSON.parse(await fs.readFile('src/i18n/ar-metadata.json', 'utf8'));
 const guideRecords = JSON.parse(await fs.readFile('src/data/editorialArticles.json', 'utf8'));
 const pages = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]).pathname);
 for(const route of pages.filter(route=>route.startsWith('/es/')))revisions[route]=esMetadata.pageModifiedAt?.[route.slice(3)] || esMetadata.modifiedAt;
+for(const route of pages.filter(route=>route.startsWith('/ar/')))revisions[route]=arMetadata.pageModifiedAt?.[route.slice(3)] || arMetadata.modifiedAt;
 const errors = [], missingHistory = [], imageUrls = new Set();
 let imageCount = 0, sourceNotes = 0, articleCount = 0;
 const attr = (tag, name) => tag.match(new RegExp('(?:^|\\s)' + name + '="([^"]*)"'))?.[1];
@@ -22,7 +24,8 @@ for (const route of pages) {
   const organization = graph.find(x => x['@type'] === 'Organization');
   const facility = graph.find(x => x['@type'] === 'Place' && x['@id']?.endsWith('#manufacturing-facility'));
   if (organization?.address?.addressLocality !== 'Hangzhou' || facility?.address?.addressRegion !== 'Hebei') errors.push(route + ': company/facility addresses are mixed');
-  if (route.startsWith('/es/') ? (!/Sede central — Hangzhou/.test(html)||!/Planta de fabricación — Hebei/.test(html)) : (!/Headquarters — Hangzhou/.test(html)||!/Manufacturing facility — Hebei/.test(html))) errors.push(route + ': missing visible location roles');
+  const hasLocations=route.startsWith('/ar/')?html.includes('المقر الرئيسي — هانغتشو')&&html.includes('منشأة التصنيع — خبي'):route.startsWith('/es/')?/Sede central — Hangzhou/.test(html)&&/Planta de fabricación — Hebei/.test(html):/Headquarters — Hangzhou/.test(html)&&/Manufacturing facility — Hebei/.test(html);
+  if(!hasLocations) errors.push(route + ': missing visible location roles');
   if (html.includes('View original photograph')) errors.push(route + ': removed original-photo CTA returned');
   const checkReferences = value => {
     if (!value || typeof value !== 'object') return;
@@ -32,7 +35,7 @@ for (const route of pages) {
   checkReferences(graph);
   for (const article of graph.filter(x => x['@type'] === 'TechArticle')) {
     articleCount++;
-    const sourcePath = route.startsWith('/es/') ? route.slice(3) : route;
+    const sourcePath = route.replace(/^\/(?:es|ar)(?=\/)/,'');
     const record = guideRecords.find(({guide}) => sourcePath === `/resources/${guide.slug}/`)?.guide;
     if (!record?.author && article.author) errors.push(route + ': unconfirmed author inferred from other metadata');
     if (record?.author && article.author?.name !== record.author.name) errors.push(route + ': author differs from confirmed credit');

@@ -1,0 +1,27 @@
+{
+  "market": "Arabic-speaking markets; country-neutral Modern Standard Arabic",
+  "metricsStatus": "Search volume and trend data were unavailable; no growth or ranking claims are made.",
+  "terminologyEvidence": [
+    "https://almadah.com/product/mkthf-mroh-15-mykrofarad-450-folt-cbb61-cap-15uf-cbb61-mg665314787i1854298895",
+    "https://microohm-eg.com/ar/cap-cbb61-3uf450vac-%D9%85%D8%B1%D9%88%D8%AD%D8%A9/"
+  ],
+  "evidenceScope": "Regional product wording only. Product ratings, duty and applicability come from HAN XING source content and its original technical references.",
+  "pages": [
+    {"path":"/ar/","question":"أين أجد مصنعًا لمكثفات المحركات؟","primary":"مصنع مكثفات المحركات","longTail":["مصنع مكثفات في الصين","مكثفات محركات بالجملة"],"intent":"manufacturer and supply"},
+    {"path":"/ar/products/cbb60-motor-run-capacitor/","question":"أي مكثف CBB60 يناسب المحرك والمضخة؟","primary":"مكثف CBB60","longTail":["مكثف تشغيل مضخة مياه CBB60","مكثف CBB60 بأسلاك توصيل"],"intent":"product specification and quotation"},
+    {"path":"/ar/products/cbb61-fan-capacitor/","question":"هل أحتاج مكثف مروحة بأسلاك أم أطراف مسطحة؟","primary":"مكثف مروحة CBB61","longTail":["مكثف مروحة بأسلاك توصيل","مكثف CBB61 بأطراف مسطحة"],"intent":"connection selection and quotation"},
+    {"path":"/ar/products/cbb65-air-conditioner-capacitor/","question":"كيف أحدد مكثف المكيف أحادي أو مزدوج السعة؟","primary":"مكثف مكيف CBB65","longTail":["مكثف تشغيل مزدوج السعة","مكثفات المكيفات والضواغط"],"intent":"product configuration and bulk supply"},
+    {"path":"/ar/products/cd60-start-capacitor/","question":"ما مواصفات مكثف بدء المحرك الذي تفصله دائرة التحكم؟","primary":"مكثف بدء تشغيل CD60","longTail":["مكثف بدء محرك مضخة مياه","مكثف CD60 لدائرة بدء منفصلة"],"intent":"start-duty selection and quotation"},
+    {"path":"/ar/products/washing-machine-capacitors/","question":"هل تتوفر عينة مكثف غسالة CBB60A بقيمتي سعة؟","primary":"مكثف غسالة CBB60A","longTail":["مكثف غسالة 28 + 14 µF","مكثف غسالة 28 µF 250 VAC"],"intent":"photographed sample identification and quotation"},
+    {"path":"/ar/resources/cbb60-water-pump-capacitor-selection/","question":"كيف أختار مكثف مضخة المياه من بيانات المحرك؟","primary":"اختيار مكثف مضخة المياه","longTail":["مكثف مضخة مياه حسب طراز المحرك","مكثف تشغيل أم بدء للمضخة"],"intent":"equipment selection"},
+    {"path":"/ar/resources/cbb61-wire-leads-blade-terminals/","question":"كيف أحدد طول السلك والموصل المناسب لمكثف المروحة؟","primary":"توصيلات مكثف CBB61","longTail":["طول أسلاك مكثف المروحة","توافق أطراف مكثف CBB61"],"intent":"assembly and service fit"},
+    {"path":"/ar/resources/cbb65-capacitor-temperature-ratings/","question":"ماذا يعني الرمز 40/85/21 على المكثف؟","primary":"درجة حرارة مكثف CBB65","longTail":["معنى 40/85/21 على المكثف","حرارة غلاف مكثف المكيف بعد التركيب"],"intent":"technical marking and operating environment"},
+    {"path":"/ar/resources/cd60-start-capacitor-duty-cycle/","question":"كم تستمر فترة توصيل مكثف البدء ومتى يمكن إعادة البدء؟","primary":"دورة تشغيل مكثف CD60","longTail":["زمن تشغيل مكثف البدء","الفترة بين مرات بدء المحرك"],"intent":"duty and timing limits"},
+    {"path":"/ar/resources/read-motor-capacitor-label/","question":"ما معنى µF وMFD وVAC على ملصق المكثف؟","primary":"قراءة رموز المكثف","longTail":["معنى µF في المكثف","الفرق بين MFD وµF","معنى VAC على المكثف"],"intent":"marking interpretation"},
+    {"path":"/ar/resources/motor-capacitor-tolerance-test-results/","question":"هل تقع نتيجة قياس المكثف داخل حدود التفاوت؟","primary":"فحص سعة المكثف","longTail":["حساب تفاوت سعة المكثف","قراءة OL عند فحص المكثف"],"intent":"measurement and acceptance"},
+    {"path":"/ar/resources/start-vs-run-capacitors/","question":"ما الفرق بين مكثف البدء ومكثف التشغيل؟","primary":"الفرق بين مكثف البدء ومكثف التشغيل","longTail":["هل يصلح مكثف التشغيل بدل مكثف البدء","وظيفة مكثف المحرك"],"intent":"circuit function and replacement limits"},
+    {"path":"/ar/resources/single-vs-dual-run-capacitors/","question":"كيف أقرأ قيمتي السعة وأطراف C وFAN وHERM؟","primary":"مكثف مزدوج السعة","longTail":["توصيل مكثف الضاغط والمروحة","معنى C FAN HERM"],"intent":"dual-run identification"},
+    {"path":"/ar/oem/","question":"كيف أطلب مكثفات تحمل علامتي التجارية؟","primary":"تصنيع مكثفات بعلامة تجارية خاصة","longTail":["مصنع مكثفات محركات OEM","تعبئة المكثفات بعلامتك التجارية"],"intent":"OEM procurement"},
+    {"path":"/ar/resources/motor-capacitor-manufacturer-qualification/","question":"كيف أقيّم مصنع المكثفات والطراز المعروض؟","primary":"تدقيق مصنع مكثفات المحركات","longTail":["تأهيل مورد مكثفات","فحص الدفعة الأولى من المكثفات"],"intent":"supplier and model qualification"}
+  ]
+}

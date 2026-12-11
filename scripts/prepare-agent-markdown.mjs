@@ -6,7 +6,7 @@ import {publicPageMarkdown} from './lib/agent-markdown.mjs';
 export function publicMarkdownRoutes(paths){
   // Resource families grow with the editorial library. The negotiation handler
   // still serves Markdown only for exact paths present in the public manifest.
-  const families=['/resources/','/es/resources/'];
+  const families=['/resources/','/es/resources/','/ar/resources/'];
   const grouped=families.filter(prefix=>paths.some(path=>path.startsWith(prefix)));
   const exact=paths.filter(path=>!grouped.some(prefix=>path.startsWith(prefix)));
   return {version:1,include:['/api/*','/admin','/admin/*',...exact,...grouped.map(prefix=>prefix+'*')],exclude:[]};

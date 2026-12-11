@@ -1,0 +1,29 @@
+{
+  "publicLanguages": [
+    "en",
+    "es",
+    "ar"
+  ],
+  "basePages": 76,
+  "arabicPages": 76,
+  "articlesPerLanguage": 50,
+  "sitemapPages": 228,
+  "imageSitemapPages": 228,
+  "remoteChanges": false,
+  "localPreview": "http://127.0.0.1:4341/ar/",
+  "gscPause": "active",
+  "localContentUpdated": "2026-12-11",
+  "sourceAlignedEditorialOverrides": 121,
+  "editorialLabels": 445,
+  "validation": {
+    "arabicTemplates": 9,
+    "viewportCases": 36,
+    "browserInteractions": 15,
+    "i18nTests": 8,
+    "backendTests": 29,
+    "englishSpanishRegressionChecks": 20,
+    "finalLocalBuild": "passed",
+    "staticArabicPages": 76,
+    "emptyRichTextLinks": 0
+  }
+}

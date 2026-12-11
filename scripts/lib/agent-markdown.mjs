@@ -13,8 +13,8 @@ export function publicPageMarkdown(html,origin){
     const form=$(node),action=form.attr('action'),label=form.find('button[type="submit"],button:not([type])').first().text().replace(/\s+/g,' ').trim();
     if(!action){form.remove();return;}
     const target=new URL(action,canonical);
-    if(target.pathname.startsWith('/api/')){target.pathname=language==='es'?'/es/contact/':'/contact/';target.hash=form.attr('id')||'';target.search='';}
-    form.replaceWith($('<p>').append($('<a>').attr('href',target.href).text(label||(language==='es'?'Enviar consulta':'Send inquiry'))));
+    if(target.pathname.startsWith('/api/')){target.pathname=(language==='en'?'':'/'+language)+'/contact/';target.hash=form.attr('id')||'';target.search='';}
+    form.replaceWith($('<p>').append($('<a>').attr('href',target.href).text(label||(language==='ar'?'أرسل الطلب':language==='es'?'Enviar consulta':'Send inquiry'))));
   });
   main.find('svg').each((_,node)=>{
     const svg=$(node),text=[svg.attr('aria-label'),svg.find('title').first().text(),svg.find('desc').first().text()].filter(Boolean);

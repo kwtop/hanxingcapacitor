@@ -1,11 +1,13 @@
 type LocalizationOptions = {
+  locale?: 'es' | 'ar';
+  publishedLanguages?: readonly string[];
   sourcePath: string;
   modifiedAt: string | undefined;
   translatedPaths: ReadonlySet<string>;
   translate: (value: string) => string;
 };
 
-export const readableKeys = new Set(['name', 'headline', 'description', 'abstract', 'text', 'caption', 'category', 'contactType', 'value', 'imageAlt', 'alt', 'label', 'summary', 'intro', 'tagline', 'note', 'title', 'prompt', 'answer', 'question', 'body', 'shortName', 'seriesDescription']);
+export const readableKeys = new Set(['name', 'headline', 'description', 'abstract', 'text', 'caption', 'category', 'contactType', 'jobTitle', 'value', 'imageAlt', 'alt', 'label', 'summary', 'intro', 'tagline', 'note', 'title', 'prompt', 'answer', 'question', 'body', 'shortName', 'seriesDescription']);
 const contentTypes = new Set(['WebPage', 'AboutPage', 'ContactPage', 'CollectionPage', 'FAQPage', 'ImageGallery', 'TechArticle']);
 const sharedTypes = new Set(['Organization', 'Brand', 'WebSite']);
 const sharedIds = new Set(['#organization', '#brand', '#website', '#manufacturing-facility']);
@@ -13,17 +15,17 @@ const sharedIds = new Set(['#organization', '#brand', '#website', '#manufacturin
 /** Localize content nodes while retaining the identity of shared entities. */
 export function localizeSchema(value: unknown, options: LocalizationOptions): unknown {
   function visit(value: unknown, key = '', parentType = ''): unknown {
-    if (key === 'inLanguage') return parentType === 'WebSite' ? ['en', 'es'] : 'es';
+    if (key === 'inLanguage') return parentType === 'WebSite' ? (options.publishedLanguages || ['en', 'es']) : (options.locale || 'es');
     if (typeof value === 'string') {
       if (['@id', 'url', 'item', 'mainEntityOfPage', 'citation'].includes(key)) {
         const url = new URL(value, 'https://www.hanxingcapacitor.com');
         if (url.pathname === '/' && sharedIds.has(url.hash)) return value;
         if (url.origin === 'https://www.hanxingcapacitor.com' && options.translatedPaths.has(url.pathname)) {
-          return url.origin + '/es' + url.pathname + url.search + url.hash;
+          return url.origin + '/' + (options.locale || 'es') + url.pathname + url.search + url.hash;
         }
         return value;
       }
-      if (sharedTypes.has(parentType) && key === 'name') return value;
+      if ((sharedTypes.has(parentType)||parentType==='Person') && key === 'name') return value;
       return readableKeys.has(key) ? options.translate(value) : value;
     }
     if (Array.isArray(value)) return value.map(item => visit(item, key, parentType));

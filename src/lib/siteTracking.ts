@@ -50,7 +50,7 @@ export function initSiteTracking(){
     catch{attempts++;}finally{busy=false;if(queue.length&&attempts<4)timer=setTimeout(()=>void flush(),Math.min(20000,1000*2**attempts));}
   }
   window.hxAnalytics={track,context:trackingContext};
-  track('page_view',{position:'page'});if(/^\/(?:es\/)?products\/(cbb60|cbb61|cbb65|cd60)-/i.test(location.pathname))track('product_view',{position:'page'});
+  track('page_view',{position:'page'});if(/^\/(?:(?:es|ar)\/)?products\/(cbb60|cbb61|cbb65|cd60)-/i.test(location.pathname))track('product_view',{position:'page'});
   document.addEventListener('click',event=>{
     const target=event.target instanceof Element?event.target:null;if(!target)return;
     const tagged=target.closest<HTMLElement>('[data-analytics-event]');

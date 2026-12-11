@@ -1,4 +1,5 @@
 import {localizeTree} from '../i18n/react';
+import {isArabic} from '../i18n/client';
 import { useEffect, useId, useRef } from 'react';
 import ImageWithFeedback from './ImageWithFeedback';
 
@@ -46,7 +47,7 @@ export default function PhotoViewer({ photos, active, onSelect, onClose, preview
         return;
       }
       if (photos.length < 2) return;
-      if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') { event.preventDefault(); step(event.key === 'ArrowRight' ? 1 : -1); }
+      if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') { event.preventDefault(); step((event.key === 'ArrowRight' ? 1 : -1)*(isArabic()?-1:1)); }
       if (event.key === 'Home' || event.key === 'End') { event.preventDefault(); onSelect(event.key === 'Home' ? 0 : photos.length - 1); }
     }}>
     {photo && <div className="photo-viewer-content">

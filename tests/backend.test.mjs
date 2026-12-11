@@ -372,6 +372,16 @@ ${ids.map((id,index)=>`INSERT INTO events(id,occurred_at,visitor_id,visit_id,typ
   const journey=(await admin.request('/api/admin/visitors/'+visitor)).data;assert.equal(journey.items.length,2);assert.equal(journey.summary.events,2);
   const today=new Date(now+8*3600000).toISOString().slice(0,10),daily=(await admin.request('/api/admin/visitors/'+visitor+'?day='+today)).data;assert.equal(daily.items.length,2);
 });
+check('阿语询盘保留文字、样品参数、来源与后台语言筛选',async()=>{
+  const arabic=new Client(),proof=(await arabic.request('/api/public-config')).data.formToken;
+  await pause(2100);
+  const body={...inquiry('Arabic'),name:'اختبار عربي',company:'شركة اختبار محلي',country:'Saudi Arabia',email:'ar-local@example.invalid',language:'ar',page:'/ar/contact/',sourcePage:'/ar/products/washing-machine-capacitors/',message:'طلب محلي لاختبار مكثفات الغسالات بكمية 1000 قطعة.',context:'Product: Washing machine capacitors\nSample reference: CBB60A · 28 + 14 µF · 250 VAC · ±5% · 50/60 Hz\nConfiguration ID: washer-cbb60a-28-14',formToken:proof};
+  const response=await arabic.request('/api/inquiries',{method:'POST',body});assert.equal(response.status,201,JSON.stringify(response.data));assert.equal(response.data.saved,true);
+  const list=(await admin.request('/api/admin/inquiries?language=ar')).data;const row=list.items.find(item=>item.reference===response.data.reference);assert.ok(row);
+  const detail=(await admin.request('/api/admin/inquiries/'+row.id)).data;
+  assert.equal(detail.language,'ar');assert.equal(detail.name,body.name);assert.equal(detail.message,body.message);assert.equal(detail.context,body.context);
+  assert.equal(detail.source_page,body.sourcePage);assert.match((await admin.request('/admin/')).text,/<option value="ar">阿拉伯语<\/option>/);
+});
 check('退出后会话失效，登录失败过多会被限流',async()=>{
   assert.equal((await admin.request('/api/admin/logout',{method:'POST',body:{}})).status,200);assert.equal((await admin.request('/api/admin/inquiries')).status,401);
   const wrong=new Client();let last;for(let index=0;index<10;index++)last=await wrong.request('/api/admin/login',{method:'POST',body:{email:loginEmail,password:'incorrect-local-password'}});assert.equal(last.status,429);assert.ok(Number(last.headers.get('retry-after'))>0);

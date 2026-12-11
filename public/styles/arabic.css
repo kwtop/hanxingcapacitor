@@ -1,0 +1,69 @@
+/* Arabic is an independent reading direction; photographs and label values
+   retain their original geometry. Loaded only by Arabic documents. */
+html[lang="ar"] {font-family:"Noto Sans Arabic",sans-serif;font-synthesis:none;scroll-padding-top:112px}
+html[lang="ar"] body {--su-font:"Noto Sans Arabic",sans-serif;--font-body:"Noto Sans Arabic",sans-serif;--font-heading:"Noto Sans Arabic",sans-serif;font-family:"Noto Sans Arabic",sans-serif!important;line-height:1.85}
+html[lang="ar"] :is(h1,h2,h3,h4,h5,h6,p,a,button,label,input,select,textarea,li,dt,dd,th,td,small,span,figcaption,summary,address) {font-family:inherit;letter-spacing:0!important;text-transform:none}
+html[lang="ar"] :is(button,input,select,textarea) {font-family:"Noto Sans Arabic",sans-serif!important}
+html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) :is(h1,h2,h3,h4,h5,h6) {font-family:"Noto Sans Arabic",sans-serif!important;letter-spacing:0!important;line-height:1.45!important}
+html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main :is(p,li,dd,figcaption) {line-height:1.85}
+html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main :is(.su-series-label,.su-series-values,.card-body,.catalog-series-title,.catalog-series-duty,.card-title,.card-title a,.catalog-purpose,.catalog-ratings,.catalog-ratings>div,dt,dd,dd span,.co-reading-heading,.contact-focused-intro>h1,.app-card .card-body,.zi-family-heading,.procurement-table th,.procurement-table td) {text-align:start!important}
+html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main :is(.resource-article,.review-guide-reading) :is(p,li) {text-align:start;overflow-wrap:break-word}
+html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main :is(.review-guide-reading,.article-section,.pdr-section) :is(ul,ol) {padding-left:0;padding-inline-start:1.5em}
+html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main :is(.catalog-ratings,.catalog-series-link,.su-series-values) {justify-items:start}
+html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main .catalog-series-link::after {content:"\2190";margin-left:0;margin-inline-start:8px}
+html[lang="ar"] .brand {direction:ltr;unicode-bidi:isolate}
+html[lang="ar"] :is(.brand-wordmark,.hx-technical) {font-family:"Noto Sans Arabic",Arial,sans-serif;letter-spacing:0;unicode-bidi:isolate}
+html[lang="ar"] .hx-technical {font-variant-numeric:tabular-nums;white-space:nowrap}
+html[lang="ar"] :is(a[href^="mailto:"],a[href^="tel:"],input[type="email"],input[type="tel"]) {direction:ltr;unicode-bidi:isolate;text-align:left}
+html[lang="ar"] .desktop-nav {gap:20px}
+html[lang="ar"] .hx-language {direction:ltr;font-size:12px}
+html[lang="ar"] .hx-language a[lang="ar"] {padding-inline:6px;font-size:13px}
+html[lang="ar"] .nav-dropdown {left:auto;right:0;text-align:start}
+html[lang="ar"] .nav-link {white-space:nowrap}
+html[lang="ar"] .su-header-actions {margin-left:0!important}
+html[lang="ar"] .su-header-actions .header-cta {font-size:14px;white-space:nowrap}
+html[lang="ar"] :is(.mobile-menu,.mobile-submenu,.mobile-menu-primary) {text-align:start}
+html[lang="ar"] .mobile-language-switch {display:flex;flex-wrap:wrap;gap:20px}
+html[lang="ar"] .mobile-language-switch a {min-height:44px;display:inline-flex;align-items:center}
+html[lang="ar"] :is(.button,.su-action) {line-height:1.5;min-height:44px;white-space:normal}
+html[lang="ar"] .su-inquiry :is(select,option) {text-align:start;direction:rtl}
+html[lang="ar"] .su-inquiry select {padding-inline:16px 28px}
+html[lang="ar"] :is(.field,fieldset,.contact-focused-form,.contact-focused-details) {text-align:start}
+html[lang="ar"] :is(input,textarea)::placeholder {text-align:start}
+html[lang="ar"] input[type="checkbox"],html[lang="ar"] input[type="radio"] {margin-inline:0 8px}
+html[lang="ar"] :is(table,.table-wrap,.procurement-table) {text-align:start}
+html[lang="ar"] :is(th,td) {text-align:start!important}
+html[lang="ar"] :is(.pg-filmstrip,.pg-stage,.photo-viewer-image,.video-frame) {direction:ltr}
+html[lang="ar"] :is(.pg-caption,.photo-viewer-caption,.photo-viewer-description) {direction:rtl;text-align:start}
+html[lang="ar"] :is(.catalog-ratings dd,.su-series-values>span,.pg-caption>span:last-child,.photo-viewer-controls>span) {direction:ltr;unicode-bidi:isolate}
+html[lang="ar"] .review-guide-reading {max-width:880px}
+html[lang="ar"] .review-guide-reading :is(h2,h3) {scroll-margin-top:112px}
+html[lang="ar"] .review-guide-reading table {font-size:15px;line-height:1.8}
+html[lang="ar"] .co-guide-navigation {padding-inline:0}
+html[lang="ar"] .inquiry-honeypot {left:auto!important;right:-10000px!important}
+html[lang="ar"] .inquiry-callout-details ul {padding-left:0!important;padding-inline-start:20px!important}
+/* The original workbench photograph has its clear text area on the left.
+   Keep that composition, with Arabic text flowing right-to-left within it. */
+@media(min-width:1024px){
+  html[lang="ar"] .su-home-banner-inner {direction:ltr}
+  html[lang="ar"] .su-home-banner-copy {direction:rtl;text-align:right}
+  html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #home-title {font-size:clamp(38px,3.6vw,55px);line-height:1.6!important}
+}
+@media(max-width:1169px){html[lang="ar"] .su-header-actions {margin-right:auto!important}}
+@media(max-width:1023px){
+  html[lang="ar"] .su-home-banner-copy {direction:rtl;text-align:center}
+  html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #home-title {font-size:clamp(34px,5vw,46px);line-height:1.55!important}
+  html[lang="ar"] .su-home-banner .su-inquiry {text-align:start}
+}
+@media(max-width:767px){
+  html[lang="ar"] {scroll-padding-top:88px}
+  html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main h1 {font-size:32px;line-height:1.55!important}
+  html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #home-title {font-size:34px}
+  html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main h2 {font-size:27px;line-height:1.55!important}
+  html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main h3 {font-size:22px}
+  html[lang="ar"] .su-home-banner-copy>p {font-size:16px;line-height:1.9}
+  html[lang="ar"] :is(input:not([type="checkbox"]):not([type="radio"]),select,textarea) {font-size:16px!important}
+  html[lang="ar"] .su-header .brand-wordmark {font-size:17px}
+  html[lang="ar"] .su-header .header-inner {gap:12px}
+  html[lang="ar"] .review-guide-reading table {font-size:14px}
+}

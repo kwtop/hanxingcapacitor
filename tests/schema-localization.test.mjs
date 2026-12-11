@@ -53,3 +53,18 @@ test('handles explicitly typed content arrays and never invents author or public
   assert.equal(output.datePublished, undefined);
   assert.equal(localizeSchema(input, {...options, modifiedAt: undefined}).dateModified, undefined);
 });
+
+test('Arabic schema uses Arabic page URLs and language while preserving shared entity identifiers',()=>{
+  const input={'@type':'TechArticle',url:origin+route,inLanguage:'en',headline:'Test guide',publisher:{'@id':origin+'/#organization'},citation:[origin+'/about/']};
+  const result=localizeSchema(input,{...options,locale:'ar',publishedLanguages:['en','es','ar'],translate:value=>value==='Test guide'?'دليل فني':value});
+  assert.equal(result.url,origin+'/ar'+route);assert.equal(result.inLanguage,'ar');assert.equal(result.headline,'دليل فني');
+  assert.deepEqual(result.publisher,input.publisher);assert.deepEqual(result.citation,[origin+'/ar/about/']);
+  const website=localizeSchema({'@type':'WebSite',name:'HAN XING',url:origin+'/',inLanguage:['en','es']},{...options,locale:'ar',publishedLanguages:['en','es','ar']});
+  assert.deepEqual(website.inLanguage,['en','es','ar']);assert.equal(website.url,origin+'/');
+});
+
+test('localization retains a credited person name and translates the supported job title',()=>{
+  const input={'@type':'Person',name:'Frank',jobTitle:'Application Engineer'};
+  const result=localizeSchema(input,{...options,locale:'ar',translate:value=>({'Frank':'فرانك','Application Engineer':'مهندس تطبيقات'}[value]||value)});
+  assert.equal(result.name,'Frank');assert.equal(result.jobTitle,'مهندس تطبيقات');assert.deepEqual(input,{'@type':'Person',name:'Frank',jobTitle:'Application Engineer'});
+});

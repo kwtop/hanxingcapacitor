@@ -455,6 +455,100 @@
       "publishedAt": "2026-12-10T02:19:27.866Z",
       "liveVerified": true,
       "publishedMarkdownSha256": "d93c5937c7769023c71449794973e9b534cf6aec561eea79cb2797f5d02fbbc4"
+    },
+    {
+      "theme": "17 Air Conditioner Capacitors",
+      "sourceId": "17/正文-02-空调电容批次与混款库存验收.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\17 Air Conditioner Capacitors\\正文-02-空调电容批次与混款库存验收.md",
+      "sourceSha256": "909bbb90203ae5962e0bfb654b2fcab65f318d53e5dbcdf6f0bb22e19b3f41d1",
+      "slug": "air-conditioner-capacitor-bulk-stock-and-incoming-inspection",
+      "keywords": [
+        "air conditioner capacitor sample approval",
+        "HVAC capacitor incoming inspection",
+        "air conditioner capacitor terminal layout drawing",
+        "air conditioner capacitor reorder planning",
+        "air conditioner capacitor mounting bracket fit"
+      ],
+      "action": "new",
+      "expectedPublishedAt": "2026-12-11",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "status": "published",
+      "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+      "publishedAt": "2026-12-11T02:16:15.526Z",
+      "liveVerified": true,
+      "publishedMarkdownSha256": "909bbb90203ae5962e0bfb654b2fcab65f318d53e5dbcdf6f0bb22e19b3f41d1"
+    },
+    {
+      "theme": "14 Ceiling Fan Capacitors",
+      "sourceId": "14/正文-02-吊扇电容线束样件和混款采购.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\14 Ceiling Fan Capacitors\\正文-02-吊扇电容线束样件和混款采购.md",
+      "sourceSha256": "d03ccba9c5f0a0e79dcf393754bee0b3a5cf48f7471b9c106d8c4fe4cff2622d",
+      "slug": "ceiling-fan-capacitor-harness-fit-and-bulk-orders",
+      "keywords": [
+        "ceiling fan capacitor sample approval",
+        "ceiling fan capacitor custom wiring",
+        "ceiling fan capacitor mounting tabs",
+        "ceiling fan capacitor sample testing",
+        "ceiling fan capacitor mixed order"
+      ],
+      "action": "new",
+      "expectedPublishedAt": "2026-12-11",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "status": "published",
+      "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+      "publishedAt": "2026-12-11T02:16:15.526Z",
+      "liveVerified": true,
+      "publishedMarkdownSha256": "d03ccba9c5f0a0e79dcf393754bee0b3a5cf48f7471b9c106d8c4fe4cff2622d"
+    },
+    {
+      "theme": "01 Motor Capacitor Manufacturers in China",
+      "sourceId": "01/正文-02-工厂审查与第二供应源.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\01 Motor Capacitor Manufacturers in China\\正文-02-工厂审查与第二供应源.md",
+      "sourceSha256": "ee4637c64dc2fb4a258c08625d3606f8b8bccc618bbe2ea53e9bc1ee4f06154a",
+      "slug": "motor-capacitor-manufacturer-qualification",
+      "keywords": [
+        "motor capacitor supplier audit",
+        "motor capacitor manufacturer production capacity",
+        "motor capacitor factory sample qualification",
+        "motor capacitor supplier certificate scope",
+        "motor capacitor second source qualification"
+      ],
+      "action": "update",
+      "updateReason": "Rotate to the unused supplier-audit theme. Keep the existing factory qualification URL, original publication metadata and historical anchors; restore the full model-specific production, bottleneck capacity, traceability and second-source approval source.",
+      "expectedPublishedAt": null,
+      "previousContentSha256": "a44eee0bd3584f77131e56191b425f050ed7f907b287d3f52254b87155c81677",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-capacitor-manufacturer-qualification/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-manufacturer-qualification/",
+      "status": "published",
+      "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+      "publishedAt": "2026-12-11T02:16:15.526Z",
+      "liveVerified": true,
+      "publishedMarkdownSha256": "ee4637c64dc2fb4a258c08625d3606f8b8bccc618bbe2ea53e9bc1ee4f06154a"
+    },
+    {
+      "theme": "18 Refrigeration Compressor Capacitors",
+      "sourceId": "18/正文-01-商用制冷压缩机售码与原配电路.md",
+      "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\18 Refrigeration Compressor Capacitors\\正文-01-商用制冷压缩机售码与原配电路.md",
+      "sourceSha256": "856a28eca899ecc322da2e9956c03c388c2d877465b5b8d4fe40a5fb4cde9e77",
+      "slug": "refrigeration-compressor-capacitor-selection",
+      "keywords": [
+        "refrigeration compressor capacitors",
+        "refrigeration compressor run capacitor",
+        "refrigeration compressor start capacitor",
+        "compressor capacitor model matching",
+        "refrigeration compressor capacitor relay matching"
+      ],
+      "action": "new",
+      "expectedPublishedAt": "2026-12-11",
+      "englishUrl": "https://www.hanxingcapacitor.com/resources/refrigeration-compressor-capacitor-selection/",
+      "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/refrigeration-compressor-capacitor-selection/",
+      "status": "published",
+      "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+      "publishedAt": "2026-12-11T02:16:15.526Z",
+      "liveVerified": true,
+      "publishedMarkdownSha256": "856a28eca899ecc322da2e9956c03c388c2d877465b5b8d4fe40a5fb4cde9e77"
     }
   ],
   "runs": [
@@ -1594,9 +1688,799 @@
         "healthReady": true,
         "adminProtected": true
       }
+    },
+    {
+      "date": "2026-12-11",
+      "status": "published",
+      "preparedAt": "2026-12-11T02:02:41.834Z",
+      "articles": [
+        {
+          "theme": "17 Air Conditioner Capacitors",
+          "sourceId": "17/正文-02-空调电容批次与混款库存验收.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\17 Air Conditioner Capacitors\\正文-02-空调电容批次与混款库存验收.md",
+          "sourceSha256": "909bbb90203ae5962e0bfb654b2fcab65f318d53e5dbcdf6f0bb22e19b3f41d1",
+          "slug": "air-conditioner-capacitor-bulk-stock-and-incoming-inspection",
+          "keywords": [
+            "air conditioner capacitor sample approval",
+            "HVAC capacitor incoming inspection",
+            "air conditioner capacitor terminal layout drawing",
+            "air conditioner capacitor reorder planning",
+            "air conditioner capacitor mounting bracket fit"
+          ],
+          "action": "new",
+          "expectedPublishedAt": "2026-12-11",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+          "status": "published",
+          "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+          "publishedAt": "2026-12-11T02:16:15.526Z",
+          "liveVerified": true,
+          "publishedMarkdownSha256": "909bbb90203ae5962e0bfb654b2fcab65f318d53e5dbcdf6f0bb22e19b3f41d1"
+        },
+        {
+          "theme": "14 Ceiling Fan Capacitors",
+          "sourceId": "14/正文-02-吊扇电容线束样件和混款采购.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\14 Ceiling Fan Capacitors\\正文-02-吊扇电容线束样件和混款采购.md",
+          "sourceSha256": "d03ccba9c5f0a0e79dcf393754bee0b3a5cf48f7471b9c106d8c4fe4cff2622d",
+          "slug": "ceiling-fan-capacitor-harness-fit-and-bulk-orders",
+          "keywords": [
+            "ceiling fan capacitor sample approval",
+            "ceiling fan capacitor custom wiring",
+            "ceiling fan capacitor mounting tabs",
+            "ceiling fan capacitor sample testing",
+            "ceiling fan capacitor mixed order"
+          ],
+          "action": "new",
+          "expectedPublishedAt": "2026-12-11",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+          "status": "published",
+          "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+          "publishedAt": "2026-12-11T02:16:15.526Z",
+          "liveVerified": true,
+          "publishedMarkdownSha256": "d03ccba9c5f0a0e79dcf393754bee0b3a5cf48f7471b9c106d8c4fe4cff2622d"
+        },
+        {
+          "theme": "01 Motor Capacitor Manufacturers in China",
+          "sourceId": "01/正文-02-工厂审查与第二供应源.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\01 Motor Capacitor Manufacturers in China\\正文-02-工厂审查与第二供应源.md",
+          "sourceSha256": "ee4637c64dc2fb4a258c08625d3606f8b8bccc618bbe2ea53e9bc1ee4f06154a",
+          "slug": "motor-capacitor-manufacturer-qualification",
+          "keywords": [
+            "motor capacitor supplier audit",
+            "motor capacitor manufacturer production capacity",
+            "motor capacitor factory sample qualification",
+            "motor capacitor supplier certificate scope",
+            "motor capacitor second source qualification"
+          ],
+          "action": "update",
+          "updateReason": "Rotate to the unused supplier-audit theme. Keep the existing factory qualification URL, original publication metadata and historical anchors; restore the full model-specific production, bottleneck capacity, traceability and second-source approval source.",
+          "expectedPublishedAt": null,
+          "previousContentSha256": "a44eee0bd3584f77131e56191b425f050ed7f907b287d3f52254b87155c81677",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/motor-capacitor-manufacturer-qualification/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-manufacturer-qualification/",
+          "status": "published",
+          "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+          "publishedAt": "2026-12-11T02:16:15.526Z",
+          "liveVerified": true,
+          "publishedMarkdownSha256": "ee4637c64dc2fb4a258c08625d3606f8b8bccc618bbe2ea53e9bc1ee4f06154a"
+        },
+        {
+          "theme": "18 Refrigeration Compressor Capacitors",
+          "sourceId": "18/正文-01-商用制冷压缩机售码与原配电路.md",
+          "sourcePath": "D:\\关键词研究汇总\\hanxing\\文章\\18 Refrigeration Compressor Capacitors\\正文-01-商用制冷压缩机售码与原配电路.md",
+          "sourceSha256": "856a28eca899ecc322da2e9956c03c388c2d877465b5b8d4fe40a5fb4cde9e77",
+          "slug": "refrigeration-compressor-capacitor-selection",
+          "keywords": [
+            "refrigeration compressor capacitors",
+            "refrigeration compressor run capacitor",
+            "refrigeration compressor start capacitor",
+            "compressor capacitor model matching",
+            "refrigeration compressor capacitor relay matching"
+          ],
+          "action": "new",
+          "expectedPublishedAt": "2026-12-11",
+          "englishUrl": "https://www.hanxingcapacitor.com/resources/refrigeration-compressor-capacitor-selection/",
+          "spanishUrl": "https://www.hanxingcapacitor.com/es/resources/refrigeration-compressor-capacitor-selection/",
+          "status": "published",
+          "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+          "publishedAt": "2026-12-11T02:16:15.526Z",
+          "liveVerified": true,
+          "publishedMarkdownSha256": "856a28eca899ecc322da2e9956c03c388c2d877465b5b8d4fe40a5fb4cde9e77"
+        }
+      ],
+      "translationReview": {
+        "locale": "es",
+        "draftMethod": "Google Translate draft for missing public text segments",
+        "reviewMethod": "Source-aligned terminology pass and manual rewrites of the four opening answers, numeric scenarios and high-risk connection, approval and temperature paragraphs. No external human review claimed.",
+        "draftSegments": 410,
+        "manualSegmentRewrites": 29
+      },
+      "editorialCorrections": [],
+      "gscBlock": {
+        "status": "blocked_account_verification",
+        "reason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH",
+        "expectedAccount": "w17670743808@gmail.com",
+        "resource": "sc-domain:hanxingcapacitor.com",
+        "inspectionCount": 0,
+        "liveTestCount": 0,
+        "requestAttempts": 0,
+        "confirmed": 0,
+        "requiresUserAction": true,
+        "evidence": [
+          "Current browser inventory account title and older profile mapping differ.",
+          "Automatic approval rejected opening Hanxing Search Console in Chrome 4 due to a different-account/private-data risk.",
+          "A read-only tab recheck was also rejected. No GSC navigation or submission performed."
+        ],
+        "nextAction": "Obtain user confirmation of the authorized session, verify current GSC account/domain, then resume this batch without redeploying."
+      },
+      "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+      "publishedAt": "2026-12-11T02:16:15.526Z",
+      "verification": {
+        "checkedAt": "2026-12-11T02:16:15.526Z",
+        "deployment": "6e5da548-57bb-4e77-8ce5-3c28e913209d",
+        "mode": "production",
+        "pages": [
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+            "title": "Air Conditioner Capacitor Sample Approval and Bulk Stock",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+            "title": "Muestras de condensadores de aire acondicionado y existencias",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+            "title": "Ceiling Fan Capacitor Sample Approval for Bulk Orders",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+            "title": "Aprobación de muestras de condensadores de ventilador de techo",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/motor-capacitor-manufacturer-qualification/",
+            "title": "How to run a motor capacitor supplier audit for an OEM order",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-manufacturer-qualification/",
+            "title": "Cómo auditar a un proveedor de condensadores para un pedido OEM",
+            "language": "es"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/resources/refrigeration-compressor-capacitor-selection/",
+            "title": "Refrigeration compressor capacitors by sales code and circuit",
+            "language": "en"
+          },
+          {
+            "url": "https://www.hanxingcapacitor.com/es/resources/refrigeration-compressor-capacitor-selection/",
+            "title": "Condensadores de compresores frigoríficos por código y circuito",
+            "language": "es"
+          }
+        ],
+        "sitemapCount": 152,
+        "imagesVerified": 11,
+        "buyerGuideListings": true,
+        "guideContextVerified": true,
+        "healthReady": true,
+        "adminProtected": true
+      },
+      "sitemapSubmission": {
+        "url": "https://www.hanxingcapacitor.com/sitemap-index.xml",
+        "status": "not_attempted",
+        "readStatus": "not_verified_in_google",
+        "reason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH"
+      },
+      "gsc": {
+        "status": "blocked_account_verification",
+        "total": 8,
+        "requested": 0,
+        "alreadyIndexed": 0,
+        "remaining": 8,
+        "inspectionCount": 0,
+        "liveTestCount": 0,
+        "requestAttempts": 0,
+        "results": [],
+        "nextUrl": "https://www.hanxingcapacitor.com/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+        "requiresUserAction": true
+      },
+      "releaseAudit": {
+        "checkedAt": "2026-12-11T02:19:25.153Z",
+        "checkedPages": 152,
+        "checkedLinksAndImages": 416,
+        "migrationRedirects": 22,
+        "errors": [],
+        "warnings": [
+          "/es/products/cbb65-air-conditioner-capacitor/: title length 86",
+          "/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/: title length 76",
+          "/es/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/: title length 78",
+          "/es/resources/cbb61-wire-leads-blade-terminals/: title length 76",
+          "/es/resources/cbb65-capacitor-specifications-bulk-order/: title length 101",
+          "/es/resources/cbb65-capacitor-temperature-ratings/: title length 77",
+          "/es/resources/cd60-capacitor-replacement-specifications/: title length 78",
+          "/es/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/: title length 76",
+          "/resources/ceiling-fan-capacitor-sections-and-harnesses/: title length 76",
+          "/es/resources/ceiling-fan-capacitor-sections-and-harnesses/: title length 78",
+          "/es/resources/fan-blower-motor-capacitor-selection/: title length 76",
+          "/es/resources/industrial-motor-start-capacitor-bulk-approval-storage/: title length 78",
+          "/resources/motor-capacitor-manufacturer-qualification/: title length 76",
+          "/es/resources/motor-capacitor-order-shipment-checklist/: title length 78",
+          "/resources/motor-run-capacitor-sample-approval-and-ordering/: title length 76",
+          "/es/resources/motor-run-capacitor-sample-approval-and-ordering/: title length 79",
+          "/resources/motor-run-capacitor-specifications-oem-approval/: title length 77",
+          "/es/resources/motor-run-capacitor-specifications-oem-approval/: title length 83",
+          "/es/resources/motor-start-capacitor-duty-switching-qualification/: title length 78",
+          "/resources/obsolete-motor-capacitor-cross-reference-and-approval/: title length 76",
+          "/es/resources/oem-capacitor-sample-approval/: title length 76",
+          "/es/resources/private-label-capacitor-packaging-repeat-orders/: title length 77",
+          "/resources/refrigeration-compressor-capacitor-selection/: title length 78",
+          "/es/resources/single-vs-dual-run-capacitors/: title length 82",
+          "/resources/washing-machine-capacitor-harness-fit-and-bulk-order/: title length 77",
+          "/es/resources/well-irrigation-pump-capacitor-control-box/: title length 80",
+          "/ar/markets/: two permanent redirects to /buying-guide/",
+          "/ar/request-a-quote/: two permanent redirects to /contact/"
+        ]
+      }
     }
   ],
-  "pendingGsc": [],
+  "pendingGsc": [
+    {
+      "date": "2026-12-11",
+      "slug": "air-conditioner-capacitor-bulk-stock-and-incoming-inspection",
+      "language": "en",
+      "url": "https://www.hanxingcapacitor.com/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "status": "pending",
+      "addedAt": "2026-12-11T02:16:15.526Z",
+      "lastAttemptStatus": "not_attempted",
+      "holdReason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH",
+      "requiresUserAction": true,
+      "userPauseUntil": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "air-conditioner-capacitor-bulk-stock-and-incoming-inspection",
+      "language": "es",
+      "url": "https://www.hanxingcapacitor.com/es/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "status": "pending",
+      "addedAt": "2026-12-11T02:16:15.526Z",
+      "lastAttemptStatus": "not_attempted",
+      "holdReason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH",
+      "requiresUserAction": true,
+      "userPauseUntil": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "ceiling-fan-capacitor-harness-fit-and-bulk-orders",
+      "language": "en",
+      "url": "https://www.hanxingcapacitor.com/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "status": "pending",
+      "addedAt": "2026-12-11T02:16:15.526Z",
+      "lastAttemptStatus": "not_attempted",
+      "holdReason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH",
+      "requiresUserAction": true,
+      "userPauseUntil": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "ceiling-fan-capacitor-harness-fit-and-bulk-orders",
+      "language": "es",
+      "url": "https://www.hanxingcapacitor.com/es/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "status": "pending",
+      "addedAt": "2026-12-11T02:16:15.526Z",
+      "lastAttemptStatus": "not_attempted",
+      "holdReason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH",
+      "requiresUserAction": true,
+      "userPauseUntil": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "motor-capacitor-manufacturer-qualification",
+      "language": "en",
+      "url": "https://www.hanxingcapacitor.com/resources/motor-capacitor-manufacturer-qualification/",
+      "status": "pending",
+      "addedAt": "2026-12-11T02:16:15.526Z",
+      "lastAttemptStatus": "not_attempted",
+      "holdReason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH",
+      "requiresUserAction": true,
+      "userPauseUntil": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "motor-capacitor-manufacturer-qualification",
+      "language": "es",
+      "url": "https://www.hanxingcapacitor.com/es/resources/motor-capacitor-manufacturer-qualification/",
+      "status": "pending",
+      "addedAt": "2026-12-11T02:16:15.526Z",
+      "lastAttemptStatus": "not_attempted",
+      "holdReason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH",
+      "requiresUserAction": true,
+      "userPauseUntil": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "refrigeration-compressor-capacitor-selection",
+      "language": "en",
+      "url": "https://www.hanxingcapacitor.com/resources/refrigeration-compressor-capacitor-selection/",
+      "status": "pending",
+      "addedAt": "2026-12-11T02:16:15.526Z",
+      "lastAttemptStatus": "not_attempted",
+      "holdReason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH",
+      "requiresUserAction": true,
+      "userPauseUntil": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "refrigeration-compressor-capacitor-selection",
+      "language": "es",
+      "url": "https://www.hanxingcapacitor.com/es/resources/refrigeration-compressor-capacitor-selection/",
+      "status": "pending",
+      "addedAt": "2026-12-11T02:16:15.526Z",
+      "lastAttemptStatus": "not_attempted",
+      "holdReason": "AUTOMATIC_APPROVAL_BROWSER_ACCOUNT_MISMATCH",
+      "requiresUserAction": true,
+      "userPauseUntil": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/cbb60-motor-run-capacitor/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/cbb61-fan-capacitor/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/cbb65-air-conditioner-capacitor/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/cd60-start-capacitor/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/washing-machine-capacitors/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/about/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/factory/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/applications/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/applications/appliances-and-small-motors/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/applications/fans-and-ventilation/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/applications/hvac-and-refrigeration/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/applications/pumps-and-water-systems/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/buying-guide/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/contact/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/factory/packing-and-dispatch/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/factory/process-gallery/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/faq/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/oem-quality/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/oem/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/privacy-policy/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/products/photographs/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/air-conditioner-capacitor-replacement-by-model/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/articles/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/capacitance-voltage-guide/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb60-capacitor-dimensions-chart/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb60-capacitor-selection/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb60-vs-cbb61-vs-cbb65/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb60-water-pump-capacitor-selection/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb61-capacitor-ratings-replacement/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb61-wire-leads-blade-terminals/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb65-capacitor-specifications-bulk-order/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb65-capacitor-temperature-ratings/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cd60-capacitor-replacement-specifications/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cd60-start-capacitor-duty-cycle/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/china-motor-capacitor-suppliers-pumps-fans-hvac/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/dimensions-terminals-mounting/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/dual-run-capacitor-bulk-approval-testing/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/fan-blower-motor-capacitor-selection/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/iec-60252-1-capacitor-safety-classes/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-engineering-change-approval/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-failure-diagnosis/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-inspection-report-checklist/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-manufacturer-qualification/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-manufacturers-china/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-order-shipment-checklist/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-tolerance-test-results/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-run-capacitor-sample-approval-and-ordering/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-run-capacitor-specifications-oem-approval/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-start-capacitor-duty-switching-qualification/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/oem-capacitor-sample-approval/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/oem-motor-capacitor-specification/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/private-label-capacitor-packaging-repeat-orders/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/read-motor-capacitor-label/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/refrigerated-air-dryer-capacitor-replacement/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/refrigeration-compressor-capacitor-selection/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/single-vs-dual-run-capacitors/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/start-vs-run-capacitors/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/washing-machine-motor-capacitor-selection/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/well-irrigation-pump-capacitor-control-box/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/wholesale-motor-capacitors-china/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/resources/wholesale-motor-capacitors-resale-private-label/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    },
+    {
+      "url": "https://www.hanxingcapacitor.com/ar/terms/",
+      "language": "ar",
+      "status": "pending",
+      "source": "arabic-release-20261211"
+    }
+  ],
   "notes": "No scheduled articles published during setup. Daily selection uses four different theme folders and records each source revision only after live verification.",
   "manualGscRuns": [
     {
@@ -1681,5 +2565,28 @@
         "complete": true
       }
     }
-  ]
+  ],
+  "userSubmissionPause": {
+    "status": "active",
+    "requestedAt": "2026-12-11T07:42:29.336418+00:00",
+    "startDate": "2026-12-11",
+    "lastPausedDate": "2026-12-20",
+    "resumeDate": "2026-12-21",
+    "resumeAt": "2026-12-21T00:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "scope": [
+      "Google sitemap submissions",
+      "URL Inspection",
+      "Test live URL",
+      "Request indexing"
+    ],
+    "articlePublishing": "unchanged",
+    "resumeCoordinatorAutomation": "4-gsc",
+    "pausedAutomation": "hanxing-search-console-url",
+    "resumeInstruction": "4-gsc restores the dedicated GSC automation before its original 12:00 run on December 21; existing login and approval holds remain in effect.",
+    "exemptLanguages": [
+      "ar"
+    ],
+    "latestUserOverride": "2026-12-11: Arabic release sitemap and Arabic URL inspection/live tests/request indexing authorized, up to 10 successful distinct URLs per site per Asia/Shanghai date; en/es remain paused through 2026-12-20."
+  }
 }

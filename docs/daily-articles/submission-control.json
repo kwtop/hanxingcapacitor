@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "userSubmissionPause": {
+    "status": "active",
+    "requestedAt": "2026-12-11T07:42:29.336418+00:00",
+    "startDate": "2026-12-11",
+    "lastPausedDate": "2026-12-20",
+    "resumeDate": "2026-12-21",
+    "resumeAt": "2026-12-21T00:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "scope": [
+      "Google sitemap submissions",
+      "URL Inspection",
+      "Test live URL",
+      "Request indexing"
+    ],
+    "articlePublishing": "unchanged",
+    "resumeCoordinatorAutomation": "4-gsc",
+    "pausedAutomation": "hanxing-search-console-url",
+    "resumeInstruction": "4-gsc restores the dedicated GSC automation before its original 12:00 run on December 21; existing login and approval holds remain in effect.",
+    "exemptLanguages": [
+      "ar"
+    ],
+    "latestUserOverride": "2026-12-11: Arabic release sitemap and Arabic URL inspection/live tests/request indexing authorized, up to 10 successful distinct URLs per site per Asia/Shanghai date; en/es remain paused through 2026-12-20."
+  },
+  "arabicDailyPlan": {
+    "authorizedAt": "2026-12-11",
+    "automationId": "hanxing-search-console-url",
+    "status": "ACTIVE",
+    "hour": 12,
+    "timezone": "Asia/Shanghai",
+    "dailyMaximum": 10,
+    "queue": "docs/arabic-localization/gsc-queue.json",
+    "requiresLiveDeployment": true
+  }
+}

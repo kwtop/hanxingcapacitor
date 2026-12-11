@@ -14,7 +14,7 @@
     "/products/photographs/": "2026-11-10",
     "/products/washing-machine-capacitors/": "2026-12-03",
     "/applications/appliances-and-small-motors/": "2026-12-02",
-    "/resources/": "2026-12-10",
+    "/resources/": "2026-12-11",
     "/resources/articles/": "2026-11-19",
     "/resources/cbb60-capacitor-selection/": "2026-12-03",
     "/resources/cbb60-capacitor-dimensions-chart/": "2026-12-10",
@@ -35,7 +35,7 @@
     "/resources/cbb60-vs-cbb61-vs-cbb65/": "2026-11-12",
     "/resources/motor-capacitor-tolerance-test-results/": "2026-11-12",
     "/resources/motor-capacitor-failure-diagnosis/": "2026-11-12",
-    "/resources/motor-capacitor-manufacturer-qualification/": "2026-12-03",
+    "/resources/motor-capacitor-manufacturer-qualification/": "2026-12-11",
     "/resources/oem-capacitor-sample-approval/": "2026-11-30",
     "/resources/motor-capacitor-order-shipment-checklist/": "2026-12-01",
     "/resources/motor-capacitor-inspection-report-checklist/": "2026-12-08",
@@ -43,7 +43,7 @@
     "/faq/": "2026-11-12",
     "/oem/": "2026-11-12",
     "/terms/": "2026-11-12",
-    "/buying-guide/": "2026-12-10",
+    "/buying-guide/": "2026-12-11",
     "/factory/packing-and-dispatch/": "2026-11-12",
     "/products/cbb60-motor-run-capacitor/": "2026-12-02",
     "/products/cbb61-fan-capacitor/": "2026-11-18",
@@ -73,7 +73,10 @@
     "/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/": "2026-12-08",
     "/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/": "2026-12-08",
     "/resources/well-pump-control-box-capacitor-fit-and-sample-approval/": "2026-12-08",
-    "/resources/motor-run-capacitor-sample-approval-and-ordering/": "2026-12-10"
+    "/resources/motor-run-capacitor-sample-approval-and-ordering/": "2026-12-10",
+    "/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/": "2026-12-11",
+    "/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/": "2026-12-11",
+    "/resources/refrigeration-compressor-capacitor-selection/": "2026-12-11"
   },
   "markdownRestoration": {
     "date": "2026-12-08",
@@ -82,8 +85,7 @@
     "translation": "Google Translate initial drafts, followed by AI editorial revision of all opening answers, terminology corrections, numeric parity and rendered structure checks; no external human review claimed"
   },
   "dailyArticleReview": {
-    "date": "2026-12-10",
-    "articles": 4,
-    "method": "Source-aligned Spanish terminology and selected full-paragraph review after machine-assisted draft; numeric parity, preserved structure, links and rendered HTML verification. No external human reviewer claimed."
+    "date": "2026-12-11",
+    "method": "Source-aligned Spanish terminology and numeric review of the four selected full Markdown articles; no external human review claimed."
   }
 }

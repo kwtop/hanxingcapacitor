@@ -1,4 +1,4 @@
-import {t,localHref,isSpanish} from '../i18n/client';
+import {t,localHref,isLocalized,currentLocale} from '../i18n/client';
 import {trackingContext} from './siteTracking';
 import { washingMachineProduct, washingMachineSampleRatings, washingMachineSamples } from '../data/washingMachineCapacitors';
 type Reference={series:string;text:string};
@@ -16,7 +16,7 @@ export function initContactInquiry(){
   function syncContactValidity(){
     const email=emailInput.value.trim(),phone=phoneInput.value.trim();
     emailInput.setCustomValidity(t(!email&&!phone?'Enter an email address or a Phone / WhatsApp number.':email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)?'Enter a valid email address, or leave it blank and provide a Phone / WhatsApp number.':''));
-    if(isSpanish()){
+    if(isLocalized()){
       for(const [name,message]of [['name','Please enter your name.'],['country','Please enter your country.'],['message','Enter at least 10 characters describing your requirements.']]){
         const input=form!.querySelector<HTMLInputElement|HTMLTextAreaElement>(`[name=${name}]`)!;
         input.setCustomValidity(input.value.trim().length<(name==='message'?10:1)?t(message):'');
@@ -80,7 +80,7 @@ export function initContactInquiry(){
       const response=await fetch('/api/public-config/',{credentials:'same-origin',signal:AbortSignal.timeout(10000)});if(!response.ok)throw new Error('unavailable');
       const config=await response.json();formToken=config.formToken;
       if(config.siteKey){
-        const render=()=>{if(!window.turnstile)return;widgetId=window.turnstile.render(document.getElementById('inquiry-verification')!,{sitekey:config.siteKey,action:'inquiry',language:isSpanish()?'es':'en',callback:(value:string)=>{turnstileToken=value;button.disabled=false;},'expired-callback':()=>{turnstileToken='';button.disabled=true;},'error-callback':()=>{status.hidden=false;status.textContent=t('Verification is unavailable. Please retry or use email / WhatsApp.');}});};
+        const render=()=>{if(!window.turnstile)return;widgetId=window.turnstile.render(document.getElementById('inquiry-verification')!,{sitekey:config.siteKey,action:'inquiry',language:currentLocale(),callback:(value:string)=>{turnstileToken=value;button.disabled=false;},'expired-callback':()=>{turnstileToken='';button.disabled=true;},'error-callback':()=>{status.hidden=false;status.textContent=t('Verification is unavailable. Please retry or use email / WhatsApp.');}});};
         if(window.turnstile)render();else{const script=document.createElement('script');script.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';script.async=true;script.onload=render;script.onerror=()=>{status.hidden=false;status.textContent=t('Verification could not load. Please refresh or contact us directly.');};document.head.append(script);}
       }else button.disabled=false;
     }catch{status.hidden=false;status.textContent=t('Online inquiries are temporarily unavailable. Please use email or WhatsApp, or retry below.');document.getElementById('retry-inquiry-service')!.hidden=false;}

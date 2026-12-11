@@ -1,0 +1,14 @@
+[
+  {
+    "text": "The termination has separate limits. TE's <a href=\"https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf#page=2\">low-insertion-force FASTON guide</a> gives different limits for selected high-temperature nickel-plated steel terminals and for its pre-insulated Ultra-Pod housings. For steady operating temperature, you use the published limits for the exact receptacle, housing and wire insulation in your blower. TE specifies −40 to +150°C for <a href=\"https://www.te.com/en/product-1969507-2.html\">FASTON 250 housing 1969507-2</a>, and that range applies to that listed housing only.",
+    "error": "Placeholder mismatch HXPH00001 (0)"
+  },
+  {
+    "text": "TE Connectivity's <a href=\"https://www.te.com/en/product-1742883-1.html\">straight receptacle 1742883-1</a> and <a href=\"https://www.te.com/en/product-2238041-1.html\">flag receptacle 2238041-1</a> both take a nominal 4.75 × 0.81 mm tab and 20–16 AWG wire. The straight part lists an insulation diameter of 2.29–3.30 mm; the flag lists 2.79–4.32 mm. Same blade, different wire exit and different insulation window, so a shared tab size settles only half the question.",
+    "error": "Translation HTTP 429"
+  },
+  {
+    "text": "Matching the quick-disconnect size settles only one dimension. <a href=\"https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf\">TE Connectivity's FASTON terminal guide</a> lists the same 6.35 × 0.81 mm mating interface for straight receptacle 1742198-1 and flag receptacle 1742543-1. The straight version carries the wire out along the insertion axis, while the flag turns it to the side. Those two take different space in a crowded box, so your drawing names the approved receptacle, wire size, insulation and service clearance as well as the blade.",
+    "error": "Placeholder mismatch HXPH00001 (0)"
+  }
+]

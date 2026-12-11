@@ -2885,62 +2885,58 @@
       "slug": "motor-capacitor-manufacturer-qualification",
       "defaultSeries": "unknown",
       "category": "Prepare your RFQ",
-      "title": "How to audit and qualify a motor capacitor manufacturer",
-      "seoTitle": "How to Audit and Qualify a Motor Capacitor Manufacturer",
-      "summary": "Audit a shortlisted motor capacitor factory. Verify usable capacity, witness model-specific checks and qualify the production site, sample and second source.",
-      "answer": "A motor capacitor manufacturer qualifies for a specific model, drawing revision and plant. Follow one comparable work order through production, test and release. At the bottleneck, work out how many units that meet spec will be ready by pickup after earlier commitments. Approve a production-representative sample for the motor and verify any required certification against the exact model. Trace one finished carton back to its materials, then follow a material lot forward to shipment. Qualify a backup plant on the same terms and find out whether both sources depend on the same critical components.",
+      "title": "How to run a motor capacitor supplier audit for an OEM order",
+      "seoTitle": "Motor Capacitor Supplier Audit and Factory Qualification",
+      "summary": "Use a motor capacitor supplier audit to verify available production and test capacity, qualify the exact model, and trace the first approved lot.",
+      "answer": "Approve one named capacitor model at one named plant, not the factory in general. A motor capacitor supplier audit follows that model from incoming film or foil through assembly, testing and packing, and checks that the paperwork matches your drawing revision and purchase order. Annual output is background. The capacity figure that sets your delivery date is the free time at the bottleneck operation for your model after existing bookings. Our manufacturing pages show our film processing and electrical test areas, but your approval still rests on a real schedule, a sample from the production process, and an agreed way to trace the first lot and handle later changes.",
       "sources": [
         {
-          "label": "Shortlisting motor capacitor manufacturers in China",
-          "href": "/resources/motor-capacitor-manufacturers-china/"
+          "label": "HAN XING: Manufacturing and quality page",
+          "href": "https://www.hanxingcapacitor.com/factory/"
         },
         {
-          "label": "Request model documents from HAN XING",
-          "href": "/factory/"
+          "label": "HAN XING: Manufacturer comparison",
+          "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-manufacturers-china/"
         },
         {
-          "label": "TDK film capacitor quality and production guidance",
-          "href": "https://www.tdk-electronics.tdk.com/download/530782/5f17998f789010a07489f44e5af45b21/pdf-quality.pdf"
+          "label": "Bureau of Indian Standards: Product manual for IS 2993 Part 2",
+          "href": "https://www.bis.gov.in/wp-content/uploads/2025/01/PM-IS-2993-Part-2-approved.pdf#page=12"
         },
         {
-          "label": "Cornell Dubilier aluminium electrolytic application guide",
-          "href": "https://www.cde.com/resources/technical-papers/KNO_CD_AEappGuide_R2.pdf"
+          "label": "HAN XING: CD60 series",
+          "href": "https://www.hanxingcapacitor.com/products/cd60-start-capacitor/"
         },
         {
-          "label": "HAN XING CD60 specifications",
-          "href": "/products/cd60-start-capacitor/"
-        },
-        {
-          "label": "IEC 60252-2 scope",
+          "label": "IEC Webstore: IEC 60252-2 scope",
           "href": "https://webstore.iec.ch/en/publication/1157"
         },
         {
-          "label": "HAN XING motor capacitor inspection report guide",
-          "href": "/resources/motor-capacitor-inspection-report-checklist/"
+          "label": "HAN XING: Inspection reporting guide",
+          "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/"
         },
         {
-          "label": "HAN XING guide to dimensions and connections",
-          "href": "/resources/dimensions-terminals-mounting/"
+          "label": "Bureau of Indian Standards: Product manual for IS 2993 Part 1",
+          "href": "https://www.bis.gov.in/wp-content/uploads/2025/01/PM-IS-2993-Part-1-approved.pdf#page=10"
         },
         {
-          "label": "UL Component Recognition guidance",
-          "href": "https://www.ul.com/thecodeauthority/knowledge/ul-component-recognition-classification"
+          "label": "UL Solutions: Product iQ database",
+          "href": "https://www.ul.com/software/product-sourcing-and-certifications-database"
         },
         {
-          "label": "CQC certificate enquiry",
+          "label": "CQC: Certificate lookup",
           "href": "https://www.cqc.com.cn/www/en/col3588/index.html"
         },
         {
-          "label": "EU guidance on CE marking",
-          "href": "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/index_en.htm"
+          "label": "HAN XING: Written quotation and order terms",
+          "href": "https://www.hanxingcapacitor.com/terms/"
         },
         {
-          "label": "Texas Instruments product change notification outline",
-          "href": "https://www.ti.com/en-us/support/faqs/product-change-notifications/change-notification"
+          "label": "HAN XING: Order and shipment checklist",
+          "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-order-shipment-checklist/"
         },
         {
-          "label": "Motor capacitor order and shipment checklist",
-          "href": "/resources/motor-capacitor-order-shipment-checklist/"
+          "label": "HAN XING: OEM inquiry page",
+          "href": "https://www.hanxingcapacitor.com/oem/"
         }
       ],
       "inquiry": {
@@ -2960,12 +2956,7 @@
         }
       ],
       "buyerGuideOrder": 1,
-      "buyerCardTitle": "Inspection and factory audit",
-      "author": {
-        "type": "Person",
-        "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+      "buyerCardTitle": "Inspection and factory audit"
     },
     "layout": {
       "sections": [
@@ -8178,6 +8169,285 @@
         }
       ],
       "buyerCardTitle": "Motor run capacitor samples and bulk release"
+    },
+    "layout": {
+      "sections": [],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "air-conditioner-capacitor-bulk-stock-and-incoming-inspection",
+      "defaultSeries": "CBB65",
+      "category": "Prepare your RFQ",
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 30,
+      "publishedAt": "2026-12-11",
+      "buyerCardTitle": "Air conditioner samples, stock and receiving",
+      "inquiry": {
+        "heading": "Quote your approved HVAC capacitor stock",
+        "note": "Send the approved equipment references, terminal and mounting drawings, quantity and required usable date for each stock line.",
+        "label": "Request a capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Air conditioner capacitor replacement by model",
+          "href": "/resources/air-conditioner-capacitor-replacement-by-model/"
+        },
+        {
+          "label": "CBB65 temperature ratings",
+          "href": "/resources/cbb65-capacitor-temperature-ratings/"
+        },
+        {
+          "label": "Lot inspection and acceptance",
+          "href": "/resources/motor-capacitor-inspection-report-checklist/"
+        }
+      ],
+      "title": "Air Conditioner Capacitor Sample Approval and Bulk Stock",
+      "seoTitle": "Air Conditioner Capacitor Sample Approval and Bulk Stock",
+      "summary": "Match outdoor AC models to approved capacitor builds. Verify control-box fit, temperature records and first-lot inspection before planning a mixed reorder.",
+      "answer": "For air conditioner capacitor sample approval, sign off on the exact part and the outdoor-unit revisions it fits, not the whole model family. Match the specified µF, tolerance, and VAC. A higher VAC is an option only if the equipment maker allows it; never go lower. Isolate power and discharge the capacitor as the maker directs before fitting the sample or taking electrical measurements. Check terminal fit and temperature with the hardware and covers in their specified positions. Tie the signed sample to the drawing and incoming inspection plan. Then buy by approved part number and subtract only stock and receipts you can issue in time.",
+      "sources": [
+        {
+          "label": "Daikin: DX16TC illustrated parts list RP-D4328B",
+          "href": "https://cdn.daikincloud.io/PIM/Assets/Documents/184744440.pdf"
+        },
+        {
+          "label": "Carrier: Two-stage Puron application guidelines",
+          "href": "https://www.shareddocs.com/hvac/docs/1009/Public/03/24-25-9SM.pdf#page=52"
+        },
+        {
+          "label": "Hanxing: OEM motor capacitors",
+          "href": "https://www.hanxingcapacitor.com/oem/"
+        },
+        {
+          "label": "Hanxing: CBB65 air conditioner capacitor",
+          "href": "https://www.hanxingcapacitor.com/products/cbb65-air-conditioner-capacitor/"
+        },
+        {
+          "label": "Hanxing: Dimensions, terminals and mounting",
+          "href": "https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/"
+        },
+        {
+          "label": "Hanxing: CBB65 capacitor temperature ratings",
+          "href": "https://www.hanxingcapacitor.com/resources/cbb65-capacitor-temperature-ratings/"
+        },
+        {
+          "label": "Hanxing: Motor capacitor inspection report checklist",
+          "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/"
+        },
+        {
+          "label": "Hanxing: FAQ",
+          "href": "https://www.hanxingcapacitor.com/faq/"
+        },
+        {
+          "label": "Hanxing: HVAC and refrigeration",
+          "href": "https://www.hanxingcapacitor.com/applications/hvac-and-refrigeration/"
+        },
+        {
+          "label": "Hanxing: Quotation and order terms",
+          "href": "https://www.hanxingcapacitor.com/terms/"
+        }
+      ]
+    },
+    "layout": {
+      "sections": [],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "ceiling-fan-capacitor-harness-fit-and-bulk-orders",
+      "defaultSeries": "CBB61",
+      "category": "Prepare your RFQ",
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 29,
+      "publishedAt": "2026-12-11",
+      "buyerCardTitle": "Ceiling fan capacitor samples and mixed orders",
+      "inquiry": {
+        "heading": "Quote your ceiling fan capacitor build",
+        "note": "Send the fan model, ratings, housing and connector drawing, finished lead dimensions and quantities for each build.",
+        "label": "Request a capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "Ceiling fan capacitor ratings and controls",
+          "href": "/resources/ceiling-fan-capacitor-sections-and-harnesses/"
+        },
+        {
+          "label": "CBB61 wire leads and blade terminals",
+          "href": "/resources/cbb61-wire-leads-blade-terminals/"
+        },
+        {
+          "label": "Motor capacitor lot inspection",
+          "href": "/resources/motor-capacitor-inspection-report-checklist/"
+        }
+      ],
+      "title": "Ceiling Fan Capacitor Sample Approval for Bulk Orders",
+      "seoTitle": "Ceiling Fan Capacitor Sample Approval for Bulk Orders",
+      "summary": "Approve a ceiling fan capacitor in the actual switch housing. Check tabs, connector reach and closed lead routing, then quote each build in a mixed order.",
+      "answer": "Approve a ceiling fan capacitor only after it has been fitted in the production switch housing with the mating connector, the fasteners and, where used, the light kit. Two checks decide it: the shortest lead in the tolerance has to reach and latch while the housing is supported, and the longest has to close up clear of the screws, switch and cover. For ceiling fan capacitor sample approval, that fitted result and the electrical readings stay with the drawing revision you approved. In a mixed order, quote each build on its own line so every fan model gets the right tabs, lead length and connector.",
+      "sources": [
+        {
+          "label": "Hunter Fan: Can I purchase electrical components for my fan?",
+          "href": "https://support.hunterfan.com/hc/en-us/articles/115001407634-Can-I-purchase-electrical-components-for-my-fan"
+        },
+        {
+          "label": "Hunter Fan: 3-speed wire harness K008907H02",
+          "href": "https://www.hunterfan.com/products/ceiling-fan-parts-wire-harness-3speed-k008907h02"
+        },
+        {
+          "label": "Kichler: Canfield 300107 44-inch fan instruction sheet, Figure 18",
+          "href": "https://assets.ctfassets.net/vpu87v9zuty9/1fPigtqjgNcWWCm2YLuoAr/213961e13230930f495a179ab3977660/is-300107-44-canfield.pdf#page=10"
+        },
+        {
+          "label": "Hanxing: Fans and ventilation",
+          "href": "https://www.hanxingcapacitor.com/applications/fans-and-ventilation/"
+        },
+        {
+          "label": "Hanxing: Contact",
+          "href": "https://www.hanxingcapacitor.com/contact/"
+        },
+        {
+          "label": "Hanxing: CBB61 fan capacitor",
+          "href": "https://www.hanxingcapacitor.com/products/cbb61-fan-capacitor/"
+        },
+        {
+          "label": "Hanxing: CBB61 wire leads and blade terminals",
+          "href": "https://www.hanxingcapacitor.com/resources/cbb61-wire-leads-blade-terminals/"
+        },
+        {
+          "label": "Hanxing: OEM motor capacitors",
+          "href": "https://www.hanxingcapacitor.com/oem/"
+        },
+        {
+          "label": "Hanxing: Motor capacitor inspection report checklist",
+          "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/"
+        },
+        {
+          "label": "Hanxing: FAQ",
+          "href": "https://www.hanxingcapacitor.com/faq/"
+        },
+        {
+          "label": "Hanxing: Quotation and order terms",
+          "href": "https://www.hanxingcapacitor.com/terms/"
+        }
+      ]
+    },
+    "layout": {
+      "sections": [],
+      "details": []
+    }
+  },
+  {
+    "guide": {
+      "slug": "refrigeration-compressor-capacitor-selection",
+      "defaultSeries": "unknown",
+      "category": "Compare & select",
+      "buyerGuideOnly": true,
+      "buyerGuideOrder": 31,
+      "publishedAt": "2026-12-11",
+      "buyerCardTitle": "Refrigeration compressor capacitors and starter kits",
+      "inquiry": {
+        "heading": "Discuss your compressor capacitor requirement",
+        "note": "Send the compressor sales code, fitted starter reference, approved run or start specification, installation drawing and quantity.",
+        "label": "Request a capacitor quote",
+        "request": "quote"
+      },
+      "related": [
+        {
+          "label": "CD60 motor start capacitors",
+          "href": "/products/cd60-start-capacitor/"
+        },
+        {
+          "label": "CBB65 motor run capacitors",
+          "href": "/products/cbb65-air-conditioner-capacitor/"
+        },
+        {
+          "label": "Start capacitor duty and rest intervals",
+          "href": "/resources/cd60-start-capacitor-duty-cycle/"
+        },
+        {
+          "label": "Installed dimensions and terminals",
+          "href": "/resources/dimensions-terminals-mounting/"
+        }
+      ],
+      "title": "Refrigeration compressor capacitors by sales code and circuit",
+      "seoTitle": "Refrigeration Compressor Capacitors by Sales Code and Duty",
+      "summary": "Match refrigeration compressor capacitors to the sales code and circuit. Compare start and run duty, relay, restart timing, installed fit and kit contents.",
+      "answer": "Order refrigeration compressor capacitors by the compressor sales code and the wiring diagram for the starter actually fitted. Buy the specified assembly where the equipment maker calls for one. If a separate capacitor is allowed, match the specified µF, tolerance, frequency, duty and voltage. Go higher in voltage only if the equipment maker allows it; never go lower. A qualified technician isolates the equipment, verifies power is off and discharges the capacitor per the service procedure before measuring or replacing it. For a batch order, sign off the wired fit and temperature, and verify cutout and the shortest rest for a start part.",
+      "sources": [
+        {
+          "label": "Secop: Single pack 195B4006",
+          "href": "https://www.secop.com/products/product-selector/single-pack-search/195B4006.pdf"
+        },
+        {
+          "label": "Secop: Single pack 195B4323",
+          "href": "https://www.secop.com/products/product-selector/single-pack-search/195B4323.pdf"
+        },
+        {
+          "label": "Secop: Single pack 195B4146",
+          "href": "https://www.secop.com/products/product-selector/single-pack-search/195B4146.pdf"
+        },
+        {
+          "label": "Danfoss: Light commercial compressors catalog",
+          "href": "https://assets.danfoss.com/documents/latest/100190/AF222586432530en-000301.pdf"
+        },
+        {
+          "label": "Danfoss: Maneurop NTZ application guidelines, electrical accessories",
+          "href": "https://assets.danfoss.com/documents/latest/588252/AB245486497018en-000802.pdf#page=29"
+        },
+        {
+          "label": "Secop: Compressors FAQ, AC powered",
+          "href": "https://www.secop.com/products/hermetic-compressors-basics/compressors-faq-ac-powered"
+        },
+        {
+          "label": "Danfoss: Maneurop NTZ application guidelines, single-phase CSR wiring",
+          "href": "https://assets.danfoss.com/documents/latest/588252/AB245486497018en-000802.pdf#page=31"
+        },
+        {
+          "label": "Secop: Single pack 195B4006, component sheet",
+          "href": "https://www.secop.com/products/product-selector/single-pack-search/195B4006.pdf#page=4"
+        },
+        {
+          "label": "Danfoss: Maneurop NTZ application guidelines, cycle rate limit",
+          "href": "https://assets.danfoss.com/documents/latest/588252/AB245486497018en-000802.pdf#page=36"
+        },
+        {
+          "label": "Danfoss: Maneurop NTZ application guidelines, soft start",
+          "href": "https://assets.danfoss.com/documents/latest/588252/AB245486497018en-000802.pdf#page=33"
+        },
+        {
+          "label": "Secop: Accessories and spare parts",
+          "href": "https://www.secop.com/distributors/accessories-and-spare-parts"
+        },
+        {
+          "label": "IEC: IEC 60252-2 AC motor capacitors, motor start capacitors",
+          "href": "https://webstore.iec.ch/en/publication/1157"
+        },
+        {
+          "label": "Hanxing: CD60 start capacitor",
+          "href": "https://www.hanxingcapacitor.com/products/cd60-start-capacitor/"
+        },
+        {
+          "label": "Hanxing: CD60 start capacitor duty cycle",
+          "href": "https://www.hanxingcapacitor.com/resources/cd60-start-capacitor-duty-cycle/"
+        },
+        {
+          "label": "Hanxing: Dimensions, terminals and mounting",
+          "href": "https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/"
+        },
+        {
+          "label": "Hanxing: CBB65 air conditioner capacitor",
+          "href": "https://www.hanxingcapacitor.com/products/cbb65-air-conditioner-capacitor/"
+        },
+        {
+          "label": "Hanxing: Motor capacitor inspection report checklist",
+          "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/"
+        }
+      ]
     },
     "layout": {
       "sections": [],

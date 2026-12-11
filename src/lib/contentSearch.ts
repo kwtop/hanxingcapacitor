@@ -1,4 +1,5 @@
-import {isSpanish,t} from '../i18n/client';
+import {isSpanish,isArabic,currentLocale,t} from '../i18n/client';
+import {normalizeSearch} from '../i18n/arabicSearch.mjs';
 /** Enhance the existing document structure rather than copy its content into another UI. */
 export function initContentSearch() {
   document.querySelectorAll<HTMLElement>('[data-content-filter]').forEach(control => {
@@ -12,7 +13,7 @@ export function initContentSearch() {
     input.value=(new URLSearchParams(location.search).get('q') || '').slice(0,120);
     const items=[...directory.querySelectorAll<HTMLElement>('[data-search-item]')];
     const groups=[...directory.querySelectorAll<HTMLElement>('[data-search-group]')];
-    const normalize=(value:string)=>value.normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase();
+    const normalize=(value:string)=>normalizeSearch(value,currentLocale());
     const text=new Map(items.map(item=>[item,normalize(item.textContent || '')]));
     let searching=false;
     let opened=new Map<HTMLDetailsElement,boolean>();
@@ -22,7 +23,7 @@ export function initContentSearch() {
       if(hasQuery && !searching) opened=new Map(items.filter((item):item is HTMLDetailsElement=>item instanceof HTMLDetailsElement).map(item=>[item,item.open]));
       let visible=0;
       items.forEach(item=>{
-        const matches=tokens.every(token=>text.get(item)!.includes(token));
+        const matches=tokens.every((token:string)=>text.get(item)!.includes(token));
         item.toggleAttribute('data-filter-hidden',!matches);
         item.hidden=!matches;
         if(matches)visible++;
@@ -30,7 +31,7 @@ export function initContentSearch() {
       });
       groups.forEach(group=>{const hidden=!group.querySelector('[data-search-item]:not([data-filter-hidden])');group.toggleAttribute('data-filter-hidden',hidden);group.hidden=hidden;});
       searching=hasQuery;
-      count!.textContent=isSpanish()?`Se muestran ${visible} de ${items.length} ${t(control.dataset.noun||'')}`:`${visible} of ${items.length} ${control.dataset.noun} shown`;
+      count!.textContent=isArabic()?`النتائج المعروضة: ${visible} من ${items.length}`:isSpanish()?`Se muestran ${visible} de ${items.length} ${t(control.dataset.noun||'')}`:`${visible} of ${items.length} ${control.dataset.noun} shown`;
       empty!.hidden=visible>0;clear!.hidden=!input!.value;
     }
     const updateUrl=()=>{

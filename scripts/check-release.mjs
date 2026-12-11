@@ -35,8 +35,8 @@ const llms=await get('/llms.txt');
 if(!llms.headers['content-type']?.includes('text/plain')||!llms.html.startsWith('# Hanxing Capacitor')) errors.push('Invalid llms.txt');
 for(const url of urls){
  const u=new URL(url),path=u.pathname,r=await get(path),html=r.html;
- const sourcePath=path.startsWith('/es/')?path.slice(3):path;
- if(u.origin!==origin||u.search||u.hash||!path.endsWith('/')||/^\/ar\//.test(path)) errors.push(`${path}: invalid sitemap URL`);
+ const sourcePath=path.replace(/^\/(?:es|ar)(?=\/)/,'');
+ if(u.origin!==origin||u.search||u.hash||!path.endsWith('/')) errors.push(`${path}: invalid sitemap URL`);
  if(noindex(r)) errors.push(`${path}: noindex`);
  const canonical=tags(html,'link').filter(a=>a.rel==='canonical');
  if(canonical.length!==1||canonical[0].href!==url) errors.push(`${path}: canonical mismatch`);
@@ -54,9 +54,9 @@ for(const url of urls){
  const image=new URL(meta(html,'og:image')||origin);assets.add(image.pathname);
  if(image.origin!==origin) errors.push(`${path}: image origin mismatch`);
  const alternate=tags(html,'link').filter(a=>a.hreflang);
- for(const lang of ['en','es','x-default'])if(alternate.filter(a=>a.hreflang===lang&&a.href===origin+(lang==='es'?'/es':'')+sourcePath).length!==1)errors.push(`${path}: invalid ${lang} alternate`);
- if(alternate.length!==3)errors.push(`${path}: unexpected language alternate`);
- if(!html.includes(`<html lang="${path.startsWith('/es/')?'es':'en'}"`))errors.push(`${path}: wrong document language`);
+ for(const lang of ['en','es','ar','x-default'])if(alternate.filter(a=>a.hreflang===lang&&a.href===origin+(['es','ar'].includes(lang)?'/'+lang:'')+sourcePath).length!==1)errors.push(`${path}: invalid ${lang} alternate`);
+ if(alternate.length!==4)errors.push(`${path}: unexpected language alternate`);
+ if(!html.includes(`<html lang="${path.startsWith('/ar/')?'ar':path.startsWith('/es/')?'es':'en'}"`))errors.push(`${path}: wrong document language`);
  const schemas=[];
  for(const m of html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g))try{const s=JSON.parse(m[1]);schemas.push(...(s['@graph']||[s]));}catch{errors.push(`${path}: invalid JSON-LD`);}
  const types=schemas.flatMap(s=>[s['@type']].flat());
@@ -91,20 +91,8 @@ if(quoteAlias.status!==301||new URL(quoteAlias.headers.location||'/',base).pathn
 if(urls.includes(origin+'/request-a-quote/'))errors.push('/request-a-quote/: alias in sitemap');
 if((await request('/seo-audit-missing-20261012/')).status!==404)errors.push('Unknown route must be HTTP 404');
 let redirectCount=0;
-for(const locale of ['ar'])for(const path of ['/','/about/','/applications/','/buying-guide/','/contact/','/factory/','/faq/','/markets/','/products/',...urls.filter(u=>/^\/products\/[^/]+\/$/.test(new URL(u).pathname)&&!u.endsWith('/photographs/')).map(u=>new URL(u).pathname),'/request-a-quote/']){
- const r=await request(`/${locale}${path}`),target=path==='/markets/'?'/buying-guide/':path==='/request-a-quote/'?'/contact/':path;
- if(r.status!==301)errors.push(`/${locale}${path}: invalid migration redirect`);
- else if(r.headers.location!==target){
-  if(['/markets/','/request-a-quote/'].includes(path)&&r.headers.location===path){
-   const final=await request(path);
-   if(final.status!==301||final.headers.location!==target)errors.push(`/${locale}${path}: invalid migration redirect`);
-   else warnings.push(`/${locale}${path}: two permanent redirects to ${target}`);
-  }else errors.push(`/${locale}${path}: invalid migration redirect`);
- }
- redirectCount++;
-}
 for(const [path,target]of [['/certificates/','/factory/#model-records'],['/case-studies/','/applications/'],['/markets/','/buying-guide/']]){const r=await request(path);if(r.status!==301||r.headers.location!==target)errors.push(`${path}: invalid legacy redirect`);redirectCount++;}
-for(const [path,target]of [['/es/certificates/','/es/factory/#model-records'],['/es/case-studies/','/es/applications/'],['/es/markets/','/es/buying-guide/'],['/es/request-a-quote/','/es/contact/']]){const r=await request(path);if(r.status!==301||r.headers.location!==target)errors.push(`${path}: invalid Spanish legacy redirect`);redirectCount++;}
+for(const locale of ['es','ar'])for(const [path,target]of [['/certificates/','/factory/#model-records'],['/case-studies/','/applications/'],['/markets/','/buying-guide/'],['/request-a-quote/','/contact/']]){const r=await request('/'+locale+path);if(r.status!==301||r.headers.location!=='/'+locale+target)errors.push('/'+locale+path+': invalid localized legacy redirect');redirectCount++;}
 for(const bot of ['Googlebot','bingbot','OAI-SearchBot']){const r=await request('/products/cbb60-motor-run-capacitor/',{'User-Agent':bot});if(r.status!==200||noindex(r))errors.push(`${bot}: blocked or noindex`);}
 const report={checkedAt:new Date().toISOString(),base,expectedOrigin:origin,checkedPages:pages.length,checkedLinksAndImages:assets.size,migrationRedirects:redirectCount,pages,errors:[...new Set(errors)],warnings:[...new Set(warnings)]};
 const output=options.find(o=>o.startsWith('--output='))?.slice(9);if(output){await mkdir(dirname(output),{recursive:true});await writeFile(output,JSON.stringify(report,null,2)+'\n');}

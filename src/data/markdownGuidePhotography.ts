@@ -20,6 +20,10 @@ const testing:PhotoExample={src:sourcePhotography.testing.src,alt:sourcePhotogra
 const washer=(n:number):PhotoExample=>({src:washingMachineSamples[n].image,alt:washingMachineSamples[n].alt,title:washingMachineSamples[n].label,text:n===0?'The sample label shows two capacitance sections. Follow its connection marking and the equipment diagram.':'The sample label and sleeved leads identify this photographed configuration.',original:true});
 export const defaultMarkdownGuidePhotography:Record<string,Placement[]>={CBB60:[photo(cbb60,1),photo(testing,3)],CBB61:[photo(cbb61,1),photo(leads,3)],CBB65:[photo(single,1),photo(dual,3)],CD60:[photo(cd60,1),photo(testing,3)],unknown:[photo(cbb60,1),photo(single,3)]};
 export const markdownGuidePhotography:Record<string,Placement[]>={
+  'motor-capacitor-manufacturer-qualification':[photo(film,2),photo(testing,4)],
+  'ceiling-fan-capacitor-harness-fit-and-bulk-orders':[photo(cbb61,1),photo(leads,3)],
+  'air-conditioner-capacitor-bulk-stock-and-incoming-inspection':[photo(single,2),photo(dual,4)],
+  'refrigeration-compressor-capacitor-selection':[photo(cd60,2),photo(single,3)],
   'cbb60-capacitor-dimensions-chart':[photo(cbb60,2),photo(testing,6)],
   'cbb61-wire-leads-blade-terminals':[photo(cbb61,1),photo(leads,2)],
   'cd60-capacitor-replacement-specifications':[photo(cd60,2),photo(testing,6)],

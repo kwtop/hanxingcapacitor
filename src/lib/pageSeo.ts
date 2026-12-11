@@ -45,7 +45,7 @@ export function pageSeo(path: string, title: string, description: string, canoni
       location: { '@id': absolute('/#manufacturing-facility') },
       contactPoint: { '@type': 'ContactPoint', contactType: 'Sales inquiries', email: PUBLIC_EMAIL,
         telephone: [PUBLIC_PHONE, companyProfile.contact.officeMobile, companyProfile.contact.officePhone] } },
-    { '@type': 'WebSite', '@id': websiteId, url: absolute('/'), name: SITE_NAME, inLanguage: ['en','es'], publisher: { '@id': organizationId } },
+    { '@type': 'WebSite', '@id': websiteId, url: absolute('/'), name: SITE_NAME, inLanguage: ['en','es','ar'], publisher: { '@id': organizationId } },
     { '@type': pageType, '@id': canonical + '#webpage', url: canonical, name: title, description,
       inLanguage: 'en', isPartOf: { '@id': websiteId }, publisher: { '@id': organizationId },
       ...(contentModifiedAt[path] ? { dateModified: contentModifiedAt[path] } : {}) },

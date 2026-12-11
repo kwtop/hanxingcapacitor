@@ -4,7 +4,7 @@ import {load} from 'cheerio';
 const output = new URL('../.cloudflare-site/', import.meta.url);
 const root = new URL('../',import.meta.url);
 const xml = await readFile(new URL('sitemap.xml',output),'utf8');
-const paths = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>new URL(m[1]).pathname).filter(p=>!p.startsWith('/es/'));
+const paths = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>new URL(m[1]).pathname).filter(p=>!/^\/(?:es|ar)\//.test(p));
 const entries = new Map();
 // Existing segment numbers are stable: append new English strings rather than
 // shifting the numbered, editorially reviewed translations when pages change.

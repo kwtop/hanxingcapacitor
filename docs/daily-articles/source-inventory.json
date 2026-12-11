@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-10T02:07:40.512Z",
+  "capturedAt": "2026-12-11T02:02:41.788Z",
   "sourceRoot": "D:/关键词研究汇总/hanxing/文章",
   "sourceCount": 44,
   "themeCount": 22,
@@ -18,7 +18,8 @@
       "primaryKeyword": "motor capacitor manufacturers in China",
       "currentLocalPage": "/resources/motor-capacitor-manufacturers-china/",
       "currentLocalTitle": "How to choose a motor capacitor manufacturer in China",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "01/正文-02-工厂审查与第二供应源.md",
@@ -32,7 +33,8 @@
       "primaryKeyword": "motor capacitor supplier audit",
       "currentLocalPage": "/resources/motor-capacitor-manufacturer-qualification/",
       "currentLocalTitle": "How to audit and qualify a motor capacitor manufacturer",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "02/正文-01-混款批采和到岸成本.md",
@@ -46,7 +48,8 @@
       "primaryKeyword": "wholesale motor capacitors from China",
       "currentLocalPage": "/resources/wholesale-motor-capacitors-china/",
       "currentLocalTitle": "Buying wholesale motor capacitors from China (2026)",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "02/正文-02-采购单验收及装运交接.md",
@@ -60,7 +63,8 @@
       "primaryKeyword": "motor capacitor order and shipment checklist",
       "currentLocalPage": "/resources/motor-capacitor-order-shipment-checklist/",
       "currentLocalTitle": "Motor capacitor order and shipment checklist",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "03/正文-01-CBB60 额定与替换选型.md",
@@ -74,7 +78,8 @@
       "primaryKeyword": "CBB60 capacitor",
       "currentLocalPage": "/resources/cbb60-capacitor-selection/",
       "currentLocalTitle": "CBB60 capacitors: ratings, uses and replacement choices",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "03/正文-02-CBB60 尺寸与实装.md",
@@ -87,8 +92,9 @@
       "seoTitle": "CBB60 Capacitor Dimensions Chart for Studs and Leads",
       "primaryKeyword": "CBB60 capacitor dimensions",
       "currentLocalPage": "/resources/cbb60-capacitor-dimensions-chart/",
-      "currentLocalTitle": "CBB60 capacitor dimensions chart for studs, leads and terminals",
-      "reviewStatus": "unreviewed"
+      "currentLocalTitle": "CBB60 capacitor dimensions chart for studs, leads, and terminals",
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "04/正文-01-CBB61 额定与风机替换.md",
@@ -102,7 +108,8 @@
       "primaryKeyword": "CBB61 fan capacitor",
       "currentLocalPage": "/resources/cbb61-capacitor-ratings-replacement/",
       "currentLocalTitle": "Choosing the right CBB61 fan capacitor replacement",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "04/正文-02-CBB61 引线端子和风机线束.md",
@@ -115,8 +122,9 @@
       "seoTitle": "CBB61 Wire Leads and Blade Terminals for Fan Harnesses",
       "primaryKeyword": "CBB61 wire leads and blade terminals",
       "currentLocalPage": "/resources/cbb61-wire-leads-blade-terminals/",
-      "currentLocalTitle": "CBB61 wire leads and blade terminals for fan harnesses",
-      "reviewStatus": "unreviewed"
+      "currentLocalTitle": "CBB61 wire leads and blade terminals for a serviceable fan harness",
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "05/正文-01-CBB65 型号规格和批采.md",
@@ -130,7 +138,8 @@
       "primaryKeyword": "CBB65 capacitor",
       "currentLocalPage": "/resources/cbb65-capacitor-specifications-bulk-order/",
       "currentLocalTitle": "CBB65 Capacitor Specifications for Bulk HVAC Orders",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "05/正文-02-CBB65 温度和金属罐结构.md",
@@ -143,8 +152,9 @@
       "seoTitle": "CBB65 Capacitor Temperature Rating and Metal-Can Fit",
       "primaryKeyword": "CBB65 capacitor temperature rating",
       "currentLocalPage": "/resources/cbb65-capacitor-temperature-ratings/",
-      "currentLocalTitle": "What does 40/85/21 mean on a CBB65 capacitor?",
-      "reviewStatus": "published"
+      "currentLocalTitle": "CBB65 temperature ratings: 40/85/21 and the installed metal can",
+      "reviewStatus": "published",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "06/正文-01-CD60 启动件规格和替换.md",
@@ -157,8 +167,9 @@
       "seoTitle": "CD60 Capacitor Replacement for a Switched Start Circuit",
       "primaryKeyword": "CD60 capacitor replacement",
       "currentLocalPage": "/resources/cd60-capacitor-replacement-specifications/",
-      "currentLocalTitle": "CD60 motor start capacitors for replacement and bulk orders",
-      "reviewStatus": "unreviewed"
+      "currentLocalTitle": "How to specify a CD60 capacitor replacement for a motor start circuit",
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "06/正文-02-CD60 启动 休止和重启限值.md",
@@ -172,7 +183,8 @@
       "primaryKeyword": "CD60 capacitor duty cycle",
       "currentLocalPage": "/resources/cd60-start-capacitor-duty-cycle/",
       "currentLocalTitle": "CD60 start capacitor duty cycle and restart limits",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "draft-needs-evidence"
     },
     {
       "id": "07/正文-01-OEM 电容设计规格与可行性.md",
@@ -189,7 +201,8 @@
       "reviewStatus": "published",
       "publishedSha256": "eff828bddb366d2fcd8e32162e69a64cc9420de7b7f562be57eaeb5275128a60",
       "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
-      "publishedAt": "2026-12-07T02:08:52.690Z"
+      "publishedAt": "2026-12-07T02:08:52.690Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "07/正文-02-OEM 原型首件和工程变更.md",
@@ -203,7 +216,8 @@
       "primaryKeyword": "OEM capacitor engineering change control",
       "currentLocalPage": "/resources/motor-capacitor-engineering-change-approval/",
       "currentLocalTitle": "OEM capacitor engineering change control from prototype to production",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "08/正文-01-贴牌电容铭牌与合规批准.md",
@@ -217,7 +231,8 @@
       "primaryKeyword": "private label motor capacitors",
       "currentLocalPage": "/resources/oem-capacitor-sample-approval/",
       "currentLocalTitle": "How to approve private-label motor capacitors and packaging",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "08/正文-02-贴牌包装 起订量与复购.md",
@@ -234,7 +249,8 @@
       "reviewStatus": "source_changed",
       "publishedSha256": "df0a36775a126516cc69fb13e52517c8138b01512fabccebb2b3993a42c5d612",
       "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
-      "publishedAt": "2026-12-06T02:11:09.014Z"
+      "publishedAt": "2026-12-06T02:11:09.014Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "09/正文-01-连续运行电容的额定与结构选择.md",
@@ -248,7 +264,8 @@
       "primaryKeyword": "motor run capacitors",
       "currentLocalPage": null,
       "currentLocalTitle": null,
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "09/正文-02-运行电容样件批准及批采.md",
@@ -260,9 +277,10 @@
       "suggestedSlug": "motor-run-capacitor-sample-approval-and-ordering",
       "seoTitle": "Motor Run Capacitor Bulk Order and Sample Approval Guide",
       "primaryKeyword": "motor run capacitor bulk order",
-      "currentLocalPage": null,
-      "currentLocalTitle": null,
-      "reviewStatus": "unreviewed"
+      "currentLocalPage": "/resources/motor-run-capacitor-sample-approval-and-ordering/",
+      "currentLocalTitle": "Motor run capacitor bulk order approval from sample to production",
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "10/正文-01-启动电容额定 开断与快重启.md",
@@ -276,7 +294,8 @@
       "primaryKeyword": "motor start capacitor",
       "currentLocalPage": "/resources/motor-start-capacitor-duty-switching-qualification/",
       "currentLocalTitle": "How to qualify a motor start capacitor for a switched circuit",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "10/正文-02-启动电容的批采检验与储存.md",
@@ -293,7 +312,8 @@
       "reviewStatus": "source_changed",
       "publishedSha256": "31287ec424b1e807a5ff7b69cec44bb724ea217a549ff145f8f97c6195b5ad0d",
       "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
-      "publishedAt": "2026-12-06T02:11:09.014Z"
+      "publishedAt": "2026-12-06T02:11:09.014Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "11/正文-01-双运行电容 两段额定与接线.md",
@@ -307,7 +327,8 @@
       "primaryKeyword": "dual run capacitors",
       "currentLocalPage": "/resources/single-vs-dual-run-capacitors/",
       "currentLocalTitle": "How to match dual-run capacitors to a compressor and fan",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "11/正文-02-双运行电容样件 批验和交期.md",
@@ -324,7 +345,8 @@
       "reviewStatus": "published",
       "publishedSha256": "29c0dd941b9a815f475433949a1151b94494e8a9b9570d05da959ab1dee9a606",
       "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
-      "publishedAt": "2026-12-07T02:08:52.690Z"
+      "publishedAt": "2026-12-07T02:08:52.690Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "12/正文-01-水泵电机电容的额定和工作制.md",
@@ -338,7 +360,8 @@
       "primaryKeyword": "water pump capacitors",
       "currentLocalPage": "/resources/cbb60-water-pump-capacitor-selection/",
       "currentLocalTitle": "How to select water pump capacitors by motor and duty",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "12/正文-02-水泵电容装机 样品和报价.md",
@@ -355,7 +378,8 @@
       "reviewStatus": "published",
       "publishedSha256": "e67710351d1b8635a33b28b895142630910e4e8aecbdc6ba3fa9a1b57d4e58d3",
       "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
-      "publishedAt": "2026-12-07T02:08:52.690Z"
+      "publishedAt": "2026-12-07T02:08:52.690Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "13/正文-01-井泵控制箱电容与继电器配对.md",
@@ -369,7 +393,8 @@
       "primaryKeyword": "well pump capacitors",
       "currentLocalPage": "/resources/well-irrigation-pump-capacitor-control-box/",
       "currentLocalTitle": "How to match well pump capacitors to the control box",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "13/正文-02-井泵控制箱电容装机和采购审核.md",
@@ -381,9 +406,10 @@
       "suggestedSlug": "well-pump-control-box-capacitor-fit-and-sample-approval",
       "seoTitle": "Well Pump Control Box Capacitor Fit and Sample Approval",
       "primaryKeyword": "well pump control box capacitor fit",
-      "currentLocalPage": null,
-      "currentLocalTitle": null,
-      "reviewStatus": "published"
+      "currentLocalPage": "/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+      "currentLocalTitle": "Will the capacitor fit your well pump control box?",
+      "reviewStatus": "published",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "14/正文-01-吊扇的电容分段和电机类型.md",
@@ -400,7 +426,8 @@
       "reviewStatus": "source_changed",
       "publishedSha256": "5e39d9666f29b24a8ded24b1ea83957636c94a74993fbc4f60f0cdf65aaf043a",
       "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
-      "publishedAt": "2026-12-05T02:17:08.838Z"
+      "publishedAt": "2026-12-05T02:17:08.838Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "14/正文-02-吊扇电容线束样件和混款采购.md",
@@ -414,7 +441,8 @@
       "primaryKeyword": "ceiling fan capacitor sample approval",
       "currentLocalPage": null,
       "currentLocalTitle": null,
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "15/正文-01-风机与鼓风机的电机和替换额定.md",
@@ -428,7 +456,8 @@
       "primaryKeyword": "fan and blower motor capacitors",
       "currentLocalPage": "/resources/fan-blower-motor-capacitor-selection/",
       "currentLocalTitle": "How to replace fan and blower motor capacitors",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "15/正文-02-鼓风机电容装配样件与混款报价.md",
@@ -440,9 +469,10 @@
       "suggestedSlug": "fan-blower-capacitor-harness-fit-and-bulk-approval",
       "seoTitle": "Fan Motor Capacitor OEM Sample and Bulk Order Approval",
       "primaryKeyword": "fan motor capacitor OEM sample",
-      "currentLocalPage": null,
-      "currentLocalTitle": null,
-      "reviewStatus": "published"
+      "currentLocalPage": "/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+      "currentLocalTitle": "Approving a fan capacitor sample in the finished blower",
+      "reviewStatus": "published",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "16/正文-01-洗涤与脱水电机的电容替换.md",
@@ -456,7 +486,8 @@
       "primaryKeyword": "washing machine motor capacitor replacement",
       "currentLocalPage": "/resources/washing-machine-motor-capacitor-selection/",
       "currentLocalTitle": "Washing machine motor capacitor replacement for wash and spin",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "16/正文-02-洗衣机电容样件到批量放行.md",
@@ -473,7 +504,8 @@
       "reviewStatus": "source_changed",
       "publishedSha256": "4d2ee818d10ec4dab0fc3c2bbb5a2a083d11c7e7ddaefdb5c2b85d5d26609c2f",
       "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
-      "publishedAt": "2026-12-06T02:11:09.014Z"
+      "publishedAt": "2026-12-06T02:11:09.014Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "17/正文-01-空调按机型交叉查件与额定匹配.md",
@@ -490,7 +522,8 @@
       "reviewStatus": "source_changed",
       "publishedSha256": "f5353f3459b5d14a58aad490993e1fd91a6107feb378b3993e9b1fcccecc5285",
       "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
-      "publishedAt": "2026-12-05T02:17:08.838Z"
+      "publishedAt": "2026-12-05T02:17:08.838Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "17/正文-02-空调电容批次与混款库存验收.md",
@@ -504,7 +537,8 @@
       "primaryKeyword": "air conditioner capacitor sample approval",
       "currentLocalPage": null,
       "currentLocalTitle": null,
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "18/正文-01-商用制冷压缩机售码与原配电路.md",
@@ -518,7 +552,8 @@
       "primaryKeyword": "refrigeration compressor capacitors",
       "currentLocalPage": null,
       "currentLocalTitle": null,
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "18/正文-02-冷干机整机与压缩机备件识别.md",
@@ -535,7 +570,8 @@
       "reviewStatus": "source_changed",
       "publishedSha256": "0681198bd8513a96d4ed85c2aba79021058cdb9960e15d29c0d471e605ff3568",
       "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
-      "publishedAt": "2026-12-05T02:17:08.838Z"
+      "publishedAt": "2026-12-05T02:17:08.838Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "19/正文-01-运行和启动电容替换额定.md",
@@ -549,7 +585,8 @@
       "primaryKeyword": "motor capacitor replacement ratings",
       "currentLocalPage": "/resources/capacitance-voltage-guide/",
       "currentLocalTitle": "Can you change a motor capacitor’s µF or voltage rating?",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "19/正文-02-停产和模糊标签替换件采购.md",
@@ -566,7 +603,8 @@
       "reviewStatus": "source_changed",
       "publishedSha256": "9077a256c786e12ec5d5c3ff18851c1aa28e047149700c40e0986c41f6e577dd",
       "deployment": "824c28c7-4d04-4ea2-95a5-021ab561e460",
-      "publishedAt": "2026-12-06T02:11:09.014Z"
+      "publishedAt": "2026-12-06T02:11:09.014Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "20/正文-01-电容本体固定和装机外廓.md",
@@ -580,7 +618,8 @@
       "primaryKeyword": "motor capacitor dimensions",
       "currentLocalPage": "/resources/dimensions-terminals-mounting/",
       "currentLocalTitle": "Motor capacitor dimensions, terminals and mounting",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "20/正文-02-电容端子节点和线束接口确认.md",
@@ -597,7 +636,8 @@
       "reviewStatus": "published",
       "publishedSha256": "1d4fb7dfba268f68ae3535cf873ec8ac33e69ae84fb149f634df9b54a0021845",
       "deployment": "0f92f8ed-3e7f-437c-acd3-8fc16b334f8a",
-      "publishedAt": "2026-12-07T02:08:52.690Z"
+      "publishedAt": "2026-12-07T02:08:52.690Z",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "21/正文-01-采购抽检与生产批次放行.md",
@@ -610,8 +650,9 @@
       "seoTitle": "Motor Capacitor Quality Testing and Lot Acceptance",
       "primaryKeyword": "motor capacitor quality testing",
       "currentLocalPage": "/resources/motor-capacitor-inspection-report-checklist/",
-      "currentLocalTitle": "Motor capacitor quality testing for lot acceptance",
-      "reviewStatus": "published"
+      "currentLocalTitle": "Motor capacitor quality testing: which lot can you release?",
+      "reviewStatus": "published",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "21/正文-02-电容量边界和绝缘损耗结果解释.md",
@@ -625,7 +666,8 @@
       "primaryKeyword": "motor capacitor test results",
       "currentLocalPage": "/resources/motor-capacitor-tolerance-test-results/",
       "currentLocalTitle": "How to test a motor capacitor with a multimeter",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "22/正文-01-电容保护等级和认证覆盖.md",
@@ -639,7 +681,8 @@
       "primaryKeyword": "motor capacitor safety classes",
       "currentLocalPage": "/resources/iec-60252-1-capacitor-safety-classes/",
       "currentLocalTitle": "IEC 60252-1 safety classes and capacitor design life",
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "status": "ready-for-human-publishing"
     },
     {
       "id": "22/正文-02-持续运行寿命等级与保修条件.md",
@@ -656,7 +699,8 @@
       "reviewStatus": "source_changed",
       "publishedSha256": "e864b1f640753a74cf2e0efe4bee6f2425f896617d4e58c796ed1d2f03231fab",
       "deployment": "c78c4a27-9ccd-4846-acb7-dcaf72c543a2",
-      "publishedAt": "2026-12-05T02:17:08.838Z"
+      "publishedAt": "2026-12-05T02:17:08.838Z",
+      "status": "ready-for-human-publishing"
     }
   ]
 }

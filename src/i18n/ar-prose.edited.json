@@ -1,0 +1,1346 @@
+[
+  {
+    "kind": "block",
+    "startsWith": "The termination has separate limits. TE's <a",
+    "translation": "للتوصيلات حدود حرارية مستقلة. يبيّن <a href=\"https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf#page=2\">دليل FASTON منخفض قوة الإدخال من TE</a> حدودًا مختلفة لبعض الأطراف الفولاذية المطلية بالنيكل والمخصصة للحرارة العالية، ولأغلفة Ultra-Pod المعزولة مسبقًا. عند تقييم حرارة التشغيل المستقرة، تُستخدم الحدود المنشورة للموصل المقابل وغلافه وعازل السلك المحددة في النافخة. وتحدد TE نطاق −40 إلى +150°C للقطعة <a href=\"https://www.te.com/en/product-1969507-2.html\">FASTON 250 ذات الغلاف 1969507-2</a>؛ ويخص هذا النطاق الغلاف المدرج وحده.",
+    "sourceSha256": "5144757846eadbe279ebb75c94ad53012bec2c33ae03722c5b6981b40eb828f8"
+  },
+  {
+    "kind": "block",
+    "startsWith": "TE Connectivity's <a href=\"https://www.te.com/en/product-1742883-1.html",
+    "translation": "يقبل كل من <a href=\"https://www.te.com/en/product-1742883-1.html\">الموصل المستقيم 1742883-1</a> و<a href=\"https://www.te.com/en/product-2238041-1.html\">الموصل الزاوي 2238041-1</a> من TE Connectivity لسان توصيل اسميًا بأبعاد 4.75 × 0.81 mm وسلكًا بمقاس 20–16 AWG. يقبل الموصل المستقيم قطر عازل 2.29–3.30 mm، بينما يقبل الموصل الزاوي 2.79–4.32 mm. يتطابق اللسان، لكن اتجاه خروج السلك ونطاق قطر العازل يختلفان؛ لذلك لا يكفي مقاس اللسان وحده لاعتماد الوصلة.",
+    "sourceSha256": "572b83639afafebcfe7e637e6d77805eebe995b3e0d29f49079ebd2880e7203f"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Matching the quick-disconnect size settles only one dimension.",
+    "translation": "مطابقة مقاس التوصيل السريع تحسم بُعدًا واحدًا فقط. يذكر <a href=\"https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf\">دليل أطراف FASTON من TE Connectivity</a> أبعاد اقتران متطابقة تبلغ 6.35 × 0.81 mm للموصل المستقيم 1742198-1 والموصل الزاوي 1742543-1. يخرج السلك في النسخة المستقيمة على امتداد محور الإدخال، بينما يتجه إلى الجانب في النسخة الزاوية. ويختلف الحيز اللازم لكل منهما داخل الصندوق الضيق، لذا يجب أن يحدد الرسم الموصل المعتمد ومقاس السلك والعازل وخلوص الصيانة، إلى جانب أبعاد لسان التوصيل.",
+    "sourceSha256": "8a9eb67a440b858d9ca7aa56ba45a31602e80e915dcb12b7bc9e92a590d6cfa2"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Thread engagement and rear projection are two separate limits,",
+    "translation": "طول تعشيق اللولب والبروز الخلفي حدّان مستقلان، ويجب أن يستوفي مسمار التثبيت كليهما. يُقصد بالتعشيق تداخل السنون المكتملة للمسمار مع السنون القابلة للاستخدام في الصامولة بعد استقرارها على طبقات التثبيت. يُحسب أقل تداخل تسمح به الأبعاد، بما في ذلك منطقة التفريغ قرب الكتف والسنون غير المكتملة قرب الطرف. أما الخلوص الخلفي فيُراجع في الاتجاه المقابل، بمقارنة أقصى بروز للمسمار أو المثبتات بالغلاف أو الضلع أو ضفيرة الأسلاك خلفه.",
+    "sourceSha256": "fbaa5eccda96918bddf0d24fb01c3720a5f32e141872d16f025ba84df032d718"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A CBB60 capacitor with a mounting stud needs the hole location,",
+    "translation": "يحتاج مكثف CBB60 ذو مسمار التثبيت إلى مطابقة موضع الثقب وقطره وأبعاد المثبت مع رسم الجهاز. في الثقب النافذ، يجب أن يعبر المسمار مجموع السماكات بين سطح الارتكاز وسطح إسناد الصامولة. وإذا كان الحامل نفسه ملولبًا، فيحدد رسم التثبيت قطر اللولب وخطوته وعمق الثقب القابل للاستخدام وشروط استقرار القاعدة. قد يصل المسمار إلى قاع الثقب الأعمى قبل أن تستقر قاعدة المكثف، فيبقى الغلاف معلّقًا بالمسمار دون الارتكاز على السطح.",
+    "sourceSha256": "a33717753d35e80adfe1507fb48171c140e2837f15dc2c358f864fbb78474702"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Our catalog lists a nominal Ø45 × 90 mm case for the 35 µF CBB60",
+    "translation": "يذكر كتالوجنا غلافًا اسميًا بأبعاد Ø45 × 90 mm لمكثف CBB60 بسعة 35 µF ضمن مجموعة 370–450 VAC. يفيد حجم الغلاف في حصر الخيارات، أما اعتماد التركيب فيبدأ من سطح ارتكاز المكثف. استخدم جدول أبعاد CBB60 لاختيار أغلفة مرشحة، ثم قارن رسم الطراز برسم الجهاز في ثلاثة اتجاهات من السطح نفسه: نحو الغطاء المغلق والموصل مركّب، وخلف الحامل لتعشيق اللولب وإدخال الأداة، وعلى مسار ضفيرة الأسلاك. وتنتهي المراجعة بتجربة تركيب باستخدام الضفيرة والمثبتات الفعلية مع إغلاق الغطاء.",
+    "sourceSha256": "58b35aaf28eab8cf6ce4e62e02bfc61be95e9d7e1386164eeaff28f10e1b3a52"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "With the straight receptacle projecting 17 mm past the case,",
+    "translation": "إذا برز الموصل المستقيم 17 mm خارج الغلاف، تصبح الفجوة 106 − (91 + 17) = −2 mm. تتجاوز القطعة الموصولة مستوى الغطاء بمقدار 2 mm، فلا يمكن إغلاقه. أما الموصل الزاوي فيبرز 11 mm محوريًا ويترك 4 mm عند الغطاء. ويشغل جانبيًا 8 mm من أصل 11 mm متاحة، فتتبقى 3 mm، وهي تستوفي أيضًا خلوص 2 mm المطلوب في ذلك الجانب. لذلك يناسب الموصل الزاوي هذا المثال.",
+    "sourceSha256": "aab633a8b1720a646802c08db495e6bbb54a9d0f2e29091b3226891a9b9deac3"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Behind the bracket, the washer and bracket stack is 6 mm",
+    "translation": "خلف الحامل، يبلغ أقصى مجموع سماكات الحامل ووردة التثبيت 6 mm، وتبعد آخر سنّة مكتملة في المسمار 11.5 mm على الأقل عن سطح الارتكاز. وبافتراض اكتمال لولب المسمار على امتداد الجزء القابل للاستخدام في الصامولة بدءًا من سطح إسنادها، يتبقى 5.5 mm من اللولب الكامل خارج مجموعة السماكات. يشغل مدخل الصامولة 0.5 mm، فيكون التعشيق الفعلي 5.0 mm، وهو يحقق الحد الأدنى المفترض البالغ 5 mm. لكن طرف المسمار قد يبرز إلى 13 mm، فيترك 1 mm فقط أمام الجدار الخلفي الواقع عند 14 mm، بينما يتطلب الرسم المفترض خلوصًا قدره 2 mm هناك.",
+    "sourceSha256": "1762e5d448ffa881336adcf0e145d8a412a6540eac0cb1f7f1fa3f7ff371dc14"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "So even with the flag connector, this installation needs a fixing change",
+    "translation": "إذًا، حتى مع الموصل الزاوي، يلزم تعديل التثبيت من الخلف. مع بقاء السماكات والصامولة والجدار الخلفي نفسها، يجب أن تبعد آخر سنّة مكتملة في المسمار المعدّل 11.5 mm على الأقل عن سطح الارتكاز، وألا يتجاوز طرفه 12 mm من السطح نفسه؛ أي إن النافذة المتاحة 0.5 mm. تظل حدود الرسم وإمكانية إدخال الأداة ضمن مراجعة التركيب. وإذا لم يستوفِ أي مسمار الشرطين، فتُراجع مجموعة سماكات أو صامولة أو طريقة تثبيت أخرى معتمدة.",
+    "sourceSha256": "bf8e2a591b04c2294a663a280a8c3fc87ff720dc78c7f2123d53724f647bfc6f"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The connection needs its own path. The fitter needs room to seat each receptacle",
+    "translation": "تحتاج الوصلة إلى مسار خاص بها. يجب توفير مساحة لتركيب كل موصل إلى النهاية والوصول إلى وسيلة احتجازه عند نزعه. يحدد مصنّع الموصل وتصميم الجهاز الأداة المسموح بها وطريقة الاحتجاز. وبعد تركيب الموصل، تُجرّب إعادة الكابل إلى المشبك أو جلبة الحماية الفعلية، لمقارنة أضلاع الغطاء والأطراف القريبة وانحناءات الكابل بالرسم.",
+    "sourceSha256": "a7fb4bda857e6d54fcbd11ba2447f54bae28cd3aa712a24021f4184af0e1d3ef"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Two limits apply instead of one: the stud must reach the specified full-thread engagement",
+    "translation": "يلزم استيفاء حدّين: تحقيق طول التعشيق الكامل المحدد للمسمار، واستقرار قاعدة المكثف على سطحها. قارن عمق اللولب القابل للاستخدام في الثقب والخلوص عند القاع وأي منطقة تفريغ بأبعاد المسمار المقاسة من سطح الارتكاز. إذا بلغ المسمار قاع الثقب قبل استقرار المكثف، فلن يكون الغلاف مدعومًا بهذا السطح، حتى لو بدا المثبت محكمًا عند تركيبه.",
+    "sourceSha256": "f18e27fb308f29c683cc428dced3ce2bb7f754cd1a656c3d94cb23838c145ce4"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Pick between CBB61 wire leads and blade terminals by where your fan harness disconnects.",
+    "translation": "اختر مكثف CBB61 بأسلاك أو بأطراف مسطحة وفق موضع فصل ضفيرة المروحة. تناسب الأسلاك وصلةً بعيدة عن الغلاف يصل إليها الفني عبر مسار محمي، بينما تناسب الأطراف المسطحة موصلات تُركّب وتُفصل عند المكثف نفسه. قد يكفي طول السلك أثناء التجميع، لكنه لا يسمح بإخراج القابس من فتحة الصيانة. لذلك تُراجع أقصر قيمة مسموح بها لطول السلك في وضع الصيانة، وأطولها مع الغطاء مغلقًا. وعند استخدام الأطراف المسطحة، تحدد ملاءمة الوصلة برقم الموصل المقابل وغطائه العازل وإمكانية الوصول بالأداة.",
+    "sourceSha256": "2da9e7e9a484995edba0320b2140c4200b22c3f2052f9a50266020f325652912"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The two halves of a joint have separate reach.",
+    "translation": "لكل نصف من الوصلة مدى حركة مستقل. إذا ثُبّت قابس جهة المحرك بحامل، فإن فائض السلك خلف الحامل يخص ضفيرة المحرك، ولا يزيد طول سلك المكثف بعد مشبكه. بيّن في رسم الصيانة أي النصفين يتحرك، وأي قيد تثبيت يبقى مكانه، وأين يمسك الفني طرفي الوصلة؛ حتى لا يُحتسب طول السلك الحر نفسه مرتين.",
+    "sourceSha256": "646705bc89651ff0e1049a063877cd6f7a1c476e68006461589b59045608bf11"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Finished lead length runs from the case exit to the plug's mating face.",
+    "translation": "يُقاس الطول النهائي لسلك التوصيل من موضع خروجه من الغلاف إلى وجه اقتران القابس. يبلغ أطول مسار إلى المشبك الثابت 62 mm، ومنه إلى موضع التوصيل العادي حتى 96 mm، فيصبح أطول مسار مع الغطاء مغلقًا 158 mm. وعند فتحة الصيانة، يرتفع طول الجزء الثاني إلى 124 mm، ويستلزم تصميم المروحة 4 mm إضافية من السلك الحر لتحريك المزلاج دون تحميل الوصلة.",
+    "sourceSha256": "de4ea54c2aafdc64a7d28b08ca430915335fd5a872daea8cd0ff118b098fb3c7"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The leads, receptacles, and boots have their own temperature limits.",
+    "translation": "لأسلاك التوصيل والموصلات المقابلة وأغطية الأطراف العازلة حدود حرارية تخص كلًا منها. بقاء غلاف المكثف ضمن قيمته المقننة لا يكفي لاعتماد غطاء عازل مجاور لكونتاكتور. وإذا استُخدم رقم القطعة الأصلي نفسه في غلافين للجهاز، فعلى المهندس تحديد وضع التركيب وظروف التشغيل التي تمثل أشد موضع حرارة لكل مكوّن. وإذا لم يغطِّ اختبار واحد التكوينين، تُحفظ نتائج مستقلة لكل تكوين معتمد.",
+    "sourceSha256": "87e472bcb00503da1715c56453b9fd3acff8cdff11eab10eeea509baadc88f03"
+  },
+  {
+    "kind": "segment",
+    "startsWith": ". For each group the fitter needs the blade count, width, thickness, spacing, and orientation,",
+    "translation": ". يحتاج الفني لكل مجموعة إلى عدد ألسنة التوصيل وعرضها وسمكها وتباعدها واتجاهها، مع مرجع الموصل المقابل المطابق. يبيّن رسم التجميع موضع الغطاء العازل ومسار انحناء الأسلاك تحت الغطاء الخارجي. ينبغي أن تكشف تجربة التركيب ملاءمة الغطاء العازل أيضًا؛ فقد تتطابق الأطراف بينما لا يستقر الغطاء في موضعه.",
+    "sourceSha256": "8ec8dfdc3c0f6d819060faf26e2d9ddc5943de3e4be00d95fc1df8be30ca6eea"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Visitors watching metal-can work at a production station.",
+    "translation": "زوار يشاهدون تجميع الأغلفة المعدنية للمكثفات في ورشة الإنتاج.",
+    "sourceSha256": "6f44d525e8aa0a25ebbd9c7d27a386ec43aad5735c40b8135945d16071ff5f3a"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Can handling at the workstation",
+    "translation": "مناولة أغلفة المكثفات في محطة العمل",
+    "sourceSha256": "a67ca37ca9fe3e636b11f510d0afc7ce5f29cbabc31fda61e133c84e2bc3edfe"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "P095 · Metal-can label, wider view",
+    "translation": "P095 · ملصق الغلاف المعدني في صورة أوسع",
+    "sourceSha256": "8f831109f294ab6a2cba5a485f1db42c89e40453b3414b32bb7fda3cad0582dc"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Insulated leads; threaded base stud visible",
+    "translation": "أسلاك توصيل معزولة؛ مسمار التثبيت السفلي الملولب ظاهر",
+    "sourceSha256": "de6a4d69d5db35490ee96b76a7a6375386e010ce77a8cc9639680298d73627b1"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Your signed sample and its reports should identify the equipment revisions they cover. If a new connector, fitted motor, or superseding service part changes the assembly, keep that row on hold until the applicable service instructions or engineering approval resolve it. Your sales counter should see the difference between a model you can fill from stock and one you're still evaluating, even when both show the same original capacitor number.",
+    "translation": "يجب أن تحدد العينة المعتمدة وتقاريرها إصدارات الأجهزة التي تشملها. إذا غيّر موصل جديد أو محرك مركّب أو قطعة صيانة بديلة تركيب الجهاز، يبقى هذا البند معلّقًا حتى تحسم تعليمات الصيانة أو الموافقة الهندسية ملاءمته. ويحتاج موظفو المبيعات إلى تمييز الطراز المتاح للتوريد من المخزون عن الطراز الذي لا يزال قيد التقييم، حتى لو حمل كلاهما رقم المكثف الأصلي نفسه.",
+    "sourceSha256": "61f66a821a398a35b8e4a4b813132ce30dba5b2a2f6c4e02bab637cb3e92aff0"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "In most service jobs the existing fan settles the question. If the harness already ends in receptacles beside the capacitor, a blade version keeps the joint where the fan was designed to be serviced. If the connection sits farther away, you need the leaded version long enough to reach it along the original cable path. Your assembly drawing then records which housing, harness and capacitor revisions go together.",
+    "translation": "في أغلب أعمال الصيانة، يحدد تصميم المروحة القائم نوع التوصيل المناسب. إذا انتهت ضفيرة الأسلاك بموصلات مقابلة بجوار المكثف، تُبقي النسخة ذات الأطراف المسطحة الوصلة في موضع الصيانة الذي صُممت له المروحة. أما إذا كانت نقطة التوصيل أبعد، فتحتاج النسخة السلكية إلى طول يكفي للوصول إليها عبر مسار الكابل الأصلي. ويحدد رسم التجميع إصدارات الحجرة والضفيرة والمكثف المتوافقة معًا.",
+    "sourceSha256": "f1e4dda8045d7c9ef5b4d49b6b1190017bb105640f46373df98ad1fa75a09d2a"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Approve a ceiling fan capacitor only after it has been fitted in the production switch housing with the mating connector, the fasteners and, where used, the light kit. Two checks decide it: the shortest lead in the tolerance has to reach and latch while the housing is supported, and the longest has to close up clear of the screws, switch and cover. For ceiling fan capacitor sample approval, that fitted result and the electrical readings stay with the drawing revision you approved. In a mixed order, quote each build on its own line so every fan model gets the right tabs, lead length and connector.",
+    "translation": "يُعتمد مكثف مروحة السقف بعد تركيبه في حجرة المفتاح المستخدمة في الإنتاج، مع الموصل المقابل والمثبتات ومجموعة الإضاءة عند وجودها. تحسم الملاءمة نتيجتان: وصول أقصر طول مسموح به للسلك إلى الموصل وإغلاق قفله مع إسناد الحجرة في وضع التركيب، وإمكان إغلاق الحجرة عند أطول طول مسموح به دون اقتراب السلك من البراغي أو المفتاح أو الغطاء. تُحفظ نتائج التركيب والقياسات الكهربائية مع إصدار الرسم المعتمد. وفي الطلب المختلط، يُسعّر كل تكوين في بند مستقل لضمان مطابقة ألسنة التثبيت وطول السلك والموصل لكل طراز مروحة.",
+    "sourceSha256": "d8eb10de38b065f28793fd271b4277feb21bf7bb10ea2437f8cb6e3cdf56650f"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Yes, we review those changes against the selected model and your fan drawing. The request needs a finished lead dimension and tolerance between agreed points, the exit direction, and the connector's mating-face view and latch position. Your sample then has to show that the short end of the range reaches in the supported position and the long end fits in the closed housing.",
+    "translation": "نعم، نراجع هذه التعديلات وفق الطراز المختار ورسم المروحة. يتضمن الطلب طول السلك النهائي وتفاوت هذا الطول بين نقطتَي قياس متفَق عليهما، واتجاه الخروج، ومنظر وجه توصيل الموصل وموضع قفله. ثم تُختبر العينة لإثبات وصول أقصر طول مسموح به مع إسناد الحجرة، وملاءمة أطول طول مسموح به داخلها بعد الإغلاق.",
+    "sourceSha256": "01ad2ce7a5b4205f8b8972ab23f8434d5ba098529828ecd203170aeb412b9f5c"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Approve an OEM fan motor capacitor sample only in the production blower, with the real bracket, mating connector, boot and access panel fitted. The connector has to seat and release in the prescribed service position, and the boot and wires have to clear the blower and the closed panel. Measure temperature at the capacitor, receptacle and boot points specified for each part, with production airflow and the cover in place, and compare each reading with that part's own limit. Record fitted and electrical results by sample and drawing revision, then quote that revision and its quantity on the order.",
+    "translation": "تُعتمد عينة مكثف محرك المروحة المصنّع حسب الطلب داخل النافخة المستخدمة في الإنتاج، مع الحامل والموصل المقابل والغطاء العازل ولوحة الوصول الفعلية. يجب أن يمكن تركيب الموصل وفكه في وضع الصيانة المحدد، وأن تبقى الأسلاك والغطاء العازل بعيدًا عن النافخة واللوحة المغلقة. تُقاس الحرارة في المواضع المحددة للمكثف والموصل والغطاء العازل، مع تدفق الهواء الفعلي ووجود الغطاء، ثم تُقارن كل قراءة بحدود القطعة المعنية. تُسجل نتائج التركيب والاختبارات الكهربائية بحسب العينة وإصدار الرسم، ويُذكر الإصدار نفسه وكميته في بند التسعير.",
+    "sourceSha256": "51df997bb25e44035dd8d54d40e8ba2d3d7cbd43ed77e69f38083215cae34eed"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "For your next inquiry, send the mounting and connector drawings, the quantity for each approved build and the reports your quality team needs. We review the termination and the scope of fan capacitor OEM samples against the same drawings your assembly engineers use, so your buyer gets a clear line to order and your inspector a configuration to reproduce.",
+    "translation": "أرسل في الاستفسار التالي رسومات التثبيت والموصل، والكمية لكل تكوين معتمد والتقارير التي يحتاجها فريق الجودة. نراجع تجهيزات التوصيل ونطاق عينات مكثفات المراوح المصنّعة حسب الطلب وفق الرسومات نفسها التي يستخدمها مهندسو التجميع، ليحصل المشتري على بند طلب واضح، ويتمكن الفاحص من إعادة الاختبار على التكوين نفسه.",
+    "sourceSha256": "3f3f85c95b87236395201e674c7e97f2103c751543179691b17da7fbeb87f4e8"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Two routes. Service assemblies come from the original equipment parts list; component purchases are built to its approved capacitor specification, and we review rectangular and cylindrical formats against the exact connection and mounting requirements. Send a separate quantity and drawing for each build. The written offer then says whether each item is a bare capacitor, a capacitor with its termination, or an assembly you source through the equipment maker.",
+    "translation": "يوجد مساران للتوريد: تُطلب مجموعات الصيانة من قائمة قطع الشركة المصنّعة للجهاز، بينما تُشترى المكثفات المنفصلة وفق مواصفتها المعتمدة. ونراجع الأشكال المستطيلة والأسطوانية بحسب متطلبات التوصيل والتثبيت المحددة. أرسل رسمًا وكمية مستقلين لكل تكوين. يوضح العرض المكتوب بعد ذلك ما إذا كان كل بند مكثفًا منفردًا، أو مكثفًا مجهّزًا بتوصيلاته، أو مجموعة كاملة تُورَّد عبر مصنّع الجهاز.",
+    "sourceSha256": "f23045efd1d3607639aa09cdced39bd3d8a1e74442a8954a2cffd805ed9d0bd1"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A shipment-based start date can use up some coverage while you are holding stock for a planned installation. If two suppliers quote the same technical class, compare the warranty start event before treating their terms as equal. The quote should say whether the start is shipment, delivery or another agreed event, what remedy is available and who handles any agreed freight. Our terms ask for the order reference, model, batch mark and a description of the issue on an existing order.",
+    "translation": "إذا بدأ الضمان من تاريخ الشحن، فقد تنقضي منه مدة أثناء بقاء القطع في المخزون قبل تركيبها المخطط. وعندما يعرض موردان الفئة الفنية نفسها، فقارن بداية سريان الضمان قبل اعتبار شروطهما متكافئة. يجب أن يحدد العرض ما إذا كانت البداية عند الشحن أو التسليم أو حدث آخر متفَق عليه، والإجراء التعويضي المتاح، ومن يتحمل تكاليف النقل المتفَق عليها. وتطلب شروطنا مرجع الطلب والطراز ورمز الدفعة ووصف المشكلة عند تقديم مطالبة تخص طلبًا قائمًا.",
+    "sourceSha256": "6cfcfa78899ff72ad4b87aac3361add97602555f116080527d4b8d9940d74f73"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "No, not by itself. A higher life class gives a higher probable operating-hours rating at its stated conditions. The written quotation or contract defines the warranty start event, coverage, exclusions and claim route. Keep the order number, model and batch mark so the part can be matched to the agreed terms if a claim comes up.",
+    "translation": "لا. ارتفاع فئة العمر التصميمي يعني تصنيفًا أعلى لساعات التشغيل المحتملة عند الشروط المعلنة لهذه الفئة. أما بداية الضمان ونطاق تغطيته والاستثناءات وإجراءات المطالبة، فيحددها عرض السعر المكتوب أو العقد. احتفظ برقم الطلب والطراز ورمز الدفعة لربط القطعة بالشروط المتفَق عليها عند تقديم مطالبة.",
+    "sourceSha256": "5fcf954a3b0e13794487e334e1ae10cab86ddbaa19a538a2f33b8c439179fc23"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Measure the outside dimensions of each fully wrapped pallet, including the pallet base and any protruding packaging. Quote gross weight with the pallet and wrapping included. Give the forwarder dimensions and gross weight per handling unit, plus the agreed stacking and overhang limits. The receiving tally can carry net product and gross carton weights as separate figures where required.",
+    "translation": "قِس الأبعاد الخارجية لكل منصة بعد اكتمال تغليفها، بما في ذلك قاعدة المنصة وأي بروز للتعبئة. اذكر الوزن الإجمالي شاملًا المنصة ومواد التغليف. يحتاج وكيل الشحن إلى الأبعاد والوزن الإجمالي لكل وحدة مناولة، مع حدود التكديس والبروز المتفَق عليها. ويمكن لسجل الاستلام أن يفصل وزن المنتجات الصافي عن الوزن الإجمالي للكراتين عند الحاجة.",
+    "sourceSha256": "666c718e4784394fce80b8fac497e943e97f9d366cff5d53e3469133bd07a596"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A mating-face photo helps receiving identify the orientation; the drawing and measured results identify which version was checked. If a later revision moves a cavity, changes a contact part number or reroutes a lead, the engineer reviews the affected latch, pin or clearance checks before the buyer releases it. Neither the old sample nor a catalog designation transfers that approval to the change.",
+    "translation": "تساعد صورة وجه التوصيل فريق الاستلام على تمييز الاتجاه؛ ويحدد الرسم والقياسات الإصدار الذي اختُبر. إذا نقل إصدار لاحق موضع تجويف، أو غيّر رقم قطعة تلامس، أو مسار سلك، يراجع المهندس الاختبارات المتأثرة للقفل والدبابيس والخلوص قبل اعتماد المشتري للتعديل. ولا تنتقل موافقة العينة القديمة أو تصنيف الكتالوج تلقائيًا إلى النسخة المعدلة.",
+    "sourceSha256": "4c8d3ff4cccbe15d1b6a7e8b35cee534b3b8615b8018f21ef4b651d9753830ba"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "If your equipment restricts the fill, send that requirement with the RFQ and get a material declaration for the exact HAN XING model offered. When either fill is acceptable, compare the operating limits, qualification evidence and installed clearance for each offered build. For any permitted fluid-filled part, agree how receiving will identify and handle a damaged can or package. Give service and receiving the approved ordering code for every alternate.",
+    "translation": "إذا كانت مواصفة الجهاز تقيّد مادة الحشو، فأرفق هذا الشرط بطلب عرض السعر واطلب إقرار المواد الخاص بطراز HAN XING المعروض. وإذا كان نوعا الحشو مقبولين، فقارن حدود التشغيل ووثائق التأهيل والخلوص بعد التركيب لكل تكوين. ولأي مكثف مملوء بسائل ومسموح باستخدامه، اتفق على كيفية تعرّف فريق الاستلام على الغلاف أو العبوة المتضررة والتعامل معهما. وزوّد فِرَق الصيانة والاستلام برمز الطلب المعتمد لكل بديل.",
+    "sourceSha256": "824cb1fc8eede08bab52a0d334d7c30178d13dc49be8b500a2fef9e65dc7729a"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "If two models have similar bodies, start with a single box design only if the fitted pack works for both. One part might have a taller boot or longer stud; matching the outside dimensions of the boxes doesn't make them interchangeable. Approve the fit on each model and make room for the correct item code on every finished box and shipping carton. If you can't do both, quote the boxes separately rather than leaving the packer to sort it out at the end of the line.",
+    "translation": "يمكن استخدام تصميم عبوة واحد لطرازين متشابهَي الجسم فقط إذا أثبتت تجربة التعبئة ملاءمته لكليهما. فقد يكون لأحدهما غطاء عازل أعلى أو مسمار تثبيت أطول؛ وتطابق أبعاد العبوات الخارجية لا يجعلها قابلة للتبادل. اعتمد ملاءمة العبوة لكل طراز، وخصص مكانًا لرمز الصنف الصحيح على كل علبة وكرتون شحن. وإذا لم يتحقق الشرطان، فسعّر العبوات على حدة بدل ترك عامل التعبئة لحسم الاختلاف عند نهاية الخط.",
+    "sourceSha256": "282aea415251fdce7430189f2639dab976b6a549c3829802e236376a23738b64"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Water pump capacitor sample approval should happen on a production pump, not on the bench: fit the sample with its specified bracket, fasteners and mating harness, latch the connectors, clip the pressure-switch lead where fitted, and close every cover. A bare case that fits proves little, because the stud stack below the bracket and a lead at the long end of its tolerance are where samples usually fail. Record the fit and electrical results against the capacitor drawing revision. Then quote each pump configuration on its own line, naming the connector and hardware included, so the first production parts can be traced to the same approved assembly.",
+    "translation": "تُعتمد عينة مكثف مضخة المياه داخل مضخة من تجهيز الإنتاج، ويشمل ذلك تركيب الحامل والمثبتات وضفيرة التوصيل المحددة، وإغلاق أقفال الموصلات، وتثبيت سلك مفتاح الضغط بمشبكه عند وجوده، وإغلاق جميع الأغطية. فملاءمة الغلاف وحده لا تكفي؛ إذ تظهر مشكلات العينات غالبًا في سماكات المثبتات أسفل الحامل أو عند أقصى طول مسموح به للسلك. سجّل نتائج التركيب والاختبارات الكهربائية مع إصدار رسم المكثف. ثم سعّر كل تكوين مضخة في بند مستقل، مع تحديد الموصل والمثبتات المشمولة، لربط أول دفعة إنتاج بالتجميع المعتمد نفسه.",
+    "sourceSha256": "c58e44656efe8e511777bed2e53bad8dd8e0bee469feabc46cf50c6804af0015"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A datasheet describes the proposed model; an inspection report records tests on identified samples or a batch. Define required capacitance, insulation-resistance, dissipation-factor or withstand tests by their method and acceptance limits. A life-class requirement, including Class B, also needs the relevant rated conditions and model evidence.",
+    "translation": "تصف ورقة البيانات الطراز المقترح، بينما يسجل تقرير الفحص نتائج اختبارات عينات محددة أو دفعة إنتاج. حدّد طريقة الاختبار وحدود القبول المطلوبة للسعة الكهربائية ومقاومة العزل وعامل الفقد وتحمل الجهد. وإذا تضمن الطلب فئة عمر تصميمي، ومنها الفئة B، فيلزم أيضًا تحديد الشروط المقننة ذات الصلة ووثائق الطراز التي تثبتها.",
+    "sourceSha256": "94beb6a4cc8b34e94ceb441c6c3806f2ab69fece9cf134afb2eb93c2a926089e"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<strong>Connections</strong><span>Wire count, length and connectors, or the blade dimensions and terminal-group layout.</span>",
+    "translation": "<strong>التوصيلات</strong><span>عدد الأسلاك وطولها وموصلاتها، أو أبعاد ألسنة التوصيل وتوزيع مجموعات الأطراف.</span>",
+    "sourceSha256": "8f81ae00776d00023a5d2739711ac63f17a281e2d73c91a1a1fde6005d283266"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Two wholesale offers need to price the same part revisions and quantities at the same delivery point with the same packing, inspection, and required reports. Our <a href=\"https://www.hanxingcapacitor.com/terms/\">quotation and order terms</a> call for the price, currency, payment schedule, lead time, delivery terms, and validity. Set the quoted unit prices side by side, with separately charged samples, freight, and setup listed below. An air conditioner capacitor wholesale price isn't cheap if the offer excludes the terminal build or inspection your order calls for.",
+    "translation": "تُقارن عروض الجملة على أساس إصدارات القطع والكميات نفسها، ونقطة التسليم والتعبئة والفحص والتقارير المطلوبة نفسها. تنص <a href=\"https://www.hanxingcapacitor.com/terms/\">شروط عرض السعر والطلب</a> لدينا على تحديد السعر والعملة وجدول الدفع ومدة التوريد وشروط التسليم وصلاحية العرض. ضع أسعار الوحدات جنبًا إلى جنب، وأدرج تحتها تكاليف العينات والشحن والتجهيز المفروضة بصورة منفصلة. فسعر مكثف المكيف بالجملة لا يكون منخفضًا فعليًا إذا استثنى تجهيزات التوصيل أو الفحص الذي يتطلبه الطلب.",
+    "sourceSha256": "2fe5e124d772f4cc94a060c1f3bae35dd51453d211540426c3652af7f7e1512b"
+  },
+  {
+    "kind": "block",
+    "startsWith": "TE Connectivity lists 14.73 mm as the product length for its <a href=\"https://www.te.com/en/product-2-520128-2.html\">flag receptacle 2-520128-2</a> and 21.75 mm for its <a href=\"https://www.te.com/en/product-2-520184-2.html\">straight receptacle 2-520184-2</a>. Both are specified for nominal 6.35 × 0.81 mm tabs, and their wires exit in different directions. Product length is not installed projection. For your CBB60 installation, measure the approved receptacle seated on the blade, with its real housing and routed wire, in the plane that sets your clearance.",
+    "translation": "تحدد TE Connectivity طول القطعة بمقدار 14.73 mm لـ<a href=\"https://www.te.com/en/product-2-520128-2.html\">الموصل الزاوي 2-520128-2</a>، و21.75 mm لـ<a href=\"https://www.te.com/en/product-2-520184-2.html\">الموصل المستقيم 2-520184-2</a>. كلاهما مخصص لألسنة اسمية بأبعاد 6.35 × 0.81 mm، لكن اتجاه خروج السلك مختلف. طول القطعة لا يساوي بروزها بعد التركيب. في تركيب CBB60، قِس الموصل المعتمد بعد إدخاله بالكامل في لسان التوصيل، مع غلافه وسلكه الفعلي، في المستوى الذي يحدد الخلوص المتاح.",
+    "sourceSha256": "5c59d6819a3b9513d3e1723a2336db946999819e64d28849d1ee1cbdffd84e5d"
+  },
+  {
+    "kind": "block",
+    "startsWith": "We review mounting space and mating connectors through our <a href=\"https://www.hanxingcapacitor.com/oem/\">OEM drawing and sample process</a>. Your approved file should let a fitter repeat the installation and let receiving recognize the same build on the next order, so your enclosure and harness revisions sit beside the capacitor drawing and the sample reference.",
+    "translation": "نراجع مساحة التثبيت والموصلات المقابلة ضمن <a href=\"https://www.hanxingcapacitor.com/oem/\">إجراءات مراجعة رسومات وعينات التصنيع حسب الطلب</a>. يجب أن يتيح الملف المعتمد للفني إعادة التركيب نفسه، ولفريق الاستلام التعرف على التكوين نفسه في الطلب التالي؛ لذلك تُحفظ إصدارات الحجرة وضفيرة الأسلاك مع رسم المكثف ومرجع العينة.",
+    "sourceSha256": "eb4bc372bea933d1a346d0a327f51a10ef02f17fe39812c999dc4ca1d294358a"
+  },
+  {
+    "kind": "block",
+    "startsWith": "TE Connectivity's <a href=\"https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf#page=2\">FASTON terminal table</a> shows two straight receptacles for the same 4.75 mm blade width. TE part 1742841-1 is specified for a 0.51 mm tab and part 1742883-1 for a 0.81 mm tab, a nominal 0.30 mm difference. Both are listed for 20–16 AWG wire. Put the wrong one on and it either will not seat or will not grip. The selected CBB61 model drawing and your actual fan harness identify the blade, mating receptacle and crimp to use.",
+    "translation": "يعرض <a href=\"https://www.te.com/content/dam/te-com/documents/appliances/global/low-insertion-force-faston-terminals.pdf#page=2\">جدول أطراف FASTON من TE Connectivity</a> موصلين مستقيمين لعرض لسان توصيل واحد يبلغ 4.75 mm. القطعة 1742841-1 من TE مخصصة لسماكة 0.51 mm، والقطعة 1742883-1 لسماكة 0.81 mm؛ أي بفارق اسمي 0.30 mm. وكلاهما مدرج لأسلاك 20–16 AWG. تركيب الموصل غير المناسب يمنع إدخاله كاملًا أو يمنعه من إحكام التلامس. يحدد رسم طراز CBB61 المختار وضفيرة المروحة الفعلية لسان التوصيل والموصل المقابل وطرف الكبس المناسب.",
+    "sourceSha256": "c5c7fb383e59251d0b07432e3bb625445c0d054346d6adfdad337b24d4f5b8c4"
+  },
+  {
+    "kind": "block",
+    "startsWith": "For a replacement inquiry, include a label photo and a terminal-end view, along with the can dimensions and bracket. Check the equipment record for capacitor duty, especially if it has an additional switched start component. Quote the CBB65 only for the specified run position. The factory product page lists single-run models across 2–100 µF and 110–450 VAC, and a published dual-run span from 1+15 to 15+80 µF at 370–450 VAC. These catalogue entries group multiple models. Ask which complete electrical and mechanical combination can be supplied. <a class=\"guide-citation\" href=\"/products/cbb65-air-conditioner-capacitor/\">HAN XING CBB65 product specifications</a>",
+    "translation": "لطلب بديل، أرفق صورة الملصق ومنظرًا من جهة أطراف التوصيل، مع أبعاد الغلاف المعدني والحامل. يحدد سجل الجهاز نمط تشغيل المكثف، خصوصًا عند وجود مكثف بدء إضافي يُفصل بعد الإقلاع. يُطلب CBB65 لموضع التشغيل المستمر المحدد فقط. تسرد صفحة المصنع نماذج أحادية السعة ضمن 2–100 µF و110–450 VAC، ونطاقًا منشورًا للنسخ مزدوجة السعة من 1+15 إلى 15+80 µF عند 370–450 VAC. تضم هذه النطاقات عدة طرازات؛ لذلك يلزم تحديد المجموعة الكهربائية والميكانيكية الكاملة القابلة للتوريد. <a class=\"guide-citation\" href=\"/products/cbb65-air-conditioner-capacitor/\">مواصفات منتج HAN XING CBB65</a>",
+    "sourceSha256": "cd0f7fdf6b725948dbe3baa7fe21e479774f9d7489c696d64840e427245d5d93"
+  },
+  {
+    "kind": "block",
+    "startsWith": "P038 is a photo of a blade-terminal CD60 sample marked 500 µF ±5%, 300 VAC, 50/60 Hz and −40 °C/70 °C/21. A photo is not a part number: if you order a CD60 500uF 300VAC capacitor, the current orderable model ties those figures to a datasheet, drawing and test report. You can request the document for an individual model on our <a href=\"https://www.hanxingcapacitor.com/products/cd60-start-capacitor/\">CD60 motor start capacitors</a> series page.",
+    "translation": "تعرض الصورة P038 عينة CD60 بأطراف توصيل مسطحة، تحمل القيم 500 µF ±5%، و300 VAC، و50/60 Hz، و−40 °C/70 °C/21. الصورة ليست رقم قطعة قابلًا للطلب؛ فعند طلب مكثف CD60 بسعة 500uF وجهد 300VAC، يجب ربط هذه القيم بالطراز المتاح حاليًا وورقة بياناته ورسمه وتقرير اختباره. يمكنك طلب وثائق الطراز من صفحة <a href=\"https://www.hanxingcapacitor.com/products/cd60-start-capacitor/\">مكثفات بدء تشغيل المحركات CD60</a>.",
+    "sourceSha256": "1a3502bc1a75abbcdef37226b561915ad9c8a01660a252be26b1add8dbf6d9d8"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our <a href=\"https://www.hanxingcapacitor.com/products/cbb61-fan-capacitor/\">CBB61 product page</a> shows the formats to start from. P023 is a wire-lead sample with red leads and mounting tabs. P018 is three blade-terminal samples, individually labeled 4.5, 5 and 6 µF at 450 VAC and ±5%, so your buyer can tie a rating to a pictured terminal format. Those are sample labels. The series covers 0.5–35 µF at 250–450 VAC, but the drawing for the configuration you intend to order is what has to show the mounting holes, the finished lead length or blade positions, and the approved mating part.",
+    "translation": "تعرض <a href=\"https://www.hanxingcapacitor.com/products/cbb61-fan-capacitor/\">صفحة منتج CBB61</a> الأشكال المتاحة كنقطة بداية. تُظهر P023 عينة بأسلاك حمراء وألسنة تثبيت. وتُظهر P018 ثلاث عينات بأطراف مسطحة، تحمل كل منها على حدة 4.5 و5 و6 µF عند 450 VAC و±5%، لربط القيم المقننة بشكل الأطراف الظاهر. هذه بيانات العينات المصورة. وتغطي السلسلة 0.5–35 µF عند 250–450 VAC، لكن رسم التكوين المطلوب للشراء هو الذي يحدد ثقوب التثبيت وطول الأسلاك النهائي أو مواضع الأطراف والموصل المقابل المعتمد.",
+    "sourceSha256": "c23a2e4c6d081dcfa999ba931e2581f7e6c4fe5dfb1302e8987d67ce855ce761"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our <a href=\"https://www.hanxingcapacitor.com/resources/cbb61-capacitor-ratings-replacement/\">CBB61 rating and replacement guide</a> covers the series: 0.5–35 µF across voltage groups spanning 250–450 VAC. That is a catalog range. The rating combination we offer for a given part comes from its own drawing and datasheet, and whether it suits your fan comes from the fan maker's specification. For a block with several sections, each section keeps its own voltage requirement, and one higher number on a candidate settles only part of the match.",
+    "translation": "يغطي <a href=\"https://www.hanxingcapacitor.com/resources/cbb61-capacitor-ratings-replacement/\">دليل قيم CBB61 واستبداله</a> نطاق السلسلة البالغ 0.5–35 µF، ضمن مجموعات جهد تمتد من 250–450 VAC. هذا نطاق كتالوج يضم عدة طرازات. يحدد رسم القطعة وورقة بياناتها مجموعة القيم التي نعرضها، بينما تحدد مواصفة مصنّع المروحة مدى ملاءمتها. وفي المكثف متعدد الأقسام، يحتفظ كل قسم بمتطلب الجهد الخاص به؛ لذا فإن وجود قيمة جهد أعلى على البديل لا يحسم إلا جانبًا من المطابقة.",
+    "sourceSha256": "22b28c53c0b329d8db5bc8405b03b75cf2e5f3953042a9548389276ea11a31b5"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<strong data-astro-cid-cgbaozky=\"\">Rectangular case</strong>Record length, width and height, then mounting-tab positions and lead or blade clearance.",
+    "translation": "<strong data-astro-cid-cgbaozky=\"\">غلاف مستطيل</strong>سجّل الطول والعرض والارتفاع، ثم مواضع ألسنة التثبيت والخلوص اللازم للأسلاك أو أطراف التوصيل المسطحة.",
+    "sourceSha256": "d8cbbb7d34947b4ef580f90fe816a27b480a1bad1e46abeb5bb8f6134734ab9c"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<a href=\"https://www.hanxingcapacitor.com/resources/cbb61-wire-leads-blade-terminals/\">Hanxing: CBB61 wire leads and blade terminals</a>",
+    "translation": "<a href=\"https://www.hanxingcapacitor.com/resources/cbb61-wire-leads-blade-terminals/\">Hanxing: أسلاك التوصيل والأطراف المسطحة في CBB61</a>",
+    "sourceSha256": "751d0461ddbe1339579a89b1e893a502bc01bcb6dc72d0afbf373ddefeccf23a"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Go by the model number, not the blade span. On the <a href=\"https://hunterpacificinternational.com.au/product/concept-ac/\">Hunter Pacific International Concept AC parts page</a>, C500 has no light, CL506 has an 18 W LED light and CL503 has two E27 lamp holders, yet all three are listed as white 52-inch fans. For ceiling fan capacitor model matching, the full model picks the configuration, and your original light and control options decide which parts list applies when two variants share a fan name.",
+    "translation": "اعتمد على رقم الطراز، لا على قطر دوران الريش. ففي <a href=\"https://hunterpacificinternational.com.au/product/concept-ac/\">صفحة قطع Concept AC من Hunter Pacific International</a>، يأتي C500 دون إضاءة، وCL506 بإضاءة LED بقدرة 18 W، وCL503 بحاملَي مصباح E27، مع أن الثلاثة مراوح بيضاء بمقاس 52 بوصة. يحدد رقم الطراز الكامل تكوين مكثف مروحة السقف المناسب، وتحدد خيارات الإضاءة والتحكم الأصلية قائمة القطع المعنية عندما يشترك أكثر من تكوين في اسم مروحة واحد.",
+    "sourceSha256": "766b4031c14001700d4a62abc46a3c795c2a7dd4f362036a3a396d9e9c214588"
+  },
+  {
+    "kind": "block",
+    "startsWith": "For a motor start capacitor with spade terminals, both halves of the connection go on paper. The model drawing should give blade width, thickness, engagement length and spacing, while your fitted check uses the actual receptacle, its insulating boot and the normal direction of insertion and withdrawal. Our <a href=\"https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/\">dimensions and mounting guide</a> puts the connector and its seated height on the same drawing as the body and fixing.",
+    "translation": "في مكثف بدء المحرك ذي الأطراف المسطحة، يجب توثيق طرفَي الوصلة. يحدد رسم الطراز عرض لسان التوصيل وسماكته وطول تعشيقه والتباعد بين الأطراف، بينما تُجرى تجربة التركيب باستخدام الموصل المقابل الفعلي وغطائه العازل واتجاهَي الإدخال والنزع المعتادين. يجمع <a href=\"https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/\">دليل الأبعاد والتثبيت</a> الموصل وارتفاعه بعد التركيب مع الجسم والمثبتات في الرسم نفسه.",
+    "sourceSha256": "f6790c2a2c3aa3aad7b87f53f3881baa9bf11270500c136295f6f4d633d1c8e2"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our <a href=\"https://www.hanxingcapacitor.com/factory/process-gallery/\">workshop process gallery</a> shows the film line, reels and assembly equipment; the <a href=\"https://www.hanxingcapacitor.com/factory/\">manufacturing and quality overview</a> identifies film constructions for CBB60, CBB61 and CBB65. A production photo shows you what the process looks like; it says nothing about motor capacitor film quality and lifetime for a given model. For a life-class purchase, you need to know which film and winding the model actually uses and whether that construction is the one the endurance report covers.",
+    "translation": "يعرض <a href=\"https://www.hanxingcapacitor.com/factory/process-gallery/\">معرض صور ورشة الإنتاج</a> خط معالجة الغشاء العازل والبكرات ومعدات التجميع، وتوضح <a href=\"https://www.hanxingcapacitor.com/factory/\">صفحة التصنيع والجودة</a> تراكيب الأغشية المستخدمة في CBB60 وCBB61 وCBB65. توضح صورة الإنتاج شكل العملية، لكنها لا تثبت جودة الغشاء العازل أو عمره في طراز معين. وعند الشراء وفق فئة عمر تصميمي، يلزم تحديد الغشاء وطريقة اللف المستخدمَين فعليًا في الطراز، وربط هذا التركيب بتقرير اختبار التحمل الذي يغطيه.",
+    "sourceSha256": "420d0b2491549bb716c1ec09fd8d330fc2eebefd581ff8d1de49c51f88cbddbf"
+  },
+  {
+    "kind": "block",
+    "startsWith": "A wired model needs a defined finished lead length and connector. A blade-terminal model needs blade position, spacing and orientation. Give the approved sample its own reference and link it to the drawing. Label artwork, inner protection and carton marks have their own approval references so a change to printing is easy to distinguish from a change to the part. <a class=\"guide-citation\" href=\"/oem/\">OEM drawing and packing requirements</a>",
+    "translation": "تحتاج النسخة السلكية إلى تحديد طول الأسلاك النهائي والموصل. أما النسخة ذات الأطراف المسطحة فتحتاج إلى تحديد مواضع الأطراف وتباعدها واتجاهها. امنح العينة المعتمدة مرجعًا مستقلًا واربطه بالرسم. ولتصميم الملصق والحماية الداخلية وعلامات الكرتون مراجع اعتماد مستقلة، لتمييز تعديل الطباعة بسهولة عن تعديل القطعة. <a class=\"guide-citation\" href=\"/oem/\">متطلبات رسومات وتعبئة التصنيع حسب الطلب</a>",
+    "sourceSha256": "07148e4a2755ecc51980d2ba0bfb4bdaebafb77edfd61c5e489570ddd47e7acd"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Agree on the lot definition, tests, acceptance limits and sampling or full-inspection requirements before production. Read the inspection report against those agreed conditions. If it covers a dual-run capacitor, the results should identify both sections. Mechanical checks, such as mounting, connector position and label legibility, refer to the released drawing. <a class=\"guide-citation\" href=\"/resources/motor-capacitor-inspection-report-checklist/\">Motor capacitor inspection reports</a>",
+    "translation": "اتفق قبل الإنتاج على تعريف الدفعة والاختبارات وحدود القبول ومتطلبات أخذ العينات أو الفحص الشامل. يُقرأ تقرير الفحص على أساس تلك الشروط المتفَق عليها. وإذا شمل مكثفًا مزدوج السعة، فيجب أن تميز النتائج قسمَي السعة. وتُراجع أبعاد التثبيت وموضع الموصل ووضوح الملصق وفق الرسم المعتمد للإنتاج. <a class=\"guide-citation\" href=\"/resources/motor-capacitor-inspection-report-checklist/\">تقارير فحص مكثفات المحركات</a>",
+    "sourceSha256": "c1eff7f89bab033befc733a9481c6f5dacdbfe2acb858b5f1e553933495bff7a"
+  },
+  {
+    "kind": "block",
+    "startsWith": "An electrical node is a point shared by connections that are electrically tied together. A blade is one place to attach a wire. The capacitor in Oriental Motor's HM-9447-3E manual has four physical blades but two nodes: A and B are tied internally, as are C and D. For that installation, <a href=\"https://www.orientalmotor.com/products/pdfs/opmanuals/HM-9447-3E.pdf#page=21\">Oriental Motor</a> calls for one lead per individual terminal and the included cap to insulate the connections. Two blades on one node aren't permission to put two wires into a contact intended for one.",
+    "translation": "العقدة الكهربائية نقطة مشتركة بين توصيلات متصلة كهربائيًا، بينما يمثل لسان التوصيل موضعًا ماديًا لتركيب السلك. يحتوي المكثف في دليل HM-9447-3E من Oriental Motor على أربعة ألسنة، لكنها تشكل عقدتين فقط: A وB متصلان داخليًا، وكذلك C وD. ولهذا التركيب، تنص <a href=\"https://www.orientalmotor.com/products/pdfs/opmanuals/HM-9447-3E.pdf#page=21\">تعليمات Oriental Motor</a> على سلك واحد لكل طرف مستقل، واستخدام الغطاء المرفق لعزل الوصلات. وجود لسانين على عقدة واحدة لا يسمح بوضع سلكين في موصل مصمم لسلك واحد.",
+    "sourceSha256": "2f132c20e7a729a09db295c6e44f8493d132a89cc8c9969b9cb47d0798f2662f"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our <a href=\"https://www.hanxingcapacitor.com/resources/single-vs-dual-run-capacitors/\">single- and dual-run guide</a> shows another arrangement: a conventional dual-run part with two capacitance sections and three terminal groups. The sections share one group. The part marking gives their capacitances, the circuit diagram gives the pairs, and your harness drawing handles motor capacitor terminal group identification by assigning the physical contacts to each group. A spare blade on the common group won't add another section, and an unused plug cavity won't remove one.",
+    "translation": "يوضح <a href=\"https://www.hanxingcapacitor.com/resources/single-vs-dual-run-capacitors/\">دليل المكثفات أحادية السعة ومزدوجتها</a> ترتيبًا آخر: مكثف تشغيل تقليدي مزدوج السعة يضم قسمَي سعة وثلاث مجموعات من أطراف التوصيل. يشترك القسمان في مجموعة واحدة. تبين بيانات القطعة السعتين، ويحدد مخطط الدائرة زوج الأطراف لكل قسم، ويربط رسم ضفيرة الأسلاك نقاط التلامس المادية بمجموعاتها. وجود لسان إضافي في المجموعة المشتركة لا يضيف قسم سعة آخر، كما أن ترك تجويف في القابس فارغًا لا يلغي أحد القسمين.",
+    "sourceSha256": "dd2d37fa4512775abd3928d56d660d021fc4de01728357abc3dbba557a2b34d6"
+  },
+  {
+    "kind": "block",
+    "startsWith": "In a single-phase motor, the wiring diagram shows whether a capacitor stays in circuit during operation. A permanent split capacitor motor keeps its run capacitor in circuit during starting and running. A capacitor-start, capacitor-run design has a separate start capacitor that switches out after startup while the run capacitor stays connected. A capacitor rated only for switched start duty is unsuitable for that continuous position. Record the motor and equipment revisions so the same distinction carries through to the quote and service list. <a class=\"guide-citation\" href=\"/resources/start-vs-run-capacitors/\">HAN XING start and run capacitor guide</a>",
+    "translation": "يوضح مخطط توصيل المحرك أحادي الطور ما إذا كان المكثف يبقى متصلًا أثناء التشغيل. في محرك المكثف الدائم PSC، يبقى مكثف التشغيل في الدائرة عند بدء المحرك وأثناء دورانه. أما المحرك الذي يستخدم مكثف بدء ومكثف تشغيل منفصلين، فيفصل مكثف البدء بعد الإقلاع ويبقي مكثف التشغيل متصلًا. المكثف المقنن لبدء متقطع فقط لا يصلح لهذا الموضع المستمر. سجّل إصدارات المحرك والجهاز ليبقى هذا التمييز واضحًا في عرض السعر وقائمة قطع الصيانة. <a class=\"guide-citation\" href=\"/resources/start-vs-run-capacitors/\">دليل HAN XING لمكثفات البدء والتشغيل</a>",
+    "sourceSha256": "0d8ec018d239a9949ae8eec3523f9aa60fd57e6072898259ed41d7e7e168db39"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Use wire leads when the equipment's approved harness needs a routed connection. Document exit, wire specification, length datum, end preparation and restraint. For quick-connect terminals, require the actual blade or tab geometry and mated connector type. Review projection and room for an insulating boot or strain relief with the cover in place. Put the drawing dimensions and tolerances on the purchase specification. If the supplier offers two terminations against the same electrical data, approve each connection against the relevant equipment variant. <a class=\"guide-citation\" href=\"/resources/dimensions-terminals-mounting/\">HAN XING dimensions, terminals and mounting guide</a>",
+    "translation": "تُستخدم الأسلاك عندما تتطلب ضفيرة الجهاز المعتمدة توصيلًا يمر عبر مسار محدد. وثّق موضع الخروج ومواصفة السلك ونقطتَي قياس طوله وتجهيز نهايته وطريقة تثبيته. ولأطراف التوصيل السريعة، حدّد الأبعاد الفعلية للسان ونوع الموصل المقابل. راجع بروز الوصلة والمساحة اللازمة لغطائها العازل أو مانع شد الكابل مع إغلاق الغطاء. تُدرج أبعاد الرسم وتفاوتاتها في مواصفة الشراء. وإذا عرض المورد تجهيزَي توصيل بالقيم الكهربائية نفسها، فيُعتمد كل منهما لتكوين الجهاز المعني. <a class=\"guide-citation\" href=\"/resources/dimensions-terminals-mounting/\">دليل HAN XING للأبعاد والأطراف والتثبيت</a>",
+    "sourceSha256": "2f5bf95682d05a427555ee78844586859fb2ab16c0336a57fe5f172e60df9cf6"
+  },
+  {
+    "kind": "block",
+    "startsWith": "A holder can accept the cylindrical case while a different terminal keeps the cover from closing. Put the maximum case size and fixing dimensions on the assembly drawing. For spade terminals, include the blade width, thickness, pitch and orientation, with the mating connector, boot and any resistor. For a wired version, give the lead exit, finished length, tolerance and termination. Fit the sample with the harness routed and the cover closed. <a class=\"guide-citation\" href=\"/resources/dimensions-terminals-mounting/\">HAN XING dimensions, terminals and mounting</a>",
+    "translation": "قد يقبل الحامل الغلاف الأسطواني، بينما يمنع اختلاف طرف التوصيل إغلاق الغطاء. حدّد أقصى أبعاد الغلاف وأبعاد المثبتات في رسم التجميع. وللأطراف المسطحة، أدرج العرض والسماكة والتباعد والاتجاه مع الموصل المقابل والغطاء العازل وأي مقاومة موجودة. وللنسخة السلكية، حدّد موضع خروج الأسلاك وطولها النهائي وتفاوتها وتجهيز نهاياتها. تُجرى تجربة العينة مع تثبيت الضفيرة في مسارها وإغلاق الغطاء. <a class=\"guide-citation\" href=\"/resources/dimensions-terminals-mounting/\">أبعاد مكثفات HAN XING وأطرافها وتثبيتها</a>",
+    "sourceSha256": "5ca5dc65f1744167fd92b612bf6f4dfb96e6ec17308cb6f7ffe673f419af8cd7"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Equipment manufacturers and service distributors can request a bulk quote for industrial electrolytic start capacitors through HAN XING’s CD60 catalogue. Send the operating profile, case and terminal outline, quantities and destination by application. Tie the supplier’s ordering code to the supporting drawing and document revisions. The production lead time should say what starts the clock and how changes to the connection, label or packing affect the date. Get the sample, inspection and dispatch dates separately. HAN XING publishes a 5,000-piece minimum in total across mixed models, with the quantity for each model set in the quote. <a class=\"guide-citation\" href=\"/products/cd60-start-capacitor/\">HAN XING CD60 order enquiry</a> <a class=\"guide-citation\" href=\"/faq/\">HAN XING buyer FAQ</a>",
+    "translation": "يمكن لمصنّعي المعدات وموزعي قطع الصيانة طلب عرض للكميات من مكثفات البدء الإلكتروليتية الصناعية عبر كتالوج CD60 من HAN XING. أرسل ظروف التشغيل والأبعاد الخارجية للغلاف والأطراف والكميات ووجهة الشحن لكل استخدام. اربط رمز طلب المورد بإصدارات الرسم والوثائق الداعمة. يجب أن تحدد مدة الإنتاج الحدث الذي تبدأ منه، وأثر تعديل التوصيلات أو الملصق أو التعبئة على الموعد. واطلب مواعيد مستقلة للعينة والفحص وتجهيز الشحن. تنشر HAN XING حدًا أدنى إجماليًا قدره 5,000 قطعة، مع إمكان خلط الطرازات وتحديد كمية كل طراز في العرض. <a class=\"guide-citation\" href=\"/products/cd60-start-capacitor/\">طلب عرض سعر HAN XING CD60</a> <a class=\"guide-citation\" href=\"/faq/\">أسئلة مشتري HAN XING الشائعة</a>",
+    "sourceSha256": "7f987e87d48ac359d4c0841c8b076bf1623898714dab5214063b42521d2940a7"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our P018 photograph shows three CBB61 blade-terminal samples marked 4.5 µF, 5 µF and 6 µF, each at 450 VAC, ±5% and 50/60 Hz. On the 5 µF part, ±5% means 4.75–5.25 µF under its specified measurement conditions. Those markings describe the samples. The <a href=\"https://www.hanxingcapacitor.com/products/cbb61-fan-capacitor/\">CBB61 series</a> spans 0.5–35 µF and 250–450 VAC, and the case size and limits for your rating come from that model's own datasheet.",
+    "translation": "تُظهر الصورة P018 ثلاث عينات CBB61 بأطراف توصيل مسطحة، تحمل 4.5 µF و5 µF و6 µF، وكل منها مقنن عند 450 VAC و±5% و50/60 Hz. في عينة 5 µF، يعني تفاوت ±5% نطاقًا من 4.75–5.25 µF عند شروط القياس المحددة لها. هذه القيم تخص العينات المصورة. وتغطي <a href=\"https://www.hanxingcapacitor.com/products/cbb61-fan-capacitor/\">سلسلة CBB61</a> نطاق 0.5–35 µF و250–450 VAC، بينما تُؤخذ أبعاد الغلاف والحدود الخاصة بالقيمة المطلوبة من ورقة بيانات الطراز نفسه.",
+    "sourceSha256": "5df795d643f12dfc96a8064b19eafe00cb128c24f5ec50e71a6f18319d0d0dfb"
+  },
+  {
+    "kind": "block",
+    "startsWith": "In any motor capacitor retail box customization, the insert should hold the capacitor by its body, not by the connections. In <a href=\"https://www.hanxingcapacitor.com/factory/packing-and-dispatch/\">our packing and dispatch guide</a>, dividers leave space around CBB60 leads and CBB65 terminals. A wire needs room to take its natural bend. A blade needs clearance from the wall and from other parts. The sample should include the actual connector, nut or mounting stud, so you aren't designing a box around a case that's shorter than the part you will receive.",
+    "translation": "عند تخصيص عبوة بيع بالتجزئة لمكثف محرك، يجب أن تثبت الحشوة الداخلية جسم المكثف دون الضغط على التوصيلات. يوضح <a href=\"https://www.hanxingcapacitor.com/factory/packing-and-dispatch/\">دليل التعبئة وتجهيز الشحن</a> فواصل تترك مساحة حول أسلاك CBB60 وأطراف CBB65. يحتاج السلك إلى مساحة لانحنائه الطبيعي، ويحتاج الطرف المسطح إلى خلوص عن جدار العبوة والقطع الأخرى. ويجب أن تشمل عينة التعبئة الموصل والصامولة أو مسمار التثبيت الفعلي، حتى لا تُصمم العبوة وفق غلاف أقصر من القطعة التي ستستلمها.",
+    "sourceSha256": "2f5d01874143a988acd22cdd2674beb3447938f881b59064a39aba334a7780f1"
+  },
+  {
+    "kind": "block",
+    "startsWith": "A face-on picture shows the terminal groups and lead exit. Our <a href=\"https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/\">dimensions and connections guide</a> shows what the drawings should include: blade width, thickness and spacing, the connector reference where known and the mounting details. On a candidate with several groups, we also need your wiring diagram to see which blades share a node. Photos alone won't tell you that.",
+    "translation": "تُظهر الصورة المأخوذة من جهة التوصيل مجموعات الأطراف وموضع خروج الأسلاك. يبين <a href=\"https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/\">دليل الأبعاد والتوصيلات</a> ما يلزم في الرسم: عرض ألسنة التوصيل وسماكتها وتباعدها، ومرجع الموصل عند معرفته وتفاصيل التثبيت. وإذا ضم المكثف المرشح عدة مجموعات، نحتاج أيضًا إلى مخطط توصيلاته لتحديد الألسنة المتصلة بالعقدة الكهربائية نفسها؛ فالصورة وحدها لا توضح ذلك.",
+    "sourceSha256": "20db2db8a3b2616b6848b7ca949e95c4f0b0305a3e419c4d547dbc1cac173559"
+  },
+  {
+    "kind": "block",
+    "startsWith": "The 6.3 mm dimension on Secop's listing for 117U5023 gives you the terminal width, not the thickness, blade direction or space a receptacle needs to seat, so it can't settle refrigeration compressor capacitor terminal fit on its own. Our <a href=\"https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/\">motor capacitor mounting guide</a> shows the drawings to compare. If the maker allows either a straight or right-angle receptacle, your cabinet and starter layout determine which will fit without bending the blade or straining the harness.",
+    "translation": "البعد 6.3 mm المنشور للقطعة 117U5023 من Secop يحدد عرض طرف التوصيل، لكنه لا يحدد السماكة أو اتجاه اللسان أو المساحة اللازمة لإدخال الموصل كاملًا؛ لذلك لا يحسم وحده توافق أطراف مكثف ضاغط التبريد. يوضح <a href=\"https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/\">دليل تثبيت مكثفات المحركات</a> الرسومات التي تُقارن. وإذا سمح المصنّع بموصل مستقيم أو زاوي، فإن ترتيب خزانة الجهاز ودائرة البدء يحدد الخيار الملائم دون ثني اللسان أو شد ضفيرة الأسلاك.",
+    "sourceSha256": "d29033abc8a3963befd361dc6aad561dabfec90a25e3d09afc0a964c080fec51"
+  },
+  {
+    "kind": "block",
+    "startsWith": "In a conventional dual-run design, the compressor section is between C and HERM and the fan section is between C and FAN. Both sections share the C terminal. The common terminal on the capacitor is a circuit connection. The equipment drawing identifies its connection and identifies protective earth separately. <a class=\"guide-citation\" href=\"https://amradmanufacturing.com/wp-content/uploads/2025/04/TES5-Instruction-Sheet.pdf\">AmRad dual-run terminal drawing</a>",
+    "translation": "في مكثف التشغيل التقليدي مزدوج السعة، يقع قسم الضاغط بين C وHERM، وقسم المروحة بين C وFAN. يشترك القسمان في الطرف C. الطرف المشترك للمكثف جزء من توصيل الدائرة؛ ويحدد رسم الجهاز توصيله، مع بيان التأريض الوقائي بصورة مستقلة. <a class=\"guide-citation\" href=\"https://amradmanufacturing.com/wp-content/uploads/2025/04/TES5-Instruction-Sheet.pdf\">رسم أطراف المكثف مزدوج السعة من AmRad</a>",
+    "sourceSha256": "326f3b0c60d949a8dba1e0180efe7ff021172fba56c9ff1c847e8b4da3cc63e9"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Panel revisions change the answer. The <a href=\"https://www.xylem.com/siteassets/brand/centripro/resources/manual/bmaid.pdf#page=30\">CentriPro quick-disconnect repair table, p. 30</a> shows two versions of its half- to 1-horsepower quick-disconnect panel either side of a June 2009 design change. The earlier layout has a lower relay tab and holds the capacitor with a bracket and screw; the later one moves the relay tab to the top and uses one retaining screw. The CB05412 entry names start capacitor 9K448 for its 230 V, half-horsepower configuration, but the panel in front of you decides which retention hardware goes with it.",
+    "translation": "يختلف أسلوب التثبيت باختلاف إصدار اللوحة. يعرض <a href=\"https://www.xylem.com/siteassets/brand/centripro/resources/manual/bmaid.pdf#page=30\">جدول إصلاح لوحات الفصل السريع من CentriPro، ص. 30</a> نسختين من لوحة بقدرة نصف إلى 1 حصان، قبل تعديل التصميم في يونيو 2009 وبعده. في التصميم الأقدم، يقع لسان المرحل في الأسفل ويُثبَّت المكثف بحامل وبرغي؛ وفي الأحدث، نُقل اللسان إلى الأعلى مع استخدام برغي احتجاز واحد. يحدد البند CB05412 مكثف البدء 9K448 لتكوين 230 V بقدرة نصف حصان، لكن إصدار اللوحة الفعلية هو الذي يحدد مثبتات الاحتجاز اللازمة.",
+    "sourceSha256": "fb8ea1cec38a01a3dbddc53fb142a1b17831df6f412e79c98516eb5878abdf03"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<a href=\"/products/cbb60-motor-run-capacitor/\"><strong>CBB60</strong></a><span>Run duty · Motor run</span>",
+    "translation": "<a href=\"/products/cbb60-motor-run-capacitor/\"><strong>CBB60</strong></a><span>تشغيل مستمر · تشغيل المحركات</span>",
+    "sourceSha256": "e96a8161664ac9e84c318fdff0d6f092510bd3b8ef5b7c0fe5bb9a74eab3f73a"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<a href=\"/products/cbb61-fan-capacitor/\"><strong>CBB61</strong></a><span>Run duty · Fan run</span>",
+    "translation": "<a href=\"/products/cbb61-fan-capacitor/\"><strong>CBB61</strong></a><span>تشغيل مستمر · تشغيل المراوح</span>",
+    "sourceSha256": "6bf89c9f5b31f46431fe8ba53d49640dd8bd91636fc22203fb2f750d3844f420"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<a href=\"/products/cbb65-air-conditioner-capacitor/\"><strong>CBB65</strong></a><span>Run duty</span>",
+    "translation": "<a href=\"/products/cbb65-air-conditioner-capacitor/\"><strong>CBB65</strong></a><span>تشغيل مستمر</span>",
+    "sourceSha256": "215919d7413f8d092bba0cc9e3deac65ef6476230f0c0193e7aef6a6d119475f"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A slotted bracket lets the case move across the seat. The fitted drawing should show where the capacitor sits in the slot and how the fastener holds it there, because at one end of the slot the case can come closer to a wall even though the stud fits the hole. Your assembly may also need a fixed orientation. A lead exit facing the wrong way can use up all the slack between the case and the first clip.",
+    "translation": "يتيح الحامل ذو الفتحة الطولية تحريك الغلاف على سطح الارتكاز. ويجب أن يبين رسم التركيب موضع المكثف داخل الفتحة وكيفية احتجازه بالمثبت؛ فعند أحد طرفَي الفتحة قد يقترب الغلاف من الجدار رغم دخول المسمار في الثقب. وقد يتطلب التجميع اتجاهًا ثابتًا أيضًا. إذا اتجه مخرج الأسلاك إلى الجهة غير المناسبة، فقد تُستهلك الزيادة المتاحة في طول السلك بين الغلاف وأول مشبك.",
+    "sourceSha256": "17696ae2f979bfe93069acf4186712b4e82154259625c4e20e0030c12754e666"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "You also have to be able to tighten the fastener in place. The space behind the seat can take the nut and still leave too little room for the specified tool, especially once the bracket is bolted against a motor housing. Your equipment drawing gives the approved fastener stack and tightening requirements, and the fit trial follows the real assembly order. If the equipment specifies an earth bond, its wiring and assembly drawings name the bonding point and hardware.",
+    "translation": "يلزم أيضًا توفير إمكانية شد المثبت في موضعه. فقد تتسع المساحة خلف سطح الارتكاز للصامولة دون أن تتسع للأداة المحددة، خصوصًا بعد تثبيت الحامل على مبيت المحرك. يحدد رسم الجهاز ترتيب المثبتات ومتطلبات الشد المعتمدة، وتُجرى تجربة التركيب وفق تسلسل التجميع الفعلي. وإذا اشترط الجهاز ربطًا بالتأريض، فتحدد رسومات التوصيل والتجميع نقطة الربط والمثبتات اللازمة.",
+    "sourceSha256": "c7bc769a5635d8bb611f95ac9f26aa6b6dbba2764511875e59cb6fb7d0283f2a"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A lead length means nothing without two defined endpoints. Case exit to cut conductor end is one dimension; case exit to the face of a preinstalled plug is another. Strip length, the crimp or housing, and wire held at a clip all shorten the length available along the fitted route. Your harness drawing gives the finish, exit direction, nearest restraint and bend allowance for that wire assembly. Get the endpoints wrong and a lead that matches the drawing still arrives short of the terminal block.",
+    "translation": "يحتاج طول السلك إلى نقطتَي قياس واضحتين. فالمسافة من مخرج الغلاف إلى نهاية الموصل المقطوعة تختلف عن المسافة من مخرج الغلاف إلى وجه قابس مركّب مسبقًا. ويقل الطول المتاح للمسار الفعلي بسبب طول الجزء المجرد من العازل وتجهيز الكبس أو غلاف الموصل وجزء السلك المحتجز في المشبك. يحدد رسم الضفيرة تجهيز النهاية واتجاه الخروج وأقرب نقطة تثبيت والسماحية اللازمة للانحناء. وإذا استُخدمت نقطتا قياس غير مناسبتين، فقد يطابق طول السلك الرسم ومع ذلك لا يصل إلى كتلة الأطراف.",
+    "sourceSha256": "19650614399d52d911bc5e4bbeb2531a08512228d0b32776b3180a169a629c54"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Above the seat and behind it are two separate checks. Above, you compare the minimum cover distance with the maximum connected outline in the same direction and at the same location. Behind, you compare the farthest stud or hardware projection with the closest obstruction, then check thread engagement against the approved fastening requirement. A positive gap on a bare case only shows how much room is left for the connection and the equipment's required clearance.",
+    "translation": "تُراجع المساحة فوق سطح الارتكاز وخلفه بصورة منفصلة. من الأعلى، تُقارن أقصر مسافة إلى الغطاء بأقصى أبعاد القطعة بعد التوصيل في الاتجاه والموضع نفسيهما. ومن الخلف، يُقارن أقصى بروز للمسمار أو المثبتات بأقرب عائق، ثم يُراجع تعشيق اللولب وفق متطلب التثبيت المعتمد. والخلوص الموجب حول الغلاف وحده يبين فقط المساحة المتبقية للتوصيلات والخلوص الذي يشترطه الجهاز.",
+    "sourceSha256": "7a0c26f32ec78457dde725a5ee2ad81ec3e6a55ecf27c5c2ef9593d90129e274"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The lid is measured at its tightest point, not its open center. Your drawing should mark the closest rib or flange along the harness route and the highest point of the boot beside it, both located from the seat, because a reading at the center of the lid misses a pinch point at its edge. That rib is where the connected assembly has to keep the required gap with the cover installed.",
+    "translation": "تُقاس المسافة إلى الغطاء عند أضيق موضع، لا في مركزه المفتوح فقط. يجب أن يحدد الرسم أقرب ضلع أو حافة بارزة على مسار الضفيرة، وأعلى نقطة في الغطاء العازل المجاور، بقياسهما من سطح الارتكاز نفسه؛ فالقياس عند مركز الغطاء قد يغفل موضع انضغاط عند حافته. وعند ذلك الضلع تحديدًا، يلزم أن تحتفظ القطعة الموصولة بالخلوص المطلوب بعد إغلاق الغطاء.",
+    "sourceSha256": "7d2a3a2167a4097c76753e075287908f8cebaa86f17c75912c3220a7672aa413"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Not with any connection on it. Our catalog's 35 µF CBB60 in the 370–450 VAC group has a nominal 90 mm body, which leaves zero nominal space when the cover is 90 mm from the same seat. Terminals, a seated connector or a lead bend all need room above that, plus the equipment's required clearance. If the motor's specified voltage falls inside the 250–400 VAC group, check its Ø45 × 70 mm case; never drop voltage to gain height.",
+    "translation": "لا، إذا أُضيفت إليه توصيلاته. فغلاف CBB60 بسعة 35 µF ضمن مجموعة 370–450 VAC في كتالوجنا يبلغ ارتفاعه الاسمي 90 mm، ولا يترك أي مساحة اسمية عندما يبعد الغطاء 90 mm عن سطح الارتكاز نفسه. تحتاج الأطراف والموصل المركّب أو انحناءة السلك إلى مساحة إضافية فوق ذلك، إلى جانب خلوص الجهاز المطلوب. وإذا كان الجهد الذي يحدده المحرك يقع ضمن مجموعة 250–400 VAC، فراجع الغلاف Ø45 × 70 mm؛ ولا تخفّض الجهد المطلوب للحصول على ارتفاع أقل.",
+    "sourceSha256": "750d1536bb13b35e1dcf0fa117aad20f5000d53e91f895a9a06e4db820725b7c"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Your equipment team should tell us the thermal duty at the proposed position, including when both sections run and which rated conditions the supporting files must cover. A cold bench test tells you nothing about that. The approved data should state the permitted temperature together with the voltage, frequency and duty behind the endurance or operation class, so a later change of position or enclosure can be checked against it.",
+    "translation": "يحدد فريق هندسة الجهاز ظروف الحمل الحراري في موضع التركيب المقترح، ومنها فترات عمل قسمَي السعة معًا والشروط المقننة التي يجب أن تغطيها الوثائق. ولا يحسم اختبار بارد على طاولة العمل هذه الظروف. يجب أن تبين البيانات المعتمدة درجة الحرارة المسموحة مع الجهد والتردد ونمط التشغيل الذي تستند إليه فئة التحمل أو التشغيل، لتقييم أي تغيير لاحق في الموضع أو الحجرة على هذا الأساس.",
+    "sourceSha256": "e295cea8acf12897d4393d7a763de41610fb444a41282d6d62f7e7525b678346"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Working clearance also depends on the assembly sequence. A plug can seat while the blower is on a bench and become unreachable once the carrier is in the cabinet. Your fitter checks the mounting and connector approach in the designated service position, then whether the supported lead route clears the blower, panel edge and retaining screws in the finished assembly. The written result names the operations the design allows before the carrier is fully installed.",
+    "translation": "يعتمد خلوص العمل أيضًا على تسلسل التجميع. فقد يمكن إدخال القابس بالكامل والنافخة على طاولة العمل، ثم يتعذر الوصول إليه بعد تركيب الحامل داخل الخزانة. يراجع الفني إمكانية التثبيت وإدخال الموصل في وضع الصيانة المحدد، ثم مسار السلك المثبت للتأكد من ابتعاده عن النافخة وحافة اللوحة وبراغي الاحتجاز في التجميع النهائي. وتحدد النتيجة المكتوبة العمليات التي يسمح التصميم بتنفيذها قبل اكتمال تركيب الحامل.",
+    "sourceSha256": "6359459dd7e025241516c0881e99e85885e935db3a703805843b12bf501e7ac8"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The carrier can move relative to the cabinet. If the capacitor sits on the fixed housing and its mating connector rides on a removable blower carrier, the available lead travel depends on the movement the equipment drawing permits. Your fitter identifies the clip or restraint on each side and checks where the wire lies once the carrier is locked. A loop that reaches easily on the bench can end up against the scroll after installation.",
+    "translation": "قد يتحرك حامل النافخة بالنسبة إلى خزانة الجهاز. وإذا ثُبت المكثف على الجزء الثابت، بينما وُضع موصله المقابل على حامل نافخة قابل للنزع، فإن طول السلك المتاح للحركة يعتمد على مدى الحركة الذي يسمح به رسم الجهاز. يحدد الفني المشبك أو نقطة التثبيت على كل جانب، ويراجع موضع السلك بعد قفل الحامل. فقد تصل حلقة السلك بسهولة على طاولة العمل، ثم تلامس المبيت الحلزوني للنافخة بعد التركيب.",
+    "sourceSha256": "64511fb7551d4856ac139517ee7c98414332fe30ee4fad72b4f3e69ad10b7397"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The 5557 drawing also calls for routing the wires so that the contacts can float in their pockets. A plug that mates freely on the bench may bind once the harness is clipped to the cover. Your sample check should include the bundle as it will be dressed in the unit, with the latch engaged and the wires free of side load at the housing.",
+    "translation": "يشترط رسم 5557 أيضًا ترتيب الأسلاك بما يسمح لنقاط التلامس بالحركة الحرة المحددة داخل تجويفاتها. فقد يقترن القابس بسهولة على طاولة العمل، ثم ينحشر بعد تثبيت الضفيرة على الغطاء. وتشمل تجربة العينة حزمة الأسلاك في مسارها النهائي داخل الجهاز، مع إغلاق القفل ومنع الشد الجانبي للأسلاك عند غلاف الموصل.",
+    "sourceSha256": "270dd48aea087b399f7f051be4b61016924ed30f317a7f1da75e402ce0cbdb0e"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "No. The receptacle also needs the correct blade thickness, insertion length and retention feature. With a rigid plug, pitch and orientation have to match as well. Compare drawings for the exact part numbers from the same reference points. One sample that fits where two tolerance ranges overlap doesn't qualify every part that can be made to the offered drawing.",
+    "translation": "لا. يجب أيضًا أن يناسب الموصل سماكة لسان التوصيل وطول الإدخال ووسيلة الاحتجاز. ومع القابس الصلب، يلزم تطابق التباعد والاتجاه أيضًا. قارن رسومات أرقام القطع المحددة من نقاط القياس نفسها. نجاح تركيب عينة عند منطقة التداخل بين نطاقَي تفاوت لا يؤهل جميع القطع التي يمكن إنتاجها وفق الرسم المعروض.",
+    "sourceSha256": "b0f8acf8ba0a882b08701b0198d095e437abc124a35ea1a9dc46d67490a4f88a"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Fit belongs to a revision of the cabinet as well as the part. The record names the mounting, the mated connector and the panel and harness revisions, with the boot and every piece of hardware in place when the fitter closes the cover. A sample checked with the cover held open hasn't answered the clearance question. Once the cover closes on the real assembly, the fit becomes something your line can reproduce.",
+    "translation": "ترتبط ملاءمة التركيب بإصدار خزانة الجهاز كما ترتبط بإصدار القطعة. يسجل التقرير طريقة التثبيت والموصل المقابل وإصدارات اللوحة والضفيرة، مع وجود الغطاء العازل وجميع المثبتات عند إغلاق الفني للغطاء. وتجربة العينة مع إبقاء الغطاء مفتوحًا لا تحسم الخلوص. أما إغلاقه على التجميع الفعلي فيثبت إمكانية تكرار التركيب على خط الإنتاج.",
+    "sourceSha256": "1e3334bdfdef05fcb824248bb7628c551da9910e535dce38e300efe9f5026d6d"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Only if the quote names sample sign-off as the final condition for the production clock to start. If it also requires drawing approval, packing approval or payment, the clock starts when the last of those is met. Record the date each condition closed, and track sample preparation, lot inspection and dispatch as separate dates rather than folding them into one lead time.",
+    "translation": "يبدأ احتساب مدة الإنتاج عند اعتماد العينة فقط إذا نص عرض السعر على أن هذا الاعتماد هو آخر شروط البدء. وإذا اشترط أيضًا اعتماد الرسم أو التعبئة أو استلام الدفعة المالية، فتبدأ المدة عند استيفاء آخر هذه الشروط. سجل تاريخ استيفاء كل شرط، وتابع إعداد العينة وفحص الدفعة وتجهيز الشحن بمواعيد مستقلة بدل جمعها في مدة توريد واحدة.",
+    "sourceSha256": "acbf42b4d3290b591f42d5264428ac40da829ee8aa6c81be549ccea9a4ae7988"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Your connector also has to get through the assembly opening. A grommet sized for the cable can be smaller than a fitted plug, so your assembly team checks the order in which leads, plug and grommet go into the housing. Two loose leads and a jacketed pair need different room at a bend or strain relief. The lead length has to follow the curved route between the installed anchor points, which is always longer than the straight line.",
+    "translation": "يجب أن يمر الموصل أيضًا عبر فتحة التجميع. فقد تكون جلبة حماية السلك أصغر من القابس المركّب، ولذلك يراجع فريق التجميع تسلسل إدخال الأسلاك والقابس والجلبة إلى الحجرة. وتختلف المساحة المطلوبة عند الانحناء أو مانع الشد بين سلكين منفصلين وزوج داخل غلاف مشترك. يُقاس طول الأسلاك على المسار المنحني بين نقاط التثبيت الفعلية، وهو أطول من المسافة المستقيمة.",
+    "sourceSha256": "ef000048715cfdbc6c7831df8766d6f31685489d6b4faa2f8754dd902489164b"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<strong>Example</strong> (real catalog entry, assumed enclosure and drawing dimensions): start from the Ø45 × 90 mm catalog entry for 35 µF in the 370–450 VAC group. The smallest distance from the seat to the closed cover is 106 mm, the maximum case height from the seat is 91 mm, and the equipment calls for 2 mm of remaining clearance.",
+    "translation": "<strong>مثال</strong> (أبعاد المنتج من الكتالوج، وأبعاد الحجرة والرسم مفترضة): نبدأ بالغلاف Ø45 × 90 mm لمكثف 35 µF ضمن مجموعة 370–450 VAC. تبلغ أقصر مسافة من سطح الارتكاز إلى الغطاء المغلق 106 mm، وأقصى ارتفاع للغلاف من السطح نفسه 91 mm، ويشترط الجهاز خلوصًا متبقيًا قدره 2 mm.",
+    "sourceSha256": "51c716069b069857cf8afbcb190efac824a2cdf7d4945bed9ce157d7e7c36262"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our <a href=\"https://www.hanxingcapacitor.com/faq/\">buyer FAQ</a> gives a minimum of 5,000 pieces in total across mixed models, with each model's quantity confirmed in the quotation. To compare one fan motor capacitor bulk quote with another, you take the sum of piece prices times the agreed quantities, then add setup, sample, testing and delivery charges on the same currency and delivery basis. If one line needs a different report or approval date, that requirement sits beside its price.",
+    "translation": "تحدد <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للمشترين</a> حدًا أدنى إجماليًا قدره 5,000 قطعة، مع إمكان خلط الطرازات وتحديد كمية كل طراز في عرض السعر. لمقارنة عرضَي كميات لمكثفات محركات المراوح، احسب مجموع أسعار الوحدات مضروبة في الكميات المتفَق عليها، ثم أضف رسوم التجهيز والعينات والاختبارات والتسليم، باستخدام العملة وأساس التسليم نفسيهما. وإذا احتاج بند إلى تقرير مختلف أو موعد اعتماد مستقل، يُذكر ذلك بجوار سعره.",
+    "sourceSha256": "8864dc5149042ee559b04c884d8dc9bbcd14b39166c2b852de0266fc47a6675a"
+  },
+  {
+    "kind": "block",
+    "startsWith": "The <a href=\"https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/555/5557/039012040_sd.pdf\">Molex drawing for housing 39-01-2040</a> places it in the four-circuit row of the 5557 family. It shows 4.20 mm nominal contact spacing, with a latch and two rows of cavities, and identifies mating and contact series. The pitch is a dimension; on its own it won't tell you the mate. Keep the maker's exact mating connector reference in the request rather than substituting a look-alike at the same pitch.",
+    "translation": "يصنّف <a href=\"https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/555/5557/039012040_sd.pdf\">رسم Molex لغلاف الموصل 39-01-2040</a> هذه القطعة ضمن صف الوصلات ذات أربع دوائر في عائلة 5557. يبين الرسم تباعدًا اسميًا بين نقاط التلامس قدره 4.20 mm، وقفلًا وصفَّين من التجاويف، ويحدد سلاسل الموصلات المقابلة ونقاط التلامس. التباعد بُعد هندسي، ولا يكفي وحده لتحديد الموصل المتوافق. أدرج مرجع الموصل المقابل المحدد من المصنّع في الطلب، دون استبداله بقطعة مشابهة في الشكل والتباعد.",
+    "sourceSha256": "4e7fa9bbbbb44ead1b477ecba4530c2e571fd3f7b64942093bc77c5d912dc8a5"
+  },
+  {
+    "kind": "block",
+    "startsWith": "A branded order has its own cost and minimum. Ask for the capacitor price, setup and proof fees, unit printing, boxes and inserts as separate lines. Our MOQ is 5,000 pieces per order, and models can be mixed. Get the accepted quantity by SKU and artwork because a printing run or box material can add its own minimum. Test samples are free for eligible models and ready in 3–5 days. <a class=\"guide-citation\" href=\"/resources/wholesale-motor-capacitors-china/\">HAN XING guide to buying wholesale motor capacitors</a> <a class=\"guide-citation\" href=\"/terms/\">HAN XING quotation and order terms</a>",
+    "translation": "لطلب يحمل علامتك التجارية تكلفته وحده الأدنى الخاصان. اطلب تفصيل سعر المكثف ورسوم التجهيز واعتماد نسخة الطباعة والطباعة على الوحدة والعلب والحشوات في بنود مستقلة. الحد الأدنى لدينا 5,000 قطعة لكل طلب، مع إمكان خلط الطرازات. حدّد الكمية المقبولة لكل رمز صنف SKU وتصميم طباعة؛ فقد يفرض تشغيل الطباعة أو خامة العلبة حدًا أدنى إضافيًا. وتتوفر عينات اختبار مجانية للطرازات المؤهلة خلال 3–5 أيام. <a class=\"guide-citation\" href=\"/resources/wholesale-motor-capacitors-china/\">دليل HAN XING لشراء مكثفات المحركات بالجملة</a> <a class=\"guide-citation\" href=\"/terms/\">شروط عرض السعر والطلب من HAN XING</a>",
+    "sourceSha256": "ffd3dbd6dd5a8c673f27458348ec7c753654adc1a40b77ed74c49f8a6a78a2ff"
+  },
+  {
+    "kind": "block",
+    "startsWith": "The <a href=\"/contact/#inquiry-form\">contact form</a> sends your name, company, the contact details you provide, country, selected products and requirements to our server when you select <strong>Send inquiry</strong>. At least one contact method is required: an email address or a phone / WhatsApp number. A success message and reference are shown only after the inquiry has been saved. Product or guide references may accompany your request.",
+    "translation": "يرسل <a href=\"/contact/#inquiry-form\">نموذج الاتصال</a> اسمك وشركتك وبيانات الاتصال التي تقدمها والبلد والمنتجات المختارة ومتطلباتك إلى خادمنا عند الضغط على <strong>إرسال الاستفسار</strong>. يلزم توفير وسيلة اتصال واحدة على الأقل: بريد إلكتروني أو رقم هاتف / WhatsApp. ولا تظهر رسالة النجاح ورقم المرجع إلا بعد حفظ الاستفسار. وقد تُرفق بطلبك مراجع المنتج أو الدليل الفني.",
+    "sourceSha256": "2145871125cfdc6d037b580adc10427c9f0ef6d86ecc728d6db58fae1459e484"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Hangzhou Zebang Refrigeration Equipment Co., Ltd. is the business contact listed on this website. See the <a href=\"/about/#supplier-records\">company page</a> for the address and contact details.",
+    "translation": "شركة Hangzhou Zebang Refrigeration Equipment Co., Ltd. هي جهة الاتصال التجارية المدرجة في هذا الموقع. تتوفر بيانات العنوان والاتصال في <a href=\"/about/#supplier-records\">صفحة الشركة</a>.",
+    "sourceSha256": "87f1979b166cba22edc0cd5de09a63a5d43a1f53ce670260e5c7292034b14f90"
+  },
+  {
+    "kind": "block",
+    "startsWith": "The two lines total 1,170 pieces, below the 5,000-piece mixed-model minimum in our <a href=\"https://www.hanxingcapacitor.com/faq/\">buyer FAQ</a>. For that small split, your default is to compare an authorized service-channel order for the exact two lines. Add a third part only if it's already approved and you expect to sell it. Padding an HVAC capacitor bulk assortment with a similar-looking variant to make the minimum turns a shortage into slow stock.",
+    "translation": "يبلغ مجموع البندين 1,170 قطعة، وهو أقل من الحد الأدنى للطلب المختلط البالغ 5,000 قطعة والمبين في <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للمشترين</a>. لهذه الكمية الصغيرة المقسمة على بندين، ابدأ بمقارنة طلب القطعتين المحددتين عبر قناة صيانة معتمدة. ولا تضف قطعة ثالثة إلا إذا كانت معتمدة بالفعل وتتوقع بيعها. فإضافة طراز مشابه في الشكل فقط لاستكمال الحد الأدنى لطلب مكثفات التكييف قد تحول نقص المخزون إلى مخزون بطيء الحركة.",
+    "sourceSha256": "4f108a92d3e8acdb84f76e7ddcd1e692ce14ae12a81f44fc8896c4e8aefe7760"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our sample photos show two fixing styles. The horizontal 25 µF, 450 VAC part in photo P003 has an insulated lead arrangement and a threaded stud at the base; the upright unit beside it is a different part. The 35 µF, 450 VAC wired sample appears on its own in our <a href=\"https://www.hanxingcapacitor.com/resources/cbb60-water-pump-capacitor-selection/\">water-pump capacitor guide</a>. Name the photo that matches your part when you request a drawing, so the measured drawing you get back shows the configuration you actually use.",
+    "translation": "توضح صور العينات طريقتين للتثبيت. القطعة الأفقية بسعة 25 µF وجهد 450 VAC في الصورة P003 مزودة بأسلاك معزولة ومسمار تثبيت سفلي ملولب؛ أما القطعة القائمة بجوارها فمختلفة عنها. وتظهر العينة السلكية 35 µF، 450 VAC منفردة في <a href=\"https://www.hanxingcapacitor.com/resources/cbb60-water-pump-capacitor-selection/\">دليل مكثفات مضخات المياه</a>. حدّد الصورة المطابقة لقطعتك عند طلب الرسم، لتتلقى رسمًا ذا أبعاد للتكوين الذي تستخدمه فعليًا.",
+    "sourceSha256": "f48a4287df168531a2ebdff5ee0eb2dbfe46b98f49d04e2dd56b8d4d359d1ad8"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Both labels also show C and P1 next to the climate code. Our <a href=\"https://www.hanxingcapacitor.com/resources/iec-60252-1-capacitor-safety-classes/\">motor capacitor safety and operation class guide</a> explains how operation class and protection marking differ, depending on the standard edition. Those legacy markings identify the sample in the photo; you need our current declaration for the build we actually offer.",
+    "translation": "يحمل الملصقان أيضًا C وP1 بجوار الرمز المناخي. يوضح <a href=\"https://www.hanxingcapacitor.com/resources/iec-60252-1-capacitor-safety-classes/\">دليل فئات تشغيل مكثفات المحركات وسلامتها</a> الفرق بين فئة التشغيل وعلامة الحماية بحسب إصدار المعيار. تخص هذه العلامات القديمة العينة المصورة؛ أما التكوين الذي نعرضه حاليًا فيحتاج إلى الإقرار الحالي الخاص به.",
+    "sourceSha256": "1f6ea826a10ffba96598764e1cafe7555de95091196837f5a7ee23e1147adab4"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Start with the parts list. The pump or compressor parts list gives the CD60 replacement for the motor and starting device actually fitted. If you are buying a CD60 capacitor for pump motor starting, the pump service manual often assigns the motor and supply version to a specific control box, and the box wiring drawing then shows which component sits where. Our <a href=\"https://www.hanxingcapacitor.com/applications/pumps-and-water-systems/\">pump capacitor applications page</a> shows the run and start positions side by side.",
+    "translation": "ابدأ بقائمة القطع. تحدد قائمة قطع المضخة أو الضاغط بديل CD60 للمحرك وجهاز البدء المركبَين فعليًا. وعند شراء CD60 لبدء محرك مضخة، يربط دليل الصيانة غالبًا إصدار المحرك وجهد تغذيته بصندوق تحكم محدد، ثم يبين مخطط الصندوق موضع كل مكون. تعرض <a href=\"https://www.hanxingcapacitor.com/applications/pumps-and-water-systems/\">صفحة استخدام المكثفات في المضخات</a> موضعَي التشغيل المستمر وبدء التشغيل جنبًا إلى جنب.",
+    "sourceSha256": "2eab309b9b36cf619cca6264707b4dbd27579581ee912e851365569778112e48"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Keep both dual-run µF values separate. Identify the terminal groups from the model wiring diagram. <a href=\"/resources/single-vs-dual-run-capacitors/\" data-astro-cid-eup52pms=\"\">Single and dual run explained</a>",
+    "translation": "احتفظ بقيمتَي السعة µF في المكثف مزدوج السعة منفصلتين. وحدّد مجموعات الأطراف من مخطط توصيل الطراز. <a href=\"/resources/single-vs-dual-run-capacitors/\" data-astro-cid-eup52pms=\"\">الفرق بين المكثف أحادي السعة ومزدوج السعة</a>",
+    "sourceSha256": "2f06c16380c6253547f2bebf2d084e0b26bcdff15559224c678b8cac748e9eb9"
+  },
+  {
+    "kind": "block",
+    "startsWith": "If you want a second Chinese source, check the CD60 entries under Published Families in our <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-manufacturers-china/\">Chinese motor capacitor manufacturer comparison</a>. Send the same pump or compressor specification to each candidate and ask for its orderable CD60 part number, production location, duty limits and dimensional drawing. The quotation should name the legal seller and link that model to the sample and report. A catalog entry is a lead; only the completed model paperwork shows what a seller can supply for your circuit.",
+    "translation": "إذا احتجت إلى مصدر صيني ثانٍ، فابدأ بطرازات CD60 ضمن السلاسل المنشورة في <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-manufacturers-china/\">مقارنة مصنّعي مكثفات المحركات في الصين</a>. أرسل مواصفة المضخة أو الضاغط نفسها لكل مرشح، واطلب رقم قطعة CD60 القابل للطلب وموقع الإنتاج وحدود نمط التشغيل ورسم الأبعاد. يجب أن يسمي العرض البائع القانوني ويربط الطراز بالعينة والتقرير. إدراج الطراز في كتالوج يتيح بدء التواصل؛ أما وثائقه المكتملة فهي التي تبين ما يمكن للبائع توريده لدائرتك.",
+    "sourceSha256": "2487b141a71b12387d13486e3efaea8873b5959a4740a9a4bec6b9d1b89fca97"
+  },
+  {
+    "kind": "block",
+    "startsWith": "For CD60 capacitor wholesale orders, our <a href=\"https://www.hanxingcapacitor.com/faq/\">buying FAQ</a> sets a total minimum order of 5,000 pieces across mixed models, and the written quotation confirms the CD60 capacitor minimum order quantity accepted for each model. Line up voltage, tolerance, start duty, terminal type, case and artwork before you compare each CD60 capacitor price, because the cheaper line is often the ±20% part or a different terminal. Compare sample preparation, setup, packing and shipment to the same named delivery point in the same currency.",
+    "translation": "تحدد <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للشراء</a> حدًا أدنى إجماليًا قدره 5,000 قطعة لطلبات CD60 بالجملة، مع إمكان خلط الطرازات وتحديد الكمية المقبولة لكل طراز CD60 في العرض المكتوب. قبل مقارنة أسعار CD60، وحّد الجهد والتفاوت ونمط البدء ونوع الأطراف والغلاف وتصميم الطباعة؛ فقد يخص السعر الأقل نسخة بتفاوت ±20% أو بأطراف مختلفة. وقارن تجهيز العينات والتكاليف الأولية والتعبئة والشحن إلى نقطة التسليم المحددة نفسها وبالعملة نفسها.",
+    "sourceSha256": "385a22e41ab469b12c90168da06c6d8b79f5fd68ef04d4ee6df2e738e396504b"
+  },
+  {
+    "kind": "block",
+    "startsWith": "We provide free test samples for eligible models, and <a href=\"https://www.hanxingcapacitor.com/faq/\">our buyer FAQ</a> sets out how CD60 capacitor sample order terms are confirmed. The sample drawing and CD60 capacitor datasheet support model approval. A CD60 capacitor batch test report records results for the lot we identify, with the method, measurement conditions and acceptance limits described in <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">our inspection report guide</a>. If you approve a new case, terminal layout or label during sampling, that production revision has to appear on both the report and the order.",
+    "translation": "نوفر عينات اختبار مجانية للطرازات المؤهلة، وتوضح <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للمشترين</a> كيفية الاتفاق على شروط عينات CD60. يدعم رسم العينة وورقة بيانات CD60 اعتماد الطراز. ويسجل تقرير اختبار دفعة CD60 نتائج الدفعة المحددة، وفق الطريقة وشروط القياس وحدود القبول الموضحة في <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">دليل تقارير الفحص</a>. وإذا اعتُمد غلاف أو توزيع أطراف أو ملصق جديد أثناء مراجعة العينات، فيجب أن يظهر إصدار الإنتاج المعتمد في التقرير والطلب معًا.",
+    "sourceSha256": "99d50e159b8353a66cfd9f545dd1be451c1aeff2c7f8b647ab49a6ba664a50a1"
+  },
+  {
+    "kind": "block",
+    "startsWith": "No. The right ceiling fan capacitor capacitance value is the one the fan maker specifies. A different motor capacitor changes the conditions at the auxiliary winding, and a different speed-control section changes every setting that uses it. In its <a href=\"https://faq.orientalmotor.com/can-i-use-capacitors-other-than-the-one-that-comes-with-the-ac-motor\">capacitor selection guidance</a>, Oriental Motor lists torque loss, rotational vibration and overheating as possible results of a mismatched capacitor in its AC motors, and the fan maker's service instructions set the intended speeds, so a ceiling fan capacitor speed increase is not something you can buy with extra microfarads.",
+    "translation": "لا. سعة مكثف مروحة السقف الصحيحة هي التي يحددها مصنّع المروحة. تغيير مكثف المحرك يغيّر ظروف الملف المساعد، وتغيير أحد أقسام التحكم في السرعة يؤثر في كل وضع يستخدمه. تذكر Oriental Motor في <a href=\"https://faq.orientalmotor.com/can-i-use-capacitors-other-than-the-one-that-comes-with-the-ac-motor\">إرشادات اختيار المكثفات</a> أن عدم مطابقة المكثف قد يسبب نقص العزم واهتزاز الدوران وارتفاع الحرارة في محركاتها المترددة. وتحدد تعليمات مصنّع المروحة السرعات المقصودة؛ لذلك لا تُعد زيادة الميكروفاراد وسيلة معتمدة لرفع سرعة مروحة السقف.",
+    "sourceSha256": "a65cbb29209bdbccf7506f121db41868fb8f6cd8dc550c2442e7138d94322027"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Sample dates and production dates are different clocks. Our <a href=\"https://www.hanxingcapacitor.com/faq/\">buyer FAQ</a> explains that we quote dual run capacitor order lead time by model, quantity, label and packing, with sample preparation and transport dated separately. The written quote names the approval or payment event that starts production time, and your purchase order should use the same event so both planning teams count from the same day.",
+    "translation": "موعد العينة ومدة الإنتاج فترتان مستقلتان. توضح <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للمشترين</a> أن مدة توريد المكثف مزدوج السعة تُحدد بحسب الطراز والكمية والملصق والتعبئة، مع مواعيد مستقلة لتجهيز العينات والنقل. يسمي العرض المكتوب الاعتماد أو الدفعة المالية التي يبدأ منها احتساب الإنتاج، ويجب أن يعتمد أمر الشراء الحدث نفسه ليبدأ فريقا التخطيط من اليوم نفسه.",
+    "sourceSha256": "0c751a6b9c2625ad5e1e82d0411f82cf79c1589c37cd5be781f03aede0e15c0c"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Where your fan capacitor insulation test requirements call for both, insulation resistance and dielectric withstand get separate entries. Our <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">motor capacitor inspection report guide</a> describes the conditions and acceptance fields. The insulation resistance row shows the applied DC conditions, duration, measured resistance and limit; the withstand row shows the points tested, applied voltage, duration and acceptance criterion under the procedure. Both tests leave charge on the part, so the sample is discharged before anyone handles it.",
+    "translation": "عندما تشترط مواصفة عزل مكثف المروحة اختبارَي مقاومة العزل وتحمل الجهد، يُسجَّل كل منهما في بند مستقل. يوضح <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">دليل تقارير فحص مكثفات المحركات</a> حقول الشروط والقبول: يسجل بند مقاومة العزل ظروف الجهد المستمر DC وزمن تطبيقه والمقاومة المقاسة وحدها المقبول؛ ويسجل بند تحمل الجهد نقاط الاختبار والجهد والزمن ومعيار القبول وفق الإجراء. يترك كلا الاختبارين شحنة في المكثف، لذلك يُفرَّغ قبل المناولة.",
+    "sourceSha256": "68bf0a676e1fcf3f010b52a2297c2bf003fc48252b497622042cc9ab5c1a20ad"
+  },
+  {
+    "kind": "block",
+    "startsWith": "The quoted period runs from an agreed trigger, not from the first email. We quote lead time for industrial motor start capacitors by model, quantity, labeling and packing, and our <a href=\"https://www.hanxingcapacitor.com/faq/\">buyer FAQ</a> gives sample preparation and transport their own dates. A spade version you have already accepted and a model with a new case or connector can follow different approval schedules on the same order, so the quotation should name the start condition for each configuration.",
+    "translation": "تبدأ المدة المعروضة من شرط متفَق عليه، لا من أول رسالة بريد. نحدد مدة توريد مكثفات بدء المحركات الصناعية بحسب الطراز والكمية والملصقات والتعبئة، وتخصص <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للمشترين</a> مواعيد مستقلة للعينات والنقل. وقد تتبع نسخة ذات أطراف مسطحة ومعتمدة مسبقًا مسار اعتماد يختلف عن طراز بغلاف أو موصل جديد ضمن الطلب نفسه؛ لذلك يحدد العرض شرط بدء الإنتاج لكل تكوين.",
+    "sourceSha256": "81c0af2e043b67136522eec5ba67db5db17019cf2621d68acb3936362e1e3003"
+  },
+  {
+    "kind": "block",
+    "startsWith": "We set out the information to request in our <a href=\"https://www.hanxingcapacitor.com/factory/\">manufacturing and quality document guide</a>: the model, sample or batch reference, method, limits, dates and results. When you send us a request for a particular rating and market, name the documents required on that order line. Knowing that early helps distinguish a quote for parts with routine test results from a quote that also calls for a particular lab report.",
+    "translation": "يوضح <a href=\"https://www.hanxingcapacitor.com/factory/\">دليل وثائق التصنيع والجودة</a> البيانات التي تُطلب: الطراز ومرجع العينة أو الدفعة والطريقة والحدود والتواريخ والنتائج. عند طلب قيمة مقننة لسوق محدد، اذكر الوثائق المطلوبة في بند الطلب المعني. فتحديدها مبكرًا يميز عرض القطع المصحوبة بنتائج الاختبارات الروتينية عن عرض يشترط أيضًا تقرير مختبر بعينه.",
+    "sourceSha256": "d67dba8d816f9aba67bca25d208e5e9644a27c8086c9dc1e44f2d2463c01332a"
+  },
+  {
+    "kind": "block",
+    "startsWith": "In its <a href=\"https://www.bis.gov.in/wp-content/uploads/2025/01/PM-IS-2993-Part-1-approved.pdf#page=8\">inspection and testing scheme</a>, BIS recommends one day of production of AC motor capacitors of the same rating as a control unit. A manufacturer can submit its own definition and levels of control to BIS in its quality plan and must follow the plan it uses. Your order still needs to say which factory codes form each submitted inspection lot. The Indian control unit doesn't by itself establish the population for your receiving inspection.",
+    "translation": "يوصي BIS في <a href=\"https://www.bis.gov.in/wp-content/uploads/2025/01/PM-IS-2993-Part-1-approved.pdf#page=8\">خطة الفحص والاختبار</a> باعتبار إنتاج يوم واحد من مكثفات محركات التيار المتردد ذات القيم المقننة نفسها وحدةً للرقابة. ويمكن للمصنّع تقديم تعريفه ومستويات الرقابة الخاصة به إلى BIS ضمن خطة الجودة، ويلتزم بالخطة التي يعمل بموجبها. ومع ذلك، يجب أن يحدد طلبك رموز المصنع الداخلة في كل دفعة مقدمة للفحص. فتعريف وحدة الرقابة الهندية لا يحدد تلقائيًا مجتمع العينات لفحص الاستلام لديك.",
+    "sourceSha256": "40df63387a064a4744d2ec0c00f751115ca291275da8abdcf07ef8260d33b103"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our <a href=\"https://www.hanxingcapacitor.com/buying-guide/\">buying guide</a> lists the information we need for model-specific document requests. When you ask us to quote parts and motor capacitor quality testing, tell us which reports and lot identifiers you need for each line and who will release the goods. If your PO uses a controlled quality attachment, send its revision with the request so we're quoting against the same limits your inspector will use.",
+    "translation": "يسرد <a href=\"https://www.hanxingcapacitor.com/buying-guide/\">دليل الشراء</a> البيانات اللازمة لطلب وثائق طراز معين. عند طلب تسعير القطع واختبارات جودة مكثفات المحركات، حدّد التقارير ومعرّفات الدفعات المطلوبة لكل بند والجهة المخولة باعتماد الشحنة. وإذا تضمن أمر الشراء ملحق جودة خاضعًا لإدارة الإصدارات، فأرفق إصداره بالطلب لنستخدم في التسعير الحدود نفسها التي سيعتمدها الفاحص.",
+    "sourceSha256": "ef38f304ee1e9ba34d69760a2219906efe5cd2f7bb3186618f8953ad137e1fba"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Engineering signs the drawing, quality signs the sample results and purchasing checks certificate coverage; most OEM approvals need all three. We set out the paperwork to request for a specific model in our <a href=\"https://www.hanxingcapacitor.com/terms/\">written quotation and order terms</a>, where both sides agree which tests, marking, packing and documents apply.",
+    "translation": "يعتمد فريق الهندسة الرسم، وفريق الجودة نتائج العينة، ويتحقق قسم المشتريات من نطاق تغطية الشهادات؛ وتحتاج معظم اعتمادات OEM إلى الجوانب الثلاثة. تبين <a href=\"https://www.hanxingcapacitor.com/terms/\">شروط عرض السعر والطلب المكتوبة</a> الوثائق المطلوبة لطراز محدد، حيث يتفق الطرفان على الاختبارات والعلامات والتعبئة والمستندات المطبقة.",
+    "sourceSha256": "ac44e0a902dca564d0059d4d02601f0a8fb5869369c0cca30fe2e762c7c811eb"
+  },
+  {
+    "kind": "block",
+    "startsWith": "The connection goes on the quote, not just the rating. If a pump assembly uses one lead length and a motor with a remote control box uses another, they are two lines with two drawings, even at the same µF and VAC. Through <a href=\"https://www.hanxingcapacitor.com/buying-guide/\">our buying guide</a> we review those drawings with the quantities, and you can add sample and packaging requirements in the same request.",
+    "translation": "يشمل عرض السعر تفاصيل التوصيل إلى جانب القيم الكهربائية. إذا استخدمت مجموعة مضخة طول سلك، واستخدم محرك بصندوق تحكم بعيد طولًا آخر، فهما بندان برسمين مستقلين حتى عند تطابق µF وVAC. نراجع هذه الرسومات والكميات وفق <a href=\"https://www.hanxingcapacitor.com/buying-guide/\">دليل الشراء</a>، ويمكن إدراج متطلبات العينات والتعبئة في الطلب نفسه.",
+    "sourceSha256": "d7b5add38990f7d36dfd992d8825b30e6e2f3f9822eab8fd5abf1f116dbab1b6"
+  },
+  {
+    "kind": "block",
+    "startsWith": "As <a href=\"https://www.hanxingcapacitor.com/faq/\">our buyer FAQ</a> states, we quote motor run capacitor lead time by model, quantity, label and packing, with sample preparation and transport dated separately. A line using a part you have already accepted gets its own supply schedule. A new lead exit or insulated connector adds sample preparation and review, so its date belongs to that configuration and quantity, not to the order as a whole.",
+    "translation": "كما توضح <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للمشترين</a>، نحدد مدة توريد مكثفات التشغيل بحسب الطراز والكمية والملصق والتعبئة، مع فصل تجهيز العينة والنقل في مواعيد مستقلة. ويُخصص للقطعة المعتمدة مسبقًا جدول توريد خاص بها. أما تعديل مخرج السلك أو إضافة موصل معزول فيتطلب إعداد عينة ومراجعتها، فيرتبط الموعد بذلك التكوين وكميته، لا بالطلب كله.",
+    "sourceSha256": "7d151bbfa5607a1da7ec1adbdff3461a218771f59c40f3a2cbe30fdb4e6b29e1"
+  },
+  {
+    "kind": "block",
+    "startsWith": "If your organization can qualify an equivalent, a component manufacturer is the right motor capacitor replacement supplier for a candidate quote. Our <a href=\"https://www.hanxingcapacitor.com/products/\">motor capacitor range</a> covers CBB60, CBB61 and CBB65 run series and the CD60 start series. We need the specified rating, circuit position and installed drawing to discuss a particular part. If you get a quote before sign-off, mark the line as a candidate or a sample; the warehouse should not see it as an approved alternate until engineering has released it for the fitted motor.",
+    "translation": "إذا كانت مؤسستك مخولة بتأهيل بديل مكافئ، فيمكن لمصنّع المكونات تقديم عرض لمكثف مرشح للاستبدال. تغطي <a href=\"https://www.hanxingcapacitor.com/products/\">مجموعة مكثفات المحركات</a> لدينا سلاسل التشغيل CBB60 وCBB61 وCBB65 وسلسلة البدء CD60. نحتاج إلى القيم المطلوبة وموضع المكثف في الدائرة ورسم التركيب لمناقشة قطعة محددة. وإذا طُلب السعر قبل الاعتماد، فوسم البند بأنه مرشح أو عينة؛ ولا يُسجل في المستودع كبديل معتمد قبل إجازته هندسيًا للمحرك المركّب.",
+    "sourceSha256": "a41f7488c20a4df816e1a77dd422078dd9295da73a4a7bb8fe0ec4ff1369a601"
+  },
+  {
+    "kind": "block",
+    "startsWith": "You need one purchase specification for each combination you intend to repair. Our <a href=\"https://www.hanxingcapacitor.com/resources/capacitance-voltage-guide/\">replacement ratings guide</a> explains how to compare duty, capacitance, tolerance, voltage, frequency and installed temperature with the original requirement. It isn't the source of approval for a particular machine. The OEM's service information or your engineering specification sets those values; the candidate's datasheet and drawing let you check them.",
+    "translation": "تحتاج إلى مواصفة شراء لكل مجموعة من الجهاز والمحرك تنوي إصلاحها. يشرح <a href=\"https://www.hanxingcapacitor.com/resources/capacitance-voltage-guide/\">دليل القيم المطلوبة للاستبدال</a> مقارنة نمط التشغيل والسعة والتفاوت والجهد والتردد وحرارة موضع التركيب بالمتطلب الأصلي. لكنه لا يمنح اعتمادًا لآلة بعينها. تحدد وثائق صيانة الشركة المصنّعة أو مواصفتك الهندسية تلك القيم، وتتيح ورقة بيانات البديل ورسمه التحقق من مطابقتها.",
+    "sourceSha256": "0e9dfd69d14c98a949effa5a4eefef05e7d6d1149d790c44fd6f4d0425d4777c"
+  },
+  {
+    "kind": "block",
+    "startsWith": "A family datasheet is fine for finding a possible series. To compare two offers, you need the manufacturer's full ordering code and the revision that fixes the dimensions and connections. We list the information to send in our <a href=\"https://www.hanxingcapacitor.com/buying-guide/\">buying guide</a>, including the quantity and destination. Without those fields, one bidder might price a loose can while the other includes the bracket and connections required for the job.",
+    "translation": "تفيد ورقة بيانات السلسلة في حصر الخيارات الأولية. أما مقارنة عرضين فتحتاج إلى رمز الطلب الكامل من المصنّع وإصدار الرسم الذي يحدد الأبعاد والتوصيلات. يسرد <a href=\"https://www.hanxingcapacitor.com/buying-guide/\">دليل الشراء</a> البيانات اللازمة، ومنها الكمية والوجهة. ومن دونها، قد يسعّر مورد مكثفًا منفردًا، بينما يشمل عرض الآخر الحامل والتوصيلات المطلوبة للعمل.",
+    "sourceSha256": "c475bb5bc425562c65d3ee4015d09a92ba898414f23fab07565d541c7c0356f1"
+  },
+  {
+    "kind": "block",
+    "startsWith": "The equipment engineer decides what the change needs beyond the fit check. Capacitance must be measured under the specified conditions; insulation, dielectric withstand or operating tests belong in the plan only where the requirements call for them. In our <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">inspection report guide</a>, we explain how to match a numeric result and its method to a sample or lot ID. A report that only says “pass” gives the next reviewer no way to compare the result with the agreed limit.",
+    "translation": "يحدد مهندس الجهاز ما يلزم للتعديل إلى جانب تجربة التركيب. تُقاس السعة عند الشروط المحددة، وتُدرج اختبارات العزل أو تحمل الجهد أو التشغيل في الخطة عندما تشترطها المتطلبات. يشرح <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">دليل تقارير الفحص</a> ربط النتيجة العددية وطريقتها بمعرّف العينة أو الدفعة. أما تقرير يكتفي بكلمة «ناجح» فلا يتيح للمراجع التالي مقارنة القياس بالحد المتفَق عليه.",
+    "sourceSha256": "308be4ce549e79a8651b25c9af76678b1538b5bf49656fd8192c53c9c887810d"
+  },
+  {
+    "kind": "block",
+    "startsWith": "For your next design review, send the electrical targets, model and quantities through <a href=\"https://www.hanxingcapacitor.com/contact/\">our contact form</a>, then email or WhatsApp the controlled outline and connection drawing with the inquiry reference. If you are starting from an existing part, a full label photo, a terminal-end view and a side view of the mounting save a round of questions. We will tell you whether a released model, a configured variant or a new build fits, and what needs sample approval before production.",
+    "translation": "للمراجعة الهندسية التالية، أرسل المتطلبات الكهربائية والطراز والكميات عبر <a href=\"https://www.hanxingcapacitor.com/contact/\">نموذج الاتصال</a>، ثم أرسل رسم الأبعاد والتوصيلات المعتمد عبر البريد الإلكتروني أو WhatsApp مع رقم الاستفسار. وإذا بدأت من قطعة موجودة، فصورة كاملة للملصق وصورة من جهة الأطراف وأخرى جانبية للتثبيت تختصر المراسلات. سنحدد مدى ملاءمة طراز معتمد للإنتاج أو تكوين معدل أو تصميم جديد، وما يحتاج إلى اعتماد عينة قبل الإنتاج.",
+    "sourceSha256": "876ad53a6d3f7a0d7a33deeab06dbda6add64ae76effb9d79b5dc29622a2cb9f"
+  },
+  {
+    "kind": "block",
+    "startsWith": "For a quote, give us the approved part reference and the quantities by model and artwork through <a href=\"https://www.hanxingcapacitor.com/contact/\">our contact form</a>. Then send the fitted pack drawing or photo by email or WhatsApp with the inquiry reference. If you're quoting a reorder, include the usable balance of any boxes you already own and which revision you expect us to use.",
+    "translation": "لطلب عرض سعر، أرسل مرجع القطعة المعتمدة والكميات موزعة بحسب الطراز وتصميم الطباعة عبر <a href=\"https://www.hanxingcapacitor.com/contact/\">نموذج الاتصال</a>. ثم أرسل رسم العبوة المجرّبة أو صورتها بالبريد الإلكتروني أو WhatsApp مع رقم الاستفسار. ولإعادة الطلب، أدرج الرصيد القابل للاستخدام من العبوات التي تملكها وإصدار التصميم المطلوب.",
+    "sourceSha256": "ff093f20f0ddfda3cb46c5880b6b66e9ca099b7025fa0472d417f7f8c763f7c4"
+  },
+  {
+    "kind": "block",
+    "startsWith": "For a component purchase your equipment team has authorized, your washing machine capacitor supplier needs more than a service part number. Our <a href=\"https://www.hanxingcapacitor.com/resources/washing-machine-motor-capacitor-selection/\">washer capacitor selection guide</a> starts with the washer, fitted motor, circuit position, and ratings. The washer drawing and harness drawing then define what the proposed part has to connect to and how it has to sit. A listing with matching µF and VAC won't settle which connector, bracket, or lead exit to buy.",
+    "translation": "في شراء المكونات المصرح به من فريق هندسة الجهاز، يحتاج مورد مكثفات الغسالات إلى أكثر من رقم قطعة الصيانة. يبدأ <a href=\"https://www.hanxingcapacitor.com/resources/washing-machine-motor-capacitor-selection/\">دليل اختيار مكثف الغسالة</a> بالغسالة والمحرك المركّب وموضع المكثف في الدائرة وقيمه المقننة. ثم يحدد رسما الغسالة وضفيرة الأسلاك التوصيلات المطلوبة وموضع تثبيت البديل. فتطابق µF وVAC وحدهما لا يحدد الموصل أو الحامل أو موضع خروج الأسلاك المناسب للشراء.",
+    "sourceSha256": "caeb1dc64116148baeeac5e1d1b0f0e1e168dbe695b4f68284c31d609f707f7e"
+  },
+  {
+    "kind": "block",
+    "startsWith": "We offer cylindrical CBB60 and rectangular CBB61 run formats in our <a href=\"https://www.hanxingcapacitor.com/applications/appliances-and-small-motors/\">washing machine capacitor range</a>. Those families give you options to review, not a list of drop-in substitutes for an appliance part number. When you <a href=\"https://www.hanxingcapacitor.com/contact/\">send us a capacitor inquiry</a>, you include the approved ratings, the dimensions and mating connector, the quantity for each model, and the destination. We need the same cabinet and harness revision that your fitter will use for the sample.",
+    "translation": "تضم <a href=\"https://www.hanxingcapacitor.com/applications/appliances-and-small-motors/\">مجموعة مكثفات الغسالات</a> أشكال CBB60 الأسطوانية وCBB61 المستطيلة للتشغيل المستمر. تتيح هذه السلاسل خيارات للمراجعة، وليست قائمة بدائل جاهزة لكل رقم قطعة جهاز. عند <a href=\"https://www.hanxingcapacitor.com/contact/\">إرسال استفسار عن مكثف</a>، أرفق القيم المعتمدة والأبعاد والموصل المقابل والكمية لكل طراز ووجهة الشحن. ونحتاج إلى إصدار الحجرة والضفيرة نفسيهما اللذين سيستخدمهما الفني في تجربة العينة.",
+    "sourceSha256": "da7f69e625c9ae35d1c80eeff61775aba3db56cb850f8a031dbb23929abf8666"
+  },
+  {
+    "kind": "block",
+    "startsWith": "For washing machine capacitor sample approval, the panel fit and electrical measurements both need to refer to the same sample ID, part number, and drawing revision. For washing machine capacitor acceptance testing, our <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">inspection report checklist</a> calls for the method, conditions, limits, and actual readings for capacitance, insulation resistance, and dielectric withstand where specified. For the insulation tests, the report should show the test points and whether the supplied plug, wires, and sleeve were fitted. The lab follows its specified isolation, discharge, and safe handling procedures before testing or touching the sample again after an electrical test.",
+    "translation": "لاعتماد عينة مكثف غسالة، يجب ربط تجربة تركيب اللوحة والقياسات الكهربائية بمعرّف العينة ورقم القطعة وإصدار الرسم أنفسها. يحدد <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">دليل تقارير الفحص</a> حقول الطريقة والشروط والحدود والقراءات الفعلية للسعة، ولمقاومة العزل وتحمل الجهد عند اشتراطهما. وفي اختبارات العزل، يبين التقرير نقاط الاختبار وما إذا كان القابس والأسلاك والغلاف العازل الموردة مركبة. ويتبع المختبر إجراءات العزل والفصل والتفريغ والمناولة الآمنة المحددة لديه قبل الاختبار أو لمس العينة مجددًا بعد اختبار كهربائي.",
+    "sourceSha256": "f5e5606100b89782dea75509b408df298f0d774fdf7b69afc0956cbd5cee824e"
+  },
+  {
+    "kind": "block",
+    "startsWith": "The <a href=\"https://api.grundfos.com/literature/Grundfosliterature-6820959.pdf#page=8\">Grundfos SCALA1 service instructions</a> show the kind of detail to look for. Sections 4.8 and 4.12 show a clip-retained capacitor, item 161, wired to the board beneath the six-screw control-box cover, item 164. On the <a href=\"https://api.grundfos.com/literature/Grundfosliterature-6820959.pdf#page=11\">pressure switch and pump cover pages</a>, sections 4.3 and 5.10 cover the pressure-switch cable and connection, and section 5.11 shows outer pump cover 403 seating on a locking tab. The manual separates the 230 V and 115 V pump versions, so a SCALA1 service repair starts from the product number and supply version.",
+    "translation": "توضح <a href=\"https://api.grundfos.com/literature/Grundfosliterature-6820959.pdf#page=8\">تعليمات صيانة Grundfos SCALA1</a> مستوى التفاصيل المطلوب. يعرض القسمان 4.8 و4.12 مكثفًا مثبتًا بمشبك، رقم 161، وموصولًا باللوحة أسفل غطاء صندوق التحكم ذي البراغي الستة، رقم 164. وفي <a href=\"https://api.grundfos.com/literature/Grundfosliterature-6820959.pdf#page=11\">صفحات مفتاح الضغط وغطاء المضخة</a>، يشرح القسمان 4.3 و5.10 كابل مفتاح الضغط وتوصيله، ويبين القسم 5.11 استقرار غطاء المضخة الخارجي 403 على لسان قفل. ويفصل الدليل نسختَي المضخة 230 V و115 V، لذلك تبدأ صيانة SCALA1 من رقم المنتج وإصدار جهد التغذية.",
+    "sourceSha256": "658237a256af31841aa2f63e05c7ae1d6633f8adc5dc274a6853763653b83c48"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our <a href=\"https://www.hanxingcapacitor.com/applications/pumps-and-water-systems/\">water pump application page</a> shows an insulated CBB60 with a threaded base stud and lead wires, and we review the pump and motor references, capacitor rating, installation dimensions and required documents together. A pump with two capacitor positions needs a separately identified mount and connection for each part. Our <a href=\"https://www.hanxingcapacitor.com/resources/cbb60-water-pump-capacitor-selection/\">water pump capacitor selection guide</a> covers the electrical choice, which should be settled before you order the sample.",
+    "translation": "تعرض <a href=\"https://www.hanxingcapacitor.com/applications/pumps-and-water-systems/\">صفحة استخدام المكثفات في مضخات المياه</a> مكثف CBB60 معزولًا بأسلاك توصيل ومسمار تثبيت سفلي ملولب. ونراجع معًا بيانات المضخة والمحرك وقيم المكثف وأبعاد التركيب والوثائق المطلوبة. وإذا احتوت المضخة موضعين للمكثفات، فيحتاج كل منهما إلى تثبيت وتوصيل محددَين بصورة مستقلة. يشرح <a href=\"https://www.hanxingcapacitor.com/resources/cbb60-water-pump-capacitor-selection/\">دليل اختيار مكثف مضخة المياه</a> الاختيار الكهربائي، الذي يُحسم قبل طلب العينة.",
+    "sourceSha256": "c6c1b4dbe8f693aefd6cd963eb8608184dae73fab9005b0f9e7b16c9d37268c3"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Your bench report is where pump capacitor acceptance testing gets recorded: the offered part number, revision and sample ID, then the method, conditions, limit and measured value for each test. Our <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">motor capacitor inspection report guide</a> lists the fields for capacitance and for separately specified insulation resistance and voltage-withstand checks, with the limits set by the model specification and agreed procedure. A withstand test leaves charge on the part, so your procedure should include discharging the capacitor before anyone fits or handles it.",
+    "translation": "تُسجَّل اختبارات قبول مكثف المضخة في تقرير الاختبار: رقم القطعة المعروضة وإصدارها ومعرّف العينة، ثم الطريقة والشروط والحد والنتيجة المقاسة لكل اختبار. يسرد <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">دليل تقارير فحص مكثفات المحركات</a> حقول السعة، واختبارَي مقاومة العزل وتحمل الجهد اللذين يُحددان بصورة مستقلة، وفق حدود مواصفة الطراز والإجراء المتفَق عليه. يترك اختبار تحمل الجهد شحنة في القطعة؛ لذلك يتضمن الإجراء تفريغ المكثف قبل تركيبه أو مناولته.",
+    "sourceSha256": "1eaf3cd66fd55178a7d4ca096b98d37c0fb059b2cd1a54e88203f2dc5ddaed19"
+  },
+  {
+    "kind": "block",
+    "startsWith": "We publish a 5,000-piece total minimum across mixed models in our <a href=\"https://www.hanxingcapacitor.com/faq/\">buyer FAQ</a>, with each model's quantity agreed in the quotation. The written offer names the event that starts production, while sample preparation and transport get their own dates. Under our <a href=\"https://www.hanxingcapacitor.com/terms/\">quotation and order terms</a>, the offer also fixes currency, payment schedule, delivery terms and validity, and your order can show when an open sample change delays only one line.",
+    "translation": "تنشر <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للمشترين</a> حدًا أدنى إجماليًا قدره 5,000 قطعة للطلب المختلط، وتُحدد كمية كل طراز في عرض السعر. يسمي العرض المكتوب الحدث الذي يبدأ منه الإنتاج، مع مواعيد مستقلة لتجهيز العينات والنقل. وبموجب <a href=\"https://www.hanxingcapacitor.com/terms/\">شروط عرض السعر والطلب</a>، يحدد العرض أيضًا العملة وجدول الدفع وشروط التسليم وصلاحيته. ويمكن للطلب بيان متى يؤخر تعديل عينة غير محسوم بندًا واحدًا فقط.",
+    "sourceSha256": "8d522c9782f589851bb74dd552376c47b7088fe4522066763fc0cb008202a7ae"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Your electrical report identifies the exact capacitor, its sample ID, the test date and the methods, limits and measured results your component requires. Our <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">inspection report guide</a> separates capacitance from insulation resistance and voltage withstand when those checks are specified, and your approved test plan sets the conditions and acceptance criteria. The fit result goes on its own sheet, because an electrical pass says nothing about whether the door closes.",
+    "translation": "يحدد التقرير الكهربائي المكثف نفسه ومعرّف العينة وتاريخ الاختبار والطرق والحدود والنتائج المقاسة المطلوبة لهذا المكون. يفصل <a href=\"https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/\">دليل تقارير الفحص</a> السعة عن مقاومة العزل وتحمل الجهد عند اشتراطهما، وتحدد خطة الاختبار المعتمدة الشروط ومعايير القبول. وتُسجل نتيجة التركيب في ورقة مستقلة، لأن نجاح الاختبار الكهربائي لا يثبت إمكان إغلاق باب الحجرة.",
+    "sourceSha256": "071ea9f23f75f33386292cb7319e99914239c23d6d41e8437cbe7e72d2fcc1c8"
+  },
+  {
+    "kind": "block",
+    "startsWith": "An original service item comes through the equipment manufacturer's parts channel, which confirms any supersession and what the orderable kit contains. When we act as your well pump capacitor supplier, you buy bulk components to an approved specification from us, through our <a href=\"https://www.hanxingcapacitor.com/applications/pumps-and-water-systems/\">pump capacitor application page</a>. For a well pump capacitor quotation we need the box and motor references, the selected part specification, the terminal drawing and a quantity for each configuration, so every offer you compare refers to the same stocked part.",
+    "translation": "تُطلب قطعة الصيانة الأصلية عبر قناة قطع مصنّع الجهاز، التي تحدد القطعة البديلة المعتمدة ومحتويات الطقم القابل للطلب. وعندما نورد لك مكثفات مضخات الآبار، فإننا نبيع مكونات بالكميات وفق مواصفة معتمدة عبر <a href=\"https://www.hanxingcapacitor.com/applications/pumps-and-water-systems/\">صفحة مكثفات المضخات</a>. يحتاج عرض السعر إلى بيانات الصندوق والمحرك ومواصفة القطعة المختارة ورسم الأطراف والكمية لكل تكوين، لتكون العروض التي تقارنها للقطعة المخزنة نفسها.",
+    "sourceSha256": "e63d52aa8fe3cedcf692afe5682345bd4d99abb3a7aa90fe56e70a9b065b445a"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our <a href=\"https://www.hanxingcapacitor.com/terms/\">quotation and order terms</a> put the currency, payment schedule, production lead time, delivery basis and validity in the written offer. Our standard minimum is 5,000 pieces in total across mixed models, with per-model quantities confirmed in the offer. Our <a href=\"https://www.hanxingcapacitor.com/faq/\">buyer FAQ</a> dates sample preparation and transport separately from the production period. Your well pump capacitor bulk order should name the approved part revision and show any sample or freight charge you agreed.",
+    "translation": "تحدد <a href=\"https://www.hanxingcapacitor.com/terms/\">شروط عرض السعر والطلب</a> العملة وجدول الدفع ومدة الإنتاج وأساس التسليم والصلاحية في العرض المكتوب. الحد الأدنى المعتاد لدينا 5,000 قطعة إجمالًا، مع إمكان خلط الطرازات وتحديد كمية كل منها في العرض. وتفصل <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للمشترين</a> مواعيد تجهيز العينات والنقل عن مدة الإنتاج. يجب أن يحدد طلب كميات مكثفات مضخات الآبار إصدار القطعة المعتمد وأي رسوم عينات أو شحن متفَق عليها.",
+    "sourceSha256": "40ad30f79efe730701efa870a43f24299cb24b8079f4ef0689f6152c67aa4627"
+  },
+  {
+    "kind": "block",
+    "startsWith": "By this stage the capacitor is already identified for the box and motor; our <a href=\"https://www.hanxingcapacitor.com/resources/well-irrigation-pump-capacitor-control-box/\">well pump control box guide</a> covers how the motor and box references get you there. What your technician needs now is a fit drawing of the populated panel: the case on its backplate or carrier, the clamp, and the relay, terminal strip, partition or wire duct next to it.",
+    "translation": "في هذه المرحلة، يكون المكثف المناسب للصندوق والمحرك محددًا بالفعل؛ ويشرح <a href=\"https://www.hanxingcapacitor.com/resources/well-irrigation-pump-capacitor-control-box/\">دليل صناديق تحكم مضخات الآبار</a> كيفية تحديده من بيانات المحرك والصندوق. ما يحتاجه الفني الآن هو رسم تركيب للوحة مجهزة بمكوناتها: غلاف المكثف على اللوحة الخلفية أو الحامل، ومشبك التثبيت، والمرحل أو شريط الأطراف أو الحاجز أو مجرى الأسلاك المجاور له.",
+    "sourceSha256": "3bbca8bbb03a09812972a2dfd48cbb5672c710599dfffd4c6586139ec9320705"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Protect the case and connections in transit. Agree the unit protection, carton quantities and shipping marks for your order.",
+    "translation": "احمِ الغلاف والتوصيلات أثناء النقل. واتفق على حماية كل وحدة وعدد الوحدات في الكرتون وعلامات الشحن الخاصة بطلبك.",
+    "sourceSha256": "4bd4268450f6842e8f1cb340798cf8db76bb2daf04b5703ed37dbc8f74106401"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Start with the model datasheet and a dimensioned drawing. They should identify the electrical ratings, case, mounting and connections. For a start capacitor, include the duty and time limits. If you need a test report or certificate, request it for that model and your destination market.",
+    "translation": "ابدأ بورقة بيانات الطراز ورسم أبعاده. يحددان القيم الكهربائية والغلاف والتثبيت والتوصيلات. ولمكثف البدء، تُضاف حدود نمط التشغيل والزمن. أما تقرير الاختبار أو الشهادة، فيُطلبان للطراز المحدد وسوق الوجهة المعنية.",
+    "sourceSha256": "56cedd3cb384b879e3034ba0340176e0d178259ab9eaf780fe0665e63d8ee73c"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<a href=\"/applications/hvac-and-refrigeration/#other-run-formats\" data-astro-cid-q7nztot6=\"\">Air-conditioner motors</a>",
+    "translation": "<a href=\"/applications/hvac-and-refrigeration/#other-run-formats\" data-astro-cid-q7nztot6=\"\">محركات المكيفات</a>",
+    "sourceSha256": "60baea5617ab98479b9d2cbe72e3f8b09144e70e53b0788834164c2c936b1136"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Use the equipment maker's parts channel for original service items. If the equipment maker allows an independent component, our <a href=\"https://www.hanxingcapacitor.com/applications/hvac-and-refrigeration/\">HVAC application page</a> gives the capacitor families we review. To prepare an HVAC capacitor quotation for a particular build, we need equipment coverage, ratings, terminal and mounting drawings, quantities by model, and destination. At the published 5,000-piece mixed minimum, the quotation still confirms the quantity allowed for each model.",
+    "translation": "تُطلب قطع الصيانة الأصلية عبر قناة قطع مصنّع الجهاز. وإذا سمح المصنّع بمكوّن مستقل، فتوضح <a href=\"https://www.hanxingcapacitor.com/applications/hvac-and-refrigeration/\">صفحة استخدام المكثفات في التكييف</a> السلاسل التي نراجعها. لإعداد عرض سعر لتكوين محدد، نحتاج إلى الأجهزة التي يغطيها والقيم المقننة ورسومات الأطراف والتثبيت والكميات لكل طراز والوجهة. ورغم الحد الأدنى الإجمالي المنشور البالغ 5,000 قطعة للطلب المختلط، تظل الكمية المقبولة لكل طراز محددة في عرض السعر.",
+    "sourceSha256": "df83577d42092f7b510263d1f25f27b747d95dfd6030420256d6997a5c52bd9a"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The right connection is the one that mates with your existing harness and leaves room for the wire route. We offer CBB60 in lead-wire and quick-connect versions, with the termination defined on the model drawing. A CBB60 capacitor with wire leads suits an enclosure where the connector or terminal block sits away from the capacitor and the cable has room to turn. A CBB60 capacitor with spade terminals puts the mating hardware at the case end and needs room along each blade's insertion direction.",
+    "translation": "التوصيل المناسب هو ما يطابق ضفيرة الجهاز الحالية ويترك مساحة لمسار الأسلاك. نوفر CBB60 بنسخ سلكية وأخرى سريعة التوصيل، مع تحديد تجهيز النهايات في رسم الطراز. تناسب أسلاك CBB60 الحجرة التي تبعد فيها نقطة التوصيل أو كتلة الأطراف عن المكثف، مع وجود مساحة لانحناء الكابل. أما CBB60 ذو الأطراف المسطحة، فيضع الموصل عند نهاية الغلاف ويتطلب مساحة في اتجاه إدخال كل لسان.",
+    "sourceSha256": "86bd69c7d4dc1ebdf1018ffeb4d10edaf2417f7341e92f447b384e98d00b11c9"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Your connector also has to pass through every opening on its route. A grommet sized for the wire is often smaller than the plug, so your drawing needs the real route and an assembly order that works with the chosen termination. The fitter needs to know which clip stays fixed while the connector moves, and which parts the service procedure lets them remove. A drawing that shows only the case and the lead length leaves that step to guesswork on the line.",
+    "translation": "يجب أن يمر الموصل عبر كل فتحة على مساره. وغالبًا ما تكون جلبة حماية السلك أصغر من القابس؛ لذلك يبين الرسم المسار الفعلي وتسلسل التجميع المناسب لتجهيز النهايات المختار. يحتاج الفني إلى معرفة المشبك الذي يبقى ثابتًا عند تحريك الموصل، والقطع التي تسمح إجراءات الصيانة بنزعها. أما الرسم الذي يقتصر على الغلاف وطول السلك، فيترك هذه الخطوة للاجتهاد على خط الإنتاج.",
+    "sourceSha256": "75b84535b012bbfc00642b2d3b5027c7d524e3c87aaf49b75cbd347c8f8bb48e"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Yes, and we review both through our <a href=\"https://www.hanxingcapacitor.com/oem/\">OEM drawing and artwork process</a>. The wire length goes on the connection drawing with its endpoints, tolerance, wire construction and finished termination. Your brand artwork gets its own approval. One sample can carry both revisions, so you sign off the fit and the marking that identifies the part together.",
+    "translation": "نعم، نراجع كليهما ضمن <a href=\"https://www.hanxingcapacitor.com/oem/\">إجراءات رسومات وتصميم طباعة OEM</a>. يُحدد طول السلك في رسم التوصيل مع نقطتَي القياس والتفاوت وبنية السلك وتجهيز نهايته. ويُعتمد تصميم علامتك التجارية بصورة مستقلة. ويمكن أن تحمل عينة واحدة الإصدارين، لتُعتمد ملاءمة التركيب والبيانات التي تعرّف القطعة معًا.",
+    "sourceSha256": "e0588e19c1c7f1e1aa44d0cbad9ab6acd5f7df8ba9eb3ff7dc417d65fa499b26"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Agree how the order will ship if the two lines become ready on different dates. A standard single-run build may be released while the custom dual-run sample is still with the equipment team. The supplier can show when each line is available, what starts its production schedule and who pays for dispatching a line separately. Compare the cost of waiting for a consolidated load with the cost of split dispatch against the launch or service deadline. Keep the approval status with each drawing, label and sample so the factory can see which build has been cleared to start. <a class=\"guide-citation\" href=\"/buying-guide/\">HAN XING buying and shipping guide</a>",
+    "translation": "اتفق على طريقة الشحن إذا اكتمل البندان في موعدين مختلفين. فقد تصبح النسخة القياسية أحادية السعة جاهزة، بينما تظل عينة النسخة المخصصة مزدوجة السعة قيد المراجعة لدى فريق الجهاز. يبين المورد موعد توفر كل بند وشرط بدء إنتاجه ومن يتحمل شحنه منفصلًا. قارن تكلفة انتظار شحنة موحدة بتكلفة الشحن المجزأ، في ضوء موعد الإطلاق أو الصيانة المطلوب. وتُحفظ حالة الاعتماد مع كل رسم وملصق وعينة، ليعرف المصنع التكوين المسموح ببدء إنتاجه. <a class=\"guide-citation\" href=\"/buying-guide/\">دليل HAN XING للشراء والشحن</a>",
+    "sourceSha256": "e3be6ded86843d8f8afaacecaa32e870b7d88b9229f44b9506726c6516bb61b2"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The nominal value can stay at 500 µF while the CD60 capacitor tolerance changes the production window a lot. Multiply 500 by one minus and one plus the tolerance and you get the bounds below, using the photographed ±5% as the reference. The same arithmetic lets you read a datasheet against an equipment parts list that states the permitted range directly.",
+    "translation": "قد تبقى السعة الاسمية 500 µF، بينما يغيّر تفاوت مكثف CD60 نطاق القبول بدرجة كبيرة. اضرب 500 في واحد ناقص التفاوت، ثم في واحد زائد التفاوت، لحساب الحدين المبينين أدناه، باستخدام ±5% الظاهرة على العينة مرجعًا. وتتيح العملية نفسها مقارنة ورقة البيانات بقائمة قطع الجهاز إذا حددت النطاق المقبول مباشرة.",
+    "sourceSha256": "b418320f3d1d5627db23e1443ca9ea821a1c590c7e5fc1ab40b7c8e8578be6ad"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "If the quoted datasheet and the sample label give different CD60 tolerance and temperature figures for one part number, get a written clarification before you approve anything. Purchasing holds the approval until we identify the applicable revision and send a sample and label that match it. The equipment engineer then compares those limits with the actual temperature around the installed capacitor, and the warehouse follows the model's own storage conditions where they apply.",
+    "translation": "إذا اختلف تفاوت CD60 أو نطاق حرارته بين ورقة البيانات المعروضة وملصق العينة لرقم قطعة واحد، فاطلب توضيحًا مكتوبًا قبل الاعتماد. يعلّق قسم المشتريات الموافقة إلى أن نحدد الإصدار المعني ونرسل عينة وملصقًا مطابقين له. ثم يقارن مهندس الجهاز الحدود بحرارة المحيط الفعلية عند المكثف المركّب، ويتبع المستودع شروط التخزين الخاصة بالطراز عند انطباقها.",
+    "sourceSha256": "aab63a6994fa1c92ef2c5230a53266abfa391727ca4296b94fac8e402fa512d8"
+  },
+  {
+    "kind": "block",
+    "startsWith": "For a separately specified AC motor-run capacitor, we supply CBB61 candidates with wire leads or blade terminals through our <a href=\"https://www.hanxingcapacitor.com/applications/fans-and-ventilation/\">fan and blower capacitor page</a>. For a ceiling fan capacitor quotation, we need the fan and motor models, the approved electrical specification and the termination drawing, and you should get back the orderable part number, the revision-controlled datasheet and drawing, the manufacturing site for the quoted model and the fitted-sample plan. It matters whether the quote includes the connector half attached to the capacitor or only terminated leads, because the two prices are not comparable. Our <a href=\"https://www.hanxingcapacitor.com/contact/\">capacitor inquiry form</a> takes the same details.",
+    "translation": "عند شراء مكثف تشغيل لمحرك تيار متردد كمكوّن مستقل، نوفر خيارات CBB61 بأسلاك أو أطراف مسطحة عبر <a href=\"https://www.hanxingcapacitor.com/applications/fans-and-ventilation/\">صفحة مكثفات المراوح والنافخات</a>. يحتاج عرض سعر مكثف مروحة السقف إلى طرازَي المروحة والمحرك والمواصفة الكهربائية المعتمدة ورسم تجهيز التوصيل. ويجب أن يتضمن رد المورد رقم القطعة القابل للطلب وورقة البيانات والرسم بإصدارهما المحدد، وموقع تصنيع الطراز المعروض وخطة تجربة العينة داخل الجهاز. بيّن ما إذا كان السعر يشمل نصف الموصل المتصل بالمكثف أو نهايات الأسلاك المجهزة وحدها، فالسعران لا يمثلان التوريد نفسه. ويستقبل <a href=\"https://www.hanxingcapacitor.com/contact/\">نموذج الاستفسار عن المكثفات</a> البيانات نفسها.",
+    "sourceSha256": "f498d495e3dbb60fc8f2eddbd8fa1d0e74970fb929d08756824dd4fc9ccd277b"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Any ceiling fan capacitor wire length on your drawing needs two end points and a tolerance. Under our <a href=\"https://www.hanxingcapacitor.com/oem/\">OEM sample process</a>, we review the requested lead count, exit direction, finished length and terminal or connector. Your drawing can measure from a defined case exit to the finished connector mating face, with the route around the fixed clips marked, which also gives quality a way to inspect the lead after termination.",
+    "translation": "يحتاج طول سلك مكثف مروحة السقف في الرسم إلى نقطتَي قياس وتفاوت محدد. نراجع ضمن <a href=\"https://www.hanxingcapacitor.com/oem/\">إجراءات عينات OEM</a> عدد الأسلاك وموضع خروجها وطولها النهائي والطرف أو الموصل المطلوب. ويمكن تحديد الطول من موضع واضح عند مخرج الغلاف إلى وجه توصيل الموصل النهائي، مع إظهار المسار حول المشابك الثابتة؛ وبذلك يستطيع فريق الجودة فحص الطول بعد تجهيز النهاية.",
+    "sourceSha256": "44ad2bb886f16d4492a7d116b687beaac5e31cdd8122fd51ef410d97892fb604"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "For a ceiling fan capacitor tolerance test, the label tolerance gives you the basic acceptance range. The middle P018 blade-terminal sample is marked 5 µF ±5%, which works out to 4.75–5.25 µF. The agreed test method and decision rule still apply to that calculation, and a multi-section build gets agreed test points, limits and readings for each specified section.",
+    "translation": "في اختبار تفاوت مكثف مروحة السقف، يحدد التفاوت المطبوع نطاق القبول الأساسي. تحمل العينة الوسطى P018 ذات الأطراف المسطحة 5 µF ±5%، أي نطاق 4.75–5.25 µF. وتظل طريقة الاختبار وقاعدة اتخاذ القرار المتفَق عليهما مطبقتين على الحساب. وللنسخة متعددة الأقسام، تُحدد نقاط الاختبار والحدود والقراءات لكل قسم مطلوب بصورة مستقلة.",
+    "sourceSha256": "5aa01ea728a2eb57d1bb44b7ad0354b09c4891c7e58a58846808538d7b997ead"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "After any energized test, whether a bench withstand check or the fan's operating test, the capacitor is discharged and confirmed at zero volts before anyone handles the sample or reopens the housing. With the production cup and the light kit fitted, the equipment team then runs the specified switch positions in its approved operating test. If a lead brushes the switch or a screw boss during closure, hold that assembly for a routing or termination change and repeat the joining and closing checks before sign-off.",
+    "translation": "بعد أي اختبار تحت الجهد، سواء اختبار تحمل على طاولة الاختبار أو اختبار تشغيل المروحة، يُفرَّغ المكثف ويُتحقق من وصول جهده إلى الصفر قبل مناولة العينة أو إعادة فتح الحجرة. ومع تركيب حجرة الإنتاج ومجموعة الإضاءة الفعلية، يختبر فريق الجهاز أوضاع المفتاح المحددة وفق إجراء التشغيل المعتمد. وإذا لامس سلك المفتاح أو قاعدة برغي أثناء الإغلاق، تُعلَّق الموافقة على التجميع ويُعدل المسار أو تجهيز النهاية، ثم تُعاد مراجعة التوصيل والإغلاق قبل الاعتماد.",
+    "sourceSha256": "383253d342bb792f7b1c92647797c85ca8d3f194ee3c4f3ebb0a4cb003da9df0"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Yes, we review the proposed finished length, exit direction and termination against the selected model and connection drawing. Your drawing names the points used for measurement and shows the sleeve, clip positions and mating part. The resulting sample has to follow the route through the installed blower and suit the specified access position, and the drawing and sample revision go on the order.",
+    "translation": "نعم، نراجع الطول النهائي المقترح واتجاه الخروج وتجهيز النهاية وفق الطراز المختار ورسم التوصيل. يحدد الرسم نقطتَي قياس الطول والغلاف العازل ومواضع المشابك والموصل المقابل. ويجب أن تتبع العينة مسارها داخل النافخة المركبة وتناسب وضع الوصول المحدد. يُدرج إصدار الرسم والعينة في الطلب.",
+    "sourceSha256": "7070279a4e7306439642173ba5410619db3804aeaee450034a7d11ea130177c9"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Diameter is where most of your fit problems start. In the hypothetical check in our replacement guide, a holder accepts a 54 mm maximum body diameter, and the offer gives 53 mm nominal with a ±2 mm tolerance. A part at the top of that tolerance measures 55 mm, 1 mm too big for the holder, so the drawing has to state a permitted maximum diameter, not only a nominal one. Across the series our CD60 cases run from about 34 × 60 mm to 63 × 110 mm, and only the model drawing gives the real envelope.",
+    "translation": "تبدأ معظم مشكلات الملاءمة من القطر. ففي المثال الافتراضي في دليل الاستبدال، يقبل الحامل جسمًا بقطر أقصى 54 mm، بينما يحدد العرض قطرًا اسميًا 53 mm بتفاوت ±2 mm. تبلغ القطعة عند الحد الأعلى 55 mm، أي أكبر من الحامل بمقدار 1 mm. لذلك يجب أن يحدد الرسم أقصى قطر مسموح، إلى جانب القطر الاسمي. تتراوح أغلفة CD60 في السلسلة تقريبًا من 34 × 60 mm إلى 63 × 110 mm، ويحدد رسم الطراز وحده الأبعاد الخارجية الفعلية.",
+    "sourceSha256": "fe94ea77836697c463819c2f4ae3a90166dbdd1bff00b07a23a78262b5438935"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Spare stock starts with the model's own instructions on motor start capacitor storage conditions. Before accepting spare motor start capacitors, get the exact model's storage temperature, humidity, packing and handling requirements, shelf-life basis and reinspection instructions, as our <a href=\"https://www.hanxingcapacitor.com/resources/cd60-capacitor-replacement-specifications/\">CD60 replacement and storage guide</a> recommends. Include the date any storage period counts from and what triggers a review, and keep those instructions with the lot whenever it moves between stores.",
+    "translation": "تبدأ إدارة المخزون الاحتياطي بتعليمات تخزين مكثف البدء الخاصة بالطراز. قبل الاستلام، احصل على حدود الحرارة والرطوبة ومتطلبات التعبئة والمناولة وأساس مدة التخزين وتعليمات إعادة الفحص للطراز نفسه، كما يوضح <a href=\"https://www.hanxingcapacitor.com/resources/cd60-capacitor-replacement-specifications/\">دليل استبدال CD60 وتخزينه</a>. حدّد التاريخ الذي تبدأ منه مدة التخزين والحالات التي تستدعي المراجعة، واحتفظ بالتعليمات مع الدفعة عند انتقالها بين المستودعات.",
+    "sourceSha256": "1fca9172ef3cfc508214e6fd7eed4191db6ac0eb20367d91583047b84dbbc8c7"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The warehouse therefore holds 240 pieces but only 120 that can be issued. A service order for 96 pieces comes from lot A, leaving 24 available and 120 held. The stock system shows 144 pieces physically in stores, which includes the held lot. Lot B returns to available stock only after the authorized reviewer checks the manufacturer's instructions and accepts the disposition and any specified reinspection results.",
+    "translation": "يحتوي المستودع إذن على 240 قطعة، لكن المتاح للصرف منها 120 فقط. يُنفَّذ طلب صيانة من 96 قطعة من الدفعة A، فيتبقى 24 قطعة متاحة و120 قطعة محجوزة. ويظهر نظام المخزون وجود 144 قطعة فعليًا في المستودع، منها الدفعة المحجوزة. ولا تعود الدفعة B إلى المخزون المتاح إلا بعد مراجعة المخول بتعليمات المصنّع واعتماده قرار التعامل معها ونتائج أي إعادة فحص مطلوبة.",
+    "sourceSha256": "c3d310243a3483bb40a7603393636e3e86f08ea00e111dc3fd10fe3258179451"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Identify the site, tooling, materials, process and run or lot that made the first production sample. In a termination change, the actual wire, terminal, crimp tooling and inspection method matter. Record any hand correction or sorting carried out during the run, since production quality needs a representative starting point for repeat checks.",
+    "translation": "حدّد موقع الإنتاج والقوالب والأدوات والمواد والعملية ودورة الإنتاج أو الدفعة التي خرجت منها أول عينة إنتاج. وعند تعديل تجهيز التوصيل، تُحدد الأسلاك والأطراف وأدوات الكبس وطريقة الفحص الفعلية. سجّل أي تصحيح يدوي أو فرز أثناء التشغيل، ليعتمد فريق جودة الإنتاج على عينة ممثلة عند تكرار الفحص.",
+    "sourceSha256": "13f10ef2a3f9a7ea1d66e1e49bf2ced90303d5ce3901b143a03a4ea3de2cb7af"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Does buying a higher life class extend the warranty?",
+    "translation": "هل تمدد فئة العمر التصميمي الأعلى مدة الضمان؟",
+    "sourceSha256": "296dc961288a718e3ea12c2701042f4f062e3b299e1b37ead31ec022981cb03e"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "If the report gives only a percentage change, see what the lab used as its baseline. A change from the first reading on each specimen and a deviation from the marked nominal value describe different things. Keep the initial reading, final reading and reference for the limit together so your reviewer doesn't compare a drift result with a delivery tolerance.",
+    "translation": "إذا ذكر التقرير نسبة التغير فقط، فحدّد المرجع الذي استخدمه المختبر. فالتغير عن القراءة الأولى لكل عينة يختلف عن الانحراف عن السعة الاسمية المطبوعة. احتفظ بالقراءتين الأولى والأخيرة ومرجع حد القبول معًا، حتى لا تُقارن نتيجة تغير السعة بتفاوت القبول عند التوريد.",
+    "sourceSha256": "b60fa6161da5ec6c9cb314d95226aaff15268f6e13ad5d29c28171805847c596"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "No. The 30,000 hours in a Class A motor capacitor rating describe probable operating life at its rated conditions. The endurance method sets the bench duration and stresses. To accept the qualification, check the tested model or covered construction, method, completed duration, limits and actual results, and link that report to the life row on the purchase specification.",
+    "translation": "لا. تعبر قيمة 30,000 ساعة في تصنيف مكثف المحرك من الفئة A عن عمر التشغيل المحتمل عند شروطه المقننة. أما زمن اختبار التحمل والإجهادات المطبقة، فتحددها طريقة الاختبار. وللقبول، راجع الطراز المختبر أو التركيب الذي يغطيه التقرير، والطريقة والمدة المنفذة والحدود والنتائج الفعلية، ثم اربط التقرير ببند العمر التصميمي في مواصفة الشراء.",
+    "sourceSha256": "baf4b9524a119b01369cb899cd7c59b20616256eb4c310e9e67bdbd064d2f5dd"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A gross rate counts failures too. If the plant measures output as parts tested, multiply by the first-pass yield to get good pieces. Some shops already report accepted parts per hour, and that figure is used as is; applying the yield a second time understates the plant. Setup, tool changes, maintenance and other customers' orders all eat into the available hours, so the schedule should say what it has already deducted.",
+    "translation": "يشمل معدل الإنتاج الإجمالي القطع الراسبة أيضًا. إذا كان المصنع يحسب المخرجات بعدد القطع المختبرة، فاضربه في نسبة النجاح من أول اختبار لحساب القطع المقبولة. أما بعض المصانع فتبلغ أصلًا عن عدد القطع المقبولة في الساعة؛ ويُستخدم هذا الرقم مباشرة، لأن ضربه في نسبة النجاح مرة أخرى يقلل القدرة الإنتاجية المحسوبة. وتستهلك أعمال التجهيز وتبديل الأدوات والصيانة وطلبات العملاء الآخرين جزءًا من الساعات المتاحة، لذلك يوضح الجدول ما خُصم منها بالفعل.",
+    "sourceSha256": "065d91842e7406d4541854e30a8e0680f7fbc1a98c2c3199224e02b40b54092c"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The work order comes first. You need to know whether a result belongs to your model, a reference sample or another family that happens to be on the station. A green light on an unidentified part proves nothing about your order. Once the demonstration is tied to your part number, you can ask for the same results on the first shipment.",
+    "translation": "ابدأ بأمر العمل. يجب تحديد ما إذا كانت النتيجة تخص طرازك أو عينة مرجعية أو سلسلة أخرى موجودة على منصة الاختبار. فالضوء الأخضر لقطعة مجهولة لا يثبت شيئًا عن طلبك. وبعد ربط الاختبار المعروض برقم قطعتك، يمكنك طلب النتائج نفسها لأول شحنة.",
+    "sourceSha256": "7aadeda995b88694f9b4961663c73466ca2067b24893f555700326f0a33b3f96"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "On a motor capacitor with quick connect terminals, the blade has to fit within the receptacle's width and thickness limits and reach the point where the retention feature engages. Measuring the old tab helps you identify the family. It won't show what thickness produces a sound connection across a new lot, and a tight first fit doesn't prove that the detent has engaged. That is why you need the manufacturer's drawing or specified mating part as well as the bench fit.",
+    "translation": "في مكثف المحرك ذي الأطراف سريعة التوصيل، يجب أن تناسب أبعاد اللسان حدود عرض الموصل المقابل وسماكته، وأن يصل إلى موضع تعشيق وسيلة الاحتجاز. يساعد قياس اللسان القديم على تحديد السلسلة، لكنه لا يحدد السماكة التي تضمن توصيلًا موثوقًا عبر دفعة جديدة. كما أن إحكام أول تركيب لا يثبت تعشيق القفل. لذلك تُراجع رسومات المصنّع أو مرجع الموصل المقابل المحدد إلى جانب تجربة التركيب على طاولة الاختبار.",
+    "sourceSha256": "524bcb3a68d88ba6d9803629cabb758c43e4cd6881f456cd5040d9e8d11e13eb"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Figure 19 in the <a href=\"https://s7d2.scene7.com/is/content/AlliedAirEnterprises/RESI_AIRCONDITIONERS_7AC14F_INSTALLATIONMANUAL.pdf\">Allied Air 7AC14F installation manual</a> identifies C12 as the dual capacitor and shows F, C and H on its single-phase wiring diagram for the 41 and 47 models. That sheet also requires replacement wires of like size, rating, insulation thickness and termination. Those requirements go with that equipment. Three conductors can bring out three nodes for two sections, but don't assume that topology from a three-wire count on a different motor; motor capacitor wire count vs capacitance sections is a drawing question, not a counting one. More than one lead might go to the same node, or a housing might have empty cavities.",
+    "translation": "يحدد الشكل 19 في <a href=\"https://s7d2.scene7.com/is/content/AlliedAirEnterprises/RESI_AIRCONDITIONERS_7AC14F_INSTALLATIONMANUAL.pdf\">دليل تركيب Allied Air 7AC14F</a> الرمز C12 للمكثف المزدوج، ويبين F وC وH في مخطط التوصيل أحادي الطور للطرازين 41 و47. ويشترط الدليل أيضًا أسلاك استبدال مماثلة في المقاس والقيم المقننة وسماكة العزل وتجهيز النهايات. هذه المتطلبات تخص ذلك الجهاز. قد توصل ثلاثة أسلاك ثلاث عقد كهربائية لقسمَي سعة، لكن لا يُفترض الترتيب نفسه لمجرد وجود ثلاثة أسلاك في محرك آخر؛ فالعلاقة بين عدد الأسلاك وأقسام السعة تُحسم من الرسم. وقد يتصل أكثر من سلك بالعقدة نفسها، أو يحتوي غلاف الموصل تجاويف فارغة.",
+    "sourceSha256": "133c871f65cf4eed9f76bd61f71918a5c310ff60c4c5206e6d8b83fb68a06be0"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A bench sample with a temporary termination can still approve the geometry or label you reviewed, as long as its report says which features represent the production part and which don't. If the trial is meant to prove a preinstalled plug or finished lead exit, the sample must have that connection and a traceable revision. Sign the fit trial as complete and list the sample you still need before production; an open item left off the note tends to get forgotten.",
+    "translation": "يمكن لعينة على طاولة الاختبار بتوصيلات مؤقتة أن تدعم اعتماد الأبعاد أو الملصق اللذين جرت مراجعتهما، بشرط أن يوضح تقريرها ما يمثّل قطعة الإنتاج وما لا يمثلها. أما اختبار قابس مركّب مسبقًا أو مخرج أسلاك نهائي، فيتطلب وجود التوصيلة نفسها وإصدارًا قابلًا للتتبع على العينة. وثّق اكتمال تجربة التركيب، وحدد العينة الإضافية التي لا تزال مطلوبة قبل الإنتاج؛ فقد يُغفل بند غير محسوم إذا لم يُسجل.",
+    "sourceSha256": "d37104e946bdf70167ee661859c08c7f14749fef1d5de0128357f0fa43db0873"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Case choice",
+    "translation": "اختيار الغلاف",
+    "sourceSha256": "31bbbf554e4713784933c5bf5f9b1152b48e367996f98c5c2fb4dbd51eecf10f"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Review a branded part made by the intended print method. The curve, finish and seams of the real housing can change contrast or hide a line that looked clear on screen. Read the ratings and marks on the part and its unit box and record the sample and artwork revision. If the proof is digital or temporary, keep the affected print characteristics open until the first physical production pieces are reviewed.",
+    "translation": "راجع قطعة تحمل العلامة التجارية ومطبوعة بالطريقة المقرر استخدامها. فقد يغيّر انحناء الغلاف الفعلي وتشطيبه وفواصله تباين النص أو يحجب سطرًا بدا واضحًا على الشاشة. اقرأ القيم والعلامات على القطعة وعلبتها، وسجّل مرجع العينة وإصدار تصميم الطباعة. وإذا كانت نسخة الاعتماد رقمية أو مؤقتة، فلا تُغلق مراجعة خصائص الطباعة المتأثرة قبل فحص أول قطع إنتاج فعلية.",
+    "sourceSha256": "fa410f8de410292452e5750b150c8b4e3c6bca4cfad6404f02a9bf1b8221c04c"
+  },
+  {
+    "kind": "block",
+    "startsWith": "At HAN XING, we work as a custom motor capacitor manufacturer and make <a href=\"https://www.hanxingcapacitor.com/products/\">CBB60 and CBB61 run capacitors, CBB65 single- and dual-run capacitors, and CD60 start capacitors</a>. In <a href=\"https://www.hanxingcapacitor.com/oem/\">our OEM program</a>, we review the ratings, case, mounting and connections of the model on offer and tell you which features come from an existing design. Whatever is left over is the part your engineers need a feasibility decision on.",
+    "translation": "نصنّع في HAN XING مكثفات محركات حسب مواصفات العميل، ومنها <a href=\"https://www.hanxingcapacitor.com/products/\">CBB60 وCBB61 للتشغيل المستمر، وCBB65 أحادي السعة ومزدوجها للتشغيل، وCD60 لبدء التشغيل</a>. ضمن <a href=\"https://www.hanxingcapacitor.com/oem/\">برنامج التصنيع حسب الطلب OEM</a>، نراجع قيم الطراز المعروض وغلافه وتثبيته وتوصيلاته، ونحدد الخصائص المستمدة من تصميم قائم. أما التعديلات الأخرى فتحتاج إلى قرار جدوى هندسي لدى فريقك.",
+    "sourceSha256": "a82584d99e1edc2c6ed2a914f90c42fddfa3e74212586be72931838da6786163"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Your fan circuit has its own allowed capacitance range. If it needs a motor capacitor custom tolerance tighter than ±5%, say so and say why; we then check whether the rating, case and production test can hold that limit. Our reply ties the limit to one construction and to the inspection setup used on production parts. Without that link, the first lot is measured on a different bench from the one you approved.",
+    "translation": "لدائرة المروحة نطاق سعة مسموح خاص بها. إذا تطلب التصميم تفاوتًا أضيق من ±5%، فحدّد الحد وسبب الحاجة إليه؛ ثم نراجع إمكان تحقيقه للقيمة والغلاف واختبارات الإنتاج المطلوبة. يربط ردنا الحد بتركيب محدد وإعدادات الفحص المستخدمة لقطع الإنتاج، حتى لا تُقاس أول دفعة بطريقة تختلف عن الطريقة التي اعتُمدت.",
+    "sourceSha256": "cf3c6c6e207e974148365f6817303c6970354ae8f25b909c7fdbba79c87181a9"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Use the bracket seat as the reference. Your equipment drawing locates it and shows the closed lid, ribs and adjacent terminals that limit the space. The capacitor outline then dimensions the housing, fixing and connections from that same seat, so both drawings measure the fitted clearance from one place.",
+    "translation": "استخدم سطح ارتكاز الحامل مرجعًا للقياس. يحدد رسم الجهاز موضعه والغطاء المغلق والأضلاع والأطراف المجاورة التي تقيد الحيز. ثم يبيّن رسم المكثف أبعاد الغلاف والمثبتات والتوصيلات انطلاقًا من السطح نفسه، ليُقاس الخلوص بعد التركيب من مرجع واحد في الرسمين.",
+    "sourceSha256": "906de01e2c3d445999f360ad92bab6fd8a145297f54d61ffc3fedb00e149a91b"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Between the two reference points named on the drawing. Exit face to wire tip and exit face to the connector's mating face are different dimensions; mix them up and the lead comes out short by the length of the connector. Define the exit direction, routing, termination and tolerance on the same drawing, so the sample measurement compares directly with the installed harness.",
+    "translation": "يُقاس الطول بين النقطتين المحددتين في الرسم. فالمسافة من سطح الخروج إلى طرف السلك تختلف عن المسافة من سطح الخروج إلى وجه توصيل الموصل؛ والخلط بينهما يجعل السلك أقصر بمقدار طول الموصل. حدد اتجاه الخروج والمسار وتجهيز النهاية والتفاوت في الرسم نفسه، ليمكن مقارنة قياس العينة مباشرة بالضفيرة المركبة.",
+    "sourceSha256": "aac23a5a6dae05bade1134ddb13e519e613ce62ff89716a7b4c904b11723adf8"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A box that closes on the bench isn't necessarily ready for dispatch. If the end flap rests on a blade, any load on that wall goes straight into the terminal. With the actual fixing parts in place, your reviewer should be able to close the box without pushing on the connections and remove the capacitor without pulling it out by a wire. For motor capacitor terminal protective packaging, an insert that grips the body is a better choice than filling space against the terminal end.",
+    "translation": "إمكان إغلاق العبوة على طاولة العمل لا يعني جاهزيتها للشحن. إذا استند لسان إغلاق العلبة إلى طرف التوصيل، انتقل أي حمل على ذلك الجدار إلى الطرف مباشرة. ومع وجود مثبتات القطعة الفعلية، يجب أن يمكن إغلاق العلبة دون الضغط على التوصيلات، وإخراج المكثف دون سحبه من السلك. ولحماية أطراف المكثف، تُفضل حشوة تمسك الجسم على حشو الفراغ بالضغط على جهة الأطراف.",
+    "sourceSha256": "c3b5f368d0aac48b47e6818d7358d254511b54cdfe25667ce6aa5cdef46c5530"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "If you have only the original service number, have the outlet confirm the serial-specific part first. For a separate capacitor the maker permits, we'll check the rating and fitted drawing against the candidate you plan to order.",
+    "translation": "إذا لم يتوفر سوى رقم قطعة الصيانة الأصلي، فاطلب من موزع القطع تحديد القطعة المطابقة للرقم التسلسلي أولًا. وإذا سمح المصنّع بشراء مكثف منفصل، فنراجع قيمه ورسم تركيبه وفق البديل المرشح للطلب.",
+    "sourceSha256": "02de05fc9aba40bd0afb84b4e5dcc88576038d0a1e92ce798cfb64e9d966e54d"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Use the appliance maker's parts channel for the exact service item or source the specified component from a capacitor supplier if your equipment team allows it. We review cylindrical CBB60 and rectangular CBB61 run options against your appliance and motor references, ratings, mounting and harness drawings, and quantity by model. The quote should identify the part and revision, what's included, and which reports and samples you can review.",
+    "translation": "تُطلب قطعة الصيانة المحددة عبر قناة قطع مصنّع الجهاز، أو يُشترى المكوّن المحدد من مورد مكثفات إذا سمح فريق هندسة الجهاز بذلك. نراجع خيارات التشغيل CBB60 الأسطوانية وCBB61 المستطيلة وفق بيانات الجهاز والمحرك والقيم المقننة ورسومات التثبيت والضفيرة والكمية لكل طراز. ويحدد العرض القطعة وإصدارها ومحتويات التوريد والتقارير والعينات المتاحة للمراجعة.",
+    "sourceSha256": "098fc0312e57ac072586e3c05aa539052ca8ab2a3d29dd9abd672c20a2c735a2"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "That gives your assembly engineer three things to check on any similarly packaged pump. The capacitor stays in its own mount, its leads leave room for the pressure-control wiring, and both covers seat as designed. Where your assembly has a gasket or cable seal, the drawing should also show the sealing surface and the parts that locate it. A bench test with one cover off leaves all of that undecided.",
+    "translation": "يحدد ذلك ثلاث نقاط لمراجعة تركيب مضخة ذات تصميم مشابه: بقاء المكثف في حامله، وترك أسلاكه مساحة لأسلاك التحكم في الضغط، واستقرار الغطاءين كما يقتضي التصميم. وعند وجود حشية أو مانع تسرب للكابل، يبين الرسم أيضًا سطح الإحكام والقطع التي تثبته. ولا يحسم اختبار على طاولة العمل مع نزع أحد الغطاءين هذه المتطلبات.",
+    "sourceSha256": "66657edebacc461719cd505e6b82cceffd6e225af76fabef82451a023136b579"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Behind the bracket it does not. The casting is only 12 mm from the same seating face, and the installed stud and fastening stack reach 13 mm at their farthest point, a 1 mm interference that a bench check would never show. A revised drawing limiting the complete projection to 10 mm leaves a 2 mm gap, provided your engineer also confirms thread engagement. If you choose a thinner washer or a different nut to get there, that hardware becomes part of the approved configuration and goes on the drawing.",
+    "translation": "لا تتوفر الملاءمة خلف الحامل. فالجسم المصبوب يبعد 12 mm فقط عن سطح الارتكاز نفسه، بينما يصل أقصى بروز للمسمار والمثبتات إلى 13 mm؛ أي يوجد تداخل بمقدار 1 mm لا يكشفه الاختبار خارج الجهاز. ويترك تعديل الرسم لتقييد البروز الكامل عند 10 mm فجوة 2 mm، بشرط أن يراجع المهندس تعشيق اللولب أيضًا. وإذا استُخدمت وردة تثبيت أرق أو صامولة مختلفة لتحقيق ذلك، تُدرج هذه المثبتات في التكوين المعتمد والرسم.",
+    "sourceSha256": "0e483f77f50089afa660aee6dd4f59a52bbb764de9c2c7a1a723b52402375c13"
+  },
+  {
+    "kind": "block",
+    "startsWith": "If you order water pump capacitor custom leads, your drawing needs a finished length and tolerance between two defined points, usually the case exit and the mating face of the finished connector. It also names the lead count, insulation, exit direction, terminal or plug reference and any sleeve. A wire cut length and a finished length on a pump harness are different measurements, and mixing them up is a common reason a first sample comes back short. Our <a href=\"https://www.hanxingcapacitor.com/oem/\">OEM sample process</a> asks for that connection drawing and supplies an identified sample against it.",
+    "translation": "عند تخصيص أسلاك مكثف مضخة مياه، حدد في الرسم الطول النهائي وتفاوته بين نقطتين واضحتين، عادةً مخرج الغلاف ووجه توصيل الموصل النهائي. ويحدد الرسم أيضًا عدد الأسلاك وعازلها واتجاه الخروج ومرجع الطرف أو القابس وأي غلاف عازل. طول السلك قبل تجهيز النهايات يختلف عن طوله النهائي على ضفيرة المضخة، والخلط بينهما سبب شائع لقِصر العينة الأولى. تتطلب <a href=\"https://www.hanxingcapacitor.com/oem/\">إجراءات عينات OEM</a> رسم التوصيل هذا، وتُورَّد عينة محددة المرجع وفقه.",
+    "sourceSha256": "c89d1ad34bddebaf0362aea7f2988cc90941bb077a60e2ee9469dd4138f54510"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "On a pressure-controlled pump, the pressure-switch branch gets its own verdict. If the candidate lead pulls that connector sideways or lifts out of a retaining clip as the lid comes down, hold the sample and revise the route or termination. The pump engineer then repeats the cover and pressure-control checks for that build.",
+    "translation": "في المضخة المتحكم بها بالضغط، تُراجع وصلة مفتاح الضغط بصورة مستقلة. إذا شد السلك المقترح موصلها جانبيًا أو خرج من مشبك احتجازه عند إنزال الغطاء، تُعلّق الموافقة على العينة ويُعدل المسار أو تجهيز النهاية. ثم يعيد مهندس المضخة مراجعة الغطاء ودائرة التحكم في الضغط لذلك التكوين.",
+    "sourceSha256": "2ad43d41d44a9b081b26a117d12e0c46b10234a24327945167b07e2113883968"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Yes, we review lead and connector proposals for the specified model. Your drawing should give the finished length and tolerance, the measurement points, lead exit, plug or terminal reference and the intended route under the cover. The sample still has to reach the mating point and seat without strain or trapped slack, and we confirm feasibility, sample and production specifications in the quotation.",
+    "translation": "نعم، نراجع مقترحات الأسلاك والموصلات للطراز المحدد. يبين الرسم الطول النهائي وتفاوته ونقطتَي القياس ومخرج السلك ومرجع القابس أو الطرف والمسار المقصود أسفل الغطاء. ويجب أن تصل العينة إلى نقطة التوصيل وتثبت دون شد أو حبس طول زائد من السلك. ويحدد عرض السعر الجدوى ومواصفات العينة والإنتاج.",
+    "sourceSha256": "4ada53705504d2b878870d548fc89542da969ed2a6e20cbaac409148aeec3cf9"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Measure the finished length between the two points on the assembly drawing, usually the case exit and the plug mating face, including the termination. Whatever range you set for pump capacitor wire lead length must let the plug seat before the cover closes and keep the slack in its clip afterward. Check both ends of the tolerance: a 190 ±5 mm lead failed a 178–188 mm route in our example.",
+    "translation": "قِس الطول النهائي بين النقطتين في رسم التجميع، عادةً مخرج الغلاف ووجه توصيل القابس، شاملًا تجهيز النهاية. يجب أن يسمح نطاق طول السلك المحدد لمكثف المضخة بإدخال القابس كاملًا قبل إغلاق الغطاء، وإبقاء الزيادة في الطول داخل مشبكها بعد الإغلاق. اختبر حدَّي التفاوت: ففي المثال، لم يناسب سلك بطول 190 ±5 mm مسارًا بطول 178–188 mm.",
+    "sourceSha256": "bd4de2385f5706eddd55e2f288395f24ab562904e26fbcd586de4b14cc3b36bf"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Kit contents change the price. Your component line should say whether the specified termination, insulation, mounting hardware or an accessory comes with it. Your kit line should name the orderable kit and everything in it, including any hardware the service instructions call for. If your service department has already decided that a complete box is the right purchase, quote it on its own line with its own parts and delivery terms.",
+    "translation": "تغيّر محتويات طقم الصيانة السعر. يوضح بند المكوّن ما إذا كان يشمل تجهيز التوصيل المحدد والعزل والمثبتات أو أي ملحق. ويسمي بند الطقم الطقم القابل للطلب وجميع محتوياته، ومنها المثبتات التي تشترطها تعليمات الصيانة. وإذا قرر قسم الصيانة شراء صندوق كامل، فيُسعّر في بند مستقل بمحتوياته وشروط تسليمه الخاصة.",
+    "sourceSha256": "a28bb64d0513e8274c4b010aaaa21bc1b0184bacb743393c7027b07a33e488b6"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Series ranges cover several configurations. Before ordering, agree the exact model, current datasheet, dimensioned drawing and approval sample for the required rating, size and terminals.",
+    "translation": "تضم نطاقات السلسلة عدة تكوينات. قبل الطلب، اتفق على الطراز المحدد وورقة بياناته الحالية ورسم أبعاده وعينة الاعتماد المطابقة للقيم والأبعاد والأطراف المطلوبة.",
+    "sourceSha256": "635b8f6f4097a3b380681c501c35eb87d54041d7af968248e0a11a027f5dd18c"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<a href=\"/\" data-astro-cid-vk6vwpsu=\"\">Home</a> / <a href=\"/resources/\" data-astro-cid-vk6vwpsu=\"\">Resources</a> / <a href=\"/buying-guide/\" data-astro-cid-vk6vwpsu=\"\">Buying &amp; shipping</a> / What belongs in an OEM motor capacitor specification?",
+    "translation": "<a href=\"/\" data-astro-cid-vk6vwpsu=\"\">الرئيسية</a> / <a href=\"/resources/\" data-astro-cid-vk6vwpsu=\"\">المراجع الفنية</a> / <a href=\"/buying-guide/\" data-astro-cid-vk6vwpsu=\"\">الشراء والشحن</a> / ما الذي يجب أن تتضمنه مواصفة مكثف محرك OEM؟",
+    "sourceSha256": "a6713c8ffec613a45bfe47155abe5cb9e6b5476ed82cd17fbf532b91eb415e02"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Define duty, electrical ratings, fitted space and connections together. Compare a released capacitor, a configured variant and a custom build before tooling.",
+    "translation": "حدّد نمط التشغيل والقيم الكهربائية وحيز التركيب والتوصيلات معًا. قارن الطراز المعتمد ونسخته المعدلة والتصميم الخاص قبل الاستثمار في القوالب والأدوات.",
+    "sourceSha256": "989703e96a95ed9c53fdb7919d29ffe19d2f29cf215c57643908c55e48854846"
+  },
+  {
+    "kind": "block",
+    "startsWith": "<span data-astro-cid-vk6vwpsu=\"\">Published by</span> <a href=\"/about/#supplier-records\" data-astro-cid-vk6vwpsu=\"\">Hangzhou Zebang Refrigeration Equipment Co., Ltd.</a>",
+    "translation": "نشرته <a href=\"/about/#supplier-records\" data-astro-cid-vk6vwpsu=\"\">Hangzhou Zebang Refrigeration Equipment Co., Ltd.</a>",
+    "sourceSha256": "3780d4860147aab4cf6ce9198bd0fa449f311ce7658c2875ee4034503d147a05"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "An OEM motor capacitor specification needs four things: the duty, the electrical ratings, the installed envelope and the connection drawing for your equipment. If one released model meets all four together, order it; that is the cheapest and fastest route. A label or packing change on that model needs artwork approval only. A new lead, mount, case or rating needs a design review of the changed part.",
+    "translation": "تحتاج مواصفة مكثف محرك OEM إلى أربعة عناصر: نمط التشغيل، والقيم الكهربائية، والحيز بعد التركيب، ورسم توصيل الجهاز. إذا استوفى طراز معتمد العناصر الأربعة معًا، فطلبه هو المسار الأسرع والأقل تكلفة. ويحتاج تعديل ملصقه أو تعبئته إلى اعتماد تصميم الطباعة فقط. أما تغيير الأسلاك أو المثبت أو الغلاف أو القيم المقننة، فيتطلب مراجعة تصميم الجزء المعدل.",
+    "sourceSha256": "51592758bedee7e630c563b2c7b6de42473a94701c52dfc312d8040458417c9f"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "We build run and start capacitors for OEM orders and review electrical or mechanical changes model by model. Send your equipment limits, drawings, quantities and destination with the first request, and we will tell you which build we can quote and what is still open.",
+    "translation": "نصنّع مكثفات التشغيل والبدء لطلبات OEM، ونراجع التعديلات الكهربائية والميكانيكية لكل طراز على حدة. أرسل حدود الجهاز ورسوماته والكميات ووجهة الشحن مع أول طلب، لنحدد التكوين الذي يمكن تسعيره وما لا يزال يحتاج إلى حسم.",
+    "sourceSha256": "a93a1caa9b7f13dbf01f35922698231feeebd887177a3758c20a55b1c61e6c2d"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The motor circuit sets the electrical limits, the enclosure sets the mounting space and wire route, and your assembly line decides which connectors and tools it can use. A part becomes orderable once one supplier model meets all three at the same time and has a drawing and datasheet you can put on the purchase order.",
+    "translation": "تحدد دائرة المحرك الحدود الكهربائية، وتحدد الحجرة مساحة التثبيت ومسار الأسلاك، بينما يحدد خط التجميع الموصلات والأدوات التي يستطيع استخدامها. ويصبح الطراز قابلًا للطلب عندما يستوفي هذه الجوانب الثلاثة معًا، وتتوفر له ورقة بيانات ورسم يمكن إرفاقهما بأمر الشراء.",
+    "sourceSha256": "e55159e173fd4901b48e6174a20a9660dd5a319df3e3bcde0837f7631b817f60"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "In your OEM motor capacitor specification, mark which features are fixed and which are preferences. The connector part number is usually fixed by the released harness. The case finish usually is not, as long as material, marking and assembly limits hold. Leave preferences open and a supplier has a fair chance to offer a released part. Write every preference as a requirement and you end up qualifying a custom part, with tooling and sample time attached, for features the equipment never needed.",
+    "translation": "ميّز في مواصفة OEM بين المتطلبات الثابتة والتفضيلات. فعادةً ما تحدد الضفيرة المعتمدة رقم قطعة الموصل، بينما يمكن ترك تشطيب الغلاف مفتوحًا ما دامت حدود المواد والبيانات المطبوعة والتجميع مستوفاة. يمنح ذلك المورد فرصة لتقديم طراز قائم. أما تحويل كل تفضيل إلى شرط إلزامي، فقد يفرض تأهيل قطعة خاصة وقالبًا ومدة إعداد عينة لخصائص لا يحتاجها الجهاز أصلًا.",
+    "sourceSha256": "01a488e34e702d91a2615c8af9fb4ca1103d9bf80d94f2d1762e7bb3e56dcf99"
+  },
+  {
+    "kind": "block",
+    "startsWith": "A motor capacitor with custom leads that passes the electrical review still fails if it pulls on the terminal once the cover is closed. A smaller case changes internal space and temperature, and it can fall outside the conditions the existing model documents cover. Under our <a href=\"https://www.hanxingcapacitor.com/oem/\">OEM ordering process</a>, we check proposed electrical and mechanical changes before quoting, then approve the sample, marking and packing. Our written reply to an OEM motor capacitor feasibility review names the base model, the requirements that change and the checks still pending, so you can decide whether the change is worth its cost before anyone cuts a tool.",
+    "translation": "قد يجتاز مكثف بأسلاك مخصصة المراجعة الكهربائية، ثم يفشل في التركيب إذا شد طرف التوصيل بعد إغلاق الغطاء. كما يغيّر الغلاف الأصغر الحيز الداخلي والحرارة، وقد يخرج عن الشروط التي تغطيها وثائق الطراز القائم. نراجع التعديلات الكهربائية والميكانيكية قبل التسعير ضمن <a href=\"https://www.hanxingcapacitor.com/oem/\">إجراءات طلب OEM</a>، ثم تُعتمد العينة والبيانات المطبوعة والتعبئة. ويحدد رد دراسة الجدوى الطراز الأساسي والمتطلبات المعدلة والفحوصات المعلقة، لتقييم التكلفة قبل تصنيع الأدوات.",
+    "sourceSha256": "74248b601590e6b213822c66b6e6c9d83b3c230e338435e3f2622111bf51ddcc"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "On a custom capacitance motor capacitor, the capacitance on your drawing needs three numbers to mean anything: the nominal µF, the tolerance and the conditions used to measure it. The rated VAC and the operating frequency, 50 Hz, 60 Hz or both, go beside them.",
+    "translation": "عند تخصيص السعة، يلزم تحديد السعة الاسمية µF والتفاوت وشروط القياس في الرسم. وتُذكر بجوارها قيمة الجهد المقنن VAC والتردد المطلوب، سواء 50 Hz أو 60 Hz أو كليهما.",
+    "sourceSha256": "46a1d6c291bffbf77e4445c55909948086353ef0385c81a20019573a1a1f986f"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "For a dual-run capacitor, the specification lists both capacitance sections and the terminal group for each one. A request for a custom voltage motor capacitor with nothing else attached often comes back as an offer on a bigger case or a different construction. One model datasheet should cover the voltage, capacitance, tolerance and operating conditions together; two datasheets that each cover half of them are not a match.",
+    "translation": "للمكثف مزدوج السعة، تسرد المواصفة قسمَي السعة ومجموعة الأطراف الخاصة بكل منهما. أما طلب جهد مخصص دون بقية المتطلبات فقد يؤدي إلى عرض غلاف أكبر أو تركيب مختلف. يجب أن تغطي ورقة بيانات طراز واحد الجهد والسعة والتفاوت وشروط التشغيل معًا؛ ولا تكفي ورقتان تغطي كل منهما جزءًا من المتطلبات.",
+    "sourceSha256": "be005cde3be0fc38cce58963b2e789cd7fea3d4ee823761109d4fdafdbcebe03"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Run and start duty are different jobs, and your motor capacitor duty specification has to say which one the part does. A motor-run capacitor stays in the circuit for as long as the motor runs. A motor-start capacitor works only for the time the starting circuit allows, then is switched out.",
+    "translation": "يختلف التشغيل المستمر عن بدء التشغيل، ويجب أن تحدد المواصفة وظيفة المكثف. يبقى مكثف التشغيل في الدائرة ما دام المحرك يعمل، بينما يتصل مكثف البدء للمدة التي تسمح بها دائرة البدء ثم يُفصل.",
+    "sourceSha256": "ba3e7af78670e49b8174891b3b55e15a9e1aa988be164cb5e5b7a2d77cc4843b"
+  },
+  {
+    "kind": "block",
+    "startsWith": "IEC 60252-1 covers AC motor capacitors within its scope, and IEC 60252-2 covers motor-start capacitors within its scope. Our public references are the 2010+A1:2013 consolidated editions of <a href=\"https://webstore.iec.ch/en/publication/1154\">IEC 60252-1</a> and <a href=\"https://webstore.iec.ch/en/publication/1157\">IEC 60252-2</a>. Name the edition on your drawing, and make any market or customer document you add follow the actual construction and use.",
+    "translation": "يغطي IEC 60252-1 مكثفات محركات التيار المتردد ضمن نطاقه، ويغطي IEC 60252-2 مكثفات بدء المحركات ضمن نطاقه. نستند في مراجعنا المنشورة إلى الإصدارين المجمعين 2010+A1:2013 من <a href=\"https://webstore.iec.ch/en/publication/1154\">IEC 60252-1</a> و<a href=\"https://webstore.iec.ch/en/publication/1157\">IEC 60252-2</a>. حدّد الإصدار في الرسم، واربط أي وثائق إضافية للسوق أو العميل بتركيب القطعة واستخدامها الفعليين.",
+    "sourceSha256": "cec518d70047bc873808b07220ee3ad22465c480599e6011f9895bab7cb1b7ac"
+  },
+  {
+    "kind": "block",
+    "startsWith": "For a starting circuit, the equipment specification gives the time the capacitor stays energized, the rest interval before the next start and the worst sequence you expect. A rapid restart after an interrupted cycle is the case your design team should check, not an average count of starts per shift. Our <a href=\"https://www.hanxingcapacitor.com/products/cd60-start-capacitor/\">CD60 page</a> shows why the model sheet decides: the series is published at ±10% (K) or ±20% (M) and −20 to +65 °C, while the photographed P038 sample, 500 µF at 300 VAC, is marked ±5% and −40/70/21. Order to the datasheet of the model you buy, with its maximum starting time, minimum rest interval and repeat-start limits.",
+    "translation": "تحدد مواصفة دائرة البدء مدة اتصال المكثف بالجهد، وفترة الراحة قبل المحاولة التالية، وأسوأ تسلسل تشغيل متوقع. وتُراجع إعادة البدء السريعة بعد دورة انقطعت، بدل الاكتفاء بمتوسط عدد المحاولات خلال الوردية. توضح <a href=\"https://www.hanxingcapacitor.com/products/cd60-start-capacitor/\">صفحة CD60</a> أهمية ورقة بيانات الطراز: فالنطاق المنشور للسلسلة يتضمن تفاوت ±10% (K) أو ±20% (M) وحرارة −20 إلى +65 °C، بينما تحمل العينة المصورة P038 بسعة 500 µF وجهد 300 VAC القيم ±5% و−40/70/21. يُطلب الطراز وفق ورقة بياناته وحدود زمن البدء وفترة الراحة وتكرار البدء الخاصة به.",
+    "sourceSha256": "322cd79fe875881eb5a47618410debc78000f7c98600a3b16813fa3130230706"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "In the RFQ, your motor capacitor operating temperature specification should state the expected temperature range at the mounting position and the operating condition that produces it. Room air outside the machine and the air beside the motor are different readings. Our reply says whether the offered model's limit applies to local air or to the case, and where to measure it, so your engineer takes that reading in the finished enclosure under the agreed duty.",
+    "translation": "اذكر في طلب السعر نطاق الحرارة المتوقع عند موضع التثبيت وظروف التشغيل التي تنتجه. فحرارة الغرفة خارج الجهاز تختلف عن حرارة الهواء بجوار المحرك. يوضح ردنا ما إذا كان حد الطراز المعروض يخص الهواء المحيط بالمكثف أو غلافه، وموضع القياس، ليأخذ المهندس القراءة داخل الحجرة النهائية وعند نمط التشغيل المتفَق عليه.",
+    "sourceSha256": "900fd031af5fff555149146ef1cfba6585e027241a2401d6b431e0daafb3d5b4"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "For humid or exposed equipment, name the conditions and the test or document you need. The model quote then shows which design data support the proposed duty.",
+    "translation": "للمعدات المعرضة للرطوبة أو للظروف الخارجية، حدّد الظروف والاختبار أو الوثيقة المطلوبة. ويبين عرض الطراز بيانات التصميم التي تدعم نمط التشغيل المقترح.",
+    "sourceSha256": "23f330459c0a31eb02665dcbabe10fa2d5b71455316e73b659a72734a76c9605"
+  },
+  {
+    "kind": "block",
+    "startsWith": "A cylindrical case needs diameter and body height; a rectangular case needs length, width and height, with the view identified. Body size is only part of the custom capacitor installed dimensions. Our <a href=\"https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/\">dimensions and mounting guide</a> points out that a CBB60 body-height figure excludes the threaded base stud and the routed leads, so two parts with identical bodies can need different installation space.",
+    "translation": "يحتاج الغلاف الأسطواني إلى القطر وارتفاع الجسم، والمستطيل إلى الطول والعرض والارتفاع مع تحديد اتجاه المنظر. وأبعاد الجسم جزء من الأبعاد الكلية بعد التركيب. يوضح <a href=\"https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/\">دليل الأبعاد والتثبيت</a> أن ارتفاع جسم CBB60 لا يشمل المسمار السفلي الملولب والأسلاك في مسارها؛ لذلك قد تحتاج قطعتان متطابقتا الجسم إلى حيزَي تركيب مختلفين.",
+    "sourceSha256": "d936bf272a96a692d12bf9219abd7904f712c826a01145740523f1fceadae0ac"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "If the same body accepts more than one fixture, you can order a motor capacitor custom mounting without touching the housing, which keeps a mold off the quote. A clamp needs its usable contact zone. A stud needs its mounting face, thread and usable length below the panel, and a tab needs its hole center, position and thickness where it seats.",
+    "translation": "إذا قبل الجسم نفسه أكثر من وسيلة تثبيت، فقد يمكن تخصيص التثبيت دون تغيير الغلاف، وبذلك تُتجنب تكلفة قالب جديد. يحتاج المشبك إلى تحديد منطقة التلامس القابلة للاستخدام، والمسمار إلى سطح الارتكاز واللولب وطوله القابل للاستخدام أسفل اللوحة، ولسان التثبيت إلى مركز الثقب وموضعه وسماكته عند الارتكاز.",
+    "sourceSha256": "8400bad6395091d1aff7b4e1faecb4aa0fc8ac7837e1ddb1954d6d0f37c87b1e"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A hole in the right place still fails on the line if the screwdriver cannot reach it or the nut hits a shoulder before the part is tight. Fit is judged with the lid closed and the connector seated, not on the bare part.",
+    "translation": "قد يقع الثقب في الموضع الصحيح، ومع ذلك يفشل التجميع إذا تعذر وصول المفك إليه، أو اصطدمت الصامولة بكتف المسمار قبل إحكام القطعة. تُقيّم الملاءمة مع إغلاق الغطاء وتركيب الموصل كاملًا، لا على الجسم المنفرد.",
+    "sourceSha256": "db094fc38c47cd6d4a796504da20ac0462b89196ff0b68dee4ae0db4c405b1c7"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Send the installed limit and the datum your fixture uses, and we can tell you whether a mechanical change is orderable. A photo helps locate a mounting feature; only a drawing gives a size and distance that a fit inspection can measure. A nominal CAD body is fine for a first concept check. Production tolerances need room for the connector, the tool and the movement assembly takes.",
+    "translation": "أرسل حدود الحيز بعد التركيب ومرجع القياس المستخدم في المثبت، لنحدد إمكان توريد التعديل الميكانيكي. تساعد الصورة على تحديد موضع ميزة التثبيت، لكن الرسم هو الذي يحدد الأبعاد والمسافات القابلة للفحص. يصلح جسم CAD الاسمي للمراجعة الأولية للفكرة، أما التصميم بتفاوتات الإنتاج فيجب أن يترك مساحة للموصل والأداة والحركة اللازمة للتجميع.",
+    "sourceSha256": "234ddcd5b7f1e1f1742c72885e23050133e4591af6c2b035a70ffb6cce3e23d4"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Record the CBB60 body and base-stud dimensions separately, with the space required for leads and the fitted connector.",
+    "translation": "سجّل أبعاد جسم CBB60 ومسمار تثبيته السفلي بصورة مستقلة، مع الحيز المطلوب للأسلاك والموصل المركّب.",
+    "sourceSha256": "d01274abe872b8bce63cb2261c90eb75e960a77700dc82a562ac6507cad5b239"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The electrical circuit and the physical part meet on one document, the OEM capacitor connection drawing. The schematic assigns wires or terminal groups to circuit functions, and the drawing locates them and names the mating hardware.",
+    "translation": "يجمع رسم توصيل مكثف OEM بين الدائرة الكهربائية والشكل المادي. يربط المخطط الأسلاك أو مجموعات الأطراف بوظائف الدائرة، ويحدد الرسم مواضعها والموصلات المقابلة.",
+    "sourceSha256": "bb574f268809d53bdb53915e491f102a50ee6f94a661e5314d72c8e252b5c9cb"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Counting leads is a quick visual check. The released drawing should still give each conductor a pin or group assignment, so the harness assembler works from one instruction. When color or position on a photograph is the only guide, an alternate harness is easy to plug in wrong.",
+    "translation": "عد الأسلاك مراجعة بصرية سريعة فقط. يجب أن يحدد الرسم المعتمد الدبوس أو مجموعة الأطراف الخاصة بكل موصل كهربائي، ليعمل فني تجميع الضفيرة وفق تعليمات واحدة. فالاعتماد على اللون أو موضع السلك في الصورة وحدهما قد يؤدي إلى توصيل ضفيرة بديلة بصورة خاطئة.",
+    "sourceSha256": "51324b0198ab875ec902213106124d7c139539aab3c33d63eafc16d6726a3298"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Finished lead length needs two measurement points. Exit to the end of a free conductor and exit to the mating face of a fitted connector are different dimensions, and mixing them up gives you a lead that is short by the length of the connector body.",
+    "translation": "يحتاج طول السلك النهائي إلى نقطتَي قياس. تختلف المسافة من المخرج إلى نهاية موصل حر عن المسافة من المخرج إلى وجه توصيل الموصل المركّب؛ والخلط بينهما ينتج سلكًا أقصر بمقدار طول جسم الموصل.",
+    "sourceSha256": "70a2fd1b0fcf9aa2c2e739c8a1e5dd390c909882ae69efba2156c3f6c6ca5bb2"
+  },
+  {
+    "kind": "block",
+    "startsWith": "If a lead ends stripped, tinned or crimped, the drawing says which end we are quoting, and it shows the exit direction too. When we review a connection against <a href=\"https://www.hanxingcapacitor.com/oem/\">our OEM requirements page</a>, the lead count, finished length and connector sit alongside the room left for routing, sleeving or strain relief.",
+    "translation": "إذا انتهى السلك بطرف مجرد من العازل أو مقصدر أو مكبوس، فيحدد الرسم تجهيز النهاية المشمول بالسعر واتجاه الخروج. وعند مراجعة التوصيل وفق <a href=\"https://www.hanxingcapacitor.com/oem/\">متطلبات OEM</a>، تُراجع أعداد الأسلاك وأطوالها النهائية والموصل مع المساحة المتبقية لمسارها والغلاف العازل أو مانع الشد.",
+    "sourceSha256": "c164a861a9ceb2767381bad970f9915aa9698f5ffa74ef3b84426355295a7efa"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "For a motor capacitor custom terminal configuration with blades, you need blade width, thickness, spacing, insertion direction and seated clearance with the existing receptacle. For an integral plug, the drawing gives the connector part number, pin numbering and latch position as seen from the mating face. Your harness diagram then names the same reference when it shows the complementary plug or socket.",
+    "translation": "لتخصيص أطراف مسطحة، حدّد عرض الألسنة وسماكتها وتباعدها واتجاه إدخالها والخلوص بعد تركيب الموصل المقابل. وللقابس المدمج، يبين الرسم رقم قطعة الموصل وترقيم الدبابيس وموضع القفل من جهة وجه التوصيل. ويستخدم مخطط الضفيرة المرجع نفسه عند إظهار القابس أو المقبس المقابل.",
+    "sourceSha256": "57311a117498b7cfdaa7ee1f9d5ecd6ac8ef0cd01f9d68355e94709c42263504"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Flip the view between two drawings and the physical pin assignment flips with it in production. One view convention and one reference feature across all the drawings fix the motor capacitor connector orientation and catch that before anyone pays for a tool.",
+    "translation": "اختلاف اتجاه المنظر بين رسمين قد يعكس ترتيب الدبابيس الفعلي عند الإنتاج. يوحّد اتباع اصطلاح واحد للمناظر وميزة مرجعية واحدة اتجاه الموصل عبر جميع الرسومات، ويكشف الخطأ قبل الإنفاق على أدوات التصنيع.",
+    "sourceSha256": "125746fe59499d366d47faf541b6855bbde2be41dc331ef0f3fc197dfcebfc5d"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Red leads on both CBB61 samples; one case has a mounting lug. Measure the body, mounting position and full lead route against the drawing.",
+    "translation": "تظهر أسلاك حمراء في عينتَي CBB61، ولإحدى العينتين عروة تثبيت. قارن أبعاد الجسم وموضع التثبيت ومسار الأسلاك كاملًا بالرسم.",
+    "sourceSha256": "d914c97649cde97bdaf03595d1ae2d44d4d315d1c79dd52f49dd714508a9b92f"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Three drawings share the joint. The capacitor drawing covers the part we make. Your equipment drawing covers the bracket, terminal location and installation limits, and your harness drawing covers the mating connector and pin view when the connector is assembled separately.",
+    "translation": "تشترك ثلاثة رسومات في تعريف الوصلة: رسم المكثف للقطعة التي نصنّعها، ورسم الجهاز للحامل وموضع الأطراف وحدود التركيب، ورسم الضفيرة للموصل المقابل ومنظر الدبابيس عندما يُجمع الموصل بصورة مستقلة.",
+    "sourceSha256": "c9332e5d53833fd39f4554c237e4e592eb0ec1f30a23a72690c4650359db6179"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Each drawing has its own revision. An offer that cites all three drawing numbers lets you check that the proposed part mates with the versions running on your line, not last year's harness.",
+    "translation": "لكل رسم إصداره الخاص. ويتيح ذكر أرقام الرسومات الثلاثة في العرض مطابقة القطعة المقترحة مع الإصدارات المستخدمة على خط الإنتاج، بدل ضفيرة قديمة.",
+    "sourceSha256": "37daf709021b4882aea952c6babc0c890d73581401798cfc5609c79595dfdf49"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Our drawing number will differ from yours. The handoff that works lists each interface dimension, our proposed limit and the revision behind it, and leaves any difference you have not accepted open for engineering. A photo of the exit shows where the leads come out; your wire guide still needs the allowed range for that position before a representative sample is worth requesting.",
+    "translation": "يختلف رقم رسمنا عن رقم رسمك. وتجمع وثائق التسليم الناجحة كل بُعد في واجهة التوصيل وحدّه المقترح وإصدار الرسم المعني، وتبقي أي اختلاف لم يُعتمد مفتوحًا للمراجعة الهندسية. توضح صورة مخرج الأسلاك موضعه، لكن دليل مسارها يحتاج إلى النطاق المسموح لهذا الموضع قبل طلب عينة ممثلة.",
+    "sourceSha256": "029b23b85a77b4311aac67970dbaf3a998eb4fdb8370d160a0407f90e5a6d09f"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Some drawings control the connection layout as its own item. That works if the full capacitor part number on your purchase line still points to the approved layout and lists the permitted wire or connector variants. When one electrical design serves several machines with a different terminal or harness drawing for each, give each version its own orderable reference, or receiving will sooner or later book the wrong interface against an electrically identical part.",
+    "translation": "قد يُضبط توزيع التوصيلات في رسم مستقل. ويصلح ذلك إذا ظل رقم قطعة المكثف الكامل في بند الشراء مرتبطًا بالتوزيع المعتمد وبالنسخ المسموح بها للأسلاك أو الموصلات. وإذا خدم تصميم كهربائي واحد عدة أجهزة برسومات أطراف أو ضفائر مختلفة، فامنح كل نسخة مرجع طلب مستقلًا، حتى لا يسجل الاستلام واجهة غير مناسبة تحت رقم قطعة مطابقة كهربائيًا.",
+    "sourceSha256": "5312fc0820bc4880ea93ef1daf6ae1dc961ce8bccfe867aaaf6eb74d3cfd6650"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Both the custom motor capacitor tooling cost and the custom motor capacitor minimum order depend on the drawing and the production method. If the quote needs a new crimp fixture or housing mold, the one-time charge should say whether the tool is dedicated to you, who pays for a revision and what repeat quantities cost. An existing variant with its own accepted unit price may cost a little more per piece and still win, because it avoids a tool that comes with a larger first order.",
+    "translation": "تعتمد تكلفة الأدوات والحد الأدنى للطلب المخصص على الرسم وطريقة الإنتاج. وإذا احتاج العرض إلى أداة كبس أو قالب غلاف جديد، فتوضح الرسوم لمرة واحدة ما إذا كانت الأداة مخصصة لك، ومن يتحمل تعديلها وأسعار الكميات المتكررة. وقد تكون نسخة قائمة أعلى قليلًا في سعر الوحدة، لكنها أقل تكلفة إجمالية لأنها تتجنب أداة تتطلب طلبًا أول أكبر.",
+    "sourceSha256": "488446fa77fd434aa2b77e2d735fc5efcbb81c866583cb57282c0f4d56631185"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Our standard minimum is 5,000 pieces in total across mixed models, with the quantity for each model confirmed in the quotation, as set out in <a href=\"https://www.hanxingcapacitor.com/oem/\">our OEM ordering information</a>. Free test samples are available for eligible models, and the sample quantity, any customization charge, freight and preparation date are agreed before dispatch.",
+    "translation": "حدنا الأدنى المعتاد 5,000 قطعة إجمالًا مع إمكان خلط الطرازات، وتُحدد كمية كل طراز في العرض، كما توضح <a href=\"https://www.hanxingcapacitor.com/oem/\">معلومات طلبات OEM</a>. وتتوفر عينات اختبار مجانية للطرازات المؤهلة، مع الاتفاق قبل الإرسال على كمية العينة وأي رسوم تخصيص أو شحن وموعد تجهيزها.",
+    "sourceSha256": "90243ef28848a122b74350c30a670707dd560f06dfda770b8ea8e3aca23ce33e"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A custom motor capacitor housing or a new connection gets its own quantity and tooling review per model. Give us the first purchase quantity and the expected repeat demand, and mark which figures are forecast and which are authorized orders; a tool is much easier to price against a real number.",
+    "translation": "يُراجع الغلاف المخصص أو التوصيل الجديد من حيث الكمية والأدوات لكل طراز على حدة. أرسل كمية الشراء الأولى والطلب المتكرر المتوقع، وميّز التوقعات عن الطلبات المعتمدة؛ فتسعير الأدوات يعتمد على كمية واضحة.",
+    "sourceSha256": "c315bd8a9c8dcceb4c028402c9988c246127b970bdebe11e8c982d523e891f87"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "First-order cost is the accepted line quantity times the recurring unit price, plus any tooling, sample and setup charges. Example, hypothetical USD figures, not a quotation: 6,000 pieces at 0.80 plus a 1,500 crimp fixture comes to 6,300, or 1.05 a piece; the repeat order at the same quantity is 4,800. The quote should also say which tooling work the sample fee already covers, so an alternate housing or connector is repriced only for work we cannot reuse.",
+    "translation": "تكلفة الطلب الأول هي الكمية المعتمدة مضروبة في سعر الوحدة للطلبات المتكررة، مع إضافة رسوم الأدوات والعينات والتجهيز. مثال بأرقام افتراضية بالدولار USD، وليس عرض سعر: 6,000 قطعة بسعر 0.80، مع أداة كبس بقيمة 1,500، تعطي إجمالي 6,300، أي 1.05 للقطعة؛ أما تكرار الكمية نفسها فيكلف 4,800. ويحدد العرض أيضًا أعمال الأدوات المشمولة أصلًا برسوم العينة، لتُحسب للغلاف أو الموصل البديل فقط الأعمال التي لا يمكن إعادة استخدامها.",
+    "sourceSha256": "21182859d36ae715fecb358a455456a50ee9f19e096440c68a8a2fb9763de310"
+  },
+  {
+    "kind": "block",
+    "startsWith": "Three dates start three different pieces of work in your OEM capacitor development lead time. Drawing review defines what can be developed, drawing approval starts sample preparation, and the agreed sample, artwork or payment event starts production under the written quotation. Your planner needs to know which event starts each period, what ends it and which steps overlap. We quote production time for the model, quantity, label and packing, and give sample preparation and transport their own dates, as <a href=\"https://www.hanxingcapacitor.com/faq/\">our buyer FAQ</a> explains.",
+    "translation": "تبدأ ثلاث مراحل من تطوير مكثف OEM في تواريخ مختلفة. تحدد مراجعة الرسم ما يمكن تطويره، ويبدأ إعداد العينة عند اعتماد الرسم، ويبدأ الإنتاج عند استيفاء اعتماد العينة أو تصميم الطباعة أو الدفعة المالية المحددة في العرض المكتوب. يحتاج المخطط إلى معرفة بداية كل فترة ونهايتها والمراحل المتداخلة. نحدد مدة الإنتاج بحسب الطراز والكمية والملصق والتعبئة، ونفصل مواعيد تجهيز العينات والنقل، كما توضح <a href=\"https://www.hanxingcapacitor.com/faq/\">الأسئلة الشائعة للمشترين</a>.",
+    "sourceSha256": "5fef239a19a820795ddea8bc1033fc670fda48745fb8a7bb5557287c91fc07ee"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Approving a drawing for samples does not commit you to the order. Date the motor capacitor sample drawing approval and list the model, drawing revision and any fit issues still open, so we know whether you are releasing production or only accepting the checks done so far. The same approval reference then goes on the order and the schedule.",
+    "translation": "اعتماد رسم لإعداد عينات لا يلزمك بطلب إنتاج. سجّل تاريخ اعتماد رسم العينة والطراز وإصدار الرسم وأي مسائل تركيب لم تُحسم، ليتضح ما إذا كانت الموافقة تسمح بالإنتاج أو تقبل فقط الفحوصات المنجزة. ويُدرج مرجع الاعتماد نفسه بعد ذلك في الطلب والجدول.",
+    "sourceSha256": "6f8032b71172aa35da473b8b0621da2fc724e83183df6e608ad91bf7230a20e1"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "As soon as a released part cannot meet your build as offered. A new lead, mounting feature or connector needs its own drawing and part number even when the electrical design carries over; that is usually a configured model rather than a new one. A new rating or housing goes further and needs a design review. The question to put to the supplier is which components and approved conditions carry over to the new configuration.",
+    "translation": "عندما لا تستطيع القطعة القائمة استيفاء التكوين المطلوب كما هي. فتغيير السلك أو التثبيت أو الموصل يحتاج إلى رسم ورقم قطعة مستقلين، حتى مع الإبقاء على التصميم الكهربائي؛ وتكون هذه عادةً نسخة معدلة من طراز قائم. أما تغيير القيم المقننة أو الغلاف فيتطلب مراجعة تصميم أوسع. ويُحدد مع المورد ما يمكن الإبقاء عليه من مكونات وشروط معتمدة في التكوين الجديد.",
+    "sourceSha256": "064f90adcd72634d3b90c78c48c0b4f17429f77209f8bdb5edd6f2c107cb78b3"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Yes. Put the tolerance you need on the specification for review, together with the equipment reason and the measurement conditions. The supplier then checks whether the nominal value, voltage rating, case and operating conditions can hold it together under that test. The ±5% marked on our P018 CBB61 samples describes those samples only; your custom part gets its own limit on its own datasheet.",
+    "translation": "نعم. حدّد التفاوت المطلوب للمراجعة مع سبب الحاجة إليه في الجهاز وشروط القياس. يراجع المورد إمكان تحقيقه بالسعة الاسمية والجهد والغلاف وظروف التشغيل المطلوبة معًا عند ذلك الاختبار. وتخص علامة ±5% على عينات P018 CBB61 تلك العينات فقط؛ بينما تُحدد حدود القطعة المخصصة في ورقة بياناتها.",
+    "sourceSha256": "0d6d93c33110079659e689a9d85ac64ebd5992de730bc42fc21ab4fc3fc04157"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The expected temperature range at the installed position, plus the point where it is measured. Air outside the machine can differ from the air beside a motor, so an outside reading can understate the duty. The supplier should say whether the model's limit applies to case temperature or to local air. With that on the RFQ, your engineer knows which reading to take under the agreed operating duty.",
+    "translation": "نطاق الحرارة المتوقع في موضع التركيب ونقطة قياسه. قد تختلف حرارة الهواء خارج الجهاز عن الهواء بجوار المحرك، فتقلل القراءة الخارجية من الحمل الحراري المحسوب. يحدد المورد ما إذا كان حد الطراز يخص حرارة الغلاف أو الهواء المحيط. وبتسجيل ذلك في طلب السعر، يعرف المهندس القراءة المطلوبة عند نمط التشغيل المتفَق عليه.",
+    "sourceSha256": "98c0c91507d0a02956e38fa07aac8c2d31889ab5e4cd335d4b1ba86e697b3293"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "The event named in the written quotation. Depending on the model, that is drawing or sample approval, artwork approval, an agreed payment milestone, or a combination of them. Sample preparation, your evaluation time and transport each carry their own dates. Keep them apart on the schedule, so a late sample or an artwork change shows its real effect on delivery instead of moving the whole order.",
+    "translation": "الحدث المحدد في العرض المكتوب. وقد يكون اعتماد الرسم أو العينة أو تصميم الطباعة أو استحقاق دفعة مالية متفَق عليها، أو اجتماع أكثر من شرط، بحسب الطراز. ولإعداد العينة وتقييمها والنقل مواعيد مستقلة. افصلها في الجدول لإظهار أثر تأخر العينة أو تعديل الطباعة على التسليم، بدل نقل موعد الطلب كله.",
+    "sourceSha256": "5c1da70f47139acd848b3950aca6390bcb6c4fe8c474f159a097de37d03aed41"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Include the circuit duty, rating targets, dimensioned installation and mating drawings, first-order quantity, repeat forecast and destination.",
+    "translation": "أرفق نمط عمل الدائرة والقيم المستهدفة ورسومات التثبيت والتوصيل ذات الأبعاد، وكمية الطلب الأول والتوقع المتكرر ووجهة الشحن.",
+    "sourceSha256": "6235ea43e0029cfbb3431b422ff7f465f5c495964cbce3b73e749e1b68529d43"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A released part already meets the duty, ratings, conditions and fitted interface",
+    "translation": "طراز قائم يستوفي نمط التشغيل والقيم والشروط وواجهة التركيب",
+    "sourceSha256": "cd252280cc9f6aa07ecd80ba99b8872fd21173ace2945071c6aca208822bf17b"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Quote its exact part number, current drawing and model documents.",
+    "translation": "اذكر رقم القطعة المحدد وإصدار الرسم الحالي ووثائق الطراز في طلب عرض السعر.",
+    "sourceSha256": "8ce866d57ce94003abab8e3ad5f30d9ad782d4a8903e2cce087785a63805bd63"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Label or packaging changes on the same released construction",
+    "translation": "تعديل الملصق أو التعبئة للتكوين المعتمد نفسه",
+    "sourceSha256": "66513ee0e93cc94d889e74928b0073e86365f6185fb21406735b799034121ea5"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Keep the same electrical and mechanical basis if the supplier confirms it. Agree where the technical markings go and identify the separate artwork and pack revisions.",
+    "translation": "أبقِ الأساس الكهربائي والميكانيكي نفسه بعد موافقة المورد. واتفق على مواضع البيانات الفنية، وحدد إصدارات تصميم الطباعة والتعبئة بصورة مستقلة.",
+    "sourceSha256": "5558e4a1fda6a24f76c0da194bddecb5d2bed04da5b443a7ecc273668aee72de"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A lead, connector, latch direction or fixing changes",
+    "translation": "تغيير السلك أو الموصل أو اتجاه القفل أو طريقة التثبيت",
+    "sourceSha256": "0be172968df7b31fc3cb0b5ceba7f49c7a880b524d58ccd90fe9e270d3689726"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Confirm which parts of the base design carry over. Use the proposed drawing to review seating, wire routing, strain and clearances, and agree how the new interface will be checked.",
+    "translation": "حدّد ما سيبقى من التصميم الأساسي. وراجع في الرسم المقترح الارتكاز ومسار الأسلاك والشد والخلوص، واتفق على طريقة فحص واجهة التوصيل الجديدة.",
+    "sourceSha256": "ee51ba06da68e4ba604863ddd093ca18bdaaf102d04b66829c4cce702c78eab7"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "A tighter tolerance, new voltage and duty combination, or changed case affects the design",
+    "translation": "تفاوت أضيق أو مجموعة جهد ونمط تشغيل جديدة أو غلاف معدل تؤثر في التصميم",
+    "sourceSha256": "b91748c81e407329c4c61249d23abe073805727b41628f2881c28e86d381c3ee"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Get a written decision on whether the supplier can meet the combined specification. Agree which construction and operating conditions must be rechecked and who will supply the documents or tests for those changes.",
+    "translation": "اطلب قرارًا مكتوبًا عن إمكان استيفاء المواصفة المجمعة. وحدد التركيب وظروف التشغيل التي تحتاج إلى إعادة فحص، والجهة التي ستوفر وثائق التعديلات أو اختباراتها.",
+    "sourceSha256": "47deec4e0ae12af111a5b5b09804869033a0f134401165d4efd19b5e578a1276"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Identify equipment, circuit position, work duty, use conditions and required documents for the destination.",
+    "translation": "حدّد الجهاز وموضع المكثف في الدائرة ونمط التشغيل وظروف الاستخدام والوثائق المطلوبة لسوق الوجهة.",
+    "sourceSha256": "ebd213a3c2ac35657a262b85ed09771fa3b195cbd39cdc4543994a7d90692128"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "State µF and tolerance, VAC, frequency, section assignments and the test or reference conditions you require.",
+    "translation": "حدّد السعة µF وتفاوتها، والجهد VAC والتردد، ووظيفة كل قسم وشروط القياس أو المرجع المطلوب.",
+    "sourceSha256": "24c2168c256f01baf15a77f1f692fd34c97a385c58fc6c8b5a55e333e9441a24"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Attach a dimensioned drawing with mounting, datums, the closed envelope and room for connections and assembly.",
+    "translation": "أرفق رسم أبعاد يبين المثبتات ومراجع القياس والحيز بعد إغلاق الغطاء، مع المساحة اللازمة للتوصيلات والتجميع.",
+    "sourceSha256": "ea4b51379f914b39ace8558e8dc4f2909c93babdc0e01ebbe64ab326e78a2d6b"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Show lead lengths and end points, termination, plug orientation or blade geometry and the circuit correspondence.",
+    "translation": "بيّن أطوال الأسلاك ونقطتَي قياسها وتجهيز نهاياتها، واتجاه القابس أو أبعاد الأطراف وربطها بالدائرة.",
+    "sourceSha256": "f959b1f15b9f87f0595794186e12f43e92c5b45d6ec7e148d3c3683c5ecbf893"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "State first and repeat quantities, sample approval needs, tooling assumptions and the requested timing milestones.",
+    "translation": "اذكر الكميات الأولى والمتكررة ومتطلبات اعتماد العينات وافتراضات الأدوات والمواعيد المطلوبة لكل مرحلة.",
+    "sourceSha256": "3572cf54b0b4a7e0379a3f08e882cb04af4b4603d3fa65394776494efc8dc26b"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "Standard vs custom motor capacitor: what changes",
+    "translation": "مكثف قياسي أم مخصص: ما الذي يتغير؟",
+    "sourceSha256": "1b33f9d35665fe057244541b97ed3ead4c2531bb43defbda5a0537c181a36b37"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "What the supplier should confirm before pricing",
+    "translation": "ما يلزم حسمه مع المورد قبل التسعير",
+    "sourceSha256": "a9a1a438eb99039ae5e5281aa4179e7c38b71479cfcafa74f050da4865301a18"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "What your OEM motor capacitor specification should show",
+    "translation": "محتويات مواصفة مكثف محرك OEM",
+    "sourceSha256": "33469a7d4c2616e255c27e3ca58b355f4cb0c8c946b0a6d341f75ace15b7a036"
+  },
+  {
+    "kind": "segment",
+    "startsWith": "On a film run order such as a CBB60 or CBB65, the audit follows the motor run capacitor winding process: it traces the winding or incoming core back to its film lot and forward to the quoted model drawing. The operator should be able to show the film or core identification, the approved end connections, the assembly instruction and the point where the case goes on. Plenty of plants buy wound cores instead of winding their own. That is fine as long as purchasing and incoming inspection records name the core's source and construction.",
+    "translation": "في تدقيق طلب مكثفات تشغيل غشائية مثل CBB60 أو CBB65، تُراجع عملية اللف بتتبع العنصر الملفوف أو العنصر الوارد إلى دفعة الغشاء العازل التي صُنع منها، ثم ربطه برسم الطراز المعروض. يجب أن يستطيع المشغل إظهار معرّف الغشاء أو العنصر الملفوف، والتوصيلات الطرفية المعتمدة وتعليمات التجميع ومرحلة تركيب الغلاف. وتشتري مصانع كثيرة عناصر ملفوفة جاهزة بدل لفها داخليًا. ويُقبل ذلك ما دامت سجلات الشراء وفحص الاستلام تحدد مصدر العنصر وتركيبه.",
+    "sourceSha256": "a413098c91e6b6615c5492131f3d410b0fc79bc98fc1ad656f581b9352d9499c"
+  }
+]

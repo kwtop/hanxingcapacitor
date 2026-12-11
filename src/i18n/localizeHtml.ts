@@ -4,7 +4,7 @@ import dictionary from './es.generated.json';
 import ui from './es-ui.json';
 import reactUi from './es-react-ui.generated.json';
 import extra from './es-extra.json';
-import {translatedPaths} from './routes';
+import {translatedPaths,locales} from './routes';
 import esMetadata from './es-metadata.json';
 import {localizeSchema,readableKeys} from './localizeSchema';
 import {translatePhotoSelection} from './translatePhotoSelection.mjs';
@@ -71,7 +71,7 @@ export function localizeHtml(html:string,sourcePath:string) {
   });
   $('script[type="application/ld+json"]').each((_,node)=>{$(node).text(JSON.stringify(localizeSchema(JSON.parse($(node).text()),{
     sourcePath, modifiedAt:(esMetadata.pageModifiedAt as Record<string,string>)[sourcePath]||esMetadata.modifiedAt,
-    translatedPaths, translate:spanishText,
+    translatedPaths, translate:spanishText,publishedLanguages:locales,
   })).replace(/</g,'\\u003c'));});
   // Contact context records are display strings; object keys, photo IDs and
   // product codes retain the API's existing values.

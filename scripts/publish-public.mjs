@@ -19,9 +19,11 @@ await run([join(root,'scripts','prepare-markdown-articles.mjs')]);
 await run([npm,'run','check']);
 await run([npm,'run','test:i18n']);
 await run([join(root,'scripts','compile-spanish.mjs')]);
+await run([join(root,'scripts','compile-arabic.mjs')]);
 await run([join(root,'scripts','build-cloudflare.mjs')]);
 await run([join(root,'scripts','check-audit-content.mjs')]);
 await run([join(root,'scripts','check-spanish.mjs')]);
+await run([join(root,'scripts','check-arabic.mjs')]);
 await run([npm,'run','test:markdown']);
 if(args.includes('--deploy')){
   await run([npm,'run','test:access']);

@@ -47,7 +47,7 @@ for(const path of [...paths,'/thank-you/']){
  }
  const schemas=[];es('script[type="application/ld+json"]').each((_,el)=>{const data=JSON.parse(es(el).text());schemas.push(...(data['@graph']||[data]));});
  for(const node of schemas){if(['TechArticle','WebPage','AboutPage','ContactPage','CollectionPage','FAQPage','ImageGallery'].includes(node['@type'])&&node.inLanguage!=='es')errors.push(path+': schema language');}
- const website=schemas.find(node=>node['@type']==='WebSite');if(paths.includes(path)&&JSON.stringify(website?.inLanguage)!==JSON.stringify(['en','es']))errors.push(path+': shared WebSite languages');
+ const website=schemas.find(node=>node['@type']==='WebSite');if(paths.includes(path)&&JSON.stringify(website?.inLanguage)!==JSON.stringify(['en','es','ar']))errors.push(path+': shared WebSite languages');
  const organization=schemas.find(n=>n['@type']==='Organization');if(paths.includes(path)&&(organization?.name!=='Hangzhou Zebang Refrigeration Equipment Co., Ltd.'||organization?.address?.addressLocality!=='Hangzhou'))errors.push(path+': organization identity changed');
  const englishFigures=en('figure').length,spanishFigures=es('figure').length;if(englishFigures!==spanishFigures)errors.push(path+': missing figure');
  if(en('table').length!==es('table').length)errors.push(path+': missing technical table');

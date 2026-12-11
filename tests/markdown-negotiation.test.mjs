@@ -28,10 +28,10 @@ test('后台、API、资源、缺失页、别名和非读取操作不转 Markdow
   }
 });
 test('文章集合增长时路由保持在 Pages 限制内，后台规则和独立页面仍保留',()=>{
-  const paths=['/','/about/',...Array.from({length:80},(_,i)=>`/resources/guide-${i}/`),...Array.from({length:80},(_,i)=>`/es/resources/guide-${i}/`)];
+  const paths=['/','/about/',...['','/es','/ar'].flatMap(prefix=>Array.from({length:80},(_,i)=>`${prefix}/resources/guide-${i}/`))];
   const routes=publicMarkdownRoutes(paths);
   assert.ok(routes.include.length<=100);
-  assert.deepEqual(routes.include,['/api/*','/admin','/admin/*','/','/about/','/resources/*','/es/resources/*']);
+  assert.deepEqual(routes.include,['/api/*','/admin','/admin/*','/','/about/','/resources/*','/es/resources/*','/ar/resources/*']);
   assert.deepEqual(routes.exclude,[]);
 });
 test('Pages 预览域名的 Markdown 继续 noindex',async()=>{

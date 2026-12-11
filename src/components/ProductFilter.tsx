@@ -2,7 +2,8 @@ import {localizeTree} from '../i18n/react';
 import { useRef } from 'react';
 import { useCatalogQuery, type CatalogQuery } from '../lib/catalogQuery';
 import ImageWithFeedback from './ImageWithFeedback';
-import {t,isSpanish} from '../i18n/client';
+import {t,isSpanish,isArabic,currentLocale} from '../i18n/client';
+import {normalizeSearch,arabicCount} from '../i18n/arabicSearch.mjs';
 
 type Item = { code:string; slug:string; shortName:string; seriesDescription:string; tagline:string; image:string; imageAlt:string; function:'Run'|'Start'; capacitance:string; voltage:string };
 const compactPurposes: Record<string, string> = {
@@ -16,7 +17,7 @@ const duties = ['All', 'Run', 'Start'] as const;
 export default function ProductFilter({ items, compact = false, initial = { selection: 'All', query: '' } }: { items: Item[]; compact?: boolean; initial?: CatalogQuery }) {
   const [filters, update] = useCatalogQuery(initial, 'duty', duties);
   const search = useRef<HTMLInputElement>(null);
-  const query = filters.query.trim().normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  const query = normalizeSearch(filters.query.trim(),currentLocale());
   const visibleItems = items.filter(item => {
     const terms = [
       item.code, item.shortName, item.tagline,
@@ -24,12 +25,12 @@ export default function ProductFilter({ items, compact = false, initial = { sele
       item.capacitance, item.voltage, item.seriesDescription, t(item.seriesDescription),
     ];
     return (filters.selection === 'All' || item.function === filters.selection) &&
-      terms.join(' ').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().includes(query);
+      query.split(/\s+/).every((token:string)=>normalizeSearch(terms.join(' '),currentLocale()).includes(token));
   });
   return localizeTree(<>
     <div className="catalog-controls"><div className="filter-row" role="group" aria-label="Filter products by duty">{duties.map(label => <button key={label} className={'filter-chip ' + (filters.selection === label ? 'active' : '')} type="button" aria-pressed={filters.selection === label} onClick={() => update({ ...filters, selection: label }, true)}>{label === 'All' ? 'All series' : label + ' duty'}</button>)}</div>
     <label className="catalog-query-field"><span>Search by series code or keyword</span><input ref={search} type="search" value={filters.query} maxLength={120} placeholder="e.g. CBB65 or fan" onChange={event => update({ ...filters, query: event.target.value })} /></label></div>
-    <p className="catalog-query-count" role="status" aria-live="polite">{visibleItems.length} {isSpanish()&&visibleItems.length===1?'serie mostrada':'series shown'}</p>
+    <p className="catalog-query-count" role="status" aria-live="polite">{isArabic()?arabicCount(visibleItems.length,'series'):<>{visibleItems.length} {isSpanish()&&visibleItems.length===1?'serie mostrada':'series shown'}</>}</p>
     {visibleItems.length === 0 && <div className="catalog-empty"><h2>No matching series</h2><p>Try a series code or keyword, such as CBB60 or fan. For a specific capacitance, compare the series ranges below or <a href="/contact/">send your requirements</a>.</p><button className="button secondary" type="button" onClick={() => { update({ selection: 'All', query: '' }, true); search.current?.focus(); }}>Clear filters</button></div>}
     <div className={'grid four series-catalog' + (compact ? ' series-catalog-compact' : '')}>{visibleItems.map(p => <article className="card product-card" key={p.code}>
       <a className={'image-frame catalog-product-image sample-catalog-image sample-' + p.code} href={'/products/' + p.slug + '/'} aria-label={'View ' + p.code + ' details'}><ImageWithFeedback src={p.image} alt={p.imageAlt} width={2000} height={2000} sizes="(max-width: 600px) calc((100vw - 64px) / 2), (max-width: 1199px) calc((100vw - 80px) / 2), 330px" retryable={false} errorActionLabel="Open series details to view photographs." /></a>

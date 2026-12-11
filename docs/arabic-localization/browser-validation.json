@@ -1,0 +1,445 @@
+{
+  "checkedAt": "2026-12-11T09:03:58.412Z",
+  "base": "http://127.0.0.1:4341",
+  "viewports": [
+    1440,
+    1024,
+    768,
+    390
+  ],
+  "rows": [
+    {
+      "width": 1440,
+      "path": "/ar/",
+      "scrollWidth": 1440,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1440,
+      "path": "/ar/products/",
+      "scrollWidth": 1440,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1440,
+      "path": "/ar/products/cbb65-air-conditioner-capacitor/",
+      "scrollWidth": 1440,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1440,
+      "path": "/ar/products/washing-machine-capacitors/",
+      "scrollWidth": 1440,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1440,
+      "path": "/ar/about/",
+      "scrollWidth": 1440,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1440,
+      "path": "/ar/resources/",
+      "scrollWidth": 1440,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1440,
+      "path": "/ar/resources/read-motor-capacitor-label/",
+      "scrollWidth": 1440,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1440,
+      "path": "/ar/resources/cbb65-capacitor-temperature-ratings/",
+      "scrollWidth": 1440,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1440,
+      "path": "/ar/contact/",
+      "scrollWidth": 1440,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1024,
+      "path": "/ar/",
+      "scrollWidth": 1024,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1024,
+      "path": "/ar/products/",
+      "scrollWidth": 1024,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1024,
+      "path": "/ar/products/cbb65-air-conditioner-capacitor/",
+      "scrollWidth": 1024,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1024,
+      "path": "/ar/products/washing-machine-capacitors/",
+      "scrollWidth": 1024,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1024,
+      "path": "/ar/about/",
+      "scrollWidth": 1024,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1024,
+      "path": "/ar/resources/",
+      "scrollWidth": 1024,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1024,
+      "path": "/ar/resources/read-motor-capacitor-label/",
+      "scrollWidth": 1024,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1024,
+      "path": "/ar/resources/cbb65-capacitor-temperature-ratings/",
+      "scrollWidth": 1024,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 1024,
+      "path": "/ar/contact/",
+      "scrollWidth": 1024,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 768,
+      "path": "/ar/",
+      "scrollWidth": 768,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 768,
+      "path": "/ar/products/",
+      "scrollWidth": 768,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 768,
+      "path": "/ar/products/cbb65-air-conditioner-capacitor/",
+      "scrollWidth": 768,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 768,
+      "path": "/ar/products/washing-machine-capacitors/",
+      "scrollWidth": 768,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 768,
+      "path": "/ar/about/",
+      "scrollWidth": 768,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 768,
+      "path": "/ar/resources/",
+      "scrollWidth": 768,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 768,
+      "path": "/ar/resources/read-motor-capacitor-label/",
+      "scrollWidth": 768,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 768,
+      "path": "/ar/resources/cbb65-capacitor-temperature-ratings/",
+      "scrollWidth": 768,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 768,
+      "path": "/ar/contact/",
+      "scrollWidth": 768,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 390,
+      "path": "/ar/",
+      "scrollWidth": 390,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 390,
+      "path": "/ar/products/",
+      "scrollWidth": 390,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 390,
+      "path": "/ar/products/cbb65-air-conditioner-capacitor/",
+      "scrollWidth": 390,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 390,
+      "path": "/ar/products/washing-machine-capacitors/",
+      "scrollWidth": 390,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 390,
+      "path": "/ar/about/",
+      "scrollWidth": 390,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 390,
+      "path": "/ar/resources/",
+      "scrollWidth": 390,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 390,
+      "path": "/ar/resources/read-motor-capacitor-label/",
+      "scrollWidth": 390,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 390,
+      "path": "/ar/resources/cbb65-capacitor-temperature-ratings/",
+      "scrollWidth": 390,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    },
+    {
+      "width": 390,
+      "path": "/ar/contact/",
+      "scrollWidth": 390,
+      "font": "\"Noto Sans Arabic\", sans-serif",
+      "loaded": true
+    }
+  ],
+  "interactions": [
+    {
+      "width": 1440,
+      "check": "label zoom, RTL gallery keyboard and Escape",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "check": "Arabic regional keyword product search",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "check": "Arabic validation and inquiry payload",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "label zoom, RTL gallery keyboard and Escape",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "Arabic regional keyword product search",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "mobile three-language navigation",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "Arabic validation and inquiry payload",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "label zoom, RTL gallery keyboard and Escape",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "Arabic regional keyword product search",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "mobile three-language navigation",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "Arabic validation and inquiry payload",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "label zoom, RTL gallery keyboard and Escape",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "Arabic regional keyword product search",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "mobile three-language navigation",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "Arabic validation and inquiry payload",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "inquiryTests": "browser API mocked; actual persistence tested separately in isolated local D1",
+  "payloads": [
+    {
+      "name": "اختبار محلي",
+      "company": "شركة اختبار",
+      "email": "arabic-qa@example.invalid",
+      "phone": "",
+      "country": "السعودية",
+      "products": [
+        "CBB60"
+      ],
+      "message": "طلب اختبار محلي لمكثفات الغسالات بكمية 1000 قطعة.",
+      "website": "",
+      "context": "Product: Washing machine capacitors\nSample reference: CBB60A · 28 + 14 µF · 250 VAC · ±5% · 50/60 Hz\nConfiguration ID: washer-cbb60a-28-14",
+      "page": "/ar/contact/",
+      "language": "ar",
+      "referrer": "",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "sourcePage": "/ar/contact/",
+      "clientVisitorId": "615614bf-ac83-4d55-8cbd-b7d2f0bfe80a",
+      "clientVisitId": "40481048-dfe5-4594-92a4-90666063a00f",
+      "idempotencyKey": "f3dc6392-f377-4931-85e7-c0a000c11696",
+      "formToken": "isolated-arabic-ui-token",
+      "turnstileToken": ""
+    },
+    {
+      "name": "اختبار محلي",
+      "company": "شركة اختبار",
+      "email": "arabic-qa@example.invalid",
+      "phone": "",
+      "country": "السعودية",
+      "products": [
+        "CBB60"
+      ],
+      "message": "طلب اختبار محلي لمكثفات الغسالات بكمية 1000 قطعة.",
+      "website": "",
+      "context": "Product: Washing machine capacitors\nSample reference: CBB60A · 28 + 14 µF · 250 VAC · ±5% · 50/60 Hz\nConfiguration ID: washer-cbb60a-28-14",
+      "page": "/ar/contact/",
+      "language": "ar",
+      "referrer": "",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "sourcePage": "/ar/contact/",
+      "clientVisitorId": "62b0faf4-8e8c-4cfb-b90f-da49e35ef098",
+      "clientVisitId": "bfd82294-44f0-41fa-abe3-1ac056ef79f4",
+      "idempotencyKey": "3792731d-031e-45dd-a45c-28d309591c31",
+      "formToken": "isolated-arabic-ui-token",
+      "turnstileToken": ""
+    },
+    {
+      "name": "اختبار محلي",
+      "company": "شركة اختبار",
+      "email": "arabic-qa@example.invalid",
+      "phone": "",
+      "country": "السعودية",
+      "products": [
+        "CBB60"
+      ],
+      "message": "طلب اختبار محلي لمكثفات الغسالات بكمية 1000 قطعة.",
+      "website": "",
+      "context": "Product: Washing machine capacitors\nSample reference: CBB60A · 28 + 14 µF · 250 VAC · ±5% · 50/60 Hz\nConfiguration ID: washer-cbb60a-28-14",
+      "page": "/ar/contact/",
+      "language": "ar",
+      "referrer": "",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "sourcePage": "/ar/contact/",
+      "clientVisitorId": "8e0e3d99-1ef7-4aad-82f2-3b0ac121d6d6",
+      "clientVisitId": "f825b6ce-4840-4854-b0ba-9914a24fda4c",
+      "idempotencyKey": "267cf561-292e-45c4-a323-f3753e0999b4",
+      "formToken": "isolated-arabic-ui-token",
+      "turnstileToken": ""
+    },
+    {
+      "name": "اختبار محلي",
+      "company": "شركة اختبار",
+      "email": "arabic-qa@example.invalid",
+      "phone": "",
+      "country": "السعودية",
+      "products": [
+        "CBB60"
+      ],
+      "message": "طلب اختبار محلي لمكثفات الغسالات بكمية 1000 قطعة.",
+      "website": "",
+      "context": "Product: Washing machine capacitors\nSample reference: CBB60A · 28 + 14 µF · 250 VAC · ±5% · 50/60 Hz\nConfiguration ID: washer-cbb60a-28-14",
+      "page": "/ar/contact/",
+      "language": "ar",
+      "referrer": "",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "sourcePage": "/ar/contact/",
+      "clientVisitorId": "5485019e-aed9-4110-85b5-4180c15a704c",
+      "clientVisitId": "5fdf50d7-2882-4052-9005-98511b837585",
+      "idempotencyKey": "8ca22fa0-e6f9-4646-8d00-0a1b6ee9b034",
+      "formToken": "isolated-arabic-ui-token",
+      "turnstileToken": ""
+    }
+  ]
+}

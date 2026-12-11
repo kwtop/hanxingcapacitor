@@ -1,0 +1,617 @@
+{
+  "sourcePages": 76,
+  "arabicPages": 76,
+  "sitemapPages": 228,
+  "rows": [
+    {
+      "path": "/ar/",
+      "title": "مُصنّع مكثفات المحركات | HAN XING",
+      "description": "مكثفات CBB60 وCBB61 وCBB65 للتشغيل، وCD60 لبدء تشغيل المحركات. تصنيع في خبي بالصين، مع خيارات الملصق والتعبئة بعلامتك التجارية.",
+      "headings": 11,
+      "tables": 0,
+      "arabicCharacters": 856
+    },
+    {
+      "path": "/ar/about/",
+      "title": "عن HAN XING | الشركة وبيانات التواصل",
+      "description": "تعرّف على HAN XING، العلامة التجارية لمكثفات Hangzhou Zebang. المقر في هانغتشو ومصنع الإنتاج في خبي، مع بيانات الشركة وفريق المبيعات.",
+      "headings": 7,
+      "tables": 0,
+      "arabicCharacters": 854
+    },
+    {
+      "path": "/ar/applications/",
+      "title": "اختيار مكثفات المحركات حسب الاستخدام | HAN XING",
+      "description": "قارن مكثفات مضخات المياه والمراوح والغسالات والمكيفات حسب نمط عمل الدائرة والقيم الكهربائية والتوصيلات ومساحة التثبيت.",
+      "headings": 5,
+      "tables": 0,
+      "arabicCharacters": 447
+    },
+    {
+      "path": "/ar/applications/appliances-and-small-motors/",
+      "title": "مكثفات الغسالات | استخدامات CBB60 وCBB61 | HAN XING",
+      "description": "قارن مكثف CBB60 الأسطواني وCBB61 المستطيل لمحركات الغسالات. يعتمد اختيار البديل على قيم المحرك المحددة ومخطط التوصيلات.",
+      "headings": 13,
+      "tables": 1,
+      "arabicCharacters": 1934
+    },
+    {
+      "path": "/ar/applications/fans-and-ventilation/",
+      "title": "مكثفات المراوح والنافخات | CBB61 وCBB60 | HAN XING",
+      "description": "استخدام مكثفات CBB61 المستطيلة وCBB60 الأسطوانية في محركات المراوح والنافخات، مع متطلبات التوصيل ومساحة التركيب لكل شكل.",
+      "headings": 12,
+      "tables": 1,
+      "arabicCharacters": 2194
+    },
+    {
+      "path": "/ar/applications/hvac-and-refrigeration/",
+      "title": "مكثفات التكييف والتبريد | CBB65 وCD60 | HAN XING",
+      "description": "مكثفات CBB65 أحادية ومزدوجة السعة لمحركات التكييف والتبريد. وتُستخدم CD60 في دائرة بدء منفصلة تفصلها وسيلة التحكم.",
+      "headings": 13,
+      "tables": 1,
+      "arabicCharacters": 2203
+    },
+    {
+      "path": "/ar/applications/pumps-and-water-systems/",
+      "title": "مكثفات مضخات المياه | CBB60 وCD60 | HAN XING",
+      "description": "مكثفات CBB60 لتشغيل محركات مضخات المياه، وCD60 لدوائر البدء. تعرّف على متطلبات القيم الكهربائية والتوصيل والتثبيت.",
+      "headings": 13,
+      "tables": 1,
+      "arabicCharacters": 2007
+    },
+    {
+      "path": "/ar/buying-guide/",
+      "title": "دليل شراء مكثفات المحركات وشحنها | HAN XING",
+      "description": "متطلبات طلب مكثفات المحركات، من تحديد القيم الكهربائية واعتماد العينات إلى مواصفات التعبئة ومواعيد التسليم ومستندات الشحن.",
+      "headings": 50,
+      "tables": 0,
+      "arabicCharacters": 7591
+    },
+    {
+      "path": "/ar/contact/",
+      "title": "تواصل مع HAN XING | طلب مكثفات المحركات",
+      "description": "أرسل متطلبات CBB60 أو CBB61 أو CBB65 أو CD60 أو التصنيع بعلامتك التجارية. استخدم نموذج الطلب أو البريد الإلكتروني أو WhatsApp.",
+      "headings": 4,
+      "tables": 0,
+      "arabicCharacters": 707
+    },
+    {
+      "path": "/ar/factory/",
+      "title": "تصنيع مكثفات المحركات وفحص الجودة | HAN XING",
+      "description": "اطّلع على معدات إنتاج مكثفات المحركات ومناولة المكونات، والمستندات المطلوبة لرسومات الطراز واختبار السعة وتقارير الفحص.",
+      "headings": 11,
+      "tables": 1,
+      "arabicCharacters": 2326
+    },
+    {
+      "path": "/ar/factory/packing-and-dispatch/",
+      "title": "تعبئة مكثفات المحركات وتجهيز الشحن | HAN XING",
+      "description": "متطلبات حماية أسلاك المكثفات وأطرافها، والكرتون ومنصات التحميل، مع بيانات قائمة التعبئة وسجلات التسليم إلى الناقل.",
+      "headings": 10,
+      "tables": 2,
+      "arabicCharacters": 2815
+    },
+    {
+      "path": "/ar/factory/process-gallery/",
+      "title": "صور تصنيع المكثفات وتجهيز الشحن | HAN XING",
+      "description": "صور معدات معالجة الفيلم العازل والأغلفة المعدنية والأطراف والتعبئة، وأربعة مقاطع من منطقة تحميل المنصات والشاحنات.",
+      "headings": 8,
+      "tables": 0,
+      "arabicCharacters": 1550
+    },
+    {
+      "path": "/ar/faq/",
+      "title": "أسئلة شراء مكثفات المحركات | HAN XING",
+      "description": "إجابات عن الحد الأدنى للطلب وعينات الاختبار والضمان والدفع والتصنيع حسب الطلب والمواد ومستندات الطراز وشحن المكثفات.",
+      "headings": 5,
+      "tables": 0,
+      "arabicCharacters": 4385
+    },
+    {
+      "path": "/ar/oem-quality/",
+      "title": "تصنيع المكثفات حسب الطلب والجودة | HAN XING",
+      "description": "خيارات الملصق والتعبئة لمكثفات CBB60 وCBB61 وCBB65 وCD60، مع صور المصنع وطلبات مستندات الطراز ومعلومات التعبئة.",
+      "headings": 8,
+      "tables": 0,
+      "arabicCharacters": 752
+    },
+    {
+      "path": "/ar/oem/",
+      "title": "مكثفات محركات بعلامتك التجارية | تصنيع OEM | HAN XING",
+      "description": "اطلب مكثفات تشغيل بملصقك وتعبئتك. تُراجع تعديلات القيم الكهربائية والتوصيلات والغلاف، ويُقدّم عرض سعر للطراز المحدد.",
+      "headings": 18,
+      "tables": 1,
+      "arabicCharacters": 2916
+    },
+    {
+      "path": "/ar/privacy-policy/",
+      "title": "إشعار الخصوصية وبيانات التواصل | HAN XING",
+      "description": "كيف تتعامل HAN XING مع طلبات العملاء المرسلة ونشاط الموقع وبيانات التواصل التجاري، وكيفية الاستفسار عن استخدام البيانات.",
+      "headings": 5,
+      "tables": 0,
+      "arabicCharacters": 1829
+    },
+    {
+      "path": "/ar/products/",
+      "title": "مكثفات CBB60 وCBB61 وCBB65 وCD60 | HAN XING",
+      "description": "قارن مكثفات التشغيل CBB60 وCBB61 وCBB65 ومكثفات البدء CD60 حسب نطاق القيم الكهربائية وشكل الغلاف وأطراف التوصيل.",
+      "headings": 7,
+      "tables": 1,
+      "arabicCharacters": 1027
+    },
+    {
+      "path": "/ar/products/cbb60-motor-run-capacitor/",
+      "title": "مكثفات CBB60 لتشغيل المحركات والمضخات | HAN XING",
+      "description": "مكثفات CBB60 للمضخات والمحركات أحادية الطور. قارن السعة والجهد وأسلاك التوصيل والأطراف السريعة وأبعاد الغلاف، واطلب عرض سعر.",
+      "headings": 20,
+      "tables": 1,
+      "arabicCharacters": 3062
+    },
+    {
+      "path": "/ar/products/cbb61-fan-capacitor/",
+      "title": "مكثفات CBB61 للمراوح | أسلاك وأطراف مسطحة | HAN XING",
+      "description": "مكثفات CBB61 بأسلاك توصيل أو أطراف مسطحة. قارن السعة والجهد وأبعاد الغلاف والتثبيت وفق محرك المروحة، واطلب مستندات الطراز.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 2972
+    },
+    {
+      "path": "/ar/products/cbb65-air-conditioner-capacitor/",
+      "title": "مكثفات CBB65 للمكيفات | أحادية ومزدوجة السعة | HAN XING",
+      "description": "مكثفات تشغيل CBB65 للمكيفات والضواغط. قارن µF وVAC ومجموعات أطراف التوصيل وأبعاد الغلاف، واطلب عرض سعر للطراز المطلوب.",
+      "headings": 18,
+      "tables": 1,
+      "arabicCharacters": 3037
+    },
+    {
+      "path": "/ar/products/cd60-start-capacitor/",
+      "title": "مكثفات CD60 لبدء تشغيل المحركات | HAN XING",
+      "description": "مكثفات CD60 الإلكتروليتية لدوائر البدء التي تُفصل بعد بدء المحرك. قارن القيم وزمن التوصيل وتكرار البدء والأطراف وأبعاد الغلاف.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 3111
+    },
+    {
+      "path": "/ar/products/photographs/",
+      "title": "صور عينات مكثفات المحركات وملصقاتها | HAN XING",
+      "description": "تصفّح صور عينات CBB60 وCBB61 وCBB65 وCD60، بما فيها الملصقات والأغلفة والتوصيلات. استخدم مرجع الصورة عند طلب تفاصيل القطعة.",
+      "headings": 0,
+      "tables": 0,
+      "arabicCharacters": 322
+    },
+    {
+      "path": "/ar/products/washing-machine-capacitors/",
+      "title": "مكثفات الغسالات CBB60A | 28 و28 + 14 µF | HAN XING",
+      "description": "صور عينات مكثفات غسالات CBB60A بقيمتي 28 µF و28 + 14 µF وجهد 250 VAC. أرسل طراز الجهاز وبيانات القطعة الأصلية لطلب عرض سعر.",
+      "headings": 16,
+      "tables": 0,
+      "arabicCharacters": 2223
+    },
+    {
+      "path": "/ar/resources/",
+      "title": "أدلة اختيار مكثفات المحركات وشرائها | HAN XING",
+      "description": "أدلة لقراءة ملصقات المكثفات ومقارنة السلاسل واختيار القطعة، مع البيانات الفنية والمستندات اللازمة لإعداد طلبك.",
+      "headings": 8,
+      "tables": 0,
+      "arabicCharacters": 795
+    },
+    {
+      "path": "/ar/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "title": "اعتماد عينات مكثفات المكيفات وشراء الكميات | HAN XING",
+      "description": "اربط طراز الوحدة الخارجية بالمكثف المعتمد. راجع ملاءمة صندوق التحكم وسجلات الحرارة وفحص الدفعة الأولى قبل إعادة طلب تشكيلات متنوعة.",
+      "headings": 17,
+      "tables": 2,
+      "arabicCharacters": 12016
+    },
+    {
+      "path": "/ar/resources/air-conditioner-capacitor-replacement-by-model/",
+      "title": "اختيار بديل مكثف المكيف حسب الوحدة والمحرك | HAN XING",
+      "description": "حدّد مكثف المكيف من طراز الوحدة الخارجية والمحرك المركب. قارن رقم قطعة الصيانة وسعة الضاغط والمروحة ونمط البدء والجهد المعتمد.",
+      "headings": 16,
+      "tables": 2,
+      "arabicCharacters": 11226
+    },
+    {
+      "path": "/ar/resources/articles/",
+      "title": "أدلة فنية لمكثفات المحركات | HAN XING",
+      "description": "أدلة عن أبعاد CBB60 واختيار CBB61 للمراوح وقيم CBB65 مزدوجة السعة وفئات الأمان IEC واختبارات السعة واعتماد عينات OEM.",
+      "headings": 37,
+      "tables": 0,
+      "arabicCharacters": 4499
+    },
+    {
+      "path": "/ar/resources/capacitance-voltage-guide/",
+      "title": "استبدال المكثف: زيادة µF أم زيادة VAC؟ | HAN XING",
+      "description": "متى يصلح مكثف بجهد أعلى؟ افهم سبب مطابقة السعة والفرق بين تفاوتها وتغيير القيمة الاسمية، مع مقارنة 370 و440 و450 VAC.",
+      "headings": 6,
+      "tables": 0,
+      "arabicCharacters": 2077
+    },
+    {
+      "path": "/ar/resources/cbb60-capacitor-dimensions-chart/",
+      "title": "جدول أبعاد مكثفات CBB60 والأسلاك ومسمار التثبيت | HAN XING",
+      "description": "قارن أبعاد CBB60 حسب السعة والجهد. احسب خلوص الغطاء وتعشيق مسمار التثبيت، وطابق الأسلاك أو الأطراف مع ضفيرة الجهاز الفعلية.",
+      "headings": 16,
+      "tables": 2,
+      "arabicCharacters": 11467
+    },
+    {
+      "path": "/ar/resources/cbb60-capacitor-selection/",
+      "title": "اختيار بديل مكثف CBB60 حسب السعة والجهد | HAN XING",
+      "description": "اختر CBB60 وفق µF وVAC ونمط التشغيل والأبعاد بعد التركيب. قارن عينتي 25 و35 µF وافهم حدود نطاق السلسلة المنشور.",
+      "headings": 7,
+      "tables": 0,
+      "arabicCharacters": 1892
+    },
+    {
+      "path": "/ar/resources/cbb60-vs-cbb61-vs-cbb65/",
+      "title": "الفرق بين CBB60 وCBB61 وCBB65 ومقارنتها بـCD60 | HAN XING",
+      "description": "قارن مكثفات التشغيل CBB60 وCBB61 وCBB65 بمكثفات البدء CD60 من حيث الغلاف والاستخدام وحدود المواصفات العامة لكل سلسلة.",
+      "headings": 10,
+      "tables": 1,
+      "arabicCharacters": 2440
+    },
+    {
+      "path": "/ar/resources/cbb60-water-pump-capacitor-selection/",
+      "title": "اختيار مكثف مضخة المياه حسب المحرك ونمط التشغيل | HAN XING",
+      "description": "حدّد مكثف المضخة وفق طراز المحرك ودائرة التشغيل أو البدء والسعة والجهد. يتضمن الدليل مثال CBB60 بسعة 35 µF وبيانات الطلب اللازمة.",
+      "headings": 11,
+      "tables": 0,
+      "arabicCharacters": 3934
+    },
+    {
+      "path": "/ar/resources/cbb61-capacitor-ratings-replacement/",
+      "title": "بديل مكثف CBB61: مقارنة 4.5 و5 µF والجهد | HAN XING",
+      "description": "قارن سعة مكثف المروحة CBB61 وحدود تفاوتها، وجهدي 250 و450 VAC. اختر البديل وفق المحرك والتوصيلات ومساحة التثبيت.",
+      "headings": 7,
+      "tables": 0,
+      "arabicCharacters": 2065
+    },
+    {
+      "path": "/ar/resources/cbb61-wire-leads-blade-terminals/",
+      "title": "مكثف CBB61 بأسلاك أم أطراف مسطحة؟ | HAN XING",
+      "description": "اختر توصيل CBB61 المناسب للمروحة. قارن طول الأسلاك ووصول الموصل والأطراف السريعة وألسنة التثبيت وخلوص الغطاء بعد التجميع.",
+      "headings": 16,
+      "tables": 1,
+      "arabicCharacters": 11370
+    },
+    {
+      "path": "/ar/resources/cbb65-capacitor-specifications-bulk-order/",
+      "title": "مواصفات مكثف CBB65 لطلبات كميات التكييف | HAN XING",
+      "description": "حدّد CBB65 وفق السعة والجهد والغلاف والأطراف والفئة المناخية. قارن ملصقات العينات واطلب رسم الطراز قبل اعتماد طلب الكميات.",
+      "headings": 12,
+      "tables": 2,
+      "arabicCharacters": 9713
+    },
+    {
+      "path": "/ar/resources/cbb65-capacitor-temperature-ratings/",
+      "title": "درجة حرارة مكثف CBB65 ومعنى 40/85/21 | HAN XING",
+      "description": "افهم 40/85/21 وعلاقته بحرارة الغلاف المركب والرطوبة وخلوص الحماية. اربط الغلاف المعدني والمشبك والأطراف بطراز محدد.",
+      "headings": 16,
+      "tables": 2,
+      "arabicCharacters": 11576
+    },
+    {
+      "path": "/ar/resources/cd60-capacitor-replacement-specifications/",
+      "title": "مواصفات بديل مكثف CD60 لدائرة البدء | HAN XING",
+      "description": "حدّد بديل CD60 للمضخة أو الضاغط وفق وسيلة الفصل المعتمدة وجهد AC ونطاق السعة ونمط التشغيل والأبعاد ومستندات الطراز.",
+      "headings": 16,
+      "tables": 3,
+      "arabicCharacters": 11560
+    },
+    {
+      "path": "/ar/resources/cd60-start-capacitor-duty-cycle/",
+      "title": "دورة تشغيل مكثف CD60 وزمن البدء وإعادة التشغيل | HAN XING",
+      "description": "احسب دورة التشغيل من زمن التوصيل والراحة. قارن نمطين للبدء وحدّد قيود توقيت CD60 لمحرك المضخة أو الضاغط.",
+      "headings": 7,
+      "tables": 0,
+      "arabicCharacters": 2272
+    },
+    {
+      "path": "/ar/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "title": "اعتماد عينة مكثف مروحة السقف لطلبات الكميات | HAN XING",
+      "description": "اختبر عينة مكثف المروحة داخل علبة المفاتيح الفعلية، مع ألسنة التثبيت ووصول الموصل ومسار الأسلاك بعد الإغلاق، ثم سعّر كل تكوين.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 12648
+    },
+    {
+      "path": "/ar/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+      "title": "مكثفات مراوح السقف وضفائر السرعات حسب الطراز | HAN XING",
+      "description": "اختر مكثف مروحة السقف أو ضفيرتها وفق الطراز. طابق أقسام التحكم بالسرعة ووظيفة الأسلاك والسعة والجهد والتردد والحرارة بعد التركيب.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 12300
+    },
+    {
+      "path": "/ar/resources/china-motor-capacitor-suppliers-pumps-fans-hvac/",
+      "title": "توريد مكثفات المحركات من الصين للمضخات والمراوح | HAN XING",
+      "description": "جهّز متطلباتك لمورّد مكثفات في الصين. اربط CBB60 أو CBB61 أو CBB65 أو CD60 بالدائرة والتوصيلات والحيز المتاح بعد التركيب.",
+      "headings": 10,
+      "tables": 0,
+      "arabicCharacters": 3184
+    },
+    {
+      "path": "/ar/resources/dimensions-terminals-mounting/",
+      "title": "أبعاد مكثفات المحركات وأطرافها وتثبيتها | HAN XING",
+      "description": "حدّد أبعاد جسم المكثف وطريقة تثبيته والخلوص مع التوصيلات، بما فيها شكل الأطراف وطول الأسلاك والحيز الكامل بعد التركيب.",
+      "headings": 8,
+      "tables": 0,
+      "arabicCharacters": 2705
+    },
+    {
+      "path": "/ar/resources/dual-run-capacitor-bulk-approval-testing/",
+      "title": "اعتماد مكثف مزدوج السعة قبل شراء الكميات | HAN XING",
+      "description": "اعتمد قيمتي السعة والغلاف بعد التركيب. قارن الشكل الدائري والبيضاوي وخلوص الحماية وتقارير الدفعات ومدة إنتاج كل طراز.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 12069
+    },
+    {
+      "path": "/ar/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+      "title": "اعتماد عينة مكثف محرك المروحة وطلبات OEM | HAN XING",
+      "description": "قيّم الخلوص مع التوصيلات وطول الأسلاك النهائي وحرارة غطاء الأطراف داخل النافخة. اربط تجربة التركيب والنتائج الكهربائية بالتكوين المعروض.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 12816
+    },
+    {
+      "path": "/ar/resources/fan-blower-motor-capacitor-selection/",
+      "title": "اختيار بديل مكثف محرك المروحة أو النافخة | HAN XING",
+      "description": "حدّد المكثف وفق المحرك المركب وقائمة قطع الصيانة. طابق قيم التشغيل وافهم شروط استخدام 440 VAC بدلًا من 370 VAC.",
+      "headings": 8,
+      "tables": 0,
+      "arabicCharacters": 3227
+    },
+    {
+      "path": "/ar/resources/iec-60252-1-capacitor-safety-classes/",
+      "title": "IEC 60252-1: فئات الأمان S0–S3 والعمر A–D | HAN XING",
+      "description": "افصل بين فئات الأمان والتشغيل، واقرأ علامات P0–P2 القديمة، وافهم ارتباط العمر التصميمي بالجهد المقنن وظروف الاستخدام.",
+      "headings": 8,
+      "tables": 1,
+      "arabicCharacters": 2206
+    },
+    {
+      "path": "/ar/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+      "title": "مكثفات بدء المحركات الصناعية: الاعتماد والتخزين | HAN XING",
+      "description": "اعتمد التكوين المحدد لمكثف CD60، وميّز بين فحص العينة واختبار التحمّل، وأدر مخزون قطع الغيار ضمن ظروف التخزين الموثقة.",
+      "headings": 17,
+      "tables": 2,
+      "arabicCharacters": 13495
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-engineering-change-approval/",
+      "title": "إدارة التعديلات الهندسية لمكثفات OEM | HAN XING",
+      "description": "خطّط لتعديل المكثف من النموذج الأولي وعينة الإنتاج إلى الاختبارات واعتماد الدفعة كتابيًا وتحديد بدء التغيير في أمر الشراء.",
+      "headings": 11,
+      "tables": 1,
+      "arabicCharacters": 6151
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-failure-diagnosis/",
+      "title": "أعراض عطل مكثف المحرك وكيفية تشخيصها | HAN XING",
+      "description": "افهم الطنين وبطء الدوران والسخونة وتكرار عطل مكثف البدء، وميّزها عن مشكلات التغذية والأسلاك والحمل ووسيلة الفصل.",
+      "headings": 7,
+      "tables": 0,
+      "arabicCharacters": 2501
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-inspection-report-checklist/",
+      "title": "اختبارات جودة مكثفات المحركات وقبول الدفعات | HAN XING",
+      "description": "حدّد متطلبات الفحص قبل الإنتاج. طابق تقرير الدفعة مع الكرتون المستلم وطبّق قواعد أخذ العينات والتعامل مع الدفعة غير المطابقة.",
+      "headings": 16,
+      "tables": 2,
+      "arabicCharacters": 12704
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "title": "اختيار فئة عمر مكثف المحرك والاعتمادية | HAN XING",
+      "description": "اختر فئة العمر وفق ساعات التشغيل والجهد المقنن والحرارة بعد التركيب. اقرأ تقارير التحمّل وميّز العمر التصميمي عن مدة الضمان.",
+      "headings": 17,
+      "tables": 2,
+      "arabicCharacters": 11924
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-manufacturer-qualification/",
+      "title": "تدقيق مورّد مكثفات المحركات وتأهيل المصنع | HAN XING",
+      "description": "راجع قدرة المصنع على الإنتاج والاختبار، وأهّل الطراز المحدد، وتتبع أول دفعة معتمدة ضمن تدقيق مورّد مكثفات المحركات.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 12504
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-manufacturers-china/",
+      "title": "كيف تختار مصنع مكثفات محركات في الصين؟ | HAN XING",
+      "description": "قارن المصانع حسب السلاسل المتاحة وجهة التصنيع ورسومات الطراز والشهادات التي تغطي CBB60 وCBB61 وCBB65 وCD60.",
+      "headings": 9,
+      "tables": 0,
+      "arabicCharacters": 3382
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-order-shipment-checklist/",
+      "title": "متابعة طلب المكثفات ومستندات الشحن | HAN XING",
+      "description": "اربط كل بند شراء بالطراز المعتمد ودفعة الفحص والكرتون. طابق الكميات ومستندات الشحن، خاصةً عند تقسيم الطلب إلى عدة شحنات.",
+      "headings": 14,
+      "tables": 1,
+      "arabicCharacters": 7303
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+      "title": "توافق موصلات المكثفات وطول أسلاك التوصيل | HAN XING",
+      "description": "طابق أبعاد الأطراف المسطحة والموصلات المقابلة ونقاط الدائرة واتجاه مخطط السنون. حدّد طول السلك النهائي وطرف الكبس قبل الاعتماد.",
+      "headings": 16,
+      "tables": 1,
+      "arabicCharacters": 11751
+    },
+    {
+      "path": "/ar/resources/motor-capacitor-tolerance-test-results/",
+      "title": "فحص سعة مكثف المحرك وقراءة حدود التفاوت | HAN XING",
+      "description": "اقرأ نتيجة قياس المكثف خارج الدائرة، وافهم OL والقراءات المنخفضة، واحسب حدود تفاوت السعة مع احتساب دقة الجهاز قرب الحد.",
+      "headings": 7,
+      "tables": 1,
+      "arabicCharacters": 2266
+    },
+    {
+      "path": "/ar/resources/motor-run-capacitor-sample-approval-and-ordering/",
+      "title": "اعتماد عينة مكثف التشغيل وطلب الكميات | HAN XING",
+      "description": "اربط عرض السعر بالطراز الدقيق والموصل المركب وتقارير الاختبار، وحدّد بدء الإنتاج وفق اعتماد العينة والشروط المكتوبة.",
+      "headings": 16,
+      "tables": 1,
+      "arabicCharacters": 11931
+    },
+    {
+      "path": "/ar/resources/motor-run-capacitor-specifications-oem-approval/",
+      "title": "مواصفات مكثفات التشغيل المستمر واعتماد OEM | HAN XING",
+      "description": "أهّل مكثف التشغيل وفق قيمه الكهربائية والحرارية والغلاف والحشوة الراتنجية أو الزيتية وخلوص الحماية، قبل طلب الكميات.",
+      "headings": 10,
+      "tables": 3,
+      "arabicCharacters": 11428
+    },
+    {
+      "path": "/ar/resources/motor-start-capacitor-duty-switching-qualification/",
+      "title": "مكثف بدء المحرك: الفصل والمرحل واعتماد OEM | HAN XING",
+      "description": "قارن مكثفات البدء الفيلمية والإلكتروليتية، وراجع توقيت المرحل وتكرار البدء والتحمّل والتخزين قبل اعتماد القطعة أو طقم الصيانة.",
+      "headings": 11,
+      "tables": 2,
+      "arabicCharacters": 11522
+    },
+    {
+      "path": "/ar/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+      "title": "اختيار بديل لمكثف قديم أو بملصق مفقود | HAN XING",
+      "description": "عرّف المكثف عند فقد الملصق، وميّز بين رقم بديل معتمد من مصنّع الجهاز وقطعة مكافئة مقترحة، واحسب تكلفة الإصلاح قبل شراء المخزون.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 11872
+    },
+    {
+      "path": "/ar/resources/oem-capacitor-sample-approval/",
+      "title": "اعتماد ملصقات المكثفات وتعبئتها بعلامتك التجارية | HAN XING",
+      "description": "اعتمد تصميم الملصق والتعبئة لطراز قائم. راجع العلامات المسموح بها وتجربة العلبة وتكلفة العلامة وإصدارات التصميم للطلبات المتكررة.",
+      "headings": 10,
+      "tables": 1,
+      "arabicCharacters": 10360
+    },
+    {
+      "path": "/ar/resources/oem-motor-capacitor-specification/",
+      "title": "مواصفات مكثفات OEM ودراسة إمكانية التصنيع | HAN XING",
+      "description": "حدّد نمط التشغيل والقيم الكهربائية والحيز المتاح والتوصيلات معًا. قارن طرازًا معتمدًا وتعديلًا عليه وتصميمًا خاصًا قبل تجهيز الأدوات.",
+      "headings": 16,
+      "tables": 2,
+      "arabicCharacters": 11943
+    },
+    {
+      "path": "/ar/resources/private-label-capacitor-packaging-repeat-orders/",
+      "title": "تعبئة المكثفات بعلامتك التجارية وإعادة الطلب | HAN XING",
+      "description": "قارن حماية العلب والحد الأدنى للطباعة وتكلفة القطعة حتى التسليم. أدر الكرتون الجزئي والتعبئة المتبقية وتغييرات التصميم عند إعادة الطلب.",
+      "headings": 16,
+      "tables": 1,
+      "arabicCharacters": 13015
+    },
+    {
+      "path": "/ar/resources/read-motor-capacitor-label/",
+      "title": "قراءة رموز المكثف: µF وMFD وVAC | HAN XING",
+      "description": "افهم رموز السعة والجهد وحدود التفاوت و50/60 Hz والفئة المناخية. يتضمن الدليل ملصقات CBB65 فعلية والبيانات التي قد تنقصها.",
+      "headings": 9,
+      "tables": 0,
+      "arabicCharacters": 2286
+    },
+    {
+      "path": "/ar/resources/refrigerated-air-dryer-capacitor-replacement/",
+      "title": "اختيار بديل مكثف مجفف الهواء بالتبريد | HAN XING",
+      "description": "حدّد المكثف وفق طراز المجفف وإصدار التغذية وفرع المحرك. قارن مرجع الصيانة والأبعاد مع التوصيلات وحدود التشغيل قبل الطلب.",
+      "headings": 15,
+      "tables": 2,
+      "arabicCharacters": 11400
+    },
+    {
+      "path": "/ar/resources/refrigeration-compressor-capacitor-selection/",
+      "title": "اختيار مكثف ضاغط التبريد حسب رمز البيع والدائرة | HAN XING",
+      "description": "اربط مكثف ضاغط التبريد برمز البيع والدائرة. قارن التشغيل والبدء والمرحل وتوقيت إعادة البدء والأبعاد ومحتويات طقم الصيانة.",
+      "headings": 17,
+      "tables": 3,
+      "arabicCharacters": 12141
+    },
+    {
+      "path": "/ar/resources/single-vs-dual-run-capacitors/",
+      "title": "المكثف مزدوج السعة للضاغط والمروحة | HAN XING",
+      "description": "قارن مكثفات 35/5 و45/5 و50+5 µF، وحدّد أطراف C وFAN وHERM، واعتمد البديل وفق مواصفات وحدة التكييف.",
+      "headings": 11,
+      "tables": 1,
+      "arabicCharacters": 3373
+    },
+    {
+      "path": "/ar/resources/start-vs-run-capacitors/",
+      "title": "الفرق بين مكثف البدء ومكثف التشغيل | HAN XING",
+      "description": "افهم دور مكثفي البدء والتشغيل مع الملف المساعد، ومتى يبقى كل منهما موصولًا، وسبب عدم تبديل قيم السعة بينهما.",
+      "headings": 8,
+      "tables": 0,
+      "arabicCharacters": 2107
+    },
+    {
+      "path": "/ar/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+      "title": "اعتماد عينة مكثف الغسالة لطلب الكميات | HAN XING",
+      "description": "اعتمد المكثف مع الموصل والحامل الفعليين وخلوص الحوض المتحرك. اربط تجربة التركيب والنتائج الكهربائية برسم طلب الكميات.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 12344
+    },
+    {
+      "path": "/ar/resources/washing-machine-motor-capacitor-selection/",
+      "title": "اختيار مكثف محرك الغسالة للغسيل أو العصر | HAN XING",
+      "description": "حدّد مكثف الغسيل أو العصر لغسالة الحوضين. ميّز مكثف تشغيل المحرك عن مرشح التغذية ومكونات العاكس قبل طلب البديل.",
+      "headings": 8,
+      "tables": 0,
+      "arabicCharacters": 3242
+    },
+    {
+      "path": "/ar/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+      "title": "اعتماد عينة مكثف مضخة المياه وأسلاكها | HAN XING",
+      "description": "قيّم بروز التثبيت وتفاوت طول الأسلاك النهائي وتوصيل مفتاح الضغط في المضخة الكاملة. اربط نتائج العينة وعرض السعر بالرسم نفسه.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 12107
+    },
+    {
+      "path": "/ar/resources/well-irrigation-pump-capacitor-control-box/",
+      "title": "مكثفات مضخات الآبار حسب صندوق التحكم والمرحل | HAN XING",
+      "description": "طابق مكثفات البدء والتشغيل مع صندوق التحكم المركب. استخدم طراز المحرك والمرحل ورمز التاريخ ومخطط التوصيلات لاختيار قطعة الصيانة.",
+      "headings": 7,
+      "tables": 1,
+      "arabicCharacters": 3261
+    },
+    {
+      "path": "/ar/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+      "title": "تركيب مكثف صندوق تحكم مضخة البئر واعتماد العينة | HAN XING",
+      "description": "راجع اللوحة بمكوناتها ومسار إدخال الموصل وإغلاق الباب، واربط أدلة الرطوبة وسجلات العينة، ثم قارن القطعة المنفردة بطقم الصيانة.",
+      "headings": 17,
+      "tables": 1,
+      "arabicCharacters": 12164
+    },
+    {
+      "path": "/ar/resources/wholesale-motor-capacitors-china/",
+      "title": "مكثفات محركات بالجملة من مصنع في الصين | HAN XING",
+      "description": "خطّط لطلب مصنع: الحد الأدنى للطلب بتشكيلة طرازات، وبيانات كل بند في عرض السعر، والشروط التي تُحسم قبل شحن المكثفات.",
+      "headings": 7,
+      "tables": 2,
+      "arabicCharacters": 3980
+    },
+    {
+      "path": "/ar/resources/wholesale-motor-capacitors-resale-private-label/",
+      "title": "مكثفات بالجملة لإعادة البيع بعلامتك التجارية | HAN XING",
+      "description": "كوّن تشكيلة وفق الطلب الفعلي، وافصل أرقام الأصناف، واعتمد التعبئة بعلامتك التجارية، واحسب التكلفة حتى الوصول وكميات إعادة الطلب.",
+      "headings": 7,
+      "tables": 1,
+      "arabicCharacters": 3613
+    },
+    {
+      "path": "/ar/terms/",
+      "title": "شروط عرض السعر والطلب | HAN XING",
+      "description": "بنود اعتماد الطراز والحد الأدنى للكميات والعينات والدفع والتسليم التي يجري الاتفاق عليها كتابيًا قبل طلب مكثفات HAN XING.",
+      "headings": 7,
+      "tables": 0,
+      "arabicCharacters": 1638
+    }
+  ],
+  "errors": [],
+  "englishLeaks": []
+}

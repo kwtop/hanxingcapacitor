@@ -27,6 +27,9 @@ export const resourcePhotography = {
   dual: image('dual', 'CBB65 single-run and dual-run capacitors with two and three terminal groups.'),
 };
 export const resourceGuidePhotography: Record<string, ResourceGuidePhoto> = {
+  'ceiling-fan-capacitor-harness-fit-and-bulk-orders': comparisonPhotography.CBB61,
+  'air-conditioner-capacitor-bulk-stock-and-incoming-inspection': image('cbb65-hvac-specifications', 'Two cylindrical CBB65 capacitors with single-run and dual-run terminal groups.', 'buyer-guides-20261130'),
+  'refrigeration-compressor-capacitor-selection': image('cd60-replacement', 'Gray and blue CD60 start-capacitor examples with quick-connect and screw terminals.', 'buyer-guides-20261130'),
   'motor-run-capacitor-sample-approval-and-ordering': image('motor-run-qualification', 'White cylindrical run capacitor with wire leads beside a small motor and mounting strap.', 'buyer-guides-20261130'),
   'well-pump-control-box-capacitor-fit-and-sample-approval': comparisonPhotography.CBB60,
   'fan-blower-capacitor-harness-fit-and-bulk-approval': image('cbb61-fan-factory', 'CBB61 capacitor and fan motor components on an industrial assembly bench.', 'resource-guides-20261105'),

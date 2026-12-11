@@ -2,7 +2,7 @@
 import {alternates} from '../i18n/routes';
 const links=alternates(Astro.url.pathname,'https://www.hanxingcapacitor.com').filter(link=>link.lang!=='x-default');
 ---
-{links.length>0&&<nav class="hx-language" data-language-switch aria-label="Language">{links.map(link=><a href={new URL(link.href).pathname} hreflang={link.lang} lang={link.lang} aria-current={link.lang==='en'?'page':undefined}>{link.lang==='en'?'EN':'ES'}</a>)}</nav>}
+{links.length>0&&<nav class="hx-language" data-language-switch aria-label="Language">{links.map(link=><a href={new URL(link.href).pathname} hreflang={link.lang} lang={link.lang} aria-current={link.lang==='en'?'page':undefined}>{link.lang==='ar'?'العربية':link.lang.toUpperCase()}</a>)}</nav>}
 <style>
   .hx-language{display:flex;gap:2px;align-items:center;flex-shrink:0;font:500 12px/1.2 var(--su-font,inherit)}
   .hx-language a{display:inline-flex;align-items:center;justify-content:center;min-width:30px;min-height:36px;border-radius:5px;text-decoration:none}

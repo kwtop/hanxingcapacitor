@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "site": "https://www.hanxingcapacitor.com",
+  "language": "ar",
+  "account": "w17670743808@gmail.com",
+  "resource": "sc-domain:hanxingcapacitor.com",
+  "dailyMaximum": 10,
+  "timezone": "Asia/Shanghai",
+  "authorizedAt": "2026-12-11",
+  "status": "ready",
+  "urls": [
+    {
+      "position": 1,
+      "url": "https://www.hanxingcapacitor.com/ar/",
+      "status": "pending"
+    },
+    {
+      "position": 2,
+      "url": "https://www.hanxingcapacitor.com/ar/products/",
+      "status": "pending"
+    },
+    {
+      "position": 3,
+      "url": "https://www.hanxingcapacitor.com/ar/products/cbb60-motor-run-capacitor/",
+      "status": "pending"
+    },
+    {
+      "position": 4,
+      "url": "https://www.hanxingcapacitor.com/ar/products/cbb61-fan-capacitor/",
+      "status": "pending"
+    },
+    {
+      "position": 5,
+      "url": "https://www.hanxingcapacitor.com/ar/products/cbb65-air-conditioner-capacitor/",
+      "status": "pending"
+    },
+    {
+      "position": 6,
+      "url": "https://www.hanxingcapacitor.com/ar/products/cd60-start-capacitor/",
+      "status": "pending"
+    },
+    {
+      "position": 7,
+      "url": "https://www.hanxingcapacitor.com/ar/products/washing-machine-capacitors/",
+      "status": "pending"
+    },
+    {
+      "position": 8,
+      "url": "https://www.hanxingcapacitor.com/ar/about/",
+      "status": "pending"
+    },
+    {
+      "position": 9,
+      "url": "https://www.hanxingcapacitor.com/ar/factory/",
+      "status": "pending"
+    },
+    {
+      "position": 10,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/",
+      "status": "pending"
+    },
+    {
+      "position": 11,
+      "url": "https://www.hanxingcapacitor.com/ar/applications/",
+      "status": "pending"
+    },
+    {
+      "position": 12,
+      "url": "https://www.hanxingcapacitor.com/ar/applications/appliances-and-small-motors/",
+      "status": "pending"
+    },
+    {
+      "position": 13,
+      "url": "https://www.hanxingcapacitor.com/ar/applications/fans-and-ventilation/",
+      "status": "pending"
+    },
+    {
+      "position": 14,
+      "url": "https://www.hanxingcapacitor.com/ar/applications/hvac-and-refrigeration/",
+      "status": "pending"
+    },
+    {
+      "position": 15,
+      "url": "https://www.hanxingcapacitor.com/ar/applications/pumps-and-water-systems/",
+      "status": "pending"
+    },
+    {
+      "position": 16,
+      "url": "https://www.hanxingcapacitor.com/ar/buying-guide/",
+      "status": "pending"
+    },
+    {
+      "position": 17,
+      "url": "https://www.hanxingcapacitor.com/ar/contact/",
+      "status": "pending"
+    },
+    {
+      "position": 18,
+      "url": "https://www.hanxingcapacitor.com/ar/factory/packing-and-dispatch/",
+      "status": "pending"
+    },
+    {
+      "position": 19,
+      "url": "https://www.hanxingcapacitor.com/ar/factory/process-gallery/",
+      "status": "pending"
+    },
+    {
+      "position": 20,
+      "url": "https://www.hanxingcapacitor.com/ar/faq/",
+      "status": "pending"
+    },
+    {
+      "position": 21,
+      "url": "https://www.hanxingcapacitor.com/ar/oem-quality/",
+      "status": "pending"
+    },
+    {
+      "position": 22,
+      "url": "https://www.hanxingcapacitor.com/ar/oem/",
+      "status": "pending"
+    },
+    {
+      "position": 23,
+      "url": "https://www.hanxingcapacitor.com/ar/privacy-policy/",
+      "status": "pending"
+    },
+    {
+      "position": 24,
+      "url": "https://www.hanxingcapacitor.com/ar/products/photographs/",
+      "status": "pending"
+    },
+    {
+      "position": 25,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/air-conditioner-capacitor-bulk-stock-and-incoming-inspection/",
+      "status": "pending"
+    },
+    {
+      "position": 26,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/air-conditioner-capacitor-replacement-by-model/",
+      "status": "pending"
+    },
+    {
+      "position": 27,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/articles/",
+      "status": "pending"
+    },
+    {
+      "position": 28,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/capacitance-voltage-guide/",
+      "status": "pending"
+    },
+    {
+      "position": 29,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb60-capacitor-dimensions-chart/",
+      "status": "pending"
+    },
+    {
+      "position": 30,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb60-capacitor-selection/",
+      "status": "pending"
+    },
+    {
+      "position": 31,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb60-vs-cbb61-vs-cbb65/",
+      "status": "pending"
+    },
+    {
+      "position": 32,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb60-water-pump-capacitor-selection/",
+      "status": "pending"
+    },
+    {
+      "position": 33,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb61-capacitor-ratings-replacement/",
+      "status": "pending"
+    },
+    {
+      "position": 34,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb61-wire-leads-blade-terminals/",
+      "status": "pending"
+    },
+    {
+      "position": 35,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb65-capacitor-specifications-bulk-order/",
+      "status": "pending"
+    },
+    {
+      "position": 36,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cbb65-capacitor-temperature-ratings/",
+      "status": "pending"
+    },
+    {
+      "position": 37,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cd60-capacitor-replacement-specifications/",
+      "status": "pending"
+    },
+    {
+      "position": 38,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/cd60-start-capacitor-duty-cycle/",
+      "status": "pending"
+    },
+    {
+      "position": 39,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/ceiling-fan-capacitor-harness-fit-and-bulk-orders/",
+      "status": "pending"
+    },
+    {
+      "position": 40,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+      "status": "pending"
+    },
+    {
+      "position": 41,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/china-motor-capacitor-suppliers-pumps-fans-hvac/",
+      "status": "pending"
+    },
+    {
+      "position": 42,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/dimensions-terminals-mounting/",
+      "status": "pending"
+    },
+    {
+      "position": 43,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/dual-run-capacitor-bulk-approval-testing/",
+      "status": "pending"
+    },
+    {
+      "position": 44,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/fan-blower-capacitor-harness-fit-and-bulk-approval/",
+      "status": "pending"
+    },
+    {
+      "position": 45,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/fan-blower-motor-capacitor-selection/",
+      "status": "pending"
+    },
+    {
+      "position": 46,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/iec-60252-1-capacitor-safety-classes/",
+      "status": "pending"
+    },
+    {
+      "position": 47,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/industrial-motor-start-capacitor-bulk-approval-storage/",
+      "status": "pending"
+    },
+    {
+      "position": 48,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-engineering-change-approval/",
+      "status": "pending"
+    },
+    {
+      "position": 49,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-failure-diagnosis/",
+      "status": "pending"
+    },
+    {
+      "position": 50,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-inspection-report-checklist/",
+      "status": "pending"
+    },
+    {
+      "position": 51,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "status": "pending"
+    },
+    {
+      "position": 52,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-manufacturer-qualification/",
+      "status": "pending"
+    },
+    {
+      "position": 53,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-manufacturers-china/",
+      "status": "pending"
+    },
+    {
+      "position": 54,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-order-shipment-checklist/",
+      "status": "pending"
+    },
+    {
+      "position": 55,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-terminals-wire-leads-and-connector-compatibility/",
+      "status": "pending"
+    },
+    {
+      "position": 56,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-capacitor-tolerance-test-results/",
+      "status": "pending"
+    },
+    {
+      "position": 57,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-run-capacitor-sample-approval-and-ordering/",
+      "status": "pending"
+    },
+    {
+      "position": 58,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-run-capacitor-specifications-oem-approval/",
+      "status": "pending"
+    },
+    {
+      "position": 59,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/motor-start-capacitor-duty-switching-qualification/",
+      "status": "pending"
+    },
+    {
+      "position": 60,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/obsolete-motor-capacitor-cross-reference-and-approval/",
+      "status": "pending"
+    },
+    {
+      "position": 61,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/oem-capacitor-sample-approval/",
+      "status": "pending"
+    },
+    {
+      "position": 62,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/oem-motor-capacitor-specification/",
+      "status": "pending"
+    },
+    {
+      "position": 63,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/private-label-capacitor-packaging-repeat-orders/",
+      "status": "pending"
+    },
+    {
+      "position": 64,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/read-motor-capacitor-label/",
+      "status": "pending"
+    },
+    {
+      "position": 65,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/refrigerated-air-dryer-capacitor-replacement/",
+      "status": "pending"
+    },
+    {
+      "position": 66,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/refrigeration-compressor-capacitor-selection/",
+      "status": "pending"
+    },
+    {
+      "position": 67,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/single-vs-dual-run-capacitors/",
+      "status": "pending"
+    },
+    {
+      "position": 68,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/start-vs-run-capacitors/",
+      "status": "pending"
+    },
+    {
+      "position": 69,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/washing-machine-capacitor-harness-fit-and-bulk-order/",
+      "status": "pending"
+    },
+    {
+      "position": 70,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/washing-machine-motor-capacitor-selection/",
+      "status": "pending"
+    },
+    {
+      "position": 71,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/water-pump-capacitor-fit-sample-and-wholesale-approval/",
+      "status": "pending"
+    },
+    {
+      "position": 72,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/well-irrigation-pump-capacitor-control-box/",
+      "status": "pending"
+    },
+    {
+      "position": 73,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/well-pump-control-box-capacitor-fit-and-sample-approval/",
+      "status": "pending"
+    },
+    {
+      "position": 74,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/wholesale-motor-capacitors-china/",
+      "status": "pending"
+    },
+    {
+      "position": 75,
+      "url": "https://www.hanxingcapacitor.com/ar/resources/wholesale-motor-capacitors-resale-private-label/",
+      "status": "pending"
+    },
+    {
+      "position": 76,
+      "url": "https://www.hanxingcapacitor.com/ar/terms/",
+      "status": "pending"
+    }
+  ],
+  "results": [],
+  "productionDeployment": "https://6f38e3f3.hanxing-capacitor-preview.pages.dev",
+  "coreValidation": "docs/arabic-localization/production-core-validation.json",
+  "accountVerifiedAt": "2026-12-11T10:53:21.384Z",
+  "accountVerification": "Visible Google account w17670743808@gmail.com and hanxingcapacitor.com domain property in Chrome"
+}

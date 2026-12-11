@@ -37,13 +37,13 @@ test('真实 Pages Functions 路由、静态页面、登录和 D1 入库联通',
     const spanish=await call('/es/contact/');assert.equal(spanish.status,200);assert.match(spanish.text,/<html lang="es"/);assert.match(spanish.text,/Enviar consulta/);assert.match(spanish.text,/https:\/\/www.hanxingcapacitor.com\/es\/contact\//);
     const markdownPages=JSON.parse(await readFile(join(root,'.backend-functions','public-markdown.json'),'utf8')),markdownPaths=Object.keys(markdownPages);
     const publicPaths=JSON.parse(await readFile(join(root,'src','i18n','publicPaths.json'),'utf8'));
-    const expectedMarkdownPaths=publicPaths.flatMap(path=>[path,'/es'+path]);
+    const expectedMarkdownPaths=publicPaths.flatMap(path=>[path,'/es'+path,'/ar'+path]);
     assert.deepEqual([...markdownPaths].sort(),[...expectedMarkdownPaths].sort());
     // Reconcile every negotiated body against the build artifact, then verify the
     // same URL still returns byte-identical HTML for normal browser requests.
     for(let start=0;start<markdownPaths.length;start+=4)await Promise.all(markdownPaths.slice(start,start+4).map(async path=>{
       const markdown=await call(path,undefined,'GET',{Accept:'text/markdown'});
-      assert.equal(markdown.status,200,path);assert.match(markdown.headers.get('content-type'),/^text\/markdown/);assert.ok(variesOnAccept(markdown.headers),path);assert.equal(markdown.headers.get('content-language'),path.startsWith('/es/')?'es':'en');assert.equal(markdown.text,markdownPages[path].markdown,path);
+      assert.equal(markdown.status,200,path);assert.match(markdown.headers.get('content-type'),/^text\/markdown/);assert.ok(variesOnAccept(markdown.headers),path);assert.equal(markdown.headers.get('content-language'),path.startsWith('/ar/')?'ar':path.startsWith('/es/')?'es':'en');assert.equal(markdown.text,markdownPages[path].markdown,path);
       const html=await call(path,undefined,'GET',{Accept:'text/html'});assert.equal(html.status,200,path);assert.match(html.headers.get('content-type'),/^text\/html/);assert.ok(variesOnAccept(html.headers),path);assert.equal(html.text,await readFile(join(root,'.cloudflare-site',path.slice(1),'index.html'),'utf8'),path);
     }));
     const rejected=await call('/contact/',undefined,'GET',{Accept:'text/markdown;q=0,text/html;q=1'});assert.match(rejected.headers.get('content-type'),/^text\/html/);

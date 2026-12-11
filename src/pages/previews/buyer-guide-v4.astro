@@ -1,0 +1,205 @@
+---
+import { readFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { guides } from '../../data/guides';
+
+export const prerender = false;
+if (!import.meta.env.DEV) return new Response('Not found', { status: 404 });
+
+type Action = 'update' | 'merge' | 'new';
+interface Draft {
+  id: string;
+  topic: string;
+  category: string;
+  title: string;
+  action: Action;
+  reason: string;
+  slug: string;
+  file: string;
+  currentTitle: string | null;
+  currentAnswer: string | null;
+  currentInBuyerGuide: boolean;
+  seoTitle: string;
+  metaDescription: string;
+  keyword: string;
+  supporting: string[];
+  excerpt: string;
+  html: string;
+  words: number;
+}
+
+const reviewFile = resolve('.qa/buyer-guide-v4/review.json');
+const review = await readFile(reviewFile, 'utf8').catch((error: NodeJS.ErrnoException) => {
+  if (error.code !== 'ENOENT') throw error;
+  return '';
+});
+if (!review) return new Response('Buyer Guide review has not been generated.', { status: 404 });
+const drafts: Draft[] = JSON.parse(review);
+const id = Astro.url.searchParams.get('draft');
+const selected = drafts.find(draft => draft.id === id);
+if (id && !selected) return new Response('Draft not found', { status: 404 });
+
+Astro.response.headers.set('Cache-Control', 'no-store');
+const actions: Record<Action, string> = {
+  update: '原址更新正文',
+  merge: '择段合并',
+  new: '独立新增',
+};
+const updated = new Set(drafts.filter(draft => draft.action === 'update' && guides.some(guide => (
+  guide.slug === draft.slug && guide.answer !== draft.currentAnswer
+))).map(draft => draft.id));
+const actionLabel = (draft: Draft) => updated.has(draft.id) ? '正文已更新' : actions[draft.action];
+const groups = ['采购与验收', '型号规格', '应用选型', '尺寸与替换'];
+const reviewUrl = '/previews/buyer-guide-v4/';
+---
+
+<BaseLayout title={selected?.title ?? 'Buyer Guide V4 review'} description="Local comparison of the selected Buyer Guide drafts." noindex>
+  <div class="container buyer-v4" lang="zh-CN">
+    <nav class="review-nav" aria-label="审阅导航">
+      <a href="/buying-guide/#buyer-guides">Buyer Guide</a>
+      {selected && <a href={reviewUrl}>全部候选文章</a>}
+    </nav>
+    {selected ? (
+      <>
+        <header>
+          <p class="draft-id">{selected.id} · {actionLabel(selected)}</p>
+          <h1 lang="en">{selected.title}</h1>
+          <p class="decision-copy">{selected.reason}</p>
+        </header>
+        <div class:list={['answer-comparison', { 'one-answer': !selected.currentTitle }]}>
+          <section lang="en">
+            <h2>V4 quick answer</h2>
+            <p>{selected.excerpt}</p>
+          </section>
+          {selected.currentTitle && (
+            <section lang="en">
+              <h2>Opening answer before the V4 review</h2>
+              <p>{selected.currentAnswer}</p>
+              <a href={`/resources/${selected.slug}/`}>{updated.has(selected.id) ? 'Read the updated guide' : 'Read the current guide'}</a>
+            </section>
+          )}
+        </div>
+        <details class="draft-seo">
+          <summary>SEO 字段与来源文件</summary>
+          <dl>
+            <dt>目标路径</dt><dd><code>/resources/{selected.slug}/</code></dd>
+            <dt>SEO Title</dt><dd lang="en">{selected.seoTitle}</dd>
+            <dt>Meta Description</dt><dd lang="en">{selected.metaDescription}</dd>
+            <dt>主关键词</dt><dd lang="en">{selected.keyword}</dd>
+            <dt>支持关键词</dt><dd lang="en">{selected.supporting.join(' · ')}</dd>
+            <dt>来源文件</dt><dd>{selected.file}</dd>
+          </dl>
+        </details>
+        <article class="draft-body" lang="en" set:html={selected.html} />
+      </>
+    ) : (
+      <>
+        <header>
+          <h1>Buyer Guide V4 对照审阅</h1>
+          <p class="decision-copy">22 个主题各选一篇。打开候选稿可阅读完整英文正文，并与对应现有页面对照。</p>
+          <ul class="decision-totals" aria-label="建议汇总">
+            {Object.entries(actions).map(([action, label]) => {
+              const group = drafts.filter(draft => draft.action === action);
+              const status = action === 'update' && group.every(draft => updated.has(draft.id)) ? '已更新正文' : label;
+              return <li><strong>{group.length}</strong> 篇{status}</li>;
+            })}
+          </ul>
+        </header>
+        {groups.map(group => (
+          <section class="draft-group">
+            <h2>{group}</h2>
+            <ul class="draft-list">
+              {drafts.filter(draft => draft.category === group).map(draft => (
+                <li id={draft.id}>
+                  <p class="draft-id">{draft.id} · {actionLabel(draft)}</p>
+                  <h3><a href={`${reviewUrl}?draft=${draft.id}`} lang="en">{draft.title}</a></h3>
+                  <p>{draft.reason}</p>
+                  {draft.currentTitle && <a class="current-link" href={`/resources/${draft.slug}/`}>{updated.has(draft.id) ? '查看更新后正文' : '查看现有正文'}</a>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </>
+    )}
+  </div>
+</BaseLayout>
+
+<style>
+  .buyer-v4 {
+    max-width: 1160px;
+    padding-block: clamp(36px, 6vw, 90px);
+    color: #1b1e24;
+    line-height: 1.65;
+  }
+  .review-nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+  .buyer-v4 header { margin-bottom: clamp(30px, 5vw, 56px); }
+  .buyer-v4 h1 {
+    max-width: 21ch;
+    margin: 8px 0 16px;
+    font-size: clamp(30px, 5vw, 52px);
+    line-height: 1.12;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  .decision-copy { max-width: 68ch; }
+  .decision-totals {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .decision-totals strong { font-size: 1.25em; }
+  .draft-group { margin-block-start: 46px; }
+  .draft-group h2 { margin-bottom: 18px; }
+  .draft-list { padding: 0; list-style: none; }
+  .draft-list li {
+    padding-block: 18px;
+    border-top: 1px solid #d9dee3;
+  }
+  .draft-list h3 {
+    margin: 4px 0 8px;
+    font-size: clamp(19px, 2.4vw, 24px);
+    line-height: 1.38;
+  }
+  .draft-list p { max-width: 76ch; margin: 0 0 6px; }
+  .draft-id, .current-link { font-size: .9em; }
+  .draft-id { color: #55616b; }
+  .answer-comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .answer-comparison.one-answer { grid-template-columns: minmax(0, 74ch); }
+  .answer-comparison section {
+    background: #f2f4f6;
+    padding: 20px clamp(20px, 3vw, 36px);
+  }
+  .answer-comparison h2 { font-size: 1.18rem; }
+  .draft-seo {
+    margin-block: 30px;
+    border-block: 1px solid #d9dee3;
+    padding-block: 12px;
+  }
+  .draft-seo summary { cursor: pointer; }
+  .draft-seo dl { display: grid; grid-template-columns: minmax(120px, 1fr) 3fr; gap: 8px 20px; }
+  .draft-seo dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+  .draft-body { max-width: 74ch; overflow-wrap: anywhere; }
+  .draft-body :global(h2) { margin: 40px 0 16px; font-size: clamp(22px, 3vw, 30px); }
+  .draft-body :global(h3) { margin: 26px 0 10px; }
+  .draft-body :global(p) { margin-block: 0 16px; }
+  .draft-body :global(table) { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+  .draft-body :global(th), .draft-body :global(td) { padding: 8px 12px; border: 1px solid #d9dee3; text-align: start; }
+  @media (max-width: 700px) {
+    .answer-comparison, .draft-seo dl { grid-template-columns: 1fr; }
+    .draft-seo dd { margin-block-end: 8px; }
+  }
+</style>
