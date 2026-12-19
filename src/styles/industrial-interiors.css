@@ -1,0 +1,254 @@
+/* Interior pages only. Use logical spacing so the reading order also works in Arabic. */
+body.sunday-site.sunday-inner #main#main {
+  --hx-interior-ink: #112942;
+  --hx-text: #415469;
+  --hx-rule: #d7e1e9;
+  --hx-mist: #f1f5f8;
+  --hx-space: clamp(44px, 5.45vw, 84px);
+  --hx-inset: clamp(24px, 3.4vw, 56px);
+  --hx-corner: clamp(12px, 1.2vw, 20px);
+
+  & :is(h1,h2,h3) { text-wrap: balance; overflow-wrap: break-word; }
+  & :is(p,li,dd) { text-wrap: pretty; }
+  & :is(.oe-hero,.hvr-hero,.zi-about-hero,.ss-faq-intro,.rfq-hero,.ss-guide-index,.contact-focused,.procurement-hero) h1 {
+    font-size: clamp(34px,3.55vw,54px) !important;
+    line-height: 1.1 !important;
+    color: var(--hx-interior-ink) !important;
+  }
+  & :is(.oe-hero-copy,.oe-feature-copy,.oe-section-heading,.oe-terms-layout,.ss-faq-intro,.rfq-hero-copy) p,
+  & :is(.procurement-lead,.hvr-hero-summary,.ss-guide-index .lead) {
+    color: var(--hx-text) !important;
+    line-height: 1.65 !important;
+    max-width: 58ch;
+    font-size: clamp(16px,1.2vw,18px) !important;
+  }
+  & :is(.section-cover-stage,.oe-hero-grid,.guide-hero .resource-article-cover,.ss-featured-guide,.hvr-hero-photo,.zi-about-film,.ss-faq-intro figure) {
+    border-radius: var(--hx-corner) !important;
+  }
+  & .section-cover-stage { min-height: clamp(340px,28vw,430px); }
+  & .section-cover-copy p { font-size: clamp(16px,1.25vw,19px) !important; line-height: 1.55 !important; }
+  & :is(.oe-hero-grid,.hvr-hero,.ss-faq-intro) {
+    background: linear-gradient(110deg, #f4f7fa, #e6eef4) !important;
+    border-radius: var(--hx-corner) !important;
+    overflow: hidden;
+    gap: 0 !important;
+    padding: 0 !important;
+  }
+  & :is(.hvr-hero,.ss-faq-intro) { margin-block: 18px 28px !important; }
+  & :is(.oe-hero-intro,.hvr-introduction,.ss-faq-intro > div) {
+    min-width: 0;
+    padding: var(--hx-inset) !important;
+  }
+  & :is(.oe-hero-media,.oe-hero-media > figure,.hvr-hero-photo,.ss-faq-intro > figure) {
+    position: relative;
+    margin: 0 !important;
+    align-self: stretch;
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: 0 !important;
+    overflow: hidden;
+  }
+  & :is(.oe-hero-media,.ss-faq-intro > figure,.hvr-hero-photo) img {
+    display: block;
+    object-fit: cover !important;
+    height: 100% !important;
+    width: 100% !important;
+    border-radius: 0 !important;
+  }
+  & .oe-hero-media figcaption {
+    position: absolute; inset: auto 0 0; margin: 0;
+    padding: 40px 22px 16px !important;
+    background: linear-gradient(transparent, #0d1c2eca) !important;
+    font-size: 14px !important; color: white !important;
+  }
+  & :is(.oe-link,.hvr-review-guide,.rfq-guide-link,.oe-hub-action,.faq-next-step,.hvr-hero .section-jump) {
+    color: #134d74 !important;
+    font-size: 15px !important; font-weight: 620 !important;
+    line-height: 1.45 !important; text-decoration: underline !important;
+    text-decoration-color: #a4bfce !important; text-underline-offset: 5px;
+    padding-inline: 0 !important;
+    background: transparent !important; border: none !important;
+  }
+  & :is(.oe-link,.hvr-review-guide,.rfq-guide-link,.faq-next-step,.section-jump):hover {
+    color: #ab4305 !important; text-decoration-color: currentColor !important;
+  }
+  & .oe-hero .oe-link {
+    padding: 13px 21px !important; color: white !important; border-radius: 7px !important;
+    text-decoration: none !important; background: var(--hx-interior-ink) !important;
+  }
+  & .oe-hero .oe-link:hover { background: #235078 !important; }
+  & :is(.oe-hub-grid,.resource-hub-routes,.resource-article-list,.buyer-guide-grid,.application-directory .grid) {
+    gap: clamp(36px,4vw,58px) clamp(18px,2.1vw,32px) !important;
+  }
+  & :is(.oe-hub-card-copy,.resource-hub-routes,.resource-article-list,.buyer-guide-card,.app-card,.oe-reading-grid) :is(h2,h3) {
+    color: var(--hx-interior-ink) !important; line-height: 1.25 !important;
+  }
+  & :is(.oe-hub-card-copy,.resource-hub-routes,.resource-article-list,.buyer-guide-card,.app-card,.oe-reading-grid) p {
+    font-size: 16px !important; line-height: 1.6 !important; color: var(--hx-text) !important;
+  }
+  & :is(.oe-hub-card,.resource-hub-routes,.resource-article-list,.app-card,.oe-reading-grid) a:hover :is(h2,h3),
+  & .buyer-guide-card:hover h3 { color: #a74208 !important; }
+  & .oe-hub-card-copy { padding-block-start: 20px !important; }
+  & .oe-hub-card-copy h2 { margin-top: 0 !important; }
+  & .oe-hub-photo { aspect-ratio: 16/10 !important; }
+
+  /* Factory footage, image sequences and packing records */
+  & :is(.oe-collection,.oe-section,.oe-feature,.oe-reading) { padding-block: var(--hx-space) !important; }
+  & :is(.oe-feature--steel,.oe-section--steel,.oe-reading,.oe-collection,.visit-gallery) { background: var(--hx-mist) !important; }
+  & :is(.oe-gallery-page,.oe-packing) > .oe-collection:nth-of-type(odd),
+  & :is(.oe-gallery-page,.oe-factory) .oe-reading {
+    --su-steel: #fff;
+    background: white !important;
+  }
+  & .oe-packing #handover { border-top: 1px solid var(--hx-rule); }
+  & :is(.oe-feature-copy,.oe-section-heading,.oe-reading,.oe-terms-layout,.hvr-section,.visit-gallery,.resource-hub-section,.buyer-guides,.faq-group) h2 {
+    color: var(--hx-interior-ink) !important; line-height: 1.18 !important;
+  }
+  & :is(.oe-feature-copy,.oe-section-heading,.oe-reading,.oe-terms-layout,.hvr-review-heading,.visit-gallery-head,.resource-hub-section) > h2 {
+    font-size: clamp(27px,2.55vw,40px) !important;
+  }
+  & .oe-section-heading { align-items: start; gap: 18px 6% !important; margin-block-end: 32px !important; }
+  & .oe-section-heading .oe-link { margin-top: 8px !important; }
+  & .oe-feature-copy .oe-link { margin-top: 16px !important; }
+  & :is(.oe-gallery-leads,.oe-gallery-grid,.oe-dispatch-videos) {
+    gap: 28px clamp(14px,1.7vw,26px) !important;
+  }
+  & .oe-gallery-leads:not(.oe-gallery-leads--three) {
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  }
+  & .oe-gallery-photo[data-frame] a {
+    display: block; overflow: hidden; aspect-ratio: 3/2 !important;
+    background: #dfe8ee; border-radius: 12px !important;
+  }
+  & .oe-gallery-photo[data-frame] img { width: 100% !important; height: 100% !important; object-fit: cover !important; }
+  & .oe-gallery-grid .oe-gallery-photo[data-frame=portrait] a { aspect-ratio: 4/5 !important; }
+  & :is(.oe-gallery-photo figcaption,.oe-dispatch-caption,.visit-gallery-caption) {
+    font-size: 15px !important; line-height: 1.5 !important; font-weight: 550 !important;
+    margin-block-start: 12px !important; color: #294159 !important;
+  }
+  & .oe-gallery-more { margin-block-start: 26px !important; }
+  & .oe-gallery-more summary { font-weight: 600; color: var(--hx-interior-ink); }
+  & .oe-reading-grid a { border-top: 2px solid #aec3d4 !important; padding-block-start: 22px !important; }
+  & .oe-reading-grid a:hover { border-color: #bb500c !important; }
+  & :is(.oe-table,.hvr-comparison,.review-guide-table) { font-variant-numeric: tabular-nums; }
+  & :is(.oe-table,.hvr-comparison,.review-guide-table) thead th {
+    background: #19334d !important; color: #fff !important; font-weight: 580 !important;
+  }
+  & :is(.oe-table,.hvr-comparison) thead th :is(a,strong,span,small) { color: #fff !important; }
+  & :is(.oe-records,.oe-table,.hvr-comparison,.zi-company-records) :is(td,th,dt,dd) { line-height: 1.6 !important; }
+  & :is(.oe-records,.oe-table,.hvr-comparison) :is(td,dd) { color: var(--hx-text) !important; }
+  & :is(.oe-table,.hvr-comparison) tbody tr:nth-child(even) { background: #f7f9fb; }
+  & .oe-note { padding: 24px var(--hx-inset); background: var(--hx-mist); border-inline-start: 3px solid #426b8d; }
+  & .oe-note h3 { margin-top: 0; }
+
+  /* Reading pages */
+  & .guide-hero {
+    background: linear-gradient(115deg,#102338 10%,#1c3853 100%) !important;
+  }
+  & .resource-article-heading h1 {
+    font-size: clamp(32px,3.35vw,51px) !important; line-height: 1.14 !important;
+    text-wrap: pretty;
+  }
+  & .resource-article-heading > p { max-width: 53ch; line-height: 1.65 !important; }
+  & .reader-index a { line-height: 1.5 !important; padding-block: 12px !important; }
+  & .reader-chapter {
+    padding-block: clamp(32px,4.2vw,62px) !important;
+    border-color: var(--hx-rule) !important;
+  }
+  & .reader-rail h2 {
+    font-size: clamp(24px,2.03vw,32px) !important;
+    line-height: 1.25 !important; color: var(--hx-interior-ink) !important;
+  }
+  & .reader-copy :is(p,li) {
+    color: #2c4054 !important; line-height: 1.78 !important;
+    font-size: clamp(16px,1.18vw,18px) !important;
+  }
+  & .reader-copy p + p { margin-top: 1.15em !important; }
+  & .reader-copy :is(h3,h4) { text-wrap: pretty; line-height: 1.35 !important; }
+  & .reader-copy a { text-underline-offset: .19em; }
+  & .reader-figure figcaption { color: var(--hx-text) !important; line-height: 1.55 !important; }
+  & .review-guide-table-wrap { border-radius: 9px !important; }
+  & .review-guide-table :is(th,td) { line-height: 1.52 !important; }
+  & :is(.buyer-guide-feature,.ss-featured-guide,.catalog-query-toolbar,.contact-focused-form) {
+    background: var(--hx-mist) !important;
+    border: 1px solid #dfe7ee !important; border-radius: 14px !important;
+  }
+  & :is(.buyer-guide-card,.resource-article-list a) figure { overflow: hidden; }
+  & .catalog-query-toolbar { align-items: end; }
+  & .catalog-query-field input { background: white !important; }
+
+  /* Contact, buyer questions and policy pages */
+  & .contact-focused-form { padding: clamp(22px,3.2vw,48px) !important; }
+  & .contact-focused-form :is(input:not([type=checkbox],[type=radio]),select,textarea) {
+    border-color: #bccbd7 !important; border-radius: 7px !important;
+  }
+  & .contact-focused-form :is(input,select,textarea):focus-visible {
+    outline: 2px solid #286b98 !important; outline-offset: 2px;
+  }
+  & .contact-focused-details { color: var(--hx-text); line-height: 1.65; }
+  & .faq-group { margin-block-start: var(--hx-space) !important; }
+  & .faq-group summary { line-height: 1.45 !important; font-weight: 550 !important; }
+  & .faq-group details[open] summary { color: #14587e !important; }
+  & .faq-group details p { max-width: 68ch; line-height: 1.72 !important; color: var(--hx-text) !important; }
+  & .procurement-privacy-wrap { width: min(100%, 930px) !important; margin-inline: auto !important; }
+  & .procurement-privacy .procurement-hero { padding-block: clamp(30px,4vw,60px) !important; background: var(--hx-mist) !important; }
+  & .procurement-privacy-body { padding-block: 36px var(--hx-space) !important; }
+  & .procurement-privacy-body h2 {
+    border-block-start: 1px solid var(--hx-rule); padding-top: 30px !important;
+    font-size: clamp(23px,2vw,29px) !important; color: var(--hx-interior-ink) !important;
+  }
+  & .procurement-privacy-body p { font-size: 17px !important; line-height: 1.78 !important; color: #34495c !important; }
+  & .procurement-privacy-body .card-link { margin-block-start: 15px !important; }
+
+  @media (min-width: 901px) {
+    & .faq-group:not([hidden],[data-filter-hidden]) {
+      display: grid !important; grid-template-columns: minmax(0,1fr) minmax(0,2.2fr);
+      column-gap: 6%; align-items: start;
+    }
+    & .faq-group > h2 { grid-area: 1/1; margin: 16px 0 !important; font-size: clamp(26px,2.1vw,34px) !important; }
+    & .faq-group > details { grid-column: 2; margin: 0 !important; }
+    & .faq-group > details:first-of-type { grid-row: 1; }
+    & .zi-about-intro { padding-inline-end: 1vw; }
+    & .zi-company-layout { gap: clamp(38px,5.4vw,92px) !important; }
+    & .zi-company-records > div { padding-block: 14px !important; }
+  }
+  @media (min-width: 761px) and (max-width: 1100px) {
+    & :is(.oe-hero-grid,.hvr-hero,.ss-faq-intro) { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+    & :is(.oe-hero-grid,.hvr-hero,.ss-faq-intro) h1 { font-size: clamp(29px,3.4vw,36px) !important; }
+    & :is(.oe-hero-media,.ss-faq-intro > figure,.hvr-hero-photo) { aspect-ratio: auto !important; }
+    & .oe-hero-media > figure { aspect-ratio: auto !important; }
+    & .oe-hero-media img { object-position: center; }
+  }
+  @media (max-width: 760px) {
+    & :is(.oe-hero-grid,.hvr-hero,.ss-faq-intro) {
+      display: flex !important; flex-direction: column !important; align-items: stretch !important;
+    }
+    & :is(.oe-hero-intro,.hvr-introduction,.ss-faq-intro > div) {
+      padding: 28px 21px !important; order: 0 !important;
+    }
+    & :is(.oe-hero-media,.hvr-hero-photo,.ss-faq-intro > figure) {
+      order: 1 !important; aspect-ratio: 3/2 !important; height: auto !important; min-height: 0 !important;
+    }
+    & .section-cover-stage { min-height: 0; }
+    & :is(.oe-hero,.hvr-hero,.ss-faq-intro,.resource-article-heading,.rfq-hero,.ss-guide-index) h1 {
+      font-size: clamp(27px,7.6vw,35px) !important;
+    }
+    & .oe-gallery-leads:not(.oe-gallery-leads--three) { grid-template-columns: minmax(0,1fr) !important; }
+    & .oe-gallery-leads--three .oe-gallery-photo:first-child { grid-column: 1/-1 !important; }
+    & .oe-gallery-leads--three .oe-gallery-photo:not(:first-child) { grid-column: auto !important; }
+    & .oe-gallery-leads--three .oe-gallery-photo:not(:first-child) a { aspect-ratio: 1/1 !important; }
+    & .oe-gallery-leads--three { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+    & :is(.oe-gallery-leads,.oe-dispatch-videos) { gap: 20px 12px !important; }
+    & :is(.oe-gallery-photo figcaption,.oe-dispatch-caption) { font-size: 14px !important; margin-top: 8px !important; }
+    & .oe-section-heading { margin-block-end: 22px !important; }
+    & .reader-rail h2 { text-wrap: pretty; }
+    & .reader-copy :is(p,li) { line-height: 1.68 !important; }
+    & .contact-focused-form { padding: 22px 16px !important; }
+  }
+  @media (hover:hover) and (prefers-reduced-motion:no-preference) {
+    & :is(.oe-gallery-photo,.resource-article-list,.buyer-guide-card) img { transition: transform .4s ease; }
+    & :is(.oe-gallery-photo a,.resource-article-list a,.buyer-guide-card):hover img { transform: scale(1.025); }
+  }
+  &:dir(rtl) :is(h1,h2,h3) { line-height: 1.42 !important; letter-spacing: normal !important; }
+  &:dir(rtl) :is(.oe-hero-copy,.oe-feature-copy,.oe-section-heading,.reader-copy,.ss-faq-intro) p { line-height: 1.9 !important; }
+}

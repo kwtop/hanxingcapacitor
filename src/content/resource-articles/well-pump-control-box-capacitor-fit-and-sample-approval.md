@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Well Pump Control Box Capacitor Fit and Sample Approval"
-meta_description: "Check terminal fit and door clearance in a well pump control box, verify humidity and test records, and compare component quotes with approved service kits."
+meta_description: "Will the well pump control box close with the new capacitor connected? Fit, humidity records and sample results help you choose a single part or a service kit."
 suggested_slug: "well-pump-control-box-capacitor-fit-and-sample-approval"
 primary_keyword: "well pump control box capacitor fit"
 supporting_keywords: ["well pump capacitor mounting clearance", "well pump capacitor terminal connections", "well pump capacitor humidity rating", "well pump capacitor sample testing"]

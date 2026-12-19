@@ -1,26 +1,108 @@
 ---
 import { products, productHref } from '../../data/site';
 import { polishedProducts } from '../../data/imagePolish';
+
+const imageSizes = '(max-width: 599px) calc((100vw - 62px) / 2), (max-width: 900px) calc((100vw - 72px) / 2), (max-width: 1023px) calc((100vw - 108px) / 4), (max-width: 1360px) calc((100vw - 146px) / 4), 302px';
 ---
-<section class="su-series" id="series" aria-label="Motor capacitor series">
-  <div class="su-series-rail">
-    {products.map((p, i) => (
-      <article class={`su-series-card su-series-card--${i}`}>
-        <a href={productHref(p)}>
-          <img src={polishedProducts[p.code].src} srcset={polishedProducts[p.code].srcset} sizes="(max-width: 599px) calc((100vw - 64px) / 2), (max-width: 900px) calc((100vw - 80px) / 2), (max-width: 1420px) calc((100vw - 144px) / 4), 320px" width="1024" height="1536" loading="lazy" decoding="async" alt={polishedProducts[p.code].alt} />
-          <div class="su-series-label">
-            <h2>{p.code}</h2>
-            <p>{p.seriesDescription}</p>
-            <div class="su-series-values">
+<section class="su-series" id="series" aria-labelledby="series-title">
+  <div class="su-shell su-series-inner">
+    <h2 id="series-title">Motor capacitor series</h2>
+    <div class="su-series-rail">
+      {products.map(p => {
+        const photo = polishedProducts[p.code];
+        return (
+          <article class="su-series-card">
+            <a href={productHref(p)}>
+              <div class="su-series-visual">
+                <img src={photo.src} srcset={photo.srcset} sizes={imageSizes}
+                     width={photo.width} height={photo.height} loading="lazy" decoding="async" alt={photo.alt} />
+                <h3>
+                  {p.code}
+                  <span class="su-series-open" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 19 19 5M6 5h13v13" />
+                    </svg>
+                  </span>
+                </h3>
+              </div>
+              <p>{p.seriesDescription}</p>
               {p.code === 'CBB65' ? (
-                <><span>Single: 2–100 µF · 110–450 VAC</span><span>Dual: 1+15 to 15+80 µF · 370–450 VAC</span></>
+                <div class="su-series-values su-series-pair">
+                  <span><strong>Single</strong> <span>2–100 µF</span> <span>110–450 VAC</span></span>
+                  <span><strong>Dual</strong> <span>1+15 to 15+80 µF</span> <span>370–450 VAC</span></span>
+                </div>
               ) : (
-                <><span>{p.capacitance}</span><span>{p.voltage}</span></>
+                <div class="su-series-values">
+                  <span>{p.capacitance}</span> <span>{p.voltage}</span>
+                </div>
               )}
-            </div>
-          </div>
-        </a>
-      </article>
-    ))}
+            </a>
+          </article>
+        );
+      })}
+    </div>
+    <a class="su-series-all" href="/products/">
+      All products
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 12h17m-7-7 7 7-7 7" />
+      </svg>
+    </a>
   </div>
 </section>
+
+<style>
+.su-series{padding-block:var(--product-space);scroll-margin-top:34px}
+.su-series-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,2.5vw,36px);align-items:center}
+.su-series-all{grid-area:1/2;display:flex;min-height:44px;gap:12px;align-items:center;color:var(--su-brand);font-size:16px;font-weight:580}
+.su-series-all svg{transition:translate .2s ease}
+.su-series-all:hover svg{translate:4px 0}
+.su-series-rail{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--series-gap)}
+.su-series-card,.su-series-card>a{display:block;min-width:0}
+.su-series-visual{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:5/7;background:#28333f;border-radius:var(--su-photo-radius)}
+.su-series-visual img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.su-series-visual::after{content:'';position:absolute;inset:52% 0 0;background:linear-gradient(transparent,#041124d9)}
+#series .su-series-visual h3{
+  margin:0;position:absolute;inset:auto 7% 6%;z-index:1;
+  display:flex;align-items:center;justify-content:space-between;
+  color:white;font:620 clamp(22px,2.35vw,34px)/1 var(--su-font);letter-spacing:-.045em;
+}
+.su-series-open{display:grid;place-items:center;width:1.16em;height:1.16em;border-radius:50%;border:1px solid #ffffff90;transition:translate .2s ease}
+.su-series-open svg{width:.58em;height:auto}
+.su-series-card a:is(:hover,:focus-visible) .su-series-open{translate:3px -3px}
+.su-series-card a:is(:hover,:focus-visible) p{color:var(--su-brand)}
+.su-series-card p{margin:19px 0 6px;font:610 16px/1.4 var(--su-font);letter-spacing:-.02em}
+.su-series-values{container-type:inline-size;color:var(--su-muted);font-size:14px;line-height:1.55}
+.su-series-values:not(.su-series-pair),.su-series-pair>span{display:flex;flex-wrap:wrap;gap:4px .8em;align-content:start;align-items:baseline}
+.su-series-values span{white-space:nowrap;max-width:100%}
+.su-series-pair>span+span{margin-top:4px}
+.su-series-pair strong{font-weight:600}
+@container(max-width:273px){
+  .su-series-pair strong{width:100%}
+}
+@container(max-width:214px){
+  .su-series-values:not(.su-series-pair)>span,.su-series-pair>span>span{width:100%}
+  .su-series-pair>span>span{white-space:normal}
+}
+.su-series-all:dir(rtl) svg,.su-series-open:dir(rtl) svg{scale:-1 1}
+.su-series-all:dir(rtl):hover svg{translate:-4px 0}
+@media(max-width:1000px){
+ .su-series-rail{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .su-series-card:nth-child(n+3){margin-top:34px}
+}
+@media(max-width:599px){
+ .su-series-inner{grid-template-columns:1fr;gap:22px}
+ .su-series-all{grid-area:auto;justify-self:center}
+ .su-series-card p{margin:14px 0 6px;font-size:15px}
+ .su-series-rail{column-gap:14px}
+ #series .su-series-visual h3{font-size:clamp(18px,5.65vw,26px)}
+ .su-series-values{font-size:13px}
+ .su-series-visual{aspect-ratio:.71}
+ .su-series-card:nth-child(n+3){margin-top:24px}
+ .su-series-visual::after{inset:60% 0 0}
+}
+@media(max-width:389px){
+ .su-series-open svg{width:16px}
+ .su-series-rail{column-gap:10px}
+ #series .su-series-visual h3{inset-inline:5%}
+}
+</style>

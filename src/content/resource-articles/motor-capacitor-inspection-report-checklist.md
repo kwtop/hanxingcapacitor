@@ -3,7 +3,7 @@ type: "update"
 existing_url: "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/"
 status: "ready-for-human-publishing"
 seo_title: "Motor Capacitor Quality Testing and Lot Acceptance"
-meta_description: "Set motor capacitor inspection requirements, link reports to delivered lots, and agree on sampling, receiving checks and decisions for failed material."
+meta_description: "Does the inspection report cover the capacitors in the cartons you received? Lot codes link the shipment to sampling results and the agreed rules for failed lots."
 suggested_slug: "motor-capacitor-inspection-report-checklist"
 primary_keyword: "motor capacitor quality testing"
 supporting_keywords: ["motor capacitor quality inspection requirements", "motor capacitor batch test report", "motor capacitor incoming inspection checklist", "motor capacitor inspection sampling plan"]
@@ -17,7 +17,7 @@ author_role: "Content Researcher"
 
 ## Quick Answer
 
-For motor capacitor quality testing, release a lot only when the exact model, drawing revision and lot on the cartons match the paperwork and the lot passes the tests agreed on the purchase order. A sample report supports the approved build; a type or endurance report covers the design and conditions it names. Neither replaces the required production or receiving checks. If a result fails or the cartons can't be tied to the report, hold the affected stock. Separately identified lots can move once they pass their own checks and your plan permits separate release.
+A passing test report only helps if it covers the motor capacitors you received. Before releasing a lot, match the model, drawing revision and lot number on the cartons to the paperwork and verify that the lot passed the tests specified in the purchase order. A sample report supports the approved build; a type or endurance report covers the design and conditions it names. Neither replaces the required production or receiving checks. If a result fails or the cartons can't be tied to the report, hold the affected stock. Separately identified lots can move once they pass their own checks and your plan permits separate release.
 
 ## What should the purchase order say about motor capacitor quality testing?
 

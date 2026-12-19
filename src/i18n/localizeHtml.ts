@@ -1,9 +1,11 @@
 import {load} from 'cheerio';
-import type {AnyNode} from 'domhandler';
+import {Text, type AnyNode} from 'domhandler';
 import dictionary from './es.generated.json';
 import ui from './es-ui.json';
 import reactUi from './es-react-ui.generated.json';
 import extra from './es-extra.json';
+import articleContext from './es-article-context.json';
+import articleBlocks from './es-article-blocks.json';
 import {translatedPaths,locales} from './routes';
 import esMetadata from './es-metadata.json';
 import {localizeSchema,readableKeys} from './localizeSchema';
@@ -24,9 +26,33 @@ export function spanishHref(value:string) {
 }
 export function localizeHtml(html:string,sourcePath:string) {
   const $=load(html,{scriptingEnabled:false});
+  // The same English fragment before an inline link can require a different gender in Spanish.
+  const phrases=(articleContext as Record<string,Record<string,string>>)[sourcePath];
   function walk(node:AnyNode) {
+    // Translate linked prose as a sentence. Brackets mark link labels in source order.
+    if(node.type==='tag' && node.name==='p'){
+      const paragraph=$(node);
+      const source=normalize(paragraph.text());
+      const copy=(articleBlocks as Record<string,string>)[source];
+      if(typeof copy==='string'){
+        const links=paragraph.children('a').toArray();
+        const parts=copy.split(/\[([^\]]+)\]/);
+        if(parts.length!==2*links.length+1 || paragraph.find('*').length!==links.length)
+          throw new Error('Unexpected markup in Spanish article: '+sourcePath+' '+source);
+        paragraph.empty();
+        parts.forEach((part,i)=>{
+          if(i%2)paragraph.append($(links[(i-1)/2]).text(part));
+          else if(part)paragraph.append(new Text(part));
+        });
+        return;
+      }
+    }
     const parentName=node.parent&&'name'in node.parent?node.parent.name:'';
-    if(node.type==='text'&&!['script','style'].includes(parentName))node.data=parentName==='code'?node.data.split('\n').map(spanishText).join('\n'):spanishText(node.data);
+    if(node.type==='text'&&!['script','style'].includes(parentName)){
+      const local=phrases?.[normalize(node.data)];
+      node.data=local ? node.data.replace(/\S[\s\S]*\S|\S/,()=>local)
+        : parentName==='code'?node.data.split('\n').map(spanishText).join('\n'):spanishText(node.data);
+    }
     for(const child of 'children' in node?node.children:[])walk(child);
   }
   walk($.root()[0]);

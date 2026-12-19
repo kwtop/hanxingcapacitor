@@ -1,20 +1,29 @@
 ---
 import SeriesInquiry from './SeriesInquiry.astro';
 import { sourceBanners } from '../../data/sourcePhotography';
-import '../../styles/home-industrial-banner.css';
 const desktop = sourceBanners['banner-desktop'];
 const compact = sourceBanners['banner-compact'];
+// The image comparison is opt-in on the local English homepage only.
+const Study = import.meta.env.DEV && Astro.url.pathname === '/' && Astro.url.searchParams.has('hero')
+  ? (await import('../home-preview/HeroStudy.astro')).default : null;
 ---
-<section class="su-home-banner" aria-labelledby="home-title">
-  <picture class="su-home-banner-photo">
-    <source media="(max-width: 1023px)" srcset={compact.srcset} sizes="100vw" width={compact.width} height={compact.height} />
-    <img src={desktop.src} srcset={desktop.srcset} sizes="max(100vw, 1138px, min(177.7svh, 111.1vw))" width={desktop.width} height={desktop.height} loading="eager" fetchpriority="high" decoding="async" alt={desktop.alt} />
-  </picture>
+<section class:list={["su-home-banner", { "hx-study": Study }]} aria-labelledby="home-title">
+  {Study ? <Study /> : (
+    <picture class="su-home-banner-photo">
+      <source media="(max-width: 1023px)" srcset={compact.srcset} sizes="100vw" width={compact.width} height={compact.height} />
+      <img src={desktop.src} srcset={desktop.srcset} sizes="max(100vw, 1138px, min(177.7svh, 111.1vw))" width={desktop.width} height={desktop.height} loading="eager" fetchpriority="high" decoding="async" alt={desktop.alt} />
+    </picture>
+  )}
   <div class="su-home-banner-inner">
     <div class="su-home-banner-copy">
       <h1 id="home-title">Motor capacitor <br /><span>manufacturer</span></h1>
       <p>CBB60, CBB61 and CBB65 run capacitors.<br class="su-banner-desktop-break" /> CD60 for starting duty.</p>
       <SeriesInquiry id="hero-inquiry" showLabel={false} />
     </div>
+    {!Study && <a class="su-banner-scroll" href="#series" aria-labelledby="series-title">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v17m-7-7 7 7 7-7" />
+      </svg>
+    </a>}
   </div>
 </section>

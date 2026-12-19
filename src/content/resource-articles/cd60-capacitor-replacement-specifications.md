@@ -3,7 +3,7 @@ type: "update"
 existing_url: "https://www.hanxingcapacitor.com/resources/cd60-capacitor-replacement-specifications/"
 status: "ready-for-human-publishing"
 seo_title: "CD60 Capacitor Replacement for a Switched Start Circuit"
-meta_description: "Specify a CD60 capacitor replacement for a pump or compressor. Check the approved cutoff, AC rating, capacitance range, duty, fit, and model documents."
+meta_description: "A CD60 replacement must suit the pump or compressor’s starting circuit. The approved cutoff, µF range, AC rating and duty limits matter as much as case size."
 suggested_slug: "cd60-capacitor-replacement-specifications"
 primary_keyword: "CD60 capacitor replacement"
 supporting_keywords: ["CD60 AC motor start capacitor", "CD60 500 µF 300 VAC", "CD60 tolerance and temperature", "CD60 capacitor production lead time"]

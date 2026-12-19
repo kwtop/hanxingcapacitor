@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Refrigeration Compressor Capacitors by Sales Code and Duty"
-meta_description: "Match refrigeration compressor capacitors to the sales code and circuit. Compare start and run duty, relay, restart timing, installed fit and kit contents."
+meta_description: "A refrigeration compressor’s sales code helps identify the start or run capacitor. The relay, restart interval and parts supplied in the kit also matter."
 suggested_slug: "refrigeration-compressor-capacitor-selection"
 primary_keyword: "refrigeration compressor capacitors"
 supporting_keywords: ["refrigeration compressor run capacitor", "refrigeration compressor start capacitor", "compressor capacitor model matching", "refrigeration compressor capacitor relay matching"]

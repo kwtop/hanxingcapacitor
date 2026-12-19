@@ -1,7 +1,7 @@
 /** Guide covers drawn from editorial images and supplied photographs or footage. */
 import { comparisonPhotography } from './comparisonPhotography';
 import { hanxingPackaging } from './hanxingPackaging';
-import { sourcePhotography } from './sourcePhotography';
+import { interiorScenes as sourcePhotography } from './sourcePhotography';
 import { getImageDelivery } from './imageDelivery';
 import { washingMachineProduct } from './washingMachineCapacitors';
 
@@ -68,7 +68,7 @@ export const resourceGuidePhotography: Record<string, ResourceGuidePhoto> = {
   'washing-machine-motor-capacitor-selection': resourcePhotography.dimensions,
   'motor-capacitor-failure-diagnosis': resourcePhotography.label,
   'motor-capacitor-manufacturer-qualification': image('supplier-qualification', 'White CBB60 and metal CBB65 capacitor samples beside a caliper on an inspection bench.', 'buyer-guides-20261130'),
-  'motor-capacitor-inspection-report-checklist': resourcePhotography.label,
+  'motor-capacitor-inspection-report-checklist': sourcePhotography.batch,
   'motor-capacitor-manufacturers-china': {
     src: '/images/about/hanxing-company-overview-20261110.webp',
     width: 960,

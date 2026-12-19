@@ -62,7 +62,10 @@ const documents = [
           </> : <><div><dt>Capacitance range</dt><dd>{product.capacitance}</dd></div><div><dt>Rated voltage</dt><dd>{product.voltage}</dd></div></>}
         </dl>
         {code === 'CD60' && <p class="pdr-hero-scope">The circuit must disconnect CD60 after startup. Follow the rated starting time and interval between starts.</p>}
-        <a class="pdr-button" href={rfq}>Request a {code} quote</a>
+        <div class="pdr-hero-actions">
+          <a class="pdr-button" href={rfq}>Request a {code} quote</a>
+          <a class="spec-jump" href="#specifications">Technical specifications</a>
+        </div>
       </div>
       <ProductReferenceGallery client:load photos={photos} code={code} display={useEditorial ? {src:comparisonProduct(code)?.src ?? siteVisual('product-' + code.toLowerCase()),alt:comparisonProduct(code)?.alt ?? polishedProducts[code].alt} : undefined} />
     </section>

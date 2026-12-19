@@ -10,11 +10,11 @@ import '../../styles/oem-editorial.css';
 ---
 <BaseLayout title="Capacitor Production Process Gallery" description="See capacitor film-processing equipment, metal cases, terminals and packing. Watch four videos of pallets and trucks in the loading area.">
   <article class="oem-suite oe-gallery-page">
-    <OemPageHero titleId="pg-title" title="Inside the workshop" description="Explore film equipment, metal can bodies, packing stations and pallet loading." current="Process gallery" parent={{label:'Manufacturing',href:'/factory/'}} layout="split">
-      <a class="oe-link" href="/factory/">Watch the production footage</a>
-      <OemWorkshopImage slot="media" name="09-assembly-machine" eager />
+    <OemPageHero titleId="pg-title" title="Inside the workshop" description="See how we handle capacitor cans on the assembly line, pack individual units and load pallets for dispatch." current="Process gallery" parent={{label:'Manufacturing',href:'/factory/'}} layout="split">
+      <a class="oe-link" href="/factory/#material-process">Watch the production footage</a>
+      <OemWorkshopImage slot="media" name="film-floor" eager />
     </OemPageHero>
-    <div id="pg-intro-title" class="oe-gallery-guide oe-shell"><p>Select an image for a closer look, or expand a group to browse the complete sequence.</p></div>
+    <span id="pg-intro-title"></span>
     {oemProcessGallery.map(chapter => chapter.id === 'dispatch' ? (
       <OemPhotoCollection id={chapter.id} title={chapter.title} photos={[]}>
         <OemDispatchVideos slot="media" />

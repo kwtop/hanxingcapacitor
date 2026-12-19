@@ -1,0 +1,24 @@
+{
+  "/resources/motor-capacitor-order-shipment-checklist/": {
+    "CBB65 product page": "página del producto CBB65",
+    "Our": "Nuestra",
+    "inspection report guide": "guía del informe de inspección",
+    "buyer FAQ": "preguntas frecuentes para compradores",
+    "packing and dispatch guide": "guía de embalaje y expedición"
+  },
+  "/resources/oem-capacitor-sample-approval/": {
+    "In our": "En nuestra",
+    "GS1 GTIN Management Standard": "estándar de gestión de GTIN de GS1",
+    "What to record": "Qué registrar"
+  },
+  "/resources/motor-run-capacitor-specifications-oem-approval/": {
+    "Our": "Nuestra",
+    "buyer FAQ": "sección de preguntas frecuentes para compradores"
+  },
+  "/resources/motor-start-capacitor-duty-switching-qualification/": {
+    "CD60 replacement guide": "guía de sustitución del CD60",
+    "The": "La",
+    "Our": "Nuestra",
+    "IEC 60252-2 scope": "campo de aplicación de la norma IEC 60252-2"
+  }
+}

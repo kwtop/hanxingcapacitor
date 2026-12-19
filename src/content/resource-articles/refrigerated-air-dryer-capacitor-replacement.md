@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Refrigerated Air Dryer Capacitor Replacement by Model"
-meta_description: "Match a refrigerated air dryer capacitor by model, serial, supply and circuit. Check OEM part numbers, cabinet fit and operating limits before ordering."
+meta_description: "If the compressor in a refrigerated air dryer has been replaced, the original parts list may no longer identify the right capacitor for the fitted motor."
 suggested_slug: "refrigerated-air-dryer-capacitor-replacement"
 primary_keyword: "refrigerated air dryer capacitor replacement"
 supporting_keywords: ["refrigerated air dryer capacitor", "dryer supply version", "refrigerating compressor capacitor", "condenser fan capacitor"]
@@ -17,7 +17,7 @@ author_role: "Content Researcher"
 
 ## Quick Answer
 
-For a refrigerated air dryer capacitor replacement, order the service part or assembly for your dryer's exact model, serial number, supply and motor branch. If the compressor was replaced, use its fitted label and kit paperwork as well. If the maker allows a separate capacitor, match the specified µF, tolerance, duty, frequency and AC voltage; go higher in voltage only with the maker's permission, never lower. Before measuring or replacing a part, a qualified technician isolates power, verifies it is off, discharges the capacitor and follows the dryer's pressure safety procedure. An alternate also needs to fit wired up and stay within its temperature limit.
+The right replacement for a refrigerated air dryer capacitor depends on the dryer model, serial number, power supply and motor circuit. Use all four to identify the service part or assembly. If the compressor was replaced, use its fitted label and kit paperwork as well. If the maker allows a separate capacitor, match the specified µF, tolerance, duty, frequency and AC voltage; go higher in voltage only with the maker's permission, never lower. Before measuring or replacing a part, a qualified technician isolates power, verifies it is off, discharges the capacitor and follows the dryer's pressure safety procedure. An alternate also needs to fit wired up and stay within its temperature limit.
 
 ## Which dryer model and supply version do you have?
 

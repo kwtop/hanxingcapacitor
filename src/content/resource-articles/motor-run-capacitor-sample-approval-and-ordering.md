@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Motor Run Capacitor Bulk Order and Sample Approval Guide"
-meta_description: "Match motor run capacitor quotes to exact models, fitted connectors, and test reports. See how sample approval and written terms set production timing."
+meta_description: "When can production start on a bulk order of motor run capacitors? Each quote should identify the exact model, connector, test reports and sample approval terms."
 suggested_slug: "motor-run-capacitor-sample-approval-and-ordering"
 primary_keyword: "motor run capacitor bulk order"
 supporting_keywords: ["motor run capacitor datasheet request", "motor run capacitor sample approval", "motor run capacitor lead time", "motor run capacitor with quick connect terminals"]
@@ -17,7 +17,7 @@ author_role: "Content Researcher"
 
 ## Quick Answer
 
-Release a motor run capacitor bulk order one line at a time, once that line's exact model, datasheet, drawing, fitted sample and required test reports agree. The sample has to carry the connection you will actually receive, and each report has to use the agreed method and conditions. A receptacle that mates with the blade can still hit the cover or reject your wire insulation, and a low dissipation-factor reading taken at the wrong frequency proves nothing against your limit. You can keep the quote open while those items close. Production on each line starts from the event the quote names for that model.
+Each model in a bulk order of motor run capacitors needs its own review. Compare the fitted sample with that model’s drawing, datasheet and required test reports. Approve the item only when they all match the exact model on the order. The sample must have the connector you will receive, and the reports must use the agreed methods and conditions. A receptacle can fit the blade but still hit the cover or leave too little room for the wire insulation. A low dissipation factor measured at the wrong frequency cannot establish compliance with your limit. You can keep the quote open while you resolve these points. The quote should specify what triggers production for each model.
 
 ## Which model belongs on each line of a bulk quote?
 

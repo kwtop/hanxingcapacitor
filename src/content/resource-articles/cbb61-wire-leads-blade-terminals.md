@@ -3,7 +3,7 @@ type: "update"
 existing_url: "https://www.hanxingcapacitor.com/resources/cbb61-wire-leads-blade-terminals/"
 status: "ready-for-human-publishing"
 seo_title: "CBB61 Wire Leads and Blade Terminals for Fan Harnesses"
-meta_description: "Choose the right CBB61 connection for your fan. Check service reach, lead length, quick-connect fit, mounting tabs, and cover clearance on the fitted assembly."
+meta_description: "Wire leads or blade terminals for a CBB61 fan capacitor? With the cover closed, the connector must seat fully and the wires need room to bend."
 suggested_slug: "cbb61-wire-leads-blade-terminals"
 primary_keyword: "CBB61 wire leads and blade terminals"
 supporting_keywords: ["CBB61 capacitor with wire leads", "CBB61 capacitor with blade terminals", "CBB61 capacitor mounting tabs", "CBB61 capacitor drawing"]

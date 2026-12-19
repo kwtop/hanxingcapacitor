@@ -9,4 +9,14 @@ import SiteImage from './satechi-preview/SiteImage.astro';
 interface Props { application: Application }
 const { application } = Astro.props;
 ---
-<article class="card app-card"><figure class="application-card-image"><a href={applicationHref(application)} aria-label={'View ' + application.shortName + ' application'}><SiteImage src={useEditorial ? applicationVisuals[application.slug] : application.image} alt={useEditorial ? industrialApplications[application.slug].alt : application.imageAlt} width={useEditorial ? 1536 : 1200} height={useEditorial ? 1024 : application.imageHeight} sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1440px) calc((100vw - 120px) / 2), 680px" /></a></figure><div class="card-body"><h2 class="card-title"><a href={applicationHref(application)}>{application.shortName}</a></h2><p class="application-series">{application.listing}</p></div></article>
+<article class="card app-card">
+  <a href={applicationHref(application)} aria-labelledby={application.slug}>
+    <figure class="application-card-image">
+      <SiteImage src={useEditorial ? applicationVisuals[application.slug] : application.image}
+        alt={useEditorial ? industrialApplications[application.slug].alt : application.imageAlt}
+        width={useEditorial ? 1536 : 1200} height={useEditorial ? 1024 : application.imageHeight}
+        sizes="(max-width: 580px) calc(100vw - 40px), (max-width: 1099px) 46vw, (max-width: 1360px) 23vw, 304px" />
+    </figure>
+    <div class="card-body"><h2 id={application.slug} class="card-title">{application.shortName}</h2><p class="application-series">{application.listing}</p></div>
+  </a>
+</article>

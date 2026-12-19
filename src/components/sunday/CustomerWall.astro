@@ -8,37 +8,74 @@ import { customerVisits } from '../../data/customerVisits';
       <a href={photo.fullSrc} target="_blank" rel="noopener" aria-label={`Open full photograph: ${photo.caption}`}><img src={photo.src} srcset={photo.srcset} sizes={index === 0 ? '(max-width: 800px) calc(100vw - 48px), 48vw' : '(max-width: 800px) calc((100vw - 64px) / 2), 24vw'} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" decoding="async" style={`object-position:${photo.focus}`} /></a>
     </figure>)}
   </div>
+  <dialog class="hx-photo" aria-labelledby="customer-visits-title">
+    <div class="hx-photo-frame"></div>
+    <div class="hx-photo-controls">
+      <button type="button" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+      <button type="button" aria-label="Close photograph" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+      <button type="button" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+    </div>
+  </dialog>
 </section>
+<script>
+  const viewer=document.querySelector<HTMLDialogElement>('.hx-photo');
+  if(viewer && typeof viewer.showModal==='function'){
+    const items=Array.from(document.querySelectorAll<HTMLAnchorElement>('.su-customer-photo a'));
+    const frame=viewer.querySelector('.hx-photo-frame')!;
+    const [prev,exit,next]=viewer.querySelectorAll('button');
+    let current=0;
+    const show=(index:number)=>{
+      current=(index+items.length)%items.length;
+      const src=items[current];
+      const img=new Image();
+      img.alt=src.querySelector('img')!.alt;
+      img.src=src.href;
+      frame.replaceChildren(img);
+    };
+    items.forEach((link,index)=>link.addEventListener('click',event=>{
+      if(event.ctrlKey||event.shiftKey||event.metaKey||event.altKey)return;
+      event.preventDefault();
+      show(index);
+      viewer.showModal();
+    }));
+    prev.onclick=()=>show(current-1);
+    next.onclick=()=>show(current+1);
+    exit.onclick=()=>viewer.close();
+    viewer.addEventListener('click',event=>{if(event.target===viewer)viewer.close()});
+    viewer.addEventListener('keydown',event=>{
+      if(event.key==='ArrowRight'||event.key==='ArrowLeft'){
+        event.preventDefault();
+        show(current+(event.key==='ArrowRight'?1:-1)*(viewer.matches(':dir(rtl)')?-1:1));
+      }
+    });
+  }
+</script>
 
 <style>
-  .su-customer-wall { padding-top: 8px; padding-bottom: 96px; scroll-margin-top: 100px; }
-  .su-customer-heading { margin-bottom: 36px; }
-  .su-customer-heading h2 { margin: 0; font: 750 44px/1.12 var(--su-heading); letter-spacing: -.04em; }
-  .su-customer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: repeat(2, 220px); gap: 32px 24px; }
+  .su-customer-wall { padding-bottom: var(--product-space); scroll-margin-top: 100px; }
+  .su-customer-heading { margin-bottom: clamp(24px, 2.6vw, 40px); }
+  .su-customer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: repeat(2, clamp(170px, 16.8vw, 240px)); gap: var(--series-gap); }
   .su-customer-photo { min-width: 0; min-height: 0; margin: 0; }
   .su-customer-photo--main { grid-row: span 2; }
-  .su-customer-photo a { display: block; overflow: hidden; border-radius: var(--su-photo-radius); height: 220px; background: #e6e9ec; }
-  .su-customer-photo--main a { height: 100%; min-height: 450px; }
-  .su-customer-photo img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .25s ease; }
+  .su-customer-photo a { display: block; overflow: hidden; border-radius: var(--su-photo-radius); height: 100%; background: var(--su-steel); cursor: zoom-in; }
+  .su-customer-photo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+  :global(html:has(.hx-photo[open])) {overflow:hidden}
+  .hx-photo{position:fixed;inset:0;max-width:100%;max-height:100%;margin:auto;background:none;border:none;padding:12px}
+  .hx-photo::backdrop{background:#031325e8}
+  .hx-photo-frame :global(img){display:block;max-width:min(92vw,1280px);max-height:78dvh;width:auto;margin:auto;object-fit:contain}
+  .hx-photo-controls{display:flex;gap:20px;justify-content:center;margin-top:18px}
+  .hx-photo-controls button{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid #ffffff80;background:transparent;color:white;cursor:pointer}
+  .hx-photo-controls button:is(:hover,:focus-visible){background:#fff;color:var(--su-ink)}
+  .hx-photo-controls svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.7}
+  .hx-photo-controls:dir(rtl) svg{scale:-1 1}
   .su-customer-photo a:hover img { transform: scale(1.02); }
-  @media (max-width: 1079px) {
-    .su-customer-heading h2 { font-size: 36px; }
-    .su-customer-grid { grid-template-rows: repeat(2, 180px); gap: 22px 16px; }
-    .su-customer-photo a { height: 180px; }
-    .su-customer-photo--main a { height: 100%; min-height: 360px; }
-  }
   @media (max-width: 800px) {
-    .su-customer-wall { padding-bottom: 64px; }
-    .su-customer-heading { margin-bottom: 28px; }
     .su-customer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
     .su-customer-photo--main { grid-row: auto; grid-column: span 2; }
     .su-customer-photo a { height: auto; aspect-ratio: 4/3; }
-    .su-customer-photo--main a { height: auto; min-height: 0; aspect-ratio: 4/3; }
   }
   @media (max-width: 599px) {
-    .su-customer-heading h2 { font-size: 30px; }
-    .su-customer-grid { gap: 28px 16px; }
-    .su-customer-photo a { aspect-ratio: 1; border-radius: 14px; }
+    .su-customer-photo a { aspect-ratio: 1; }
     .su-customer-photo--main a { aspect-ratio: 4/3; }
   }
   @media (prefers-reduced-motion: reduce) { .su-customer-photo img { transition: none; } }

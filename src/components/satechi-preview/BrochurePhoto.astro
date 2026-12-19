@@ -16,7 +16,8 @@ const presentation = getFramedPhotography(photo.src);
   {Astro.slots.has('default') && <figcaption><slot /></figcaption>}
   {zoom && <dialog class="zi-photo-dialog" aria-label={label || 'Product photograph'}>
     <button type="button" class="zi-photo-close" autofocus>Close <span aria-hidden="true">×</span></button>
-    <img data-zoom-src={zoomImageUrl(photo.src)} alt={photo.alt} width={photo.width} height={photo.height} />
+    <button class="zi-toggle" type="button" data-zoom-toggle aria-pressed="false">2×</button>
+    <div data-zoom-frame><img data-zoom-src={zoomImageUrl(photo.src)} alt={photo.alt} width={photo.width} height={photo.height} /></div>
   </dialog>}
 </figure>
 <script>

@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Water Pump Capacitor Sample Approval for OEM Orders"
-meta_description: "Approve an OEM water pump capacitor under the production cover. Check the mounting stud, lead routing and sample tests before comparing wholesale quotes."
+meta_description: "On a complete pump, mounting depth and lead length affect whether the wires reach the pressure switch. The sample results and quote should refer to the same drawing."
 suggested_slug: "water-pump-capacitor-fit-sample-and-wholesale-approval"
 primary_keyword: "water pump capacitor sample approval"
 supporting_keywords: ["pump capacitor mounting dimensions", "pump capacitor wire lead length", "pump capacitor acceptance testing", "pump capacitor quotation requirements"]

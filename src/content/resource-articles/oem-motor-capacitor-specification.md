@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "OEM Motor Capacitor Specification and Feasibility Guide"
-meta_description: "Define duty, voltage, capacitance, installed space and leads for an OEM motor capacitor. Compare standard and custom options before you request a quote."
+meta_description: "Does your OEM motor capacitor need new tooling? Compare an existing model, a modified version and a custom design against the circuit and mounting space."
 suggested_slug: "oem-motor-capacitor-specification"
 primary_keyword: "OEM motor capacitor specification"
 supporting_keywords: ["custom motor capacitor manufacturer", "OEM motor capacitor feasibility review", "OEM capacitor connection drawing", "custom motor capacitor tooling cost"]

@@ -1,4 +1,5 @@
 ---
+import SectionNav from './sunday/SectionNav.astro';
 import { products, type Application } from '../data/site';
 import InquiryCallout from './InquiryCallout.astro';
 import { applicationReference } from '../data/applicationReference';
@@ -39,9 +40,11 @@ const compareRows = [
         <nav class="hvr-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/applications/">Applications</a><span>/</span><span aria-current="page">{application.shortName}</span></nav>
         <h1 id="application-title">Capacitors for {application.shortName.toLowerCase()}</h1>
         <p class="hvr-hero-summary">{application.intro}</p>
+        <a class="section-jump" href="#series-comparison">Compare capacitor series</a>
       </div>
       <figure class="hvr-hero-photo"><SiteImage src={useEditorial ? applicationVisuals[application.slug] : application.image} alt={useEditorial ? industrialApplications[application.slug].alt : application.imageAlt} width={useEditorial ? 1536 : 1200} height={useEditorial ? 1024 : application.imageHeight} eager /></figure>
     </section>
+    <SectionNav />
 
     <ApplicationCircuitReview title="Motor circuit and capacitor requirements" image={circuitPhoto} paths={content.paths} links={reviewLinks} />
 

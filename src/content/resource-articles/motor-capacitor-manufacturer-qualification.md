@@ -3,7 +3,7 @@ type: "update"
 existing_url: "https://www.hanxingcapacitor.com/resources/motor-capacitor-manufacturer-qualification/"
 status: "ready-for-human-publishing"
 seo_title: "Motor Capacitor Supplier Audit and Factory Qualification"
-meta_description: "Use a motor capacitor supplier audit to verify available production and test capacity, qualify the exact model, and trace the first approved lot."
+meta_description: "A supplier audit follows one capacitor model through a specific plant, from incoming materials to the test records for the first production lot."
 suggested_slug: "motor-capacitor-manufacturer-qualification"
 primary_keyword: "motor capacitor supplier audit"
 supporting_keywords: ["motor capacitor manufacturer production capacity", "motor capacitor factory sample qualification", "motor capacitor supplier certificate scope", "motor capacitor second source qualification"]

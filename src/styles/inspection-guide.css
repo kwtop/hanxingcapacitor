@@ -1,0 +1,73 @@
+/* Only the inspection report uses a full-bleed factory view and magnified label. */
+body.sunday-site.sunday-inner #main .resource-article.reader-guide.inspection-guide {
+  & .guide-hero { padding: 36px 0 48px !important; background: #111f2c !important }
+  & .breadcrumbs { margin-bottom: 42px !important }
+  & .resource-article-intro { display: block }
+  & .resource-article-heading { width: 51% }
+  & .resource-article-heading h1 { max-width: 9.4em }
+  & .resource-article-cover {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: 0;
+    z-index: -1;
+    width: 63%;
+    height: 100% !important;
+    aspect-ratio: auto;
+    border-radius: 0 !important;
+    background: none;
+    mask-image: linear-gradient(to right, transparent, #0002 21%, #000 58%);
+  }
+  &:dir(rtl) .resource-article-cover { mask-image: linear-gradient(to left, transparent, #0002 21%, #000 58%) }
+  & .resource-article-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transform: scale(1.25);
+    transform-origin: 52% top;
+  }
+  & .reader-figure .resource-photo-open {
+    aspect-ratio: 1.35;
+    border-radius: var(--su-radius);
+    background: var(--su-steel);
+  }
+  & .reader-figure .resource-photo-open > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  /* Frame the original label, cropping only the white tabletop around the part. */
+  & [data-subject="Purchase order"] img {
+    transform: scale(1.38);
+    transform-origin: center 77%;
+  }
+  & [data-subject="Test types"] img { object-position: center 67% }
+  & [data-subject="Receiving checks"] .resource-photo-open { aspect-ratio: 1 }
+  & [data-subject="Receiving checks"] img { object-position: center 12% }
+  & .reader-viewer img[src*="cbb65-2-"] {
+    width: min(78vw, 69dvh);
+    transform: scale(4.6);
+    transform-origin: 49% 64%;
+  }
+  @media (max-width: 1000px) {
+    & .resource-article-heading { width: 56% }
+    & .resource-article-cover { width: 53% }
+    & .breadcrumbs { margin-bottom: 28px !important }
+  }
+  @media (max-width: 760px) {
+    & .guide-hero { padding-block: 24px 0 !important }
+    & .resource-article-heading { width: 100% }
+    & .resource-article-heading h1 { max-width: 23ch }
+    & .breadcrumbs { margin-bottom: 22px !important }
+    & .resource-article-cover, &:dir(rtl) .resource-article-cover {
+      position: relative;
+      width: 100vw;
+      margin-inline: calc(50% - 50vw);
+      height: clamp(162px, 52vw, 260px) !important;
+      margin-top: 12px;
+      mask-image: linear-gradient(transparent, black 32%);
+    }
+    & .resource-article-cover img { transform: scale(1.1) }
+  }
+}

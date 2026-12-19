@@ -1,0 +1,74 @@
+{
+  "28-outdoor-pallets": {
+    "src": "/images/interiors-20261219/28-outdoor-pallets-1080.webp",
+    "srcset": "/images/interiors-20261219/28-outdoor-pallets-480.webp 480w, /images/interiors-20261219/28-outdoor-pallets-800.webp 800w, /images/interiors-20261219/28-outdoor-pallets-1080.webp 1080w",
+    "width": 1080,
+    "height": 720,
+    "frame": "landscape",
+    "provenance": "original-imagegen-tone-transfer"
+  },
+  "29-lift-to-truck": {
+    "src": "/images/interiors-20261219/29-lift-to-truck-1080.webp",
+    "srcset": "/images/interiors-20261219/29-lift-to-truck-480.webp 480w, /images/interiors-20261219/29-lift-to-truck-800.webp 800w, /images/interiors-20261219/29-lift-to-truck-1080.webp 1080w",
+    "width": 1080,
+    "height": 720,
+    "frame": "landscape",
+    "provenance": "original-imagegen-tone-transfer"
+  },
+  "02-film-machine": {
+    "src": "/images/interiors-20261219/02-film-machine-1600.webp",
+    "srcset": "/images/interiors-20261219/02-film-machine-480.webp 480w, /images/interiors-20261219/02-film-machine-800.webp 800w, /images/interiors-20261219/02-film-machine-1600.webp 1600w",
+    "width": 1600,
+    "height": 900,
+    "frame": "landscape",
+    "provenance": "original-imagegen-tone-transfer"
+  },
+  "film-floor": {
+    "src": "/images/interiors-20261219/film-floor-1600.webp",
+    "srcset": "/images/interiors-20261219/film-floor-480.webp 480w, /images/interiors-20261219/film-floor-800.webp 800w, /images/interiors-20261219/film-floor-1600.webp 1600w",
+    "width": 1600,
+    "height": 900,
+    "frame": "landscape",
+    "provenance": "original-imagegen-tone-transfer"
+  },
+  "06-press-worker": {
+    "src": "/images/interiors-20261219/06-press-worker-1536.webp",
+    "srcset": "/images/interiors-20261219/06-press-worker-480.webp 480w, /images/interiors-20261219/06-press-worker-800.webp 800w, /images/interiors-20261219/06-press-worker-1536.webp 1536w",
+    "width": 1536,
+    "height": 1024,
+    "frame": "landscape",
+    "provenance": "imagegen-photo-edit"
+  },
+  "09-assembly-machine": {
+    "src": "/images/interiors-20261219/09-assembly-machine-1080.webp",
+    "srcset": "/images/interiors-20261219/09-assembly-machine-480.webp 480w, /images/interiors-20261219/09-assembly-machine-800.webp 800w, /images/interiors-20261219/09-assembly-machine-1080.webp 1080w",
+    "width": 1080,
+    "height": 720,
+    "frame": "landscape",
+    "provenance": "original-imagegen-tone-transfer"
+  },
+  "testing": {
+    "src": "/images/interiors-20261219/testing-1600.webp",
+    "srcset": "/images/interiors-20261219/testing-480.webp 480w, /images/interiors-20261219/testing-800.webp 800w, /images/interiors-20261219/testing-1600.webp 1600w",
+    "width": 1600,
+    "height": 900,
+    "frame": "landscape",
+    "provenance": "original-imagegen-tone-transfer"
+  },
+  "batch": {
+    "src": "/images/interiors-20261219/batch-1600.webp",
+    "srcset": "/images/interiors-20261219/batch-480.webp 480w, /images/interiors-20261219/batch-800.webp 800w, /images/interiors-20261219/batch-1600.webp 1600w",
+    "width": 1600,
+    "height": 900,
+    "frame": "landscape",
+    "provenance": "original-imagegen-tone-transfer"
+  },
+  "25-packing-worker": {
+    "src": "/images/interiors-20261219/25-packing-worker-1080.webp",
+    "srcset": "/images/interiors-20261219/25-packing-worker-480.webp 480w, /images/interiors-20261219/25-packing-worker-800.webp 800w, /images/interiors-20261219/25-packing-worker-1080.webp 1080w",
+    "width": 1080,
+    "height": 720,
+    "frame": "landscape",
+    "provenance": "original-imagegen-tone-transfer"
+  }
+}

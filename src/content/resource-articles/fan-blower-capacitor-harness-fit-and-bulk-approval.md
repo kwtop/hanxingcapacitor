@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Fan Motor Capacitor OEM Sample and Bulk Order Approval"
-meta_description: "Approve a fan motor capacitor in the actual blower assembly. Check terminal fit, boot temperature and insulation records before placing a mixed-model order."
+meta_description: "On a blower assembly, the fitted connector and its insulating boot take up space. A sample trial shows where to measure clearance, lead length and boot temperature."
 suggested_slug: "fan-blower-capacitor-harness-fit-and-bulk-approval"
 primary_keyword: "fan motor capacitor OEM sample"
 supporting_keywords: ["fan capacitor mounting clearance", "fan capacitor lead length specification", "fan capacitor insulation test requirements", "mixed rating fan capacitor order"]

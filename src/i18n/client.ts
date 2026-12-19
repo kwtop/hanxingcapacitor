@@ -22,7 +22,7 @@ export function t(value:string):string {
     [/^Enlarge (.+)$/,'Ampliar: '],[/^Expand (.+)$/,'Desplegar '],[/^Collapse (.+)$/,'Plegar '],
     [/^Play (.+)$/,'Reproducir: '],[/^Replay (.+)$/,'Repetir: '],[/^Loading (.+)$/,'Cargando: '],[/^Retry (.+)$/,'Reintentar: '],
     [/^Sample reference: (.+)$/,'Referencia de muestra: '],[/^Photograph: (.+)$/,'Fotografía: '],[/^Application: (.+)$/,'Aplicación: '],
-    [/^Guide: (.+)$/,'Guía: '],[/^Request: (.+)$/,'Solicitud: '],[/^Series: (.+)$/,'Serie: '],
+    [/^Product: (.+)$/,'Producto: '],[/^Guide: (.+)$/,'Guía: '],[/^Request: (.+)$/,'Solicitud: '],[/^Series: (.+)$/,'Serie: '],
     [/^Return to (CBB6[015]|CD60)$/,'Volver a '],
   ];
   for(const [regex,prefix]of patterns)if((match=text.match(regex)))return prefix+t(match[1]);

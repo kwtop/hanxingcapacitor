@@ -1,0 +1,54 @@
+/* Spacing and actions shared by the home page, catalogue and product sheets. */
+#main :is(.su-home, .review-product-directory, .pdr-reference) {
+  --series-gap: clamp(16px, 1.6vw, 24px);
+  --product-space: clamp(60px, 6.7vw, 96px);
+  color: var(--su-ink);
+}
+#main :is(.su-home, .review-product-directory, .pdr-reference) :is(h2, h3, p) {
+  text-wrap: pretty;
+}
+#main .spec-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--su-brand);
+  min-height: 44px;
+  font: 570 15px/1.4 var(--su-font);
+  text-decoration: none;
+}
+#main :is(.su-home .su-action, .spec-jump, .pdr-hero-actions .pdr-button, .catalog-series-link, .washer-card-link)::after {
+  content: "";
+  display: inline-block;
+  width: 1.23em;
+  height: 1.23em;
+  flex: none;
+  background: currentColor;
+  mask: var(--go-icon) center / contain no-repeat;
+  transition: transform .24s ease;
+}
+#main :is(.su-home .su-action, .catalog-series-link, .washer-card-link) { display: inline-flex; align-items: center; gap: 10px; }
+#main .spec-jump::after { rotate: 90deg; }
+#main .spec-jump:hover::after { transform: translateX(3px); }
+#main :is(.su-home .su-action, .pdr-hero-actions .pdr-button, .catalog-series-link, .washer-card-link):dir(rtl)::after { scale: -1 1; }
+#main :is(.su-home .su-action, .pdr-hero-actions .pdr-button, .catalog-series-link):is(:hover, :focus-visible)::after { transform: translateX(4px); }
+#main :is(.su-home .su-action, .pdr-hero-actions .pdr-button, .spec-jump) { transition: background-color .2s, color .2s, translate .2s; }
+#main :is(.su-home .su-action, .pdr-hero-actions .pdr-button, .spec-jump):active { translate: 0 1px; }
+#main :is(.su-home .su-action:not(.su-action--quiet), .pdr-hero-actions .pdr-button) {
+  font-weight: 600 !important;
+  background-image: linear-gradient(#ffffff0a, #00000008);
+}
+#main :is(.pdr-reference, .review-product-directory) :is(#specifications, #series-comparison) {
+  scroll-margin-block-start: 104px;
+}
+#main :is(.pdr-reference, .review-product-directory) :is(.breadcrumbs, .pdr-breadcrumbs) a:hover {
+  color: var(--su-brand);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+@media (max-width: 599px) {
+  #main :is(.su-home, .review-product-directory, .pdr-reference) { --series-gap: 14px; --product-space: 52px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #main :is(.su-home, .review-product-directory, .pdr-reference) :is(a, button, img),
+  #main :is(.su-home, .review-product-directory, .pdr-reference) :is(a, button)::after { transition: none; }
+}

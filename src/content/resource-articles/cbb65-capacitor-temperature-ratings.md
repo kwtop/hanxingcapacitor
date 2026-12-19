@@ -3,7 +3,7 @@ type: "update"
 existing_url: "https://www.hanxingcapacitor.com/resources/cbb65-capacitor-temperature-ratings/"
 status: "ready-for-human-publishing"
 seo_title: "CBB65 Capacitor Temperature Rating and Metal-Can Fit"
-meta_description: "Read the CBB65 40/85/21 code, compare case temperature and protection clearance, and confirm the metal can, seals, and mounting for the selected model."
+meta_description: "On a CBB65, 40/85/21 describes a climatic category. The installed case temperature, exposure to moisture and space for the protective device all matter."
 suggested_slug: "cbb65-capacitor-temperature-ratings"
 primary_keyword: "CBB65 capacitor temperature rating"
 supporting_keywords: ["CBB65 capacitor 40/85/21", "CBB65 capacitor operating temperature", "CBB65 metal can capacitor", "CBB65 polypropylene film capacitor"]

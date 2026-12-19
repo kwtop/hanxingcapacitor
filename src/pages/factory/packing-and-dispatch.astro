@@ -25,7 +25,7 @@ const shippingRecords=[
 ---
 <BaseLayout title="Motor Capacitor Packing & Dispatch" description="Motor capacitor packing requirements for leads, terminals, cartons and pallets, with packing-list and carrier-handover records.">
   <article class="oem-suite oe-packing">
-    <OemPageHero titleId="packing-title" title="Packing and dispatch" description="Protect the case and connections in transit. Agree the unit protection, carton quantities and shipping marks for your order." current="Packing & dispatch" layout="split">
+    <OemPageHero titleId="packing-title" title="Packing and dispatch" description="The case and terminals determine how we pack each capacitor. Before dispatch, we agree with you on carton quantities and shipping marks." current="Packing & dispatch" layout="split">
       <a class="button" href="/contact/?request=packing#inquiry-form">Discuss your packing</a>
       <OemPhotography slot="media" name="packing-clearance" caption="Clearance around capacitor leads and terminals" eager sizes="(max-width:800px) calc(100vw - 40px), 55vw" />
     </OemPageHero>
@@ -42,7 +42,7 @@ const shippingRecords=[
       <p>The label and box artwork should use the agreed wording and model reference. Record the units per inner pack and carton on the packing specification.</p>
       <a class="oe-link" href="/resources/oem-capacitor-sample-approval/#review-a-print-proof-and-a-complete-packed-sample">Include packing in sample approval</a>
     </OemFeature>
-    <OemPhotoCollection id="packing-dispatch-photos" title="Pallets and the loading lane" intro="Wrapped cartons, pallet arrangement and loading clearance." photos={[oemWorkshopPhoto('28-outdoor-pallets','Pallets in the loading lane'),oemWorkshopPhoto('29-lift-to-truck','Loading at the warehouse')]} moreHref="/factory/process-gallery/#dispatch" moreLabel="More packing and dispatch views" />
+    <OemPhotoCollection id="packing-dispatch-photos" title="Pallets and the loading lane" intro="The photos show how cartons are secured on pallets and where the forklift approaches the truck." photos={[oemWorkshopPhoto('28-outdoor-pallets','Pallets in the loading lane'),oemWorkshopPhoto('29-lift-to-truck','Loading at the warehouse')]} moreHref="/factory/process-gallery/#dispatch" moreLabel="Watch the loading videos" />
     <section class="oe-section" id="handover"><div class="oe-shell oe-terms-layout">
       <div><h2>From packing to pickup</h2><p>Keep packing completion, carrier pickup and delivery as separate milestones. Record actual or estimated dates and who to contact for the next update.</p></div>
       <dl class="oe-records"><div><dt>Dispatch options</dt><dd>{procurementPolicy.dispatch}</dd></div><div><dt>Packing completion</dt><dd>The final packout record gives the unit and package counts, dimensions, weights and marks.</dd></div><div><dt>Carrier handover</dt><dd>The pickup record gives the date and package count. The bill of lading, air waybill or courier reference identifies the shipment for the agreed transport method.</dd></div><div><dt>Delivery update</dt><dd>The carrier reference connects tracking updates to the order. Add the delivery confirmation when it is available.</dd></div></dl>

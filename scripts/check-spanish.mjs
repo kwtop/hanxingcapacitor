@@ -5,22 +5,46 @@ const directory='.cloudflare-site';
 const paths=JSON.parse(await readFile('src/i18n/publicPaths.json','utf8'));
 const dictionary={...JSON.parse(await readFile('src/i18n/es.generated.json','utf8')),...JSON.parse(await readFile('src/i18n/es-ui.json','utf8')),...JSON.parse(await readFile('src/i18n/es-extra.json','utf8'))};
 const sourceEntries=JSON.parse(await readFile('docs/spanish-localization-20261106/source-inventory.json','utf8'));
+const articleContext=JSON.parse(await readFile('src/i18n/es-article-context.json','utf8'));
+const articleBlocks=JSON.parse(await readFile('src/i18n/es-article-blocks.json','utf8'));
 const normal=s=>s.replace(/\s+/g,' ').trim();
 const tr=s=>dictionary[normal(s)]??translatePhotoSelection(normal(s),caption=>dictionary[caption])
   ??(normal(s).startsWith('/ ')?'/ '+tr(normal(s).slice(2)):s);
 const errors=[],unknown=new Map(),numericDifferences=[],rows=[];
 const numbers=s=>[...s.matchAll(/[−-]?\d+(?:[.,]\d+)*/g)].map(m=>m[0].replace(/[.,]/g,'')).sort();
-for(const [en,es]of Object.entries(dictionary)){
+for(const [en,es]of [dictionary,articleBlocks,...Object.values(articleContext)].flatMap(table=>Object.entries(table))){
  if(JSON.stringify(numbers(en))!==JSON.stringify(numbers(es)))numericDifferences.push({en,es});
 }
-function texts($){const values=[];function walk(n){if(n.type==='text'&&!['script','style'].includes(n.parent?.name)){if(normal(n.data))values.push({text:n.data,languageCurrent:n.parent?.attribs?.['data-language-current']!==undefined});}for(const c of n.children||[])walk(c);}walk($.root()[0]);return values;}
+function texts($,reviewed){const values=[];function walk(n){if(reviewed.has(n))return;if(n.type==='text'&&!['script','style'].includes(n.parent?.name)){if(normal(n.data))values.push({text:n.data,languageCurrent:n.parent?.attribs?.['data-language-current']!==undefined});}for(const c of n.children||[])walk(c);}walk($.root()[0]);return values;}
 for(const path of [...paths,'/thank-you/']){
  const en=load(await readFile(directory+path+'index.html','utf8'),{scriptingEnabled:false}),es=load(await readFile(directory+'/es'+path+'index.html','utf8'),{scriptingEnabled:false});
  if(es('html').attr('lang')!=='es')errors.push(path+': document language');
- const enTexts=texts(en),esTexts=texts(es);
+ // Whole paragraphs can move text across a link boundary. Check their complete
+ // text, ordered labels and destinations separately from single text nodes.
+ const reviewed=new Set(),targets=es('main p');
+ en('main p').each((i,node)=>{
+   const source=normal(en(node).text()),copy=articleBlocks[source];
+   if(typeof copy!=='string')return;
+   const target=targets.eq(i),anchors=target.find('a'),original=en(node).find('a');
+   const labels=[...copy.matchAll(/\[([^\]]+)\]/g)].map(m=>m[1]);
+   if(normal(target.text())!==normal(copy.replace(/\[([^\]]+)\]/g,'$1'))||
+      labels.length!==anchors.length||labels.length!==original.length)
+     errors.push({path,source,expected:copy,actual:target.text()});
+   labels.forEach((label,j)=>{
+     const url=new URL(original.eq(j).attr('href'), 'https://www.hanxingcapacitor.com');
+     if(['www.hanxingcapacitor.com','hanxingcapacitor.com'].includes(url.hostname)&&paths.includes(url.pathname))
+       url.href='https://www.hanxingcapacitor.com/es'+url.pathname+url.search+url.hash;
+     const link=anchors.eq(j);
+     if(normal(link.text())!==label||new URL(link.attr('href'),'https://www.hanxingcapacitor.com').href!==url.href)
+       errors.push({path,source,label,expected:url.href,actual:link.attr('href')});
+   });
+   reviewed.add(node);
+   reviewed.add(target[0]);
+ });
+ const enTexts=texts(en,reviewed),esTexts=texts(es,reviewed);
  if(enTexts.length!==esTexts.length)errors.push(path+': text nodes differ '+enTexts.length+'/'+esTexts.length);
  for(let i=0;i<Math.min(enTexts.length,esTexts.length);i++){
-  const source=enTexts[i].text,expected=normal(source.split('\n').map(tr).join('\n')),actual=normal(esTexts[i].text);
+  const source=enTexts[i].text,expected=articleContext[path]?.[normal(source)]??normal(source.split('\n').map(tr).join('\n')),actual=normal(esTexts[i].text);
   // The trigger names the current locale; language options remain native names.
   if(enTexts[i].languageCurrent||esTexts[i].languageCurrent){
    if(!enTexts[i].languageCurrent||!esTexts[i].languageCurrent||normal(source)!=='EN'||actual!=='ES')errors.push({path,source:normal(source),expected:'ES',actual,context:'current language trigger'});

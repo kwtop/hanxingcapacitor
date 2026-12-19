@@ -2,22 +2,22 @@
 import VideoFigure from '../VideoFigure.astro';
 
 const clips = [
-  { slug: 'pallets-by-container', title: 'Pallets by the container' },
-  { slug: 'forklift-at-flatbed', title: 'Forklift at the flatbed' },
+  { slug: 'pallets-by-container', title: 'Pallets by the container', brightCover: true },
+  { slug: 'forklift-at-flatbed', title: 'Forklift at the flatbed', brightCover: true },
   { slug: 'wrapped-pallets-on-flatbed', title: 'Wrapped pallets on the flatbed' },
   { slug: 'container-truck', title: 'Container truck at the warehouse' },
 ];
 ---
 
 <ul class="oe-dispatch-videos" data-dispatch-videos role="list">
-  {clips.map(({ slug, title }) => {
+  {clips.map(({ slug, title, brightCover }) => {
     const poster = `/images/real/dispatch-20261110/${slug}.webp`;
     return (
       <li>
         <VideoFigure
           src={`/videos/dispatch-20261110/${slug}.mp4`}
           poster={poster}
-          cover={{ src: poster, width: 540, height: 960, alt: '' }}
+          cover={{ src: brightCover ? `/images/interiors-20261219/${slug}.webp` : poster, width: 540, height: 960, alt: '' }}
           label={title}
           ratio="9/16"
         />

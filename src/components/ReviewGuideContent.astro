@@ -1,4 +1,6 @@
 ---
+import '../styles/compact-comparison.css';
+import { products, productHref } from '../data/site';
 import PhotoDetail from './PhotoDetail.astro';
 import { getFramedPhotography } from '../data/framedPhotography';
 import { getGuidePhotoRetouch } from '../data/guidePhotoRetouch';
@@ -8,6 +10,10 @@ import StartingDutyDiagram from './StartingDutyDiagram.astro';
 import type { GuideSection } from '../data/guideLayouts';
 interface Props { sections: GuideSection[]; }
 const { sections } = Astro.props;
+function productLink(value: string) {
+  const match = products.find(product => product.code === value);
+  return match && productHref(match);
+}
 ---
 <div class="review-guide-sections">
   {sections.map(section => <section class:list={['review-guide-section', section.layout && `is-${section.layout}`, {'has-photos':!!section.photos,'is-text-section':!section.photos}]} id={section.id}>
@@ -27,7 +33,7 @@ const { sections } = Astro.props;
             <caption>{table.caption}</caption>
             <thead><tr>{table.headers.map(header => <th scope="col" class:list={{ unit: header.includes('µ') }}>{header}</th>)}</tr></thead>
             <tbody>{table.rows.map(row => <tr>{row.map((cell, index) => index === 0
-              ? <th scope="row">{typeof cell === 'string' ? cell : <a href={cell.href}>{cell.text}</a>}</th>
+              ? <th scope="row">{typeof cell === 'string' ? (productLink(cell) ? <a href={productLink(cell)}>{cell}</a> : cell) : <a href={cell.href}>{cell.text}</a>}</th>
               : <td data-label={table.headers[index]}>{typeof cell === 'string' ? cell : <a href={cell.href}>{cell.text}</a>}</td>)}</tr>)}</tbody>
           </table></div>)}
         </div>}

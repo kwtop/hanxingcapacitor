@@ -70,7 +70,10 @@ const galleryPhotos = [
             <div><dt>Tolerance</dt><dd>{tolerance}</dd></div>
             <div><dt>Frequency</dt><dd>{frequency}</dd></div>
           </dl>
-          <a class="pdr-button" href={quote}>Request a quote</a>
+          <div class="pdr-hero-actions">
+            <a class="pdr-button" href={quote}>Request a quote</a>
+            <a class="spec-jump" href="#specifications">Technical specifications</a>
+          </div>
         </div>
         <ProductReferenceGallery client:load photos={galleryPhotos} code={model} display={{ ...washingMachineProduct.hero, inquiryHref: quote }} />
       </section>

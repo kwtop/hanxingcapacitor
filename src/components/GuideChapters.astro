@@ -1,0 +1,103 @@
+---
+import PhotoDetail from './PhotoDetail.astro';
+import GuideLotExample from './GuideLotExample.astro';
+import {getGuidePhotoRetouch} from '../data/guidePhotoRetouch';
+import {getFramedPhotography} from '../data/framedPhotography';
+import {getImageDelivery, zoomImageUrl} from '../data/imageDelivery';
+import {findSourcePhotography} from '../data/sourcePhotography';
+import type {PhotoExample} from '../data/guideExamples';
+
+interface Props {
+  slug:string;
+  sections: {id:string; heading:string; headingHtml:string; bodyHtml:string; aliases:string[]}[];
+  placements: {section:number; photo:PhotoExample}[];
+  inspectionGuide:boolean;
+}
+const {slug, sections, placements, inspectionGuide} = Astro.props;
+const inspectionTopics: Record<string,string> = {
+  'what-should-the-purchase-order-say-about-motor-capacitor-quality-testing': 'Purchase order',
+  'which-paperwork-covers-the-parts-you-received': 'Test reports',
+  'what-do-motor-capacitor-routine-vs-type-tests-and-endurance-tests-cover': 'Test types',
+  'which-units-make-up-the-lot-you-re-sampling': 'Lot sampling',
+  'what-should-you-check-before-shipment-and-when-the-boxes-arrive': 'Receiving checks',
+  'which-stock-stays-on-hold-when-an-inspection-fails': 'Failed lots',
+  'frequently-asked-questions': 'FAQs',
+  'sources': 'Sources',
+};
+
+const [answer, ...chapters] = sections;
+const isEndMatter = (id:string) => id === 'frequently-asked-questions' || id === 'sources';
+const chapterNumber = (index:number) => String(index+1).padStart(2,'0');
+---
+<div class="reader-overview">
+  <nav class="reader-index" aria-label="In this guide">
+    <span class="reader-index-title">In this guide</span>
+    <button type="button" hidden aria-expanded="false" aria-controls="reader-links">
+      In this guide
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg>
+    </button>
+    <div id="reader-links">
+      {chapters.map(({id,heading}, index) =>
+        <a href={`#${id}`} class:list={{'reader-reference':isEndMatter(id)}}>
+          {!isEndMatter(id) && <span aria-hidden="true">{chapterNumber(index)}</span>}
+          <span>{(inspectionGuide && inspectionTopics[id]) || (id === 'frequently-asked-questions' ? 'FAQs' : heading)}</span>
+        </a>)}
+    </div>
+  </nav>
+  <section class="reader-answer reader-copy" aria-labelledby={answer.id}>
+    {answer.aliases.map(alias => <span id={alias} class="review-guide-anchor" aria-hidden="true"></span>)}
+    <Fragment set:html={answer.headingHtml} />
+    <Fragment set:html={answer.bodyHtml} />
+  </section>
+</div>
+{chapters.map((section, index) => {
+  const topic = inspectionGuide ? inspectionTopics[section.id] : undefined;
+  return <section class="reader-chapter" data-chapter={section.id} aria-labelledby={section.id}>
+    {section.aliases.map(alias => <span id={alias} class="review-guide-anchor" aria-hidden="true"></span>)}
+    <div class="reader-rail">
+      {!isEndMatter(section.id) && <span class="reader-number" aria-hidden="true">{chapterNumber(index)}</span>}
+      <Fragment set:html={section.headingHtml} />
+      {placements.filter(p => p.section === index + 1).map(({photo}) => {
+        // Only the inspection report uses cropped close-ups of the original equipment and label.
+        const image = inspectionGuide && (findSourcePhotography(photo.src) ?? getImageDelivery(photo.src));
+        const presentation = inspectionGuide || photo.retouch === false ? undefined : getGuidePhotoRetouch(photo.src);
+        const framed = !presentation && !inspectionGuide && !photo.original ? getFramedPhotography(photo.src) : undefined;
+        const zoom = presentation?.fullSrc ?? framed?.fullSrc ?? zoomImageUrl(photo.src);
+        return <figure class="reader-figure" data-subject={topic}>
+          <button type="button" class="resource-photo-open" data-resource-photo={zoom} aria-label={`Enlarge ${photo.title}`} aria-haspopup="dialog">
+            {image ? <img src={image.src} srcset={image.srcset} width={image.width} height={image.height}
+              sizes={topic === 'Purchase order' ? '(max-width: 900px) 750px, 680px' : '(max-width: 520px) 92vw, (max-width: 900px) 460px, (max-width: 1280px) 35vw, 440px'}
+              alt={photo.alt} loading="lazy" decoding="async" />
+              : <PhotoDetail src={photo.src} alt={photo.alt} original={photo.original} presentation={presentation} complete/>}
+            <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <circle cx="14" cy="14" r="6.5"/><path d="M11 14h6m-3-3v6m5 2 5 5"/>
+            </svg>
+          </button>
+          <figcaption><strong>{photo.title}</strong>{photo.text}</figcaption>
+        </figure>;
+      })}
+      {topic === 'Failed lots' && <GuideLotExample type="inspection" />}
+      {slug === 'motor-capacitor-order-shipment-checklist' && section.id === 'what-can-ship-when-the-order-is-split' &&
+        <GuideLotExample type="shipment" />}
+    </div>
+    <div class="reader-copy" set:html={section.bodyHtml}/>
+  </section>;
+})}
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('.reader-index button');
+  if (toggle) {
+    toggle.hidden = false;
+    const close = () => toggle.setAttribute('aria-expanded', 'false');
+    toggle.addEventListener('click', () => toggle.getAttribute('aria-expanded') === 'true' ? close() : toggle.setAttribute('aria-expanded', 'true'));
+    const links = document.getElementById('reader-links');
+    links?.addEventListener('click', event => {
+      if (event.target instanceof Element && event.target.closest('a')) close();
+    });
+    toggle.parentElement?.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        close();
+        toggle.focus();
+      }
+    });
+  }
+</script>

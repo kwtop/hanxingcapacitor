@@ -7,7 +7,7 @@ import { buyerGuides, guides, guideHref } from '../data/guides';
 import { buyerQuestions } from '../data/buyerQuestions';
 import oemPhotography from '../data/oemPhotography.generated.json';
 import {interiorPhotography} from '../data/interiorPhotography';
-import {sourcePhotography} from '../data/sourcePhotography';
+import {interiorScenes as sourcePhotography} from '../data/sourcePhotography';
 import { oemProcessGallery } from '../data/oemWorkshopPhotography';
 import {resourceGuidePhotography,resourcePhotography} from '../data/resourcePhotography';
 import { comparisonPhotography } from '../data/comparisonPhotography';

@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import OemPageHero from '../components/sunday/OemPageHero.astro';
+import SectionCover from '../components/sunday/SectionCover.astro';
 import OemReading from '../components/sunday/OemReading.astro';
 import OemPhotography from '../components/sunday/OemPhotography.astro';
 import OemWorkshopImage from '../components/sunday/OemWorkshopImage.astro';
@@ -13,7 +13,7 @@ const reading=[
 ---
 <BaseLayout title="Motor Capacitor OEM, Manufacturing & Quality" description="OEM labels and packaging for motor capacitors, workshop footage, model document requests and packing information for CBB60, CBB61, CBB65 and CD60 orders.">
   <article class="oem-suite oe-hub">
-    <OemPageHero title="OEM and quality" description="Private-label motor capacitors, sample approval, model documents and packing requirements for your order." current="OEM & quality" layout="text" />
+    <SectionCover section="oem" title="OEM and quality" description="Choose a motor capacitor for your brand, review the sample and agree on packaging before production." />
     <div class="oe-shell oe-hub-grid">
       <section class="oe-hub-card" id="oem-supply" aria-labelledby="oem-supply-title">
         <a href="/oem/">
@@ -24,7 +24,7 @@ const reading=[
       <section class="oe-hub-card" id="quality-workshop-views" aria-labelledby="quality-workshop-views-title">
         <a href="/factory/">
           <div class="oe-hub-photo"><OemWorkshopImage name="film-floor" eager sizes="(max-width:700px) calc(100vw - 40px), (min-width:1360px) 620px, 46vw" /></div>
-          <div class="oe-hub-card-copy"><h2 id="quality-workshop-views-title">Manufacturing and quality</h2><p>Film processing, component handling and the test area, with a guide to the model references, test conditions and results needed in an inspection report.</p><span class="oe-hub-action">View manufacturing and records</span></div>
+          <div class="oe-hub-card-copy"><h2 id="quality-workshop-views-title">Manufacturing and quality</h2><p>See the production equipment and learn how to match an inspection report to your capacitor model.</p><span class="oe-hub-action">View manufacturing and records</span></div>
         </a>
       </section>
       <section class="oe-hub-card" id="process-gallery" aria-labelledby="process-gallery-title">

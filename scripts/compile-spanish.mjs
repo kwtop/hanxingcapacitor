@@ -15,6 +15,8 @@ Object.assign(dictionary,JSON.parse(await readFile(new URL('src/i18n/es-ui.json'
 // Photo-library labels share exact, reviewed caption fragments. Compose only
 // fixed UI wrappers; never translate prose by replacing individual words.
 for(const [en,es]of Object.entries(dictionary)){
+  // Keep the importer's full title key and also resolve the short brand used by BaseLayout.
+  if(en.length>75 && en.endsWith(' | Hanxing Capacitor'))dictionary[en.replace(/ \| Hanxing Capacitor$/, ' | HAN XING')] ??= es;
   if(/^P\d{3} · /.test(en))dictionary[en.replace(/^P\d{3} · /,'')]=es.replace(/^P\d{3} · /,'');
 }
 const preserved=new Set(['HAN XING','Hanxing Capacitor','HAN XING / Hanxing Capacitor','Hangzhou Zebang Refrigeration Equipment Co., Ltd.','© 2026 Hangzhou Zebang Refrigeration Equipment Co., Ltd.','WhatsApp','OEM','CBB65 CAPACITOR','C / COMMON','HERM','FAN','TDK AC Film Capacitors','IEC 60252-1:2010+A1:2013']);

@@ -59,6 +59,8 @@ for(const entry of prose){
   if(entry.sourceSha256&&createHash('sha256').update(matching[0].text).digest('hex')!==entry.sourceSha256)throw new Error('Arabic paragraph source changed; review the translation: '+entry.startsWith);
   (entry.kind==='block'?edits:dictionary)[matching[0].text]=entry.translation;
 }
+// Keep reviewed page copy out of the UI dictionary embedded on every page.
+Object.assign(dictionary, await read('src/i18n/ar-copy.json'));
 // Photo references share the same edited caption as the gallery controls.
 for(const[key,value]of Object.entries(dictionary)){
   const photo=key.match(/^(P\d{3} · )(.+)$/);

@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Branded Motor Capacitor Packaging and Repeat Orders"
-meta_description: "Specify protective motor capacitor boxes, inner packs, and carton marks. Compare packaging minimums and unit costs, then control proofs and repeat orders."
+meta_description: "A lower box price can leave you paying for unused packaging. Print minimums, part-filled cartons and design changes affect the cost per capacitor delivered."
 suggested_slug: "private-label-capacitor-packaging-repeat-orders"
 primary_keyword: "branded motor capacitor packaging"
 supporting_keywords: ["motor capacitor retail box customization", "private label capacitor minimum order", "motor capacitor terminal protective packaging", "private label capacitor repeat order consistency"]

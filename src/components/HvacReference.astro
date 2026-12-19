@@ -1,4 +1,5 @@
 ---
+import SectionNav from './sunday/SectionNav.astro';
 import { applications, products } from '../data/site';
 import InquiryCallout from './InquiryCallout.astro';
 import { usesEditorialPresentation } from '../lib/visualPreview';
@@ -57,9 +58,11 @@ const compared = [
         <nav class="hvr-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/applications/">Applications</a><span>/</span><span aria-current="page">{application.shortName}</span></nav>
         <h1 id="hvac-title">HVAC and refrigeration capacitors</h1>
         <p class="hvr-hero-summary">{application.intro}</p>
+        <a class="section-jump" href="#series-comparison">Compare capacitor series</a>
       </div>
       <figure class="hvr-hero-photo"><SiteImage src={useEditorial ? applicationVisuals[application.slug] : application.image} alt={useEditorial ? industrialApplications[application.slug].alt : application.imageAlt} width={useEditorial ? 1536 : 1200} height={useEditorial ? 1024 : application.imageHeight} eager /></figure>
     </section>
+    <SectionNav />
 
     <ApplicationCircuitReview title="Compressor and fan capacitor circuits" image={circuitPhotos['hvac-and-refrigeration']} paths={paths} links={[{href:paths[0].href,label:paths[0].link}]} />
 
@@ -78,7 +81,7 @@ const compared = [
           <tr class="hvr-sample-row"><th scope="row">{useEditorial ? 'Product views' : 'Sample photographs'}</th>{compared.map(item => <td><div class="hvr-sample-pair">{item.samples.map(sample => <figure><div class="hvr-sample-photo">{useEditorial ? <ProductPresentation code={sample.presentation} sizes="(max-width: 900px) 36vw, 18vw" /> : <img src={sample.image} alt={sample.alt} width="2000" height="2000" loading="lazy" />}</div><figcaption>{sample.caption}</figcaption></figure>)}</div></td>)}</tr>
           <tr class="hvr-series-actions"><th scope="row">Full series details</th>{compared.map(({product:p}) => <td><a class="hvr-series-link" href={'/products/' + p.slug + '/'}>View {p.code}</a></td>)}</tr>
         </tbody></table></div>
-      <div class="hvr-mobile-comparison">{compared.map(item => <div class="hvr-series-summary"><h3><a href={'/products/' + item.product.slug + '/'}>{item.product.code}</a></h3><div class="hvr-sample-pair">{item.samples.map(sample => <figure><div class="hvr-sample-photo">{useEditorial ? <ProductPresentation code={sample.presentation} sizes="(max-width: 599px) 38vw, 28vw" /> : <img src={sample.image} alt={sample.alt} width="2000" height="2000" loading="lazy" />}</div><figcaption>{sample.caption}</figcaption></figure>)}</div><dl>{item.rows.map(([label,value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl><a class="hvr-series-link" href={'/products/' + item.product.slug + '/'}>View {item.product.code} details</a></div>)}</div>
+      <div class="hvr-mobile-comparison"><div class="hvac-duties">{compared.map(item => <a href={'/products/'+item.product.slug+'/'}><strong>{item.product.code}</strong><span>{item.rows[0][1]}</span></a>)}</div>{compared.map(item => <div class="hvr-series-summary"><h3><a href={'/products/' + item.product.slug + '/'}>{item.product.code}</a></h3><dl>{item.rows.slice(1).map(([label,value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl><div class="hvr-sample-pair">{item.samples.map(sample => <figure><div class="hvr-sample-photo">{useEditorial ? <ProductPresentation code={sample.presentation} sizes="(max-width: 599px) 38vw, 28vw" /> : <img src={sample.image} alt={sample.alt} width="2000" height="2000" loading="lazy" />}</div><figcaption>{sample.caption}</figcaption></figure>)}</div><a class="hvr-series-link" href={'/products/' + item.product.slug + '/'}>View {item.product.code} details</a></div>)}</div>
       <p class="hvr-note">The model datasheet and drawing define the electrical ratings, temperature, tolerance and installed dimensions.</p>
       <div class="hvr-other-formats" id="other-run-formats"><h3>Other run-capacitor formats</h3><p>CBB61 is another run-capacitor format used in selected air-conditioner motors. Compare its rectangular case and connections with the original part.</p><a class="hvr-secondary" href="/products/cbb61-fan-capacitor/#pdr-applications">CBB61 applications</a></div>
     </section>

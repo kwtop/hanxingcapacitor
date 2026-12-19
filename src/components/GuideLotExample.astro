@@ -1,0 +1,27 @@
+---
+interface Props {type:'inspection'|'shipment'}
+const {type} = Astro.props;
+// Reproduce each article's worked example. The inspection and shipment cover different orders.
+const inspection = type === 'inspection';
+const lots = inspection ? [
+  {name:'Lot A', cartons:8, quantity:'320 units', action:'Release after all remaining checks pass'},
+  {name:'Lot B', cartons:4, quantity:'160 units', action:'Hold the entire lot'},
+] : [
+  {name:'Lot A', cartons:10, quantity:'10 × 40 = 400', action:null},
+  {name:'Lot B', cartons:2, quantity:'40 + 30 = 70', action:null},
+];
+---
+<aside class="reader-example">
+  <strong>{inspection ? 'Example order · 480 units' : 'Example shipment · 470 units'}</strong>
+  {lots.map(lot => <div>
+    <div class="reader-cartons" aria-hidden="true">
+      {Array.from({length:lot.cartons}, () =>
+        <svg viewBox="0 0 28 30" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
+          <path d="m2 8 12-6 12 6v14l-12 6-12-6z" fill="currentColor" fill-opacity=".08"/>
+          <path d="m2 8 12 6 12-6M14 14v14M8 5l12 6v5"/>
+        </svg>)}
+    </div>
+    <b>{lot.name}</b> · <span class="lot-quantity" dir={inspection ? undefined : 'ltr'}>{lot.quantity}</span>
+    {lot.action && <span>{lot.action}</span>}
+  </div>)}
+</aside>

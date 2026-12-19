@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Motor Capacitor Connector Compatibility and Lead Design"
-meta_description: "Match motor capacitor blades, receptacles and harness nodes. Check terminal pitch, retention, custom lead lengths and crimp details before sample approval."
+meta_description: "A connector can fit the capacitor blade and still have the wrong pinout. The drawing needs to show the viewing side, wire length and crimp contact."
 suggested_slug: "motor-capacitor-terminals-wire-leads-and-connector-compatibility"
 primary_keyword: "motor capacitor connector compatibility"
 supporting_keywords: ["motor capacitor blade width and thickness", "motor capacitor terminal spacing", "motor capacitor with custom lead length", "motor capacitor terminal group identification"]
@@ -17,7 +17,7 @@ author_role: "Content Researcher"
 
 ## Quick Answer
 
-For motor capacitor connector compatibility, keep the original circuit connections and use contacts that seat and lock in the retained harness. On a quick-connect part, match the blade width, thickness, spacing and retention features to the exact receptacle drawing. On a multiway plug, identify the view and key on both drawings and map each occupied cavity to its original circuit node. Don't infer capacitance sections from the wire count. If you need custom leads, specify the finished length from defined points, the exit direction and the terminals. Verify fit and wiring on a sample with the actual mating parts before buying production quantities.
+A replacement motor capacitor must connect to the same points in the circuit. Its contacts must also seat fully and lock into the existing wiring harness. On a quick-connect part, match the blade width, thickness, spacing and retention features to the exact receptacle drawing. On a multiway plug, identify the view and key on both drawings and map each occupied cavity to its original circuit node. Don't infer capacitance sections from the wire count. If you need custom leads, specify the finished length from defined points, the exit direction and the terminals. Verify fit and wiring on a sample with the actual mating parts before buying production quantities.
 
 ## How do you check motor capacitor connector compatibility?
 

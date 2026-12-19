@@ -1,5 +1,5 @@
 import type { WorkshopPhoto } from './workshopPhotos';
-import { sourcePhotography } from './sourcePhotography';
+import { interiorScenes as sourcePhotography } from './sourcePhotography';
 
 const photo = (slug: keyof typeof sourcePhotography, caption: string, alt: string): WorkshopPhoto => {
   const source = sourcePhotography[slug];

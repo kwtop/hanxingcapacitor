@@ -2,7 +2,7 @@ import { processGallery } from './processGallery';
 import { type ReusedEditorialImage } from './reusedEditorial';
 import { interiorPhotography as reusedEditorial } from './interiorPhotography';
 import { polishedProducts as reusedProducts } from './imagePolish';
-import { sourcePhotography } from './sourcePhotography';
+import { interiorScenes as sourcePhotography } from './sourcePhotography';
 
 export type WorkshopPhoto = {
   slug: string;

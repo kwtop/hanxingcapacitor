@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Washing Machine Capacitor Sample Approval for Bulk Orders"
-meta_description: "Approve a washing machine capacitor against its terminal map, moving tub and fitted harness, then compare each production quote on the same price basis."
+meta_description: "A washer capacitor has to clear the moving tub with the connector fitted. The drawing for the bulk order should reflect the tested mount, wiring and sample."
 suggested_slug: "washing-machine-capacitor-harness-fit-and-bulk-order"
 primary_keyword: "washing machine capacitor sample approval"
 supporting_keywords: ["washing machine capacitor four terminals", "washing machine capacitor mounting stud", "washing machine capacitor acceptance testing", "washer capacitor quotation"]
@@ -17,7 +17,7 @@ author_role: "Content Researcher"
 
 ## Quick Answer
 
-For washing machine capacitor sample approval, sign off on the part in the production cabinet, with the real bracket, connector, clips, and panels fitted. Isolate the washer from power and discharge the capacitor as the equipment maker directs before any fitting or electrical checks. Match the specified µF, tolerance, and rated AC voltage; go higher only if the maker permits it and never lower. The connector must seat without pulling on the leads, and the harness must clear the tub through its specified travel. Tie results to the sample and drawing revision, then compare bulk quotes for those same builds at the same receiving point.
+A washing machine capacitor sample is ready for approval only after a trial fit in the washer cabinet with the bracket, connector, clips and panels used in production. Isolate the washer from power and discharge the capacitor as the equipment maker directs before any fitting or electrical checks. Match the specified µF, tolerance, and rated AC voltage; go higher only if the maker permits it and never lower. The connector must seat without pulling on the leads, and the harness must clear the tub through its specified travel. Tie results to the sample and drawing revision, then compare bulk quotes for those same builds at the same receiving point.
 
 ## Which washer part can the supplier quote?
 

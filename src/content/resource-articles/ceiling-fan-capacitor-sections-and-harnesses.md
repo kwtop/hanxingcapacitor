@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Ceiling Fan Capacitors and Replacement Controls by Model"
-meta_description: "Find the correct ceiling fan capacitor or controller by model. Match speed-switch sections, wire functions, µF, VAC, frequency and installed temperature."
+meta_description: "A ceiling fan’s speed settings depend on which capacitor sections the switch selects. The model diagram identifies each lead, section value and connection."
 suggested_slug: "ceiling-fan-capacitor-sections-and-harnesses"
 primary_keyword: "ceiling fan capacitors"
 supporting_keywords: ["ceiling fan capacitor replacement", "ceiling fan capacitor multiple sections", "ceiling fan capacitor 250V vs 450V", "ceiling fan capacitor AC vs DC motor"]

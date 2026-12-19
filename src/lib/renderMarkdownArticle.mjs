@@ -16,9 +16,10 @@ export function renderMarkdownArticle(raw,legacySections=[]){
   const sections=[];
   for(const heading of $('h2').toArray()){
     const h=$(heading);const nodes=[heading];let next=h.next();while(next.length&&!next.is('h2')){nodes.push(next[0]);next=next.next();}
-    const id=h.attr('id');
+    const id=h.attr('id') || slug(h.text());
     const aliases=[];
-    sections.push({id,heading:h.text(),html:nodes.map(n=>$.html(n)).join('\n'),aliases});
+    const [headingHtml,...content]=nodes.map(n=>$.html(n));
+    sections.push({id,heading:h.text(),headingHtml,bodyHtml:content.join('\n'),html:[headingHtml,...content].join('\n'),aliases});
   }
   // Retain historical anchors next to the closest matching topic, never in FAQ.
   const candidates=sections.filter(s=>!['Quick Answer','Frequently Asked Questions','Sources'].includes(s.heading));

@@ -1,7 +1,7 @@
 import {guideExamples,type PhotoExample} from './guideExamples';
 import {washingMachineSamples} from './washingMachineCapacitors';
 import {hanxingPackaging} from './hanxingPackaging';
-import {sourcePhotography} from './sourcePhotography';
+import {interiorScenes as sourcePhotography} from './sourcePhotography';
 import {getGuidePhotoRetouch} from './guidePhotoRetouch';
 import {getFramedPhotography} from './framedPhotography';
 import {displayImageUrl} from './imageDelivery';
@@ -20,6 +20,14 @@ const testing:PhotoExample={src:sourcePhotography.testing.src,alt:sourcePhotogra
 const washer=(n:number):PhotoExample=>({src:washingMachineSamples[n].image,alt:washingMachineSamples[n].alt,title:washingMachineSamples[n].label,text:n===0?'The sample label shows two capacitance sections. Follow its connection marking and the equipment diagram.':'The sample label and sleeved leads identify this photographed configuration.',original:true});
 export const defaultMarkdownGuidePhotography:Record<string,Placement[]>={CBB60:[photo(cbb60,1),photo(testing,3)],CBB61:[photo(cbb61,1),photo(leads,3)],CBB65:[photo(single,1),photo(dual,3)],CD60:[photo(cd60,1),photo(testing,3)],unknown:[photo(cbb60,1),photo(single,3)]};
 export const markdownGuidePhotography:Record<string,Placement[]>={
+  'cbb65-capacitor-specifications-bulk-order':[photo(single,1),photo(dual,2)],
+  'motor-capacitor-engineering-change-approval':[photo(leads,2),photo(testing,3)],
+  'single-vs-dual-run-capacitors':[photo(dual,2),photo(single,5)],
+  'dimensions-terminals-mounting':[photo(cbb60,1),photo(leads,2)],
+  'motor-capacitor-order-shipment-checklist':[photo(testing,2),photo(packing,4)],
+  'oem-capacitor-sample-approval':[photo(dual,2),photo(packing,5)],
+  'motor-run-capacitor-specifications-oem-approval':[photo(single,2),photo(cbb60,5)],
+  'motor-start-capacitor-duty-switching-qualification':[photo(cd60,2),photo(testing,6)],
   'motor-capacitor-manufacturer-qualification':[photo(film,2),photo(testing,4)],
   'ceiling-fan-capacitor-harness-fit-and-bulk-orders':[photo(cbb61,1),photo(leads,3)],
   'air-conditioner-capacitor-bulk-stock-and-incoming-inspection':[photo(single,2),photo(dual,4)],
@@ -42,7 +50,11 @@ export const markdownGuidePhotography:Record<string,Placement[]>={
   'water-pump-capacitor-fit-sample-and-wholesale-approval':[photo(cbb60,2),photo(testing,4)],
   'fan-blower-capacitor-harness-fit-and-bulk-approval':[photo(cbb61,1),photo(leads,3)],
   'cbb65-capacitor-temperature-ratings':[photo({...single,showLabelDetail:false},1),photo(dual,4)],
-  'motor-capacitor-inspection-report-checklist':[photo(single,1),photo(testing,3),photo(packing,5)],
+  'motor-capacitor-inspection-report-checklist':[
+    photo({...single,original:true,retouch:false,title:'CBB65 sample marking',text:'20 µF ±5% · 450 VAC · 50/60 Hz'},1),
+    photo({...sourcePhotography['24-test-display'],original:true,title:'Capacitance meter',text:'The inspection report ties each reading to a sample, a test method and an acceptance limit.'},3),
+    photo({...sourcePhotography['26-boxing-table'],original:true,title:'Packing at Hanxing',text:'The packing list links each carton to its production lot.'},5),
+  ],
   'well-pump-control-box-capacitor-fit-and-sample-approval':[photo(cbb60,1),photo(single,3)],
 };
 

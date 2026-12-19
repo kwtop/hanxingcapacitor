@@ -1,0 +1,167 @@
+---
+import studyStyles from '../../styles/home-industrial-banner.css?inline';
+import line from '../../assets/hero-study/line.webp';
+import series from '../../assets/hero-study/series.webp';
+import inspection from '../../assets/hero-study/inspection.webp';
+import workroom from '../../assets/hero-study/workroom.webp';
+import operator from '../../assets/hero-study/operator.webp';
+import rotary from '../../assets/hero-study/rotary.webp';
+import workroomSource from '../../assets/hero-study/workroom-source.webp';
+import operatorSource from '../../assets/hero-study/operator-source.webp';
+import rotarySource from '../../assets/hero-study/rotary-source.webp';
+import { sourceBanners } from '../../data/sourcePhotography';
+
+const previous = [
+  { id: 'line', label: '生产线', photo: line, alt: 'Trays of motor capacitors beside a row of winding machines.' },
+  { id: 'series', label: '产品与车间', photo: series, alt: 'CBB60, CBB61 and CBB65 samples in front of the production line.' },
+  { id: 'inspection', label: '质检特写', photo: inspection, alt: 'A gloved hand holding a Hanxing CBB65 capacitor at the inspection bench.' },
+  { id: 'original', label: '原图', photo: sourceBanners['banner-desktop'], alt: sourceBanners['banner-desktop'].alt },
+];
+const documentary = [
+  { id: 'workroom', label: '车间', photo: workroom, frame: workroomSource, alt: 'An operator beside a row of winding machines in the Hanxing workshop.' },
+  { id: 'operator', label: '工位', photo: operator, frame: operatorSource, alt: 'An operator handling motor capacitors at a test station.' },
+  { id: 'rotary', label: '转盘', photo: rotary, frame: rotarySource, alt: 'Aluminium motor capacitors held in fixtures beneath the contacts of a rotary test station.' },
+];
+const requested = Astro.url.searchParams.get('hero');
+const oldGroup = previous.some(item => item.id === requested);
+const choices = oldGroup ? previous : documentary;
+const options = oldGroup ? previous : [
+  ...documentary,
+  ...documentary.map(item => ({ ...item, id: item.id + '-source', photo: item.frame })),
+];
+const selected = options.find(o => o.id === requested) ?? options[0];
+const activeId = selected.id.replace(/-source$/, '');
+const showFrame = selected.id !== activeId;
+const compact = sourceBanners['banner-compact'];
+---
+{options.map(({id, photo, alt}) => (
+  <picture class="su-home-banner-photo" data-study-photo={id} hidden={id !== selected.id}>
+    {id === 'original' && <source media="(max-width: 1023px)" srcset={compact.srcset} sizes="100vw" width={compact.width} height={compact.height} />}
+    <img src={photo.src} width={photo.width} height={photo.height} fetchpriority={id === selected.id ? 'high' : 'low'} alt={alt} />
+  </picture>
+))}
+<style is:inline set:html={studyStyles}></style>
+<nav id="hero-study" aria-label="首屏图片对比" lang="zh-CN">
+  {choices.map(({id, label}) => (
+    <a href={'/?hero=' + id + (showFrame ? '-source' : '')} data-choice={id} aria-current={id === activeId ? 'true' : undefined}>{label}</a>
+  ))}
+  {!oldGroup && <button type="button" data-frame aria-pressed={showFrame}>视频原帧</button>}
+  <a href={oldGroup ? '/?hero=workroom' : '/?hero=line'}>{oldGroup ? '新一组' : '上一组'}</a>
+  <button type="button" data-collapse aria-label="隐藏对比工具" aria-expanded="true" title="隐藏对比工具">
+    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+      <path d="M5 12h14" /><path d="M12 5v14" />
+    </svg>
+  </button>
+</nav>
+<script is:inline>
+  (() => {
+    const bar = document.getElementById('hero-study');
+    const photos = bar.parentElement.querySelectorAll('[data-study-photo]');
+    const links = bar.querySelectorAll('[data-choice]');
+    const frame = bar.querySelector('[data-frame]');
+    const show = link => {
+      const id = new URL(link.href).searchParams.get('hero');
+      for (const photo of photos) photo.hidden = photo.dataset.studyPhoto !== id;
+      for (const item of links) item.removeAttribute('aria-current');
+      link.setAttribute('aria-current', 'true');
+      history.replaceState(history.state, '', link.href);
+    };
+    frame?.addEventListener('click', () => {
+      const useSource = frame.getAttribute('aria-pressed') !== 'true';
+      frame.setAttribute('aria-pressed', String(useSource));
+      for (const link of links) link.href = '/?hero=' + link.dataset.choice + (useSource ? '-source' : '');
+      show(bar.querySelector('[data-choice][aria-current]'));
+    });
+    for (const link of links) {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        show(link);
+      });
+    }
+    const toggle = bar.querySelector('[data-collapse]');
+    toggle.addEventListener('click', () => {
+      const collapsed = bar.classList.toggle('collapsed');
+      toggle.setAttribute('aria-expanded', String(!collapsed));
+      toggle.title = collapsed ? '切换首屏图片' : '隐藏对比工具';
+      toggle.setAttribute('aria-label', toggle.title);
+    });
+  })();
+</script>
+<style is:inline>
+  .sunday-home .su-home-banner-photo[data-study-photo][hidden] { display: none; }
+  .sunday-home [data-study-photo="line"] img { object-position: 55% 50%; }
+  .sunday-home [data-study-photo="series"] img { object-position: 65% 28%; }
+  .sunday-home [data-study-photo="inspection"] img { object-position: 66% 0; }
+  .sunday-home [data-study-photo^="workroom"] img { object-position: 23% 57%; }
+  .sunday-home [data-study-photo^="operator"] img { object-position: 90% 40%; }
+  .sunday-home [data-study-photo^="rotary"] img { object-position: 65% 61%; }
+  @media (min-width: 1024px) {
+    .sunday-home .su-home-banner:has([data-study-photo]:not([hidden],[data-study-photo="original"]))::after {
+      background: linear-gradient(180deg, #071220c4, #09142300 22%),
+                  linear-gradient(90deg, #06111fd4, #09182894 31%, #09182800 58%);
+    }
+    .sunday-home .su-home-banner:has([data-study-photo^="workroom"]:not([hidden])) .su-home-banner-inner {
+      align-items: flex-end;
+      padding-bottom: max(88px, calc(var(--su-banner-height) * .54 - min(22.5vw, 310px)));
+    }
+    .sunday-home .su-home-banner:has([data-study-photo^="workroom"]:not([hidden]))::after {
+      background: linear-gradient(180deg, #071220c4, transparent 24%),
+                  linear-gradient(60deg, #05101ef0, #081526c4 23%, #08152600 54%);
+    }
+  }
+  @media (max-width: 1023px) {
+    .sunday-home .su-home-banner:has([data-study-photo]:not([hidden],[data-study-photo="original"])) {
+      --su-banner-backdrop: #111e2e;
+      grid-template-rows: auto 1fr;
+    }
+    .sunday-home .su-home-banner-photo[data-study-photo]:not([data-study-photo="original"]) {
+      min-height: clamp(355px, 100vw, 650px);
+    }
+    .sunday-home .su-home-banner-photo[data-study-photo]:not([data-study-photo="original"]) img {
+      position: absolute; inset: 0; height: 100%; object-position: 84% 48%;
+    }
+    .sunday-home .su-home-banner-photo[data-study-photo="inspection"]:not([hidden]) img { object-position: 76% 50%; }
+    .sunday-home .su-home-banner-photo[data-study-photo^="workroom"]:not([hidden]) img { object-position: 92% 50%; }
+    .sunday-home .su-home-banner-photo[data-study-photo^="operator"]:not([hidden]) img { object-position: 98% 50%; }
+    .sunday-home .su-home-banner-photo[data-study-photo="workroom-source"]:not([hidden]) img { object-position: 74% 50%; }
+    .sunday-home .su-home-banner-photo[data-study-photo^="rotary"]:not([hidden]) img { object-position: 72% 50%; }
+    .sunday-home .su-home-banner-photo[data-study-photo]:not([data-study-photo="original"])::after {
+      height: 100%; background: linear-gradient(var(--su-banner-backdrop), transparent 19%, transparent 78%, #07142391);
+    }
+  }
+  #hero-study {
+    position: absolute; z-index: 3; left: max(40px, (100% - max(1440px, 75vw)) / 2 + 40px);
+    bottom: 25px; display: flex; gap: 2px; padding: 4px; align-items: center;
+    border-radius: 12px; border: 1px solid #ffffff38; background: #0e1a28dc;
+    backdrop-filter: blur(16px); box-shadow: 0 5px 24px #04091022;
+  }
+  #hero-study :is(a, button) {
+    display: inline-flex; align-items: center; justify-content: center;
+    background: none; border: none; border-radius: 8px; color: #ebf0f6;
+    height: 36px; padding: 0 14px; font: 500 14px/1 system-ui, sans-serif;
+    white-space: nowrap; text-decoration: none; cursor: pointer;
+  }
+  #hero-study :is(a, button):not([aria-current], [aria-pressed="true"]):hover { background: #ffffff24; }
+  #hero-study [aria-current="true"] { background: white; color: #11243a; }
+  #hero-study [data-frame] { box-shadow: inset 0 0 0 1px #ffffff47; margin-inline: 4px; }
+  #hero-study [data-frame][aria-pressed="true"] { background: #c3e0fc; color: #092644; }
+  #hero-study [data-collapse] { padding: 0; width: 36px; }
+  #hero-study button[aria-expanded="true"] path:last-child, #hero-study.collapsed :is(a, [data-frame]) { display: none; }
+  @media (max-width: 1023px) {
+    #hero-study { left: 50%; transform: translateX(-50%); bottom: 14px; }
+    #hero-study :is(a, [data-frame]) { font-size: 13px; padding-inline: min(1.7vw, 14px); }
+  }
+  @media (max-width: 374px) {
+    #hero-study :is(a, [data-frame]) { font-size: 12px; padding-inline: 4px; }
+  }
+  @media (min-width: 360px) and (max-width: 389px) {
+    .su-home-banner:has(#hero-study) .su-home-banner-inner { padding-inline: 16px; }
+    .su-home-banner:has(#hero-study) .su-inquiry .su-action { padding-inline: 11px; }
+  }
+  @media (max-width: 599px) and (max-aspect-ratio: 9/20) {
+    .sunday-home .su-home-banner:has([data-study-photo]:not([hidden],[data-study-photo="original"])) {
+      grid-template-rows: 1fr min(132vw, 60svh);
+    }
+  }
+</style>

@@ -31,11 +31,14 @@
   z-index: -1;
   pointer-events: none;
   /* Readability scrim over the workbench, leaving the product lighting intact. */
-  background: linear-gradient(90deg, #0a1422b8 0%, #0a142280 30%, #0a142200 61%);
+  background:
+    linear-gradient(180deg, #07131f5c, transparent 21%),
+    linear-gradient(90deg, #091829db, #0c1d3299 28%, #10243a10 56%, transparent 70%);
 }
 .sunday-home .su-home-banner-inner {
+  position: relative;
   display: flex;
-  width: min(100%, max(1440px, 75vw));
+  width: min(100%, max(1360px, 87vw));
   min-width: 0;
   margin-inline: auto;
   align-items: center;
@@ -44,21 +47,26 @@
 .sunday-home .su-home-banner-copy {
   width: 500px;
   min-width: 0;
-  max-width: min(42%, 36vw);
+  max-width: min(42%, 35vw);
 }
 .sunday-home .su-home-banner h1 {
   color: #fff;
-  font-size: clamp(44px, 4.1vw, 64px);
-  font-weight: 800;
-  line-height: 1.08;
-  letter-spacing: -.035em;
+  font-size: clamp(44px, 4.25vw, 66px);
+  font-weight: 760;
+  line-height: 1.045;
+  letter-spacing: -.046em;
   text-wrap: initial;
 }
 .sunday-home .su-home-banner h1 span { text-decoration: none; }
+/* The photograph has space for text on the left. Keep the printed labels readable in RTL. */
+@media (min-width: 1024px) {
+  .sunday-home .su-home-banner-inner:dir(rtl) { justify-content: flex-end; }
+  .sunday-home .su-home-banner-copy:dir(rtl) > p { margin-inline-end: 0; margin-inline-start: auto; }
+}
 .sunday-home .su-home-banner-copy > p {
   max-width: 460px;
   margin-top: 24px;
-  color: #edf0f3;
+  color: #e2eaf3;
   font-size: 18px;
   font-weight: 400;
   line-height: 1.6;
@@ -68,13 +76,58 @@
   color: #e5e9ef;
   font-weight: 500;
 }
-.sunday-home .su-home-banner .su-inquiry-field { box-shadow: none; }
+.sunday-home .su-home-banner .su-inquiry-field {
+  border-color: transparent;
+  box-shadow: 0 6px 22px #050f201f;
+}
+.sunday-home .su-home .su-inquiry {
+  container-type: inline-size;
+}
+.sunday-home #main .su-home .su-inquiry select {
+  appearance: none;
+  padding-inline-end: 30px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23122133' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 9px center;
+  background-size: 18px;
+  cursor: pointer;
+}
+.sunday-home #main .su-home .su-inquiry select:dir(rtl) { background-position: left 9px center; }
+/* Keep translated series names legible when a full label and action can't share a row. */
+@container (max-width: 447px) {
+  .sunday-home #main .su-inquiry .su-action::after { display: none; }
+}
+@container (max-width: 397px) {
+  .sunday-home #main .su-inquiry:where(:lang(es), :lang(ar)) .su-inquiry-field {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sunday-home #main .su-inquiry:where(:lang(es), :lang(ar)) :is(select, .su-action) {
+    width: 100%;
+    justify-content: center;
+    font-size: 15px;
+  }
+}
+.sunday-home .su-banner-scroll {
+  position: absolute;
+  bottom: clamp(26px, 5svh, 58px);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: white;
+  border: 1px solid #ffffff70;
+  border-radius: 50%;
+  transition: background-color .22s, border-color .22s;
+}
+.sunday-home .su-banner-scroll:is(:hover, :focus-visible) { background: #ffffff24; border-color: white; }
 .sunday-home .su-home-banner + .su-series {
   margin-top: 0;
-  padding-top: 136px;
+  padding-top: var(--product-space);
 }
 @media (min-width: 1024px) and (max-width: 1279px) {
   .sunday-home .su-home-banner-inner { padding-inline: 44px; }
+  .sunday-home .su-banner-scroll { bottom: 26px; }
   .sunday-home .su-home-banner-copy { width: 405px; max-width: 35vw; }
   .sunday-home .su-home-banner h1 { font-size: 43px; }
   .sunday-home .su-home-banner-copy > p { font-size: 16px; }
@@ -87,10 +140,10 @@
     --su-banner-backdrop: #424a57;
     grid-template-rows: minmax(auto, 1fr) auto;
     height: auto;
-    min-height: 100svh;
-    background: var(--su-banner-backdrop);
+    min-height: min(92svh, 760px);
+    background: linear-gradient(164deg, #101e30, #2d3d51 32%, var(--su-banner-backdrop) 59%);
   }
-  .sunday-home .su-home-banner::after { display: none; }
+  .sunday-home .su-home-banner::after, .sunday-home .su-banner-scroll { display: none; }
   .sunday-home .su-home-banner-inner {
     grid-row: 1;
     justify-content: center;
@@ -116,31 +169,29 @@
   }
 }
 @media (min-width: 600px) and (max-width: 1023px) {
-  .sunday-home .su-home-banner { min-height: max(100svh, 132vw, 1000px); }
+  .sunday-home .su-home-banner { min-height: min(100svh, 1080px); }
   .sunday-home .su-home-banner-inner {
-    align-items: flex-start;
-    padding: 132px 40px 24px;
+    padding: 124px 40px 18px;
+    background: linear-gradient(transparent 65%, var(--su-banner-backdrop));
   }
   .sunday-home .su-home-banner-copy { max-width: 100%; width: 510px; text-align: center; }
   .sunday-home .su-home-banner h1 { font-size: 48px; }
   .sunday-home .su-home-banner-copy > p { margin: 20px auto 0; font-size: 17px; }
   .sunday-home .su-home-banner .su-inquiry { margin: 26px auto 0; text-align: left; }
-  .sunday-home .su-home-banner + .su-series { padding-top: 96px; }
 }
 @media (max-width: 599px) {
   .sunday-home .su-home-banner-inner {
     padding: 104px 24px 20px;
   }
   .sunday-home .su-home-banner-copy { width: 100%; max-width: 440px; text-align: center; }
-  .sunday-home .su-home-banner h1 { font-size: clamp(32px, 8.5vw, 40px); line-height: 1.1; letter-spacing: -.035em; }
+  .sunday-home .su-home-banner h1 { font-size: clamp(32px, 9.6vw, 44px); line-height: 1.09; }
   .sunday-home .su-home-banner-copy > p { margin: 16px auto 0; font-size: 15px; line-height: 1.6; }
   .sunday-home .su-home-banner .su-inquiry { margin: 24px auto 0; text-align: left; }
   .sunday-home .su-home-banner .su-inquiry-field { padding: 5px; gap: 4px; }
   .sunday-home .su-home-banner .su-inquiry select { min-width: 94px; min-height: 44px; padding: 10px 2px 10px 8px; font-size: 13px; }
   .sunday-home .su-home-banner .su-action { min-height: 44px; padding: 10px 16px; gap: 0; font-size: 13px; }
-  .sunday-home .su-home-banner + .su-series { padding-top: 80px; }
 }
-@media (max-width: 359px) {
+@media (max-width: 374px) {
   .sunday-home .su-home-banner-inner { padding-inline: 20px; padding-top: 96px; }
   .sunday-home .su-home-banner-copy > p { font-size: 14px; }
   .sunday-home .su-home-banner .su-inquiry-field { display: grid; grid-template-columns: minmax(0, 1fr); border-radius: 20px; }

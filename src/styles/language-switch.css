@@ -23,5 +23,10 @@
 .mobile-language-switch a:hover { background: #e6ebef; color: #19232c; }
 .site-header .mobile-language-switch a[aria-current="page"] { background: #fff; color: #19232c; font-weight: 650; text-decoration: none; box-shadow: 0 1px 4px #17233014; }
 .mobile-language-switch a:focus-visible { outline: 2px solid #19232c; outline-offset: 2px; }
-@media (max-width: 1169px) { .su-header-actions .hx-language { display: none; } }
+@media (max-width: 373px) { .su-header-actions .hx-language { display: none; } }
+@media (min-width: 374px) and (max-width: 767px) {
+  .su-header-actions .hx-language-trigger { min-height: 42px; padding-inline: 9px; gap: 6px; }
+  .su-header-actions .hx-language-chevron { display: none; }
+  .su-header-actions .hx-language-options { inset-inline-end: -30px; }
+}
 @media (prefers-reduced-motion: reduce) { .hx-language-trigger, .hx-language-chevron, .hx-language-option, .mobile-language-switch a { transition: none; } }

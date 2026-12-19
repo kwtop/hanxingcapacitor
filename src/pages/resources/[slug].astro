@@ -7,6 +7,8 @@ import InquiryCallout from '../../components/InquiryCallout.astro';
 import { guides, type Guide } from '../../data/guides';
 import { OFFICIAL_SITE, PUBLIC_COMPANY_NAME } from '../../data/site';
 import { contentModifiedAt } from '../../data/contentRevisions';
+import inspectionStyles from '../../styles/inspection-guide.css?inline';
+import readerStyles from '../../styles/guide-reader.css?inline';
 import { guideLayouts } from '../../data/guideLayouts';
 import { usesEditorialPresentation } from '../../lib/visualPreview';
 const useEditorial = usesEditorialPresentation(Astro.url.pathname);
@@ -22,15 +24,17 @@ interface Props { guide: Guide; }
 const { guide } = Astro.props;
 const showPublisherByline = !guide.author && !guide.hidePublisherByline;
 const modifiedAt = contentModifiedAt[`/resources/${guide.slug}/`];
+const inspectionGuide = useEditorial && guide.slug === 'motor-capacitor-inspection-report-checklist';
 const layout = guideLayouts[guide.slug];
 const isMarkdownArticle=Object.hasOwn(markdownArticles,guide.slug);
-// Keep dispatch context; sample photos are already shown beside the relevant explanation.
-const workshopStory = guide.slug === 'motor-capacitor-order-shipment-checklist' ? guideWorkshopStories[guide.slug] : undefined;
+const readerGuide = useEditorial && isMarkdownArticle;
+// Markdown guides already include contextual photos in the relevant sections.
+const workshopStory = !isMarkdownArticle && guide.slug === 'motor-capacitor-order-shipment-checklist' ? guideWorkshopStories[guide.slug] : undefined;
 const isOrderGuide = guide.slug === 'motor-capacitor-order-shipment-checklist';
 const isBuyerGuide = isOrderGuide || guide.buyerGuideOrder !== undefined;
 const isOemGuide = guide.slug === 'oem-capacitor-sample-approval';
 const isProductTechnicalGuide = !isBuyerGuide;
-const defaultSeries = guide.defaultSeries ?? (isOemGuide ? 'unknown' : guide.slug === 'single-vs-dual-run-capacitors' ? 'CBB65' : 'CBB60');
+const defaultSeries = guide.defaultSeries ?? (isOemGuide ? 'unknown' : guide.slug === 'single-vs-dual-run-capacitors' ? 'CBB65' : 'unknown');
 const discussHref = `/contact/?guide=${guide.slug}&request=${guide.inquiry.request}#inquiry-form`;
 const sectionId = (heading: string) => heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const relatedInBody = new Set(layout.sections.flatMap(section => (section.links || []).map(link => link.href)));
@@ -56,19 +60,33 @@ const linkedSources = new Set([
 const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceKey(source.href)));
 ---
 <BaseLayout title={guide.seoTitle ?? guide.title} description={guide.summary}>
-  <div class:list={['review-resource-page resource-suite resource-article',{'co-reading-page':useEditorial,'oem-suite oe-approval-article':isOemGuide,'product-technical-guide':isProductTechnicalGuide}]}>
+  {readerGuide && <style is:inline set:html={readerStyles}></style>}
+  {inspectionGuide && <style is:inline set:html={inspectionStyles}></style>}
+  <div class:list={['review-resource-page resource-suite resource-article',{'co-reading-page':useEditorial,'oem-suite oe-approval-article':isOemGuide,'product-technical-guide':isProductTechnicalGuide,'reader-guide':readerGuide,'inspection-guide':inspectionGuide}]}>
     <section class="page-hero guide-hero review-guide-hero"><div class="container">
-      <p class="breadcrumbs"><a href="/">Home</a> / <a href="/resources/">Resources</a> / <a href={isBuyerGuide ? '/buying-guide/' : '/resources/articles/'}>{isBuyerGuide ? 'Buying & shipping' : 'Technical guides'}</a> / {guide.title}</p>
-      {useEditorial ? <div class="resource-article-intro"><div class="resource-article-heading"><h1>{guide.title}</h1><p>{guide.summary}</p></div><GuideCover slug={guide.slug} class="resource-article-cover" sizes="(max-width: 800px) calc(100vw - 40px), (max-width: 1280px) 48vw, 620px" eager /></div> : <h1>{guide.title}</h1>}
+      <p class="breadcrumbs"><a href="/">Home</a> / <a href="/resources/">Resources</a> / <a href={isBuyerGuide ? '/buying-guide/' : '/resources/articles/'}>{isBuyerGuide ? 'Buying & shipping' : 'Technical guides'}</a>{!readerGuide && ` / ${guide.title}`}</p>
+      {useEditorial ? <div class="resource-article-intro">
+        <div class="resource-article-heading">
+          <a class="guide-back" hidden>Back to search results</a>
+          <h1>{guide.title}</h1>
+          <p>{guide.summary}</p>
+          {readerGuide && <div class="guide-editorial-meta">
+            {guide.author && <p><span>By</span> {guide.author.url ? <a href={guide.author.url}>{guide.author.name}</a> : guide.author.name}{guide.author.jobTitle && <span class="guide-author-role">{guide.author.jobTitle}</span>}</p>}
+            {showPublisherByline && <p><span>Published by</span> <a href="/about/#supplier-records">{PUBLIC_COMPANY_NAME}</a></p>}
+            {modifiedAt && <p><span>Updated</span> <time datetime={modifiedAt}>{modifiedAt.slice(0, 10)}</time></p>}
+          </div>}
+        </div>
+        <GuideCover slug={guide.slug} class="resource-article-cover" sizes={inspectionGuide ? '(max-width: 760px) 100vw, 68vw' : readerGuide ? '(max-width: 650px) calc(100vw - 48px), (max-width: 900px) 600px, (max-width: 1360px) 48vw, 620px' : '(max-width: 800px) calc(100vw - 40px), (max-width: 1280px) 48vw, 620px'} eager />
+      </div> : <h1>{guide.title}</h1>}
     </div></section>
     <section class="section guide-body review-guide-body"><div class="container review-guide-reading">
       <article class="editorial review-guide-article">
-        {(guide.author || showPublisherByline || modifiedAt) && <div class="guide-editorial-meta">
+        {!readerGuide && (guide.author || showPublisherByline || modifiedAt) && <div class="guide-editorial-meta">
           {guide.author && <p><span>By</span> {guide.author.url ? <a href={guide.author.url}>{guide.author.name}</a> : guide.author.name}{guide.author.jobTitle && <span class="guide-author-role">{guide.author.jobTitle}</span>}</p>}
           {showPublisherByline && <p><span>Published by</span> <a href="/about/#supplier-records">{PUBLIC_COMPANY_NAME}</a></p>}
           {modifiedAt && <p><span>Updated</span> <time datetime={modifiedAt}>{modifiedAt.slice(0, 10)}</time></p>}
         </div>}
-        {isMarkdownArticle ? <MarkdownGuideContent slug={guide.slug} legacySections={layout.sections} series={defaultSeries}/> : <><p class="article-overview">{guide.answer}</p><ReviewGuideContent sections={layout.sections} /></>}
+        {isMarkdownArticle ? <MarkdownGuideContent slug={guide.slug} legacySections={layout.sections} series={defaultSeries} inspectionGuide={inspectionGuide}/> : <><p class="article-overview">{guide.answer}</p><ReviewGuideContent sections={layout.sections} /></>}
         {workshopStory && <WorkshopPhotoStory id="guide-workshop-photos" eyebrow={workshopStory.eyebrow} title={workshopStory.title} intro="See how individual packing and loading fit into the dispatch process." photos={workshopStory.photos.slice(0,3)} compact />}
         <span id={sectionId(guide.inquiry.heading)} class="review-guide-anchor" aria-hidden="true"></span>
         <InquiryCallout id="details-to-send" contained href={discussHref} heading={guide.inquiry.heading} description={guide.inquiry.note} buttonLabel={guide.inquiry.label} defaultSeries={defaultSeries} showDetails={layout.details.length > 0 || !!layout.inquiryLinks?.length || isOrderGuide}>
@@ -91,6 +109,15 @@ const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceK
     </div></section>
   </div>
   <script>
+    const back = document.querySelector<HTMLAnchorElement>('.guide-back');
+    if (back && document.referrer) {
+      const from = new URL(document.referrer);
+      if (from.origin === location.origin && /^\/(?:es\/|ar\/)?(?:buying-guide|resources\/articles)\/$/.test(from.pathname) && from.searchParams.get('q')) {
+        from.hash = from.pathname.endsWith('/buying-guide/') ? 'buyer-guides' : 'technical-guides-search';
+        back.href = from.href;
+        back.hidden = false;
+      }
+    }
     import {bindCopyFeedback} from '../../lib/copyFeedback';
     document.querySelectorAll<HTMLElement>('[data-copy-block]').forEach(block => {
       bindCopyFeedback(block.querySelector<HTMLButtonElement>('[data-copy-order]'),block.querySelector<HTMLElement>('pre'),block.querySelector<HTMLElement>('[role="status"]'),'Order notes copied.','Select and copy the order notes above.');

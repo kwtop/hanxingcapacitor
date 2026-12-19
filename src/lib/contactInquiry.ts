@@ -35,7 +35,7 @@ export function initContactInquiry(){
   const { model, voltage, tolerance, frequency } = washingMachineSampleRatings;
   const washerSampleReference = washerSample ? [model, washerSample.capacitance, voltage, tolerance, frequency].join(' · ') : '';
   const configuration=Object.hasOwn(configurations,configurationId)?configurations[configurationId]:null,photo=Object.hasOwn(photos,photoId)?photos[photoId]:null;
-  const series=Object.hasOwn(seriesPaths,requestedSeries)?requestedSeries:params.has('series')||photo?.series==='Additional samples'?'unknown':'CBB60';
+  const series=Object.hasOwn(seriesPaths,requestedSeries)?requestedSeries:photo && Object.hasOwn(seriesPaths,photo.series)?photo.series:'unknown';
   const guide=Object.hasOwn(guides,guideId)?guides[guideId]:'',application=Object.hasOwn(applications,applicationId)?applications[applicationId]:null,purpose=Object.hasOwn(purposes,requestId)?purposes[requestId]:'';
   let context:string[]=[],referenceIds:string[]=[];
   function syncReferences(){
@@ -57,17 +57,21 @@ export function initContactInquiry(){
       back.href = localHref(washingMachineProduct.path) + (washerSample ? '#sample-ratings' : '');
       back.textContent = t('Return to product');
     }
-    else if(hasPhoto){back.href=localHref('/products/photographs/');back.textContent=t('Return to sample photographs');}
+    else if(hasPhoto){back.href=localHref('/products/photographs/')+'?q='+encodeURIComponent(photoId);back.textContent=t('Return to sample photographs');}
     else if(Object.hasOwn(seriesPaths,series)&&requestedSeries&&selected.includes(series)){back.href=localHref(`/products/${seriesPaths[series]}/${hasConfiguration?'#sample-configurations':''}`);back.textContent=t(`Return to ${series}`);}
     else if(guide){back.href=localHref(`/resources/${guideId}/`);back.textContent=t('Return to the guide');}
     else if(application?.slug){back.href=localHref(`/applications/${application.slug}/`);back.textContent=t('Return to the application');}
     else{back.href=localHref('/products/');back.textContent=t('Browse products');}
     const direct=['Hello, I have a motor capacitor inquiry.',`Series: ${selected.length?selected.map(value=>value==='unknown'?'Not sure yet':value).join(' / '):'Not sure yet'}`,...context].map(t).join('\n');
     document.querySelectorAll<HTMLAnchorElement>('[data-contact-email]').forEach(link=>link.href=localHref(`mailto:${form!.dataset.email}?subject=${encodeURIComponent('HAN XING inquiry')}&body=${encodeURIComponent(direct)}`));
-    document.querySelectorAll<HTMLAnchorElement>('[data-contact-whatsapp]').forEach(link=>link.href=localHref(`https://wa.me/${form!.dataset.whatsapp}?text=${encodeURIComponent(direct)}`));
+    document.querySelectorAll<HTMLAnchorElement>('[data-contact-whatsapp], [data-analytics-position="contact_whatsapp_chat"], #about-whatsapp-qr a[href*="wa.me"]').forEach(link=>link.href=localHref(`https://wa.me/${form!.dataset.whatsapp}?text=${encodeURIComponent(direct)}`));
   }
   form.querySelectorAll<HTMLInputElement>('[name=products]').forEach(input=>input.checked=input.value===series);
   syncReferences();
+  const hasReference = photo || configuration || washerProduct || application || guide || purpose || requestedSeries;
+  if (location.hash === '#inquiry-form' || (!location.hash && hasReference)) {
+    document.getElementById('inquiry-form')?.scrollIntoView();
+  }
   form.addEventListener('change',event=>{
     const input=event.target;
     if(!(input instanceof HTMLInputElement)||input.name!=='products')return;

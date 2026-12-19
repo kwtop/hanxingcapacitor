@@ -1,17 +1,17 @@
 ---
 import Action from './Action.astro';
-import { manufacturingStatic } from '../../data/manufacturingStatic';
+import { sourcePhotography } from '../../data/sourcePhotography';
 import factoryExterior from '../../data/factoryExterior.generated.json';
 
-const workshopRetouch = '/images/workshop-retouch-20261104/workshop';
+const workshop = sourcePhotography['06-press-worker'];
 ---
 <section class="su-factory-overview" id="workshop-moments" aria-labelledby="production-title">
   <div class="su-shell">
     <header class="su-factory-heading">
       <h2 id="production-title">Manufacturing &amp; quality</h2>
+      <p class="su-factory-context">We make CBB60, CBB61, CBB65 and CD60 capacitors at our own factory in Pingxiang County, Xingtai, Hebei. Sales, export and OEM projects are handled by our office in Hangzhou.</p>
       <Action href="/factory/" quiet>Explore manufacturing</Action>
     </header>
-    <p class="su-factory-context">We make CBB60, CBB61, CBB65 and CD60 capacitors at our own factory in Pingxiang County, Xingtai, Hebei. Sales, export and OEM projects are handled by our office in Hangzhou.</p>
     <div class="su-factory-media">
       <figure class="su-factory-main">
         <a class="su-factory-image" href="/about/" aria-label="About the Hanxing factory">
@@ -21,18 +21,18 @@ const workshopRetouch = '/images/workshop-retouch-20261104/workshop';
       </figure>
       <div class="su-factory-support">
         <figure>
-          <a class="su-factory-image" href="/factory/#electrical-testing"><img src={manufacturingStatic.testing.src} srcset={manufacturingStatic.testing.srcset} sizes="(max-width: 520px) calc(100vw - 48px), (max-width: 760px) calc((100vw - 72px) / 2), (min-width: 1420px) 562px, calc((100vw - 72px) * .41667)" width={manufacturingStatic.testing.width} height={manufacturingStatic.testing.height} alt={manufacturingStatic.testing.alt} loading="lazy" decoding="async" /></a>
+          <a class="su-factory-image" href="/factory/#electrical-testing"><img src={sourcePhotography.testing.src} srcset={sourcePhotography.testing.srcset} sizes="(max-width: 520px) calc(100vw - 48px), (max-width: 760px) calc((100vw - 72px) / 2), (min-width: 1420px) 562px, calc((100vw - 72px) * .41667)" width={sourcePhotography.testing.width} height={sourcePhotography.testing.height} alt={sourcePhotography.testing.alt} loading="lazy" decoding="async" /></a>
           <figcaption><h3>Electrical testing</h3></figcaption>
         </figure>
         <figure>
           <a class="su-factory-image" href="/factory/process-gallery/">
             <img
-              src={`${workshopRetouch}-1280.webp`}
-              srcset={`${workshopRetouch}-480.webp 480w, ${workshopRetouch}-800.webp 800w, ${workshopRetouch}-1280.webp 1280w`}
+              src={workshop.src}
+              srcset={workshop.srcset}
               sizes="(max-width: 520px) calc(100vw - 48px), (max-width: 760px) calc((100vw - 72px) / 2), (min-width: 1420px) 562px, calc((100vw - 72px) * .41667)"
-              width="1280"
-              height="720"
-              alt="Operator at a capacitor assembly machine beside trays of metal cans."
+              width={workshop.width}
+              height={workshop.height}
+              alt={workshop.alt}
               loading="lazy"
               decoding="async"
             />
@@ -46,46 +46,43 @@ const workshopRetouch = '/images/workshop-retouch-20261104/workshop';
 </section>
 
 <style>
-  .su-factory-overview { margin-top: 96px; padding: 72px 0; background: #f4f6f7; scroll-margin-top: 100px; }
-  .su-factory-heading { display: flex; justify-content: space-between; gap: 24px 48px; align-items: center; margin-bottom: 44px; }
-  .su-factory-heading h2 { margin: 0; font: 750 clamp(36px, 3.6vw, 52px)/1.08 var(--su-heading); letter-spacing: -.04em; }
-  .su-factory-heading :global(.su-action) { flex-shrink: 0; min-height: 44px; color: var(--su-accent, #a63d00); font-size: 16px; }
-  .su-factory-context { max-width: 84ch; color: #57616b; line-height: 1.7; margin: -16px 0 32px; }
-  .su-factory-heading :global(.su-action:is(:hover,:focus-visible,:visited)) { color: #8f3400; }
-  .su-factory-media { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; align-items: stretch; }
-  .su-factory-main { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 18px; min-width: 0; margin: 0; }
-  .su-factory-image { position: relative; display: block; min-width: 0; overflow: hidden; border-radius: var(--su-photo-radius); background: #dce1e5; }
-  .su-factory-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .su-factory-main .su-factory-image { min-height: 360px; }
-  .su-factory-main img { position: absolute; inset: 0; object-position: 50% 50%; }
-  .su-factory-support { display: grid; gap: 32px; min-width: 0; }
-  .su-factory-support figure { display: grid; gap: 16px; min-width: 0; margin: 0; }
-  .su-factory-support .su-factory-image { aspect-ratio: 1.82; }
-  .su-factory-support figure:first-child img { object-position: 50% 85%; }
-  .su-factory-support figure:last-child .su-factory-image { aspect-ratio: 2.12; }
-  .su-factory-support figure:last-child img { object-position: 50% 50%; }
-  .su-factory-image:focus-visible { outline: 3px solid var(--su-accent); outline-offset: 4px; }
-  figcaption h3 { margin: 0; font: 650 20px/1.3 var(--su-heading); letter-spacing: -.035em; color: var(--su-ink); }
-  @media (max-width: 1079px) {
-    .su-factory-heading :global(.su-action) { font-size: 15px; }
-    figcaption h3 { font-size: 18px; }
-  }
-  @media (max-width: 760px) {
-    .su-factory-overview { margin-top: 64px; padding: 48px 0; }
-    .su-factory-heading { flex-direction: column; align-items: flex-start; gap: 16px; margin-bottom: 28px; }
-    .su-factory-heading h2 { font-size: 34px; }
-    .su-factory-context { max-width: 84ch; color: #57616b; line-height: 1.7; margin: -16px 0 32px; }
-  .su-factory-heading :global(.su-action:is(:hover,:focus-visible,:visited)) { color: #8f3400; }
-  .su-factory-media { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-    .su-factory-main .su-factory-image { min-height: 0; aspect-ratio: 1.5; }
-    .su-factory-main img { object-position: 50% 50%; }
-    .su-factory-support { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-    .su-factory-support .su-factory-image, .su-factory-support figure:last-child .su-factory-image { aspect-ratio: 1.5; }
-  }
-  @media (max-width: 520px) {
-    .su-factory-heading h2 { font-size: 30px; }
-    .su-factory-support { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-    .su-factory-main .su-factory-image { aspect-ratio: 1.33; }
-    .su-factory-support .su-factory-image, .su-factory-support figure:last-child .su-factory-image { aspect-ratio: 1.6; }
-  }
+.su-factory-overview{background:var(--su-steel);padding-block:clamp(48px,5.7vw,82px);scroll-margin-top:100px}
+.su-factory-heading,.su-factory-media{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);column-gap:var(--series-gap)}
+.su-factory-heading{align-items:center;margin-bottom:40px;row-gap:4px}
+.su-factory-context{grid-area:1/2/3;margin:0;color:var(--su-muted);line-height:1.6}
+.su-factory-heading :global(.su-action){justify-self:start;color:var(--su-brand);min-height:44px;font-size:16px}
+.su-factory-media figure{position:relative;margin:0;min-width:0}
+.su-factory-support{display:grid;gap:var(--series-gap)}
+.su-factory-support figure{aspect-ratio:1.86}
+.su-factory-image{display:block;overflow:hidden;position:absolute;inset:0;background:#233a50;border-radius:var(--su-radius)}
+.su-factory-image img{width:100%;height:100%;object-fit:cover}
+.su-factory-main img{object-position:50% 32%}
+.su-factory-support figure:first-child img{object-position:50% 82%}
+.su-factory-media figcaption{
+ position:absolute;inset:auto 0 0;max-width:none;padding:72px 25px 24px;pointer-events:none;
+ background:linear-gradient(transparent,#06152ad9);border-radius:var(--su-radius)
+}
+.su-factory-media h3{
+ display:flex;align-items:center;justify-content:space-between;gap:6px;
+ color:white;margin:0;font:650 20px/1.3 var(--su-heading);letter-spacing:-.025em
+}
+.su-factory-media h3::after{
+ content:"";width:1.1em;height:1.1em;flex:none;background:currentColor;
+ mask:var(--go-icon) center/contain no-repeat;rotate:-45deg;transition:translate .2s ease
+}
+.su-factory-media h3:dir(rtl)::after{rotate:-135deg}
+.su-factory-media figure:has(a:is(:hover,:focus-visible)) h3::after{translate:2px -2px}
+@media(max-width:760px){
+ .su-factory-heading,.su-factory-media{grid-template-columns:minmax(0,1fr);row-gap:14px}
+ .su-factory-heading{margin-bottom:22px}
+ .su-factory-context{grid-area:auto}
+ .su-factory-main{aspect-ratio:1.45}
+ .su-factory-support{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .su-factory-support figure{aspect-ratio:1.4}
+ .su-factory-media figcaption{padding:55px 16px 16px}
+}
+@media(max-width:520px){
+ .su-factory-support{grid-template-columns:minmax(0,1fr)}
+ .su-factory-support figure{aspect-ratio:1.64}
+}
 </style>

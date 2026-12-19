@@ -11,6 +11,13 @@ test('Arabic search matches diacritics, alef variants, regional part names and t
   assert.ok(!normalizeSearch('كوندنسر','ar').includes('مكثف'),'heat-exchanger ambiguity is not a capacitor alias');
   assert.equal(normalizeSearch('CBB61 2.5 µF','ar'),'cbb61 2.5 µf');
 });
+test('Arabic guide and FAQ searches match the revised titles',()=>{
+  const title=normalizeSearch('كيفية فحص مكثف المحرك بجهاز القياس المتعدد','ar');
+  for(const term of ['المتر المتعدد','جهاز متعدد','جهاز قياس متعدد','ملتيميتر','multimeter']){
+    assert.ok(title.includes(normalizeSearch(term,'ar')),term);
+  }
+  assert.equal(normalizeSearch('MOQ','ar'),normalizeSearch('الحد الأدنى للطلب','ar'));
+});
 test('Arabic counters use zero, singular, dual, few and many forms',()=>{
   assert.equal(arabicCount(0),'لا توجد صور');assert.equal(arabicCount(1),'صورة');assert.equal(arabicCount(2),'صورتان');
   assert.equal(arabicCount(4,'series'),'4 سلاسل');assert.equal(arabicCount(12),'12 صورة');

@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Industrial Motor Start Capacitors for Bulk and Spares"
-meta_description: "Approve motor start capacitor samples, fitted spade terminals, and endurance records. Set production timing and control when stored spare lots can be issued."
+meta_description: "A CD60 sample report and an endurance test answer different questions. Both matter when approving bulk orders and deciding which stored lots can still be used."
 suggested_slug: "industrial-motor-start-capacitor-bulk-approval-storage"
 primary_keyword: "industrial motor start capacitors"
 supporting_keywords: ["motor start capacitor bulk purchase", "motor start capacitor sample testing", "motor start capacitor endurance test", "motor start capacitor storage conditions"]

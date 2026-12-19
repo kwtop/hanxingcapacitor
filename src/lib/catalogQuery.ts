@@ -11,7 +11,12 @@ export function readCatalogQuery(params: URLSearchParams, parameter: string, cho
 export function useCatalogQuery(initial: CatalogQuery, parameter: string, choices: readonly string[]) {
   const [filters, setFilters] = useState(initial);
   useEffect(() => {
-    const restore = () => setFilters(readCatalogQuery(new URLSearchParams(location.search), parameter, choices));
+    const restore = () => {
+      const next = readCatalogQuery(new URLSearchParams(location.search), parameter, choices);
+      setFilters(current => current.selection === next.selection && current.query === next.query ? current : next);
+    };
+    // A static product listing also needs to restore a bookmarked search on first load.
+    restore();
     window.addEventListener('popstate', restore);
     return () => window.removeEventListener('popstate', restore);
   }, [parameter, choices]);

@@ -34,7 +34,7 @@ const {
   showDetails,
 } = Astro.props;
 const destination = new URL(href, Astro.url);
-const candidate = defaultSeries ?? destination.searchParams.get('series') ?? 'CBB60';
+const candidate = defaultSeries ?? destination.searchParams.get('series') ?? 'unknown';
 const selectedSeries = products.some(product => product.code === candidate) ? candidate : 'unknown';
 const context = [...destination.searchParams].filter(([name]) => !chooseSeries || name !== 'series');
 if (!destination.searchParams.has('request')) context.push(['request', 'quote']);

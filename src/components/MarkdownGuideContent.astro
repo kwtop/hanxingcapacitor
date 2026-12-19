@@ -1,44 +1,64 @@
 ---
-import PhotoDetail from './PhotoDetail.astro';
-import {getGuidePhotoRetouch} from '../data/guidePhotoRetouch';
-import {getFramedPhotography} from '../data/framedPhotography';
-import {zoomImageUrl} from '../data/imageDelivery';
+import GuideChapters from './GuideChapters.astro';
 import {markdownGuidePhotography,defaultMarkdownGuidePhotography} from '../data/markdownGuidePhotography';
 import {renderMarkdownArticle} from '../lib/renderMarkdownArticle.mjs';
 import type {GuideSection} from '../data/guideLayouts';
-interface Props {slug:string;legacySections:GuideSection[];series?:string;}
-const {slug,legacySections,series='unknown'}=Astro.props;
+interface Props {slug:string;legacySections:GuideSection[];series?:string;inspectionGuide?:boolean;}
+const {slug,legacySections,series='unknown',inspectionGuide=false}=Astro.props;
 const sources=import.meta.glob('../content/resource-articles/*.md',{query:'?raw',import:'default',eager:true});
 const raw=sources[`../content/resource-articles/${slug}.md`] as string;
 const sections=renderMarkdownArticle(raw,legacySections);
 const placements=markdownGuidePhotography[slug]??defaultMarkdownGuidePhotography[series]??defaultMarkdownGuidePhotography.unknown;
 ---
 <div class="markdown-guide-content" data-source-markdown={slug}>
-  {sections.map((section,index)=><section class:list={['markdown-guide-section',{'markdown-guide-faq':section.heading==='Frequently Asked Questions','markdown-guide-sources':section.heading==='Sources'}]}>
-    {section.aliases.map((alias:string)=><span id={alias} class="review-guide-anchor" aria-hidden="true"></span>)}
-    <div class="markdown-guide-copy" set:html={section.html}/>
-    {placements.filter(p=>p.section===index).map(({photo})=>{
-      const presentation=photo.retouch===false?undefined:getGuidePhotoRetouch(photo.src);
-      const zoom=presentation?.fullSrc??(photo.original?undefined:getFramedPhotography(photo.src)?.fullSrc)??zoomImageUrl(photo.src);
-      return <figure class="markdown-guide-photo review-guide-photo">
-        <button class="resource-photo-open" type="button" data-resource-photo={zoom} aria-label={`Enlarge ${photo.title}`}><PhotoDetail src={photo.src} alt={photo.alt} original={photo.original} presentation={presentation} complete/></button>
-        <figcaption><p class="markdown-photo-title">{photo.title}</p><p>{photo.text}</p></figcaption>
-      </figure>;
-    })}
-  </section>)}
+  <GuideChapters slug={slug} sections={sections} placements={placements} inspectionGuide={inspectionGuide} />
 </div>
 <dialog class="resource-photo-dialog" aria-label="Sample photograph">
-  <form method="dialog"><button class="resource-photo-close" type="submit" aria-label="Close photograph">Close</button></form>
-  <img alt="" width="1536" height="1024"/><p class="resource-photo-caption"></p>
+  <form method="dialog">
+    {!inspectionGuide && <button class="reader-zoom" type="button" aria-pressed="false" disabled>2×</button>}
+    <button class="resource-photo-close" type="submit" aria-label="Close photograph">Close</button>
+  </form>
+  <div class="reader-viewer" dir="ltr"><img alt=""/></div>
+  <p class="resource-photo-caption"></p>
 </dialog>
 <script>
-  const dialog=document.querySelector<HTMLDialogElement>('.resource-photo-dialog');
-  if(dialog){
-    const image=dialog.querySelector<HTMLImageElement>('img')!;
-    const caption=dialog.querySelector<HTMLElement>('.resource-photo-caption')!;
-    document.querySelectorAll<HTMLButtonElement>('[data-resource-photo]').forEach(button=>button.addEventListener('click',()=>{
-      const preview=button.querySelector('img');image.src=button.dataset.resourcePhoto!;image.alt=preview?.alt||'Sample photograph';caption.textContent=image.alt;dialog.showModal();
+  const dialog = document.querySelector<HTMLDialogElement>('.resource-photo-dialog');
+  if (dialog) {
+    const viewer = dialog.querySelector<HTMLElement>('.reader-viewer')!;
+    const image = viewer.querySelector<HTMLImageElement>('img')!;
+    const caption = dialog.querySelector<HTMLElement>('.resource-photo-caption')!;
+    const zoom = dialog.querySelector<HTMLButtonElement>('.reader-zoom');
+    if (zoom) {
+      const fit = () => {
+        zoom.setAttribute('aria-pressed', 'false');
+        viewer.style.removeProperty('--fit-width');
+        viewer.style.removeProperty('--fit-height');
+      };
+      const toggleZoom = (x = 0.5, y = 0.5) => {
+        if (zoom.disabled) return;
+        if (zoom.getAttribute('aria-pressed') === 'true') return fit();
+        viewer.style.setProperty('--fit-width', image.clientWidth + 'px');
+        viewer.style.setProperty('--fit-height', image.clientHeight + 'px');
+        zoom.setAttribute('aria-pressed', 'true');
+        viewer.scrollLeft = x * viewer.scrollWidth - viewer.clientWidth / 2;
+        viewer.scrollTop = y * viewer.scrollHeight - viewer.clientHeight / 2;
+      };
+      image.addEventListener('load', () => { zoom.disabled = false; });
+      image.addEventListener('click', event => toggleZoom(event.offsetX / image.clientWidth, event.offsetY / image.clientHeight));
+      zoom.addEventListener('click', () => toggleZoom());
+      dialog.addEventListener('close', fit);
+      window.addEventListener('resize', () => { if (dialog.open) fit(); });
+    }
+    document.querySelectorAll<HTMLButtonElement>('[data-resource-photo]').forEach(button => button.addEventListener('click', () => {
+      image.src = button.dataset.resourcePhoto!;
+      image.alt = button.querySelector('img')?.alt || '';
+      caption.textContent = image.alt;
+      if (zoom) {
+        zoom.disabled = !image.complete || !image.naturalWidth;
+        zoom.setAttribute('aria-label', button.getAttribute('aria-label') + ' 2×');
+      }
+      dialog.showModal();
     }));
-    dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+    dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   }
 </script>

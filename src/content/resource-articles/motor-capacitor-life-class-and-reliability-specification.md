@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Motor Capacitor Life Class Selection and Reliability"
-meta_description: "Compare motor capacitor life at rated voltage, endurance test conditions and installed temperature. Specify the right class and confirm warranty terms."
+meta_description: "What does a motor capacitor’s life class tell you about service hours? Voltage and case temperature affect the comparison, and the warranty has separate terms."
 suggested_slug: "motor-capacitor-life-class-and-reliability-specification"
 primary_keyword: "motor capacitor life class selection"
 supporting_keywords: ["motor capacitor life at rated voltage", "motor capacitor endurance test documentation", "motor capacitor climatic category 40/85/21", "motor capacitor design life vs warranty"]

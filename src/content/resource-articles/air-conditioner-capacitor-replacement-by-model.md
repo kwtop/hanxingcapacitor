@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Air Conditioner Capacitor Replacement by Unit and Motor"
-meta_description: "Match an AC capacitor to the exact outdoor unit and fitted motor. Identify run and start parts, compressor and fan µF, and approved 370 to 440 or 450 VAC."
+meta_description: "For an AC capacitor replacement, start with the outdoor unit’s full model and serial number. The compressor or fan motor may have changed since installation."
 suggested_slug: "air-conditioner-capacitor-replacement-by-model"
 primary_keyword: "air conditioner capacitor replacement by model"
 supporting_keywords: ["air conditioner capacitor part number cross reference", "air conditioner start vs run capacitor", "air conditioner capacitor compressor fan values", "inverter air conditioner motor capacitor compatibility"]
@@ -17,7 +17,7 @@ author_role: "Content Researcher"
 
 ## Quick Answer
 
-For air conditioner capacitor replacement by model, look up the full outdoor-unit model and serial, then check the compressor and fan fitted today. For a run capacitor, match the specified µF and tolerance for each section and keep the rated AC voltage by default. Go higher only if the equipment maker permits it, never lower. The wiring diagram shows whether you're looking at a single-run part, a dual-run part, a switched start kit, or an inverter drive component. Before measuring or replacing anything, isolate power and follow the unit maker's discharge procedure. Match duty, frequency, connections, and installed fit as well as the label.
+The model and serial number on the outdoor unit tell you where to start looking for a replacement air conditioner capacitor. Identify the compressor and fan currently fitted before choosing the part. For a run capacitor, match the specified µF and tolerance for each section and keep the rated AC voltage by default. Go higher only if the equipment maker permits it, never lower. The wiring diagram shows whether you're looking at a single-run part, a dual-run part, a switched start kit, or an inverter drive component. Before measuring or replacing anything, isolate power and follow the unit maker's discharge procedure. Match duty, frequency, connections, and installed fit as well as the label.
 
 ## What does the full outdoor-unit number tell you?
 

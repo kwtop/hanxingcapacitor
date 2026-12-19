@@ -22,6 +22,9 @@ import interactionInlineCss from '../styles/interaction-states.css?inline';
 import { isSatechiPreview, isSundayRoute } from '../lib/visualPreview';
 import Footer from '../components/Footer.astro';
 import SundayHeader from '../components/sunday/SundayHeader.astro';
+import navigationCss from '../styles/site-navigation.css?inline';
+import homeCss from '../styles/home-industrial-banner.css?inline';
+import interiorCss from '../styles/industrial-interiors.css?inline';
 import SundayFooter from '../components/sunday/SundayFooter.astro';
 import sundayCss from '../styles/sunday-home.css?url';
 import sundayInnerCss from '../styles/sunday-inner.css?url';
@@ -29,7 +32,8 @@ import sundayInlineCss from '../styles/sunday-home.css?inline';
 import sundayInnerInlineCss from '../styles/sunday-inner.css?inline';
 import sundayRefinementCss from '../styles/sunday-refinement.css?url';
 import sundayRefinementInlineCss from '../styles/sunday-refinement.css?inline';
-import { SITE_NAME } from '../data/site';
+import { PUBLIC_BRAND_NAME, SITE_NAME, primaryNav } from '../data/site';
+import sectionCss from '../styles/section-layouts.css?inline';
 import { publicSiteReady } from '../lib/publicSite';
 import { pageBreadcrumbs } from '../lib/pageBreadcrumbs';
 import { pageSeo } from '../lib/pageSeo';
@@ -38,9 +42,15 @@ interface Props { title: string; description: string; noindex?: boolean; homeDes
 const { title, description, noindex = false, homeDesign = false } = Astro.props;
 const sundayTheme = isSundayRoute(Astro.url.pathname);
 const useSelectedLayout = sundayTheme && indexedStylePaths.has(Astro.url.pathname);
+const styleInterior = useSelectedLayout && !homeDesign && Astro.url.pathname !== '/' && !Astro.url.pathname.startsWith('/products/');
+const sectionLayout = ['/products/photographs/', '/contact/'].includes(Astro.url.pathname)
+  || primaryNav.some(item => item.href !== '/' && item.href !== '/products/' &&
+    (item.href === Astro.url.pathname || item.children.some(child => child.href === Astro.url.pathname)));
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).toString();
 const previewOnly = !publicSiteReady(Astro.site);
-const fullTitle = /\b(?:hanxing capacitor|han xing)\b/i.test(title) ? title : `${title} | ${SITE_NAME}`;
+// Keep the full search phrase. Use the shorter brand when the site name exceeds the title budget.
+const titleBrand = `${title} | ${SITE_NAME}`.length > 75 ? PUBLIC_BRAND_NAME : SITE_NAME;
+const fullTitle = /\b(?:hanxing capacitor|han xing)\b/i.test(title) ? title : `${title} | ${titleBrand}`;
 const seo = pageSeo(Astro.url.pathname, fullTitle, description, canonical);
 // Pages with a visible, page-specific trail already include it in their graph.
 const breadcrumbs = noindex || seo.schema['@graph'].some(node => node['@type'] === 'BreadcrumbList')
@@ -80,7 +90,11 @@ const breadcrumbs = noindex || seo.schema['@graph'].some(node => node['@type'] =
     {!useSelectedLayout && <link rel="stylesheet" href={interCss} />}
     {sundayTheme && <><link rel="preload" href="/fonts/sunday/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/fonts/sunday/geist-latin.woff2" as="font" type="font/woff2" crossorigin />{useSelectedLayout ? <style is:inline set:html={sundayInlineCss}></style> : <link rel="stylesheet" href={sundayCss} />}{!homeDesign && (useSelectedLayout ? <style is:inline set:html={sundayInnerInlineCss}></style> : <link rel="stylesheet" href={sundayInnerCss} />)}{useSelectedLayout ? <style is:inline set:html={sundayRefinementInlineCss}></style> : <link rel="stylesheet" href={sundayRefinementCss} />}</>}
     {sundayTheme && <style is:inline set:html={languageSwitchCss}></style>}
+    {sundayTheme && <style is:inline set:html={navigationCss}></style>}
+    {sundayTheme && sectionLayout && <style is:inline set:html={sectionCss}></style>}
     <style is:inline data-layout-styles={useSelectedLayout ? 'selected' : 'legacy'} set:html={useSelectedLayout ? selectedLayoutCss : legacyLayoutCss}></style>
+    {homeDesign && <style is:inline set:html={homeCss}></style>}
+    {styleInterior && <style is:inline set:html={interiorCss}></style>}
   </head>
   <body class:list={[homeDesign ? 'sunday-home sunday-site' : sundayTheme ? 'sunday-site sunday-inner' : isSatechiPreview ? 'satechi-preview satechi-site' : 'porcelain-site reference-site', {'is-home': isSatechiPreview && Astro.url.pathname === '/', 'has-collection-cover':!homeDesign && ['/products/','/applications/'].includes(Astro.url.pathname)}]}>
     <a class="visually-hidden" href="#main">Skip to content</a>
@@ -95,7 +109,10 @@ const breadcrumbs = noindex || seo.schema['@graph'].some(node => node['@type'] =
       initSiteTracking();
       initLanguageLinks();
     </script>
-  </body>
+    <script>
+    import '../lib/photoMagnification';
+  </script>
+</body>
 </html>
 
 

@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Obsolete Motor Capacitor Replacement and Cross-Reference"
-meta_description: "Find an obsolete motor capacitor by equipment and motor code. Verify OEM supersession, approve a sample and compare total replacement costs before ordering."
+meta_description: "When a capacitor label is missing, the service record can point to an OEM replacement. A proposed equivalent still needs approval before you buy stock."
 suggested_slug: "obsolete-motor-capacitor-cross-reference-and-approval"
 primary_keyword: "obsolete motor capacitor replacement"
 supporting_keywords: ["motor capacitor cross reference", "replacement motor capacitor datasheet", "motor capacitor equivalent part number", "motor capacitor replacement by motor model"]
@@ -17,7 +17,7 @@ author_role: "Content Researcher"
 
 ## Quick Answer
 
-For an obsolete motor capacitor replacement, order the equipment maker's current service part if its parts list or service bulletin covers your machine and fitted motor. If the label is unreadable, the equipment model and serial, motor code and position in the diagram identify the line to look up. If the motor has changed, the original parts list may no longer apply. Without an official successor, get the fitted motor's requirements and have the responsible engineer approve the candidate datasheet and installed sample before buying stock. Compare prices for the same repair, including the kit hardware, qualification and delivery.
+When a motor capacitor is discontinued, look for the replacement part in the equipment maker's current parts list or service bulletin. Order it only if the listing covers both your machine and the motor installed in it. If the label is unreadable, the equipment model and serial, motor code and position in the diagram identify the line to look up. If the motor has changed, the original parts list may no longer apply. Without an official successor, get the fitted motor's requirements and have the responsible engineer approve the candidate datasheet and installed sample before buying stock. Compare prices for the same repair, including the kit hardware, qualification and delivery.
 
 ## How do you identify a capacitor when the label is gone?
 

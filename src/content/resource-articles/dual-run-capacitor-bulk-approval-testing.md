@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Dual Run Capacitor OEM Sample and Bulk Order Approval"
-meta_description: "Approve a dual run capacitor OEM sample for fit, protection clearance and both capacitance results before you agree on lot reports and production dates."
+meta_description: "Both µF values can match and a dual-run capacitor still may not fit. Round and oval cans need separate mounting, protection clearance and batch records."
 suggested_slug: "dual-run-capacitor-bulk-approval-testing"
 primary_keyword: "dual run capacitor OEM sample"
 supporting_keywords: ["dual run capacitor mechanical drawing", "dual run capacitor inspection report", "dual run capacitor paired capacitance quote", "dual run capacitor order lead time"]

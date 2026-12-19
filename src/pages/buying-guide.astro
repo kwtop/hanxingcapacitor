@@ -1,4 +1,5 @@
 ---
+import SectionNav from '../components/sunday/SectionNav.astro';
 import DeliveryImage from '../components/satechi-preview/SiteImage.astro';
 import { usesEditorialPresentation } from '../lib/visualPreview';
 const useEditorial = usesEditorialPresentation(Astro.url.pathname);
@@ -28,9 +29,17 @@ const requestTemplate = [
   <div class="rfq-field-guide review-rfq-page buying-hub resource-suite">
     <section class="rfq-hero" aria-labelledby="rfq-title"><div class="container">
       <p class="breadcrumbs"><a href="/">Home</a> / <a href="/resources/">Resources</a> / Buying &amp; shipping</p>
-      <div class="rfq-hero-copy"><h1 id="rfq-title">Ordering motor capacitors</h1>{useEditorial && <p class="ss-media-lead">From the first model request to sample approval, order terms and carrier handover.</p>}<a class="button secondary" href="#buyer-guides">Browse buyer guides</a></div>
+      <div class="rfq-hero-copy"><h1 id="rfq-title">Ordering motor capacitors</h1>{useEditorial && <p class="ss-media-lead">Start with the model and quantity you need. Then agree on the sample, order terms and delivery dates.</p>}<a class="button secondary" href="#buyer-guides">Browse buyer guides</a></div>
       {useEditorial && <RefinedPhoto name="buying-inquiry" eager />}
     </div></section>
+    <div class="container"><SectionNav /></div>
+    <nav class="order-steps container" aria-label="Ordering motor capacitors">
+      <a href="#rfq-template">Prepare your inquiry</a>
+      <a href="#approve-sample">Approve the sample</a>
+      <a href="#confirm-order">Confirm the order</a>
+      <a href="#check-dispatch">Check packing &amp; dispatch</a>
+      <a href="#shipping-documents">Review shipping documents</a>
+    </nav>
     <section class="rfq-message" id="rfq-template" aria-labelledby="rfq-template-title"><div class="container">
       <h2 id="rfq-template-title">Prepare your inquiry</h2><p class="buying-intro">Copy this checklist into your message and add the details you have. Include the original ratings, quantity and destination.</p><h3 class="buying-checklist-label">Quotation checklist</h3>
       <div class="rfq-message-grid">
@@ -38,7 +47,6 @@ const requestTemplate = [
         <InquiryCallout contained />
       </div>
     </div></section>
-    <BuyerGuideCollection />
     <section class="rfq-field-notes" aria-labelledby="rfq-notes-title"><div class="container">
       <p class="technical-body-copy">Use the online form for written requirements and send photos or drawings by <a href="/contact/">email or WhatsApp</a>. If you have already submitted the form, include your inquiry reference with the files.</p>
       <details class="buying-checklist-help"><summary id="rfq-notes-title">Help completing the checklist</summary>
@@ -57,6 +65,7 @@ const requestTemplate = [
       <WorkshopPhotoStory id="buying-visual-context" eyebrow="Sample and packing" title="Samples, packing and loading" intro="A look at sample discussions, individual packing and loading." photos={workshopStorySets.buying} compact />
       <section class="review-rfq-selection" aria-labelledby="rfq-selection-title"><h2 id="rfq-selection-title">Choose a capacitor series</h2><a class="card-link" href="/applications/">Browse applications</a><details class="rfq-application-help"><summary>Help choosing a series</summary><div><SelectionAssistant client:load variant="compact" /></div></details></section>
     </div></section>
+    <BuyerGuideCollection />
   </div>
   <script>
     import {bindCopyFeedback} from '../lib/copyFeedback';
@@ -66,6 +75,7 @@ const requestTemplate = [
       const details = target && target.closest<HTMLDetailsElement>('.buying-checklist-help');
       if (details) { details.open = true; requestAnimationFrame(() => target.scrollIntoView()); }
     };
+    if (new URLSearchParams(location.search).has('q') && !location.hash) document.getElementById('buyer-guides')?.scrollIntoView();
     revealChecklistAnchor();
     window.addEventListener('hashchange', revealChecklistAnchor);
     bindCopyFeedback(document.querySelector<HTMLButtonElement>('#copy-template'),document.getElementById('request-template'),document.getElementById('template-status'),'Checklist copied.','Select and copy the checklist above.');

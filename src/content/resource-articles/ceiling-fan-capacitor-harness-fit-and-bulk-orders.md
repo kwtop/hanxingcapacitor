@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Ceiling Fan Capacitor Sample Approval for Bulk Orders"
-meta_description: "Approve a ceiling fan capacitor in the actual switch housing. Check tabs, connector reach and closed lead routing, then quote each build in a mixed order."
+meta_description: "Will the ceiling fan switch housing close with the new capacitor fitted? A sample trial shows how the mounting tabs, connector and wires fit before a bulk order."
 suggested_slug: "ceiling-fan-capacitor-harness-fit-and-bulk-orders"
 primary_keyword: "ceiling fan capacitor sample approval"
 supporting_keywords: ["ceiling fan capacitor custom wiring", "ceiling fan capacitor mounting tabs", "ceiling fan capacitor sample testing", "ceiling fan capacitor mixed order"]

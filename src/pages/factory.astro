@@ -28,13 +28,13 @@ const records=[
     <div id="factory-process-title"><span id="factory-footage-title"></span>
       <OemFeature id="material-process" title="Film processing">
         <div slot="media"><VideoFigure src="/videos/film-roll-equipment.mp4" poster="/images/real/film-rolls.jpg" label="Film roll moving through workshop processing equipment" displayRatio="3/2" cover={oemWorkshopImages['07-reel-equipment']} /></div>
-        <p>CBB60, CBB61 and CBB65 use film construction. The footage shows a film roll passing through the processing equipment.</p>
+        <p>CBB60, CBB61 and CBB65 run capacitors use film. In the video, you can follow the film from the reel through the rollers.</p>
         <p>CD60 uses aluminium electrolytic construction for starting duty. Its circuit disconnects it after startup.</p>
         <a class="oe-link" href="/resources/start-vs-run-capacitors/">Start and run capacitor construction</a>
       </OemFeature>
       <OemFeature id="winding-equipment" title="Equipment and component handling" reverse tone="steel">
         <div slot="media"><VideoFigure src="/videos/winding-equipment.mp4" poster="/images/real/winding-equipment.jpg" label="Enclosed production equipment and its control panel in operation" displayRatio="3/2" cover={oemWorkshopImages['02-film-machine']} /></div>
-        <p>Reels and tooling sit alongside the operator workstations. The assembly views show metal can bodies and terminal ends before final assembly.</p>
+        <p>At the assembly station, you can see the metal cans and the way the terminals sit on each end cap.</p>
         <p>Use a dimensioned drawing to check that the capacitor body, mounting and connections fit the available space in your equipment.</p>
         <a class="oe-link" href="/factory/process-gallery/#film-equipment">Equipment and tooling gallery</a>
       </OemFeature>
@@ -56,7 +56,7 @@ const records=[
         <a class="oe-link" href="/resources/motor-capacitor-inspection-report-checklist/#model-and-report-identity">Read the inspection report guide</a>
       </OemFeature>
     </div>
-    <OemPhotoCollection id="workshop-photo-sequence" title="Can bodies and assembly work" intro="Metal cans at an assembly station, with a closer view of the terminal ends arranged in a tray." photos={[oemWorkshopPhoto('09-assembly-machine','Assembly station'),oemWorkshopPhoto('13-terminal-array','Terminal groups in the tray')]} moreHref="/factory/process-gallery/" moreLabel="Explore the complete process gallery" />
+    <OemPhotoCollection id="workshop-photo-sequence" title="Can bodies and assembly work" intro="Compare the position of the can in the fixture with the terminal layout on the units in the tray." photos={[oemWorkshopPhoto('09-assembly-machine','Assembly station'),oemWorkshopPhoto('13-terminal-array','Terminal groups in the tray')]} moreHref="/factory/process-gallery/" moreLabel="Explore the complete process gallery" />
     <section class="oe-section" id="model-records"><div class="oe-shell">
       <header class="oe-section-heading"><h2 id="factory-records-title">Documents for your selected model</h2><p>Include the full model number, ratings and destination in your document request. Match the drawing revision and sample reference across the quotation, approval and inspection records.</p></header>
       <table class="procurement-table oe-table procurement-model-records"><caption class="visually-hidden">Documents and details for the selected motor capacitor model</caption><thead><tr><th scope="col">Record</th><th scope="col">Details to request</th></tr></thead><tbody>{records.map(record=><tr><th scope="row">{record.name}</th><td><span class="procurement-mobile-label" aria-hidden="true">Details to request</span>{record.request}</td></tr>)}</tbody></table>

@@ -24,7 +24,7 @@ body.sunday-site.sunday-inner #main .pdr-reference.washer-product[data-series] .
   flex: 1 1 0;
   min-width: 0;
   height: auto;
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 3;
 }
 
 body.sunday-site.sunday-inner #main .pdr-reference.washer-product[data-series] .pg-filmstrip button:not(:first-child) img {
@@ -216,15 +216,5 @@ body.sunday-site #main .washer-card-link::after {
 
   body.sunday-site #main .washer-card-ratings > div:first-child {
     grid-column: 1 / -1;
-  }
-}
-
-@media (min-width: 801px) {
-  body.sunday-site.sunday-inner #main .pdr-reference.washer-product[data-series] .pdr-hero-copy {
-    padding-top: clamp(12px, 2.5vw, 36px) !important;
-  }
-
-  body.sunday-site.sunday-inner #main .pdr-reference.washer-product[data-series] .pdr-key-facts > div {
-    padding-block: 16px !important;
   }
 }

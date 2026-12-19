@@ -3,7 +3,7 @@ type: "new"
 existing_url: ""
 status: "ready-for-human-publishing"
 seo_title: "Air Conditioner Capacitor Sample Approval and Bulk Stock"
-meta_description: "Match outdoor AC models to approved capacitor builds. Verify control-box fit, temperature records and first-lot inspection before planning a mixed reorder."
+meta_description: "Approval of an AC capacitor applies to specific outdoor unit revisions. Before reordering, compare control box fit, temperature records and first batch results."
 suggested_slug: "air-conditioner-capacitor-bulk-stock-and-incoming-inspection"
 primary_keyword: "air conditioner capacitor sample approval"
 supporting_keywords: ["HVAC capacitor incoming inspection", "air conditioner capacitor terminal layout drawing", "air conditioner capacitor reorder planning", "air conditioner capacitor mounting bracket fit"]
@@ -17,7 +17,7 @@ author_role: "Content Researcher"
 
 ## Quick Answer
 
-For air conditioner capacitor sample approval, sign off on the exact part and the outdoor-unit revisions it fits, not the whole model family. Match the specified µF, tolerance, and VAC. A higher VAC is an option only if the equipment maker allows it; never go lower. Isolate power and discharge the capacitor as the maker directs before fitting the sample or taking electrical measurements. Check terminal fit and temperature with the hardware and covers in their specified positions. Tie the signed sample to the drawing and incoming inspection plan. Then buy by approved part number and subtract only stock and receipts you can issue in time.
+An air conditioner capacitor sample is approved for a specific part number and the outdoor unit revisions it fits. Other units in the same model family may need a different part. Match the specified µF, tolerance, and VAC. A higher VAC is an option only if the equipment maker allows it; never go lower. Isolate power and discharge the capacitor as the maker directs before fitting the sample or taking electrical measurements. Check terminal fit and temperature with the hardware and covers in their specified positions. Tie the signed sample to the drawing and incoming inspection plan. Then buy by approved part number and subtract only stock and receipts you can issue in time.
 
 ## Which outdoor-unit builds can share a stock line?
 

@@ -1,0 +1,27 @@
+---
+import { applicationCover } from '../../data/industrialApplications';
+import { interiorPhotography } from '../../data/interiorPhotography';
+
+const covers = {
+  applications: { image: applicationCover, label: 'Applications', action: 'Compare capacitor series', href: '/products/' },
+  oem: { image: interiorPhotography['factory-scene'], label: 'OEM & quality', action: 'Explore manufacturing', href: '/factory/' },
+  resources: { image: interiorPhotography.technical, label: 'Resources', action: 'Technical guides', href: '/resources/articles/' },
+};
+interface Props { section: keyof typeof covers; title: string; description: string; }
+const { section, title, description } = Astro.props;
+const { image, label, action, href } = covers[section];
+const titleId = section === 'applications' ? 'collection-title' : 'inner-title';
+---
+<header class="section-cover container" aria-labelledby={titleId}>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">{label}</span></nav>
+  <div class:list={['section-cover-stage', 'section-cover--' + section]}>
+    <div class="section-cover-copy">
+      <h1 id={titleId}>{title}</h1>
+      <p>{description}</p>
+      <a class="section-cover-action" href={href}>{action}</a>
+    </div>
+    <img src={image.src} srcset={image.srcset} width={image.width} height={image.height}
+      sizes={section === 'applications' ? '(min-width:1360px) 1280px, (max-width:760px) 158vw, 100vw' : '(max-width:760px) 100vw, (min-width:1360px) 725px, 56vw'}
+      alt={image.alt} fetchpriority="high" loading="eager" />
+  </div>
+</header>

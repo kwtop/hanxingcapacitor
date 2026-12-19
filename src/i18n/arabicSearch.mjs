@@ -4,6 +4,8 @@ export function normalizeSearch(value,locale='en'){
   if(locale!=='ar')return text;
   text=text.replace(/ـ/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/μ/g,'µ');
   const digits='٠١٢٣٤٥٦٧٨٩';text=text.replace(/[٠-٩]/g,char=>String(digits.indexOf(char)));
+  text=text.replace(/(?:المتر المتعدد|جهاز القياس المتعدد|جهاز قياس متعدد|جهاز متعدد|ملتيميتر|ملتيمتر|multimeter)/g,'multimeter')
+    .replace(/\bmoq\b/g,'الحد الادني للطلب');
   for(const[from,to]of Object.entries(arabicSearchAliases))text=text.split(from.normalize('NFD').replace(/\p{M}/gu,'')).join(to);
   for(const[pattern,word]of [[/(?:لل|ال)?(?:مكثفات|مكثف)/g,'مكثف'],[/(?:لل|ال)?(?:مراوح|مروحة)/g,'مراوح'],[/(?:لل|ال)?(?:مكيفات|مكيف)/g,'مكيف'],[/(?:لل|ال)?(?:غسالات|غسالة)/g,'غسالة'],[/(?:لل|ال)?(?:محركات|محرك)/g,'محرك']])text=text.replace(pattern,word);
   return text;

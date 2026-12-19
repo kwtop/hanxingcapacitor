@@ -8,6 +8,7 @@ import '../../../styles/resource-editorial.css';
 import FeaturedGuide from '../../../components/satechi-preview/FeaturedGuide.astro';
 import GuideCover from '../../../components/satechi-preview/GuideCover.astro';
 import DirectorySearch from '../../../components/DirectorySearch.astro';
+import SectionNav from '../../../components/sunday/SectionNav.astro';
 const featured = guides.find(guide => guide.slug === 'read-motor-capacitor-label')!;
 const groups = [
   { title: 'Electrical ratings, duty and safety', slugs: ['read-motor-capacitor-label', 'start-vs-run-capacitors', 'capacitance-voltage-guide', 'iec-60252-1-capacitor-safety-classes'] },
@@ -22,8 +23,9 @@ const groups = [
 ---
 <BaseLayout title="Motor Capacitor Technical Guides | HAN XING" description="Motor capacitor guides on CBB60 dimensions, CBB61 fan selection, CBB65 dual-run ratings, IEC safety classes, capacitance testing and OEM approval.">
   <div class:list={['review-resource-page resource-hub resource-suite', {'ss-guide-index':useEditorial}]}>
-    <section class="page-hero"><div class="container"><p class="breadcrumbs"><a href="/">Home</a> / <a href="/resources/">Resources</a> / Technical guides</p><h1>Motor capacitor technical guides</h1><p class="lead">Compare capacitor ratings and case sizes, read sample labels, or check a capacitance test result.</p></div></section>
+    <section class="page-hero"><div class="container"><p class="breadcrumbs"><a href="/">Home</a> / <a href="/resources/">Resources</a> / Technical guides</p><h1>Motor capacitor technical guides</h1><p class="lead">Find the ratings on a capacitor label, compare case dimensions or interpret a capacitance reading.</p></div></section>
     <div class="container resource-hub-body">
+      <SectionNav />
       <DirectorySearch directory="technical-guides" label="Search technical guides" placeholder="e.g. CBB61, 35/5 or multimeter" noun="guides" emptyTitle="No matching guides" />
       <div id="technical-guides" data-content-directory>
       {useEditorial && <FeaturedGuide guide={featured} filterable />}

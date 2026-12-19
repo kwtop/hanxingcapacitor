@@ -3,7 +3,7 @@ type: "update"
 existing_url: "https://www.hanxingcapacitor.com/resources/cbb60-capacitor-dimensions-chart/"
 status: "ready-for-human-publishing"
 seo_title: "CBB60 Capacitor Dimensions Chart for Studs and Leads"
-meta_description: "Check CBB60 body sizes by capacitance and VAC, calculate lid clearance and stud engagement, and verify wire leads or mated spades with the actual harness."
+meta_description: "Our 35 µF CBB60 in the 370–450 VAC range has a nominal Ø45 × 90 mm case. The chart shows how to allow for the stud, wiring and lid clearance."
 suggested_slug: "cbb60-capacitor-dimensions-chart"
 primary_keyword: "CBB60 capacitor dimensions"
 supporting_keywords: ["CBB60 capacitor dimensions chart", "CBB60 capacitor with mounting stud", "CBB60 capacitor with wire leads", "CBB60 capacitor with spade terminals"]

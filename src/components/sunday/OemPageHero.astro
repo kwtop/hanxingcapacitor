@@ -1,4 +1,5 @@
 ---
+import SectionNav from './SectionNav.astro';
 interface Props {title:string; description:string; current:string; parent?:{label:string;href:string}; layout?:'wide'|'split'|'text';titleId?:string;}
 const {title,description,current,parent,layout='split',titleId='inner-title'}=Astro.props;
 ---
@@ -14,3 +15,4 @@ const {title,description,current,parent,layout='split',titleId='inner-title'}=As
     </div>
   </div>
 </header>
+<div class="oe-shell"><SectionNav /></div>
