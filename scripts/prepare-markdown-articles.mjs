@@ -8,6 +8,21 @@ await mkdir(directory,{recursive:true});
 const state=JSON.parse(await readFile('docs/daily-articles/publication-state.json','utf8'));
 const entries={};
 const sources=new Map([...state.sourceRevisions,...state.runs.flatMap(run=>run.articles||[])].map(source=>[source.slug,source]));
+// A clean checkout can have a shorter local publication log than the released
+// catalogue. Retain only previously published entries that still have a source.
+// Never import from an inferred path or include unpublished drafts.
+const manifest = 'src/data/markdownArticles.generated.json';
+if (!process.argv.includes('--import')) {
+  const previous = JSON.parse(await readFile(manifest,'utf8').catch(error => {
+    if (error.code === 'ENOENT') return '{}';
+    throw error;
+  }));
+  for (const [slug, article] of Object.entries(previous)) {
+    if (!sources.has(slug) && /^[a-z0-9-]+$/.test(slug) && article.path === directory+'/'+slug+'.md') {
+      sources.set(slug,{slug,sourcePath:article.sourcePath});
+    }
+  }
+}
 for(const source of sources.values()){
   const path=`${directory}/${source.slug}.md`;
   if(process.argv.includes('--import'))await writeFile(path,await readFile(source.sourcePath));
@@ -32,5 +47,5 @@ for(const source of sources.values()){
     .toArray().map(node=>$(node).attr('href')).filter(url=>/^https?:|^\//.test(url)))];
   entries[source.slug]={path,title,answer,sections,citations,sourcePath:source.sourcePath,sourceSha256:createHash('sha256').update(raw).digest('hex')};
 }
-await writeFile('src/data/markdownArticles.generated.json',JSON.stringify(entries,null,2)+'\n');
+await writeFile(manifest,JSON.stringify(entries,null,2)+'\n');
 console.log(JSON.stringify({markdownArticles:Object.keys(entries).length}));

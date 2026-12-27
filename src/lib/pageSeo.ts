@@ -1,5 +1,6 @@
 import { applications, products, resourceSections, PUBLIC_BRAND_NAME, PUBLIC_COMPANY_NAME, PUBLIC_COMPANY_RELATIONSHIP, PUBLIC_EMAIL, PUBLIC_PHONE, SITE_NAME } from '../data/site';
 import { companyProfile } from '../data/company';
+import { industrialApplications } from '../data/industrialApplications';
 import { displayImageUrl } from '../data/imageDelivery';
 import { aboutHeroFilm } from '../data/aboutHeroFilm';
 import { contentModifiedAt } from '../data/contentRevisions';
@@ -23,6 +24,7 @@ export function pageSeo(path: string, title: string, description: string, canoni
   const product = products.find(p => path === `/products/${p.slug}/`);
   const washerProduct = path === washingMachineProduct.path ? washingMachineProduct : undefined;
   const application = applications.find(a => path === `/applications/${a.slug}/`);
+  const applicationImage = application && industrialApplications[application.slug];
   const guide = guides.find(g => path === `/resources/${g.slug}/`);
   const gallery = path === '/factory/process-gallery/';
   const resourceImage = guide && resourceGuidePhotography[guide.slug]
@@ -32,8 +34,8 @@ export function pageSeo(path: string, title: string, description: string, canoni
     : path === '/factory/packing-and-dispatch/' ? oemPhotography['packing-clearance']
     : gallery ? sourcePhotography['film-floor'] : undefined);
   const productPresentation = product?.code === 'CD60' ? comparisonPhotography.CD60 : undefined;
-  const image = displayImageUrl(productPresentation?.src || product?.image || washerProduct?.image || application?.image || editorialImage?.src || '/images/real/batch-products.jpg');
-  const imageAlt = productPresentation?.alt || product?.imageAlt || washerProduct?.imageAlt || application?.imageAlt || editorialImage?.alt || 'HAN XING capacitor samples.';
+  const image = displayImageUrl(productPresentation?.src || product?.image || washerProduct?.image || applicationImage?.src || editorialImage?.src || '/images/real/batch-products.jpg');
+  const imageAlt = productPresentation?.alt || product?.imageAlt || washerProduct?.imageAlt || applicationImage?.alt || editorialImage?.alt || 'HAN XING capacitor samples.';
   const pageType = path === '/about/' ? 'AboutPage' : path === '/contact/' ? 'ContactPage'
     : gallery ? 'ImageGallery'
     : product || washerProduct || ['/products/', '/applications/', '/resources/', '/resources/articles/', '/buying-guide/', '/products/photographs/', '/oem-quality/'].includes(path) ? 'CollectionPage' : 'WebPage';

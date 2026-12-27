@@ -35,10 +35,9 @@ for (const photo of photoSources) {
 // Only publish usable photograph metadata; local provenance paths remain server-side.
 export const publicSampleLibrary = sampleLibrary.filter(photo => uniqueSampleIds.has(photo.id)).map(photo => {
   const source = byPhotoId.get(photo.id)!;
-  const alt = ['CBB60','CBB61','CBB65','CD60'].includes(photo.series) ? `${photo.series} capacitor sample: ${photo.label}` : photo.label;
   const originalSrc = originalFiles.get(sourceKey(source.original)) || photo.src;
   const delivery = getImageDelivery(originalSrc);
-  return { ...photo, ...(delivery ?? {}), alt, originalSrc, zoomSrc: zoomImageUrl(originalSrc) };
+  return { ...photo, ...(delivery ?? {}), alt: photo.alt ?? photo.label, originalSrc, zoomSrc: zoomImageUrl(originalSrc) };
 });
 
 // Keep the sample library and its image sitemap aligned. Product galleries retain their own order.

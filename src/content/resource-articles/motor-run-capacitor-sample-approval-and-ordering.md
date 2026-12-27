@@ -53,7 +53,7 @@ A quick-connect has two sides to check. The blade has to match the width, thickn
 
 TE Connectivity's [straight receptacle 1742883-1](https://www.te.com/en/product-1742883-1.html) and [flag receptacle 2238041-1](https://www.te.com/en/product-2238041-1.html) both take a nominal 4.75 × 0.81 mm tab and 20–16 AWG wire. The straight part lists an insulation diameter of 2.29–3.30 mm; the flag lists 2.79–4.32 mm. Same blade, different wire exit and different insulation window, so a shared tab size settles only half the question.
 
-**Example: assumed dimensions for illustration.** The motor harness is 18 AWG with insulation held between 2.55 and 2.65 mm, and the capacitor tab matches the 4.75 × 0.81 mm geometry. The straight receptacle's insulation range covers the whole wire range. The flag changes the wire exit, and even the thickest permitted wire sits 0.14 mm below its 2.79 mm minimum.
+**Will the crimp grip the insulation?** Suppose the motor harness uses 18 AWG wire with an insulated diameter of 2.55 to 2.65 mm. The capacitor tab measures 4.75 × 0.81 mm. The straight receptacle accepts the full range of wire diameters. A flag receptacle changes the wire exit, but even the thickest wire falls 0.14 mm short of its 2.79 mm minimum.
 
 In the same assembly, the cover sits 46 mm above the mounting seat at its lowest point. The fully seated outline of the straight option, with boot and dressed wire, reaches 48 mm: 46 − 48 = −2 mm, so the cover won't close. The wire-lead build uses the remote mating point and reaches 42 mm, leaving 4 mm where the equipment requires at least 2 mm. The wire-lead sample goes on to a fitted trial; the straight and flag options are held, for different reasons.
 

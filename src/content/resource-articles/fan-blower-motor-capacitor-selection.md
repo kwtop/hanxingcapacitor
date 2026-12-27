@@ -71,7 +71,7 @@ On the same catalog page as the 942, the [Century 5-inch blower listing](https:/
 
 Your default is to keep the specified nominal. Your motor requirement gives the nominal and the allowed variation; a candidate's fan capacitor capacitance tolerance describes how far its real capacitance can sit from the number on its own label. Both go on your service sheet when you compare the specified part with a substitute the manufacturer has documented for the same circuit, and when you send us a replacement request, we work from that nominal and tolerance, not from a reading off the old part.
 
-Example, with an illustrative ±5% tolerance on each label: 7.5 µF × (1 ± 0.05) gives 7.125–7.875 µF, and 8 µF × (1 ± 0.05) gives 7.600–8.400 µF. The bands overlap from 7.600 to 7.875 µF, so a reading of 7.70 µF fits either label. That reading cannot choose the replacement; the nominal in the approved motor or component specification does.
+A reading of 7.70 µF could come from either a 7.5 µF or an 8 µF capacitor. If both labels specify ±5%, the first range is 7.5 µF × (1 ± 0.05) = 7.125–7.875 µF. The second is 8 µF × (1 ± 0.05) = 7.600–8.400 µF. They overlap from 7.600 to 7.875 µF. Choose the nominal capacitance in the approved motor or component specification, since the meter alone cannot tell you which replacement to order.
 
 The edges show the difference. An 8.00 µF reading sits inside the 8 µF band but 0.125 µF above the 7.5 µF maximum. A tolerance band describes variation in a known part, while a reading from a degraded capacitor describes its present condition, and only the model marking or original documentation gives its intended nominal. Any reading is taken on a capacitor that has been isolated and discharged first.
 

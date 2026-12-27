@@ -35,6 +35,11 @@ for(const path of dates.keys()){
     ids:new Set($('[id]').toArray().map(n=>$(n).attr('id'))),visible:$('.guide-editorial-meta time').first().text().trim(),
     anchorCount:$('.chapter-product-link').length,css:$('style').text().length,
     indexable:!$('meta[name=robots]').attr('content')?.includes('noindex')};
+  data.missingAlt=$('img:not([alt]),.sample-photo-open img[alt=""]').length;
+  data.repeatedAlt=$('img[alt]').toArray().some(n=>/wider view|sample:.*sample\b/i.test($(n).attr('alt')));
+  data.shareImage=$('meta[property="og:image"]').attr('content');
+  data.shareAlt=$('meta[property="og:image:alt"]').attr('content');
+  data.firstImage=$('main img').first().attr('src');
   pages.set(path,data);
   const key=path.replace(/^\/(?:ar|es)\//,'/');
   if(!groups.has(key))groups.set(key,[]);
@@ -160,5 +165,16 @@ test('Localized sample links, video sources and image sitemap match the actual p
     const path=new URL(images(node).children('loc').text()).pathname;
     const html=fs.readFileSync(root+path+'index.html','utf8').split('<main').at(-1).split('</main>')[0];
     for(const loc of images(node).find('image\\:loc').toArray())assert.ok(html.includes(new URL(images(loc).text()).pathname),path);
+  }
+});
+
+test('Product photographs and application previews have descriptive, consistent text',()=>{
+  for(const [path,page] of pages){
+    assert.equal(page.missingAlt,0,path);
+    assert.ok(!page.repeatedAlt,path+' repeats a generic gallery label');
+    if(/^\/(?:(?:ar|es)\/)?applications\/[^/]+\/$/.test(path)){
+      assert.equal(page.shareImage,origin+page.firstImage,path);
+      assert.ok(page.shareAlt?.trim(),path);
+    }
   }
 });

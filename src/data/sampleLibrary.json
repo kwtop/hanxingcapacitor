@@ -2,91 +2,103 @@
   {
     "id": "P001",
     "series": "CBB60",
-    "label": "Black cylindrical sample",
+    "label": "Black case with a lead exit",
     "thumb": "/images/product-samples/sample-0-thumb.webp",
-    "src": "/images/product-samples/sample-0.webp"
+    "src": "/images/product-samples/sample-0.webp",
+    "alt": "CBB60 motor run capacitor — Black case with a lead exit"
   },
   {
     "id": "P002",
     "series": "CBB60",
-    "label": "Multicolour wire leads",
+    "label": "Coloured leads on a white case",
     "thumb": "/images/product-samples/sample-1-thumb.webp",
-    "src": "/images/product-samples/sample-1.webp"
+    "src": "/images/product-samples/sample-1.webp",
+    "alt": "CBB60 motor run capacitor — Coloured leads on a white case"
   },
   {
     "id": "P003",
     "series": "CBB60",
-    "label": "Lead wires and base stud",
+    "label": "Wire leads and threaded base stud",
     "thumb": "/images/product-samples/sample-2-thumb.webp",
-    "src": "/images/product-samples/sample-2.webp"
+    "src": "/images/product-samples/sample-2.webp",
+    "alt": "Two CBB60 motor run capacitors with lead wires and a threaded stud on the horizontal unit."
   },
   {
     "id": "P004",
     "series": "CBB60",
-    "label": "Paired wired samples",
+    "label": "Two white cases with black leads",
     "thumb": "/images/product-samples/sample-3-thumb.webp",
-    "src": "/images/product-samples/sample-3.webp"
+    "src": "/images/product-samples/sample-3.webp",
+    "alt": "CBB60 motor run capacitors — Two white cases with black leads"
   },
   {
     "id": "P005",
     "series": "CBB60",
-    "label": "Case colours and markings",
+    "label": "Case colours and label markings",
     "thumb": "/images/product-samples/sample-4-thumb.webp",
-    "src": "/images/product-samples/sample-4.webp"
+    "src": "/images/product-samples/sample-4.webp",
+    "alt": "CBB60 motor run capacitors — Case colours and label markings"
   },
   {
     "id": "P006",
     "series": "CBB60",
-    "label": "Yellow end-cap detail",
+    "label": "Close-up of the yellow end cap",
     "thumb": "/images/product-samples/sample-5-thumb.webp",
-    "src": "/images/product-samples/sample-5.webp"
+    "src": "/images/product-samples/sample-5.webp",
+    "alt": "CBB60 motor run capacitor — Close-up of the yellow end cap"
   },
   {
     "id": "P007",
     "series": "CBB60",
-    "label": "White end-cap detail",
+    "label": "Close-up of the white end cap",
     "thumb": "/images/product-samples/sample-6-thumb.webp",
-    "src": "/images/product-samples/sample-6.webp"
+    "src": "/images/product-samples/sample-6.webp",
+    "alt": "CBB60 motor run capacitor — Close-up of the white end cap"
   },
   {
     "id": "P008",
     "series": "CBB60",
-    "label": "Yellow wired sample",
+    "label": "Yellow case with looped leads",
     "thumb": "/images/product-samples/sample-7-thumb.webp",
-    "src": "/images/product-samples/sample-7.webp"
+    "src": "/images/product-samples/sample-7.webp",
+    "alt": "CBB60 motor run capacitor — Yellow case with looped leads"
   },
   {
     "id": "P009",
     "series": "CBB60",
-    "label": "White terminal sample",
+    "label": "White case with top terminals",
     "thumb": "/images/product-samples/sample-8-thumb.webp",
-    "src": "/images/product-samples/sample-8.webp"
+    "src": "/images/product-samples/sample-8.webp",
+    "alt": "CBB60 motor run capacitor — White case with top terminals"
   },
   {
     "id": "P010",
     "series": "CBB60",
-    "label": "White wired housing",
+    "label": "White case with yellow leads",
     "thumb": "/images/product-samples/sample-9-thumb.webp",
-    "src": "/images/product-samples/sample-9.webp"
+    "src": "/images/product-samples/sample-9.webp",
+    "alt": "CBB60 motor run capacitor — White case with yellow leads"
   },
   {
     "id": "P011",
     "series": "CBB60",
-    "label": "White case and blade terminals",
+    "label": "White housing with blade terminals",
     "thumb": "/images/product-samples/sample-10-thumb.webp",
-    "src": "/images/product-samples/sample-10.webp"
+    "src": "/images/product-samples/sample-10.webp",
+    "alt": "CBB60 motor run capacitor — White housing with blade terminals"
   },
   {
     "id": "P012",
     "series": "CBB60",
-    "label": "Black lead-wire arrangement",
+    "label": "Two black leads with exposed copper ends",
     "thumb": "/images/product-samples/sample-11-thumb.webp",
-    "src": "/images/product-samples/sample-11.webp"
+    "src": "/images/product-samples/sample-11.webp",
+    "alt": "CBB60 motor run capacitor — Two black leads with exposed copper ends"
   },
   {
     "id": "P013",
     "series": "Additional samples",
-    "label": "Black cylindrical wired sample",
+    "label": "Black cylinder with yellow and black leads",
     "thumb": "/images/product-samples/sample-12-thumb.webp",
     "src": "/images/product-samples/sample-12.webp"
   },
@@ -100,233 +112,266 @@
   {
     "id": "P015",
     "series": "CBB60",
-    "label": "White case, wider view",
+    "label": "White housing and top connections",
     "thumb": "/images/product-samples/sample-14-thumb.webp",
-    "src": "/images/product-samples/sample-14.webp"
+    "src": "/images/product-samples/sample-14.webp",
+    "alt": "CBB60 motor run capacitor — White housing and top connections"
   },
   {
     "id": "P016",
     "series": "CBB60",
-    "label": "Yellow case, wider view",
+    "label": "Yellow housing with looped wires",
     "thumb": "/images/product-samples/sample-15-thumb.webp",
-    "src": "/images/product-samples/sample-15.webp"
+    "src": "/images/product-samples/sample-15.webp",
+    "alt": "CBB60 motor run capacitor — Yellow housing with looped wires"
   },
   {
     "id": "P017",
     "series": "CBB60",
-    "label": "Black case, wider view",
+    "label": "Black housing with lead at the base",
     "thumb": "/images/product-samples/sample-16-thumb.webp",
-    "src": "/images/product-samples/sample-16.webp"
+    "src": "/images/product-samples/sample-16.webp",
+    "alt": "CBB60 motor run capacitor — Black housing with lead at the base"
   },
   {
     "id": "P018",
     "series": "CBB61",
-    "label": "Three blade-terminal samples",
+    "label": "Three cases with paired blade terminals",
     "thumb": "/images/product-samples/sample-17-thumb.webp",
-    "src": "/images/product-samples/sample-17.webp"
+    "src": "/images/product-samples/sample-17.webp",
+    "alt": "Three CBB61 fan capacitors with blade terminals, marked 4.5, 5 and 6 µF at 450 VAC."
   },
   {
     "id": "P019",
     "series": "CBB61",
-    "label": "Blade-terminal case sizes",
+    "label": "Rectangular cases in different sizes",
     "thumb": "/images/product-samples/sample-18-thumb.webp",
-    "src": "/images/product-samples/sample-18.webp"
+    "src": "/images/product-samples/sample-18.webp",
+    "alt": "CBB61 fan capacitors — Rectangular cases in different sizes"
   },
   {
     "id": "P020",
     "series": "CBB61",
-    "label": "Blade-terminal sample lineup",
+    "label": "Blade terminals in a row",
     "thumb": "/images/product-samples/sample-19-thumb.webp",
-    "src": "/images/product-samples/sample-19.webp"
+    "src": "/images/product-samples/sample-19.webp",
+    "alt": "CBB61 fan capacitors — Blade terminals in a row"
   },
   {
     "id": "P021",
     "series": "CBB61",
-    "label": "Terminal lineup, wider view",
+    "label": "Rectangular cases with top blades",
     "thumb": "/images/product-samples/sample-20-thumb.webp",
-    "src": "/images/product-samples/sample-20.webp"
+    "src": "/images/product-samples/sample-20.webp",
+    "alt": "CBB61 fan capacitors — Rectangular cases with top blades"
   },
   {
     "id": "P022",
     "series": "CBB61",
-    "label": "Case lineup, wider view",
+    "label": "Four black cases with blade terminals",
     "thumb": "/images/product-samples/sample-21-thumb.webp",
-    "src": "/images/product-samples/sample-21.webp"
+    "src": "/images/product-samples/sample-21.webp",
+    "alt": "CBB61 fan capacitors — Four black cases with blade terminals"
   },
   {
     "id": "P023",
     "series": "CBB61",
-    "label": "Red wire-lead housings",
+    "label": "Red cases with wire leads and mounting tabs",
     "thumb": "/images/product-samples/sample-22-thumb.webp",
-    "src": "/images/product-samples/sample-22.webp"
+    "src": "/images/product-samples/sample-22.webp",
+    "alt": "Two red CBB61 fan capacitors with wire leads and mounting tabs."
   },
   {
     "id": "P024",
     "series": "CBB61",
-    "label": "Black wire-lead lineup",
+    "label": "Row of black cases with wire leads",
     "thumb": "/images/product-samples/sample-23-thumb.webp",
-    "src": "/images/product-samples/sample-23.webp"
+    "src": "/images/product-samples/sample-23.webp",
+    "alt": "CBB61 fan capacitors — Row of black cases with wire leads"
   },
   {
     "id": "P025",
     "series": "CBB61",
-    "label": "Single wire-lead sample",
+    "label": "Black case with two red leads",
     "thumb": "/images/product-samples/sample-24-thumb.webp",
-    "src": "/images/product-samples/sample-24.webp"
+    "src": "/images/product-samples/sample-24.webp",
+    "alt": "One black CBB61 capacitor with two red wire leads."
   },
   {
     "id": "P026",
     "series": "CBB61",
-    "label": "Single sample, wider view",
+    "label": "Two red leads crossing above the case",
     "thumb": "/images/product-samples/sample-25-thumb.webp",
-    "src": "/images/product-samples/sample-25.webp"
+    "src": "/images/product-samples/sample-25.webp",
+    "alt": "CBB61 fan capacitor — Two red leads crossing above the case"
   },
   {
     "id": "P027",
     "series": "CBB61",
-    "label": "Wired lineup, wider view",
+    "label": "Black cases with red and black leads",
     "thumb": "/images/product-samples/sample-26-thumb.webp",
-    "src": "/images/product-samples/sample-26.webp"
+    "src": "/images/product-samples/sample-26.webp",
+    "alt": "CBB61 fan capacitors — Black cases with red and black leads"
   },
   {
     "id": "P028",
     "series": "CBB61",
-    "label": "Red cases, wider view",
+    "label": "Two red housings with mounting tabs",
     "thumb": "/images/product-samples/sample-27-thumb.webp",
-    "src": "/images/product-samples/sample-27.webp"
+    "src": "/images/product-samples/sample-27.webp",
+    "alt": "CBB61 fan capacitors — Two red housings with mounting tabs"
   },
   {
     "id": "P029",
     "series": "CBB65",
-    "label": "Metal-can sample",
+    "label": "Metal can with two terminal groups",
     "thumb": "/images/product-samples/sample-28-thumb.webp",
-    "src": "/images/product-samples/sample-28.webp"
+    "src": "/images/product-samples/sample-28.webp",
+    "alt": "CBB65 metal-can capacitor marked 20 µF and 450 VAC with two terminal groups."
   },
   {
     "id": "P030",
     "series": "CBB65",
-    "label": "Sample and printed carton",
+    "label": "Metal can beside a printed blue box",
     "thumb": "/images/product-samples/sample-29-thumb.webp",
-    "src": "/images/product-samples/sample-29.webp"
+    "src": "/images/product-samples/sample-29.webp",
+    "alt": "CBB65 AC run capacitor — Metal can beside a printed blue box"
   },
   {
     "id": "P031",
     "series": "CBB65",
-    "label": "Carton and terminal view",
+    "label": "Metal case and blue HAN XING carton",
     "thumb": "/images/product-samples/sample-30-thumb.webp",
-    "src": "/images/product-samples/sample-30.webp"
+    "src": "/images/product-samples/sample-30.webp",
+    "alt": "CBB65 AC run capacitor — Metal case and blue HAN XING carton"
   },
   {
     "id": "P032",
     "series": "CBB65",
-    "label": "Metal can beside carton",
+    "label": "Blue terminal insulators beside the box",
     "thumb": "/images/product-samples/sample-31-thumb.webp",
-    "src": "/images/product-samples/sample-31.webp"
+    "src": "/images/product-samples/sample-31.webp",
+    "alt": "CBB65 AC run capacitor — Blue terminal insulators beside the box"
   },
   {
     "id": "P033",
     "series": "CBB65",
-    "label": "Terminal end with protective wrapping",
+    "label": "Protective wrapping around the terminal end",
     "thumb": "/images/product-samples/sample-32-thumb.webp",
-    "src": "/images/product-samples/sample-32.webp"
+    "src": "/images/product-samples/sample-32.webp",
+    "alt": "CBB65 AC run capacitor — Protective wrapping around the terminal end"
   },
   {
     "id": "P034",
     "series": "CBB65",
-    "label": "Dual-run sample and carton",
+    "label": "Dual-run capacitor and blue box",
     "thumb": "/images/product-samples/sample-33-thumb.webp",
-    "src": "/images/product-samples/sample-33.webp"
+    "src": "/images/product-samples/sample-33.webp",
+    "alt": "CBB65 dual-run capacitor marked 50+5 µF and 450 VAC beside a blue HAN XING box."
   },
   {
     "id": "P035",
     "series": "CBB65",
-    "label": "Alternate sample and carton",
+    "label": "Metal can to the left of the carton",
     "thumb": "/images/product-samples/sample-34-thumb.webp",
-    "src": "/images/product-samples/sample-34.webp"
+    "src": "/images/product-samples/sample-34.webp",
+    "alt": "CBB65 AC run capacitor — Metal can to the left of the carton"
   },
   {
     "id": "P036",
     "series": "CBB65",
-    "label": "Three metal-can samples",
+    "label": "Three metal cans of different heights",
     "thumb": "/images/product-samples/sample-35-thumb.webp",
-    "src": "/images/product-samples/sample-35.webp"
+    "src": "/images/product-samples/sample-35.webp",
+    "alt": "CBB65 AC run capacitors — Three metal cans of different heights"
   },
   {
     "id": "P037",
     "series": "CBB65",
-    "label": "Small metal-can sample",
+    "label": "Short metal can with top terminals",
     "thumb": "/images/product-samples/sample-36-thumb.webp",
-    "src": "/images/product-samples/sample-36.webp"
+    "src": "/images/product-samples/sample-36.webp",
+    "alt": "CBB65 AC run capacitor — Short metal can with top terminals"
   },
   {
     "id": "P038",
     "series": "CD60",
-    "label": "Grey start-capacitor sample",
+    "label": "Grey motor start capacitor",
     "thumb": "/images/product-samples/sample-37-thumb.webp",
-    "src": "/images/product-samples/sample-37.webp"
+    "src": "/images/product-samples/sample-37.webp",
+    "alt": "Grey CD60 motor start capacitor marked 500 µF and 300 VAC."
   },
   {
     "id": "P039",
     "series": "CD60",
-    "label": "Blue case and blade terminals",
+    "label": "Blue cylinder with blade terminals",
     "thumb": "/images/product-samples/sample-38-thumb.webp",
-    "src": "/images/product-samples/sample-38.webp"
+    "src": "/images/product-samples/sample-38.webp",
+    "alt": "CD60 motor start capacitor — Blue cylinder with blade terminals"
   },
   {
     "id": "P040",
     "series": "CD60",
-    "label": "Blue case with cable loop",
+    "label": "Blue cylinder with a black cable loop",
     "thumb": "/images/product-samples/sample-39-thumb.webp",
-    "src": "/images/product-samples/sample-39.webp"
+    "src": "/images/product-samples/sample-39.webp",
+    "alt": "CD60 motor start capacitor — Blue cylinder with a black cable loop"
   },
   {
     "id": "P041",
     "series": "CD60",
-    "label": "Compact blue terminal sample",
+    "label": "Short blue case with terminals",
     "thumb": "/images/product-samples/sample-40-thumb.webp",
-    "src": "/images/product-samples/sample-40.webp"
+    "src": "/images/product-samples/sample-40.webp",
+    "alt": "CD60 motor start capacitor — Short blue case with terminals"
   },
   {
     "id": "P042",
     "series": "CD60",
-    "label": "Blue wired sample",
+    "label": "Blue case with fork terminals on the leads",
     "thumb": "/images/product-samples/sample-41-thumb.webp",
-    "src": "/images/product-samples/sample-41.webp"
+    "src": "/images/product-samples/sample-41.webp",
+    "alt": "Blue CD60 start capacitor with fork terminals on the brown and blue leads."
   },
   {
     "id": "P043",
     "series": "CD60",
-    "label": "Blue terminal sample, wider view",
+    "label": "Compact blue cylinder with top terminals",
     "thumb": "/images/product-samples/sample-42-thumb.webp",
-    "src": "/images/product-samples/sample-42.webp"
+    "src": "/images/product-samples/sample-42.webp",
+    "alt": "CD60 motor start capacitor — Compact blue cylinder with top terminals"
   },
   {
     "id": "P044",
     "series": "CD60",
-    "label": "Cable-loop sample, wider view",
+    "label": "Black cable loop beside a blue case",
     "thumb": "/images/product-samples/sample-43-thumb.webp",
-    "src": "/images/product-samples/sample-43.webp"
+    "src": "/images/product-samples/sample-43.webp",
+    "alt": "CD60 motor start capacitor — Black cable loop beside a blue case"
   },
   {
     "id": "P045",
     "series": "CD60",
-    "label": "Blue case, wider view",
+    "label": "Tall blue case with blade terminals",
     "thumb": "/images/product-samples/sample-44-thumb.webp",
-    "src": "/images/product-samples/sample-44.webp"
+    "src": "/images/product-samples/sample-44.webp",
+    "alt": "CD60 motor start capacitor — Tall blue case with blade terminals"
   },
   {
     "id": "P046",
     "series": "CD60",
-    "label": "Grey sample, wider view",
+    "label": "Grey cylinder with printed ratings",
     "thumb": "/images/product-samples/sample-45-thumb.webp",
-    "src": "/images/product-samples/sample-45.webp"
+    "src": "/images/product-samples/sample-45.webp",
+    "alt": "CD60 motor start capacitor — Grey cylinder with printed ratings"
   },
   {
     "id": "P047",
     "series": "Additional samples",
-    "label": "Mixed product collection",
+    "label": "Motor capacitors and packaging",
     "thumb": "/images/product-samples/sample-46-thumb.webp",
-    "src": "/images/product-samples/sample-46.webp"
+    "src": "/images/product-samples/sample-46.webp",
+    "alt": "Motor capacitors in metal and plastic cases with sample packaging."
   },
   {
     "id": "P048",
@@ -429,65 +474,66 @@
   {
     "id": "P062",
     "series": "Additional samples",
-    "label": "Blue sample, wider view",
+    "label": "Tall blue cylindrical capacitor",
     "thumb": "/images/product-samples/sample-61-thumb.webp",
     "src": "/images/product-samples/sample-61.webp"
   },
   {
     "id": "P063",
     "series": "Additional samples",
-    "label": "Purple sample, wider view",
+    "label": "Purple capacitor with top terminals",
     "thumb": "/images/product-samples/sample-62-thumb.webp",
     "src": "/images/product-samples/sample-62.webp"
   },
   {
     "id": "P064",
     "series": "Additional samples",
-    "label": "Gold sample, wider view",
+    "label": "Gold-coloured capacitor with two terminals",
     "thumb": "/images/product-samples/sample-63-thumb.webp",
     "src": "/images/product-samples/sample-63.webp"
   },
   {
     "id": "P065",
     "series": "Additional samples",
-    "label": "Wrapped sample, wider view",
+    "label": "Wrapped cylinder with red label",
     "thumb": "/images/product-samples/sample-64-thumb.webp",
     "src": "/images/product-samples/sample-64.webp"
   },
   {
     "id": "P066",
     "series": "Additional samples",
-    "label": "Black housing, wider view",
+    "label": "Black cylindrical housing with open top",
     "thumb": "/images/product-samples/sample-65-thumb.webp",
     "src": "/images/product-samples/sample-65.webp"
   },
   {
     "id": "P067",
     "series": "Additional samples",
-    "label": "White sample, wider view",
+    "label": "White capacitor with printed ratings",
     "thumb": "/images/product-samples/sample-66-thumb.webp",
     "src": "/images/product-samples/sample-66.webp"
   },
   {
     "id": "P068",
     "series": "Additional samples",
-    "label": "Multicolour leads, wider view",
+    "label": "Coloured wires exiting a black case",
     "thumb": "/images/product-samples/sample-67-thumb.webp",
     "src": "/images/product-samples/sample-67.webp"
   },
   {
     "id": "P069",
     "series": "Additional samples",
-    "label": "Black wired case, wider view",
+    "label": "Black cylinder with looped leads",
     "thumb": "/images/product-samples/sample-68-thumb.webp",
     "src": "/images/product-samples/sample-68.webp"
   },
   {
     "id": "P070",
     "series": "CBB60",
-    "label": "White wired case, wider view",
+    "label": "Two black leads above a white cylinder",
     "thumb": "/images/product-samples/sample-69-thumb.webp",
-    "src": "/images/product-samples/sample-69.webp"
+    "src": "/images/product-samples/sample-69.webp",
+    "alt": "CBB60 motor run capacitor — Two black leads above a white cylinder"
   },
   {
     "id": "P071",
@@ -506,171 +552,191 @@
   {
     "id": "P073",
     "series": "Additional samples",
-    "label": "Metal housings, wider view",
+    "label": "Three metal capacitor housings",
     "thumb": "/images/product-samples/sample-72-thumb.webp",
     "src": "/images/product-samples/sample-72.webp"
   },
   {
     "id": "P074",
     "series": "CD60",
-    "label": "Blue wired case, wider view",
+    "label": "Blue housing with brown and blue leads",
     "thumb": "/images/product-samples/sample-73-thumb.webp",
-    "src": "/images/product-samples/sample-73.webp"
+    "src": "/images/product-samples/sample-73.webp",
+    "alt": "CD60 motor start capacitor — Blue housing with brown and blue leads"
   },
   {
     "id": "P075",
     "series": "CBB60",
-    "label": "White terminal case, wider view",
+    "label": "White cylinder with blade terminals",
     "thumb": "/images/product-samples/sample-74-thumb.webp",
-    "src": "/images/product-samples/sample-74.webp"
+    "src": "/images/product-samples/sample-74.webp",
+    "alt": "CBB60 motor run capacitor — White cylinder with blade terminals"
   },
   {
     "id": "P076",
     "series": "CBB60",
-    "label": "White lead-wire case, wider view",
+    "label": "Yellow wire alongside a white cylinder",
     "thumb": "/images/product-samples/sample-75-thumb.webp",
-    "src": "/images/product-samples/sample-75.webp"
+    "src": "/images/product-samples/sample-75.webp",
+    "alt": "CBB60 motor run capacitor — Yellow wire alongside a white cylinder"
   },
   {
     "id": "P077",
     "series": "Additional samples",
-    "label": "Wound elements, wider view",
+    "label": "Wound capacitor elements in a row",
     "thumb": "/images/product-samples/sample-76-thumb.webp",
     "src": "/images/product-samples/sample-76.webp"
   },
   {
     "id": "P078",
     "series": "Additional samples",
-    "label": "White cylindrical case, wider view",
+    "label": "Upright white cylindrical housing",
     "thumb": "/images/product-samples/sample-77-thumb.webp",
     "src": "/images/product-samples/sample-77.webp"
   },
   {
     "id": "P079",
     "series": "Additional samples",
-    "label": "Black-top housing, wider view",
+    "label": "Black top on a white capacitor",
     "thumb": "/images/product-samples/sample-78-thumb.webp",
     "src": "/images/product-samples/sample-78.webp"
   },
   {
     "id": "P080",
     "series": "CBB60",
-    "label": "White marked case, wider view",
+    "label": "Printed markings on a white case",
     "thumb": "/images/product-samples/sample-79-thumb.webp",
-    "src": "/images/product-samples/sample-79.webp"
+    "src": "/images/product-samples/sample-79.webp",
+    "alt": "CBB60 motor run capacitor — Printed markings on a white case"
   },
   {
     "id": "P081",
     "series": "CBB60",
-    "label": "White end cap, wider view",
+    "label": "White end cap facing the camera",
     "thumb": "/images/product-samples/sample-80-thumb.webp",
-    "src": "/images/product-samples/sample-80.webp"
+    "src": "/images/product-samples/sample-80.webp",
+    "alt": "CBB60 motor run capacitor — White end cap facing the camera"
   },
   {
     "id": "P082",
     "series": "CBB60",
-    "label": "Yellow end cap, wider view",
+    "label": "Yellow end cap on a white case",
     "thumb": "/images/product-samples/sample-81-thumb.webp",
-    "src": "/images/product-samples/sample-81.webp"
+    "src": "/images/product-samples/sample-81.webp",
+    "alt": "CBB60 motor run capacitor — Yellow end cap on a white case"
   },
   {
     "id": "P083",
     "series": "CBB60",
-    "label": "Case colour lineup, wider view",
+    "label": "Yellow, grey and blue cases",
     "thumb": "/images/product-samples/sample-82-thumb.webp",
-    "src": "/images/product-samples/sample-82.webp"
+    "src": "/images/product-samples/sample-82.webp",
+    "alt": "CBB60 motor run capacitors — Yellow, grey and blue cases"
   },
   {
     "id": "P084",
     "series": "CBB60",
-    "label": "Paired wired cases, wider view",
+    "label": "Two white cylinders with wire leads",
     "thumb": "/images/product-samples/sample-83-thumb.webp",
-    "src": "/images/product-samples/sample-83.webp"
+    "src": "/images/product-samples/sample-83.webp",
+    "alt": "CBB60 motor run capacitors — Two white cylinders with wire leads"
   },
   {
     "id": "P085",
     "series": "CBB60",
-    "label": "Base-stud samples, wider view",
+    "label": "Upright and horizontal cases with a base stud visible",
     "thumb": "/images/product-samples/sample-84-thumb.webp",
-    "src": "/images/product-samples/sample-84.webp"
+    "src": "/images/product-samples/sample-84.webp",
+    "alt": "CBB60 motor run capacitors — Upright and horizontal cases with a base stud visible"
   },
   {
     "id": "P086",
     "series": "CBB60",
-    "label": "Coloured leads, wider view",
+    "label": "Coloured leads above a white case",
     "thumb": "/images/product-samples/sample-85-thumb.webp",
-    "src": "/images/product-samples/sample-85.webp"
+    "src": "/images/product-samples/sample-85.webp",
+    "alt": "CBB60 motor run capacitor — Coloured leads above a white case"
   },
   {
     "id": "P087",
     "series": "CBB61",
-    "label": "Three rectangular samples, wider view",
+    "label": "Three black rectangular cases in a row",
     "thumb": "/images/product-samples/sample-86-thumb.webp",
     "src": "/images/product-samples/sample-86.webp",
-    "originalSrc": "/images/real/cbb61-three-blade-terminal-wide.jpg"
+    "originalSrc": "/images/real/cbb61-three-blade-terminal-wide.jpg",
+    "alt": "CBB61 fan capacitors — Three black rectangular cases in a row"
   },
   {
     "id": "P088",
     "series": "CBB65",
-    "label": "Metal-can group, wider view",
+    "label": "Three metal cans side by side",
     "thumb": "/images/product-samples/sample-87-thumb.webp",
-    "src": "/images/product-samples/sample-87.webp"
+    "src": "/images/product-samples/sample-87.webp",
+    "alt": "CBB65 AC run capacitors — Three metal cans side by side"
   },
   {
     "id": "P089",
     "series": "CBB65",
-    "label": "Carton beside sample, wider view",
+    "label": "Blue box on the right of the metal can",
     "thumb": "/images/product-samples/sample-88-thumb.webp",
-    "src": "/images/product-samples/sample-88.webp"
+    "src": "/images/product-samples/sample-88.webp",
+    "alt": "CBB65 AC run capacitor — Blue box on the right of the metal can"
   },
   {
     "id": "P090",
     "series": "CBB65",
-    "label": "Sample beside carton, wider view",
+    "label": "Green terminal insulator beside blue carton",
     "thumb": "/images/product-samples/sample-89-thumb.webp",
-    "src": "/images/product-samples/sample-89.webp"
+    "src": "/images/product-samples/sample-89.webp",
+    "alt": "CBB65 AC run capacitor — Green terminal insulator beside blue carton"
   },
   {
     "id": "P091",
     "series": "CBB65",
-    "label": "Wrapped terminal detail, wider view",
+    "label": "Protective wrap around a metal can",
     "thumb": "/images/product-samples/sample-90-thumb.webp",
-    "src": "/images/product-samples/sample-90.webp"
+    "src": "/images/product-samples/sample-90.webp",
+    "alt": "CBB65 AC run capacitor — Protective wrap around a metal can"
   },
   {
     "id": "P092",
     "series": "CBB65",
-    "label": "Metal can and carton, wider view",
+    "label": "Blue terminal insulators and carton",
     "thumb": "/images/product-samples/sample-91-thumb.webp",
-    "src": "/images/product-samples/sample-91.webp"
+    "src": "/images/product-samples/sample-91.webp",
+    "alt": "CBB65 AC run capacitor — Blue terminal insulators and carton"
   },
   {
     "id": "P093",
     "series": "CBB65",
-    "label": "Printed carton and sample, wider view",
+    "label": "Printed carton to the left of the capacitor",
     "thumb": "/images/product-samples/sample-92-thumb.webp",
-    "src": "/images/product-samples/sample-92.webp"
+    "src": "/images/product-samples/sample-92.webp",
+    "alt": "CBB65 AC run capacitor — Printed carton to the left of the capacitor"
   },
   {
     "id": "P094",
     "series": "CBB65",
-    "label": "Alternate carton view",
+    "label": "Box front and metal case markings",
     "thumb": "/images/product-samples/sample-93-thumb.webp",
-    "src": "/images/product-samples/sample-93.webp"
+    "src": "/images/product-samples/sample-93.webp",
+    "alt": "CBB65 AC run capacitor — Box front and metal case markings"
   },
   {
     "id": "P095",
     "series": "CBB65",
-    "label": "Metal-can label, wider view",
+    "label": "Printed ratings on the metal can",
     "thumb": "/images/product-samples/sample-94-thumb.webp",
-    "src": "/images/product-samples/sample-94.webp"
+    "src": "/images/product-samples/sample-94.webp",
+    "alt": "CBB65 AC run capacitor — Printed ratings on the metal can"
   },
   {
     "id": "P096",
     "series": "Additional samples",
-    "label": "Full product collection",
+    "label": "Cylindrical and rectangular motor capacitors",
     "thumb": "/images/product-samples/sample-95-thumb.webp",
-    "src": "/images/product-samples/sample-95.webp"
+    "src": "/images/product-samples/sample-95.webp",
+    "alt": "Cylindrical and rectangular motor capacitors with a blue HAN XING carton."
   },
   {
     "id": "P097",
@@ -678,54 +744,61 @@
     "label": "NMD-marked case with screw terminals · 300 µF · 250 VAC",
     "thumb": "/images/webp-delivery-20261105/cd60-nmd-300uf-250vac-201df24-thumb-240.webp",
     "src": "/images/webp-delivery-20261105/cd60-nmd-300uf-250vac-201df24-1080.webp",
-    "originalSrc": "/images/real/cd60-nmd-300uf-250vac.jpg"
+    "originalSrc": "/images/real/cd60-nmd-300uf-250vac.jpg",
+    "alt": "Blue CD60 motor start capacitor marked NMD, 300 µF and 250 VAC, with screw terminals."
   },
   {
     "id": "P098",
     "series": "CBB60",
-    "label": "Five wire-lead samples with threaded studs",
+    "label": "Five white cases with wires and threaded studs",
     "thumb": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-thumb-240.webp",
     "src": "/images/webp-delivery-20261105/cbb60-five-wire-lead-studs-20261129-dec8737-1280.webp",
-    "originalSrc": "/images/real/cbb60-five-wire-lead-studs-20261129.jpg"
+    "originalSrc": "/images/real/cbb60-five-wire-lead-studs-20261129.jpg",
+    "alt": "CBB60 motor run capacitors — Five white cases with wires and threaded studs"
   },
   {
     "id": "P099",
     "series": "CBB60",
-    "label": "Three cylindrical wire-lead samples",
+    "label": "Three cylindrical cases with black leads",
     "thumb": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-thumb-240.webp",
     "src": "/images/webp-delivery-20261105/cbb60-three-wire-lead-samples-20261129-1e8709e-1280.webp",
-    "originalSrc": "/images/real/cbb60-three-wire-lead-samples-20261129.jpg"
+    "originalSrc": "/images/real/cbb60-three-wire-lead-samples-20261129.jpg",
+    "alt": "CBB60 motor run capacitors — Three cylindrical cases with black leads"
   },
   {
     "id": "P100",
     "series": "CBB60",
-    "label": "Five cylindrical wire-lead samples",
+    "label": "Five sizes with black wire leads",
     "thumb": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-thumb-240.webp",
     "src": "/images/webp-delivery-20261105/cbb60-five-wire-lead-samples-20261129-b191f11-1280.webp",
-    "originalSrc": "/images/real/cbb60-five-wire-lead-samples-20261129.jpg"
+    "originalSrc": "/images/real/cbb60-five-wire-lead-samples-20261129.jpg",
+    "alt": "CBB60 motor run capacitors — Five sizes with black wire leads"
   },
   {
     "id": "P101",
     "series": "CBB61",
-    "label": "Black and green two-wire samples",
+    "label": "Green and black cases with two leads each",
     "thumb": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-thumb-240.webp",
     "src": "/images/webp-delivery-20261105/cbb61-two-lead-black-green-20261129-ab37b99-1280.webp",
-    "originalSrc": "/images/real/cbb61-two-lead-black-green-20261129.jpg"
+    "originalSrc": "/images/real/cbb61-two-lead-black-green-20261129.jpg",
+    "alt": "CBB61 fan capacitors — Green and black cases with two leads each"
   },
   {
     "id": "P102",
     "series": "CBB61",
-    "label": "Multi-lead samples with molded mounting foot",
+    "label": "Multiple leads and a moulded mounting foot",
     "thumb": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-thumb-240.webp",
     "src": "/images/webp-delivery-20261105/cbb61-multi-lead-molded-foot-20261129-8907bd4-1280.webp",
-    "originalSrc": "/images/real/cbb61-multi-lead-molded-foot-20261129.jpg"
+    "originalSrc": "/images/real/cbb61-multi-lead-molded-foot-20261129.jpg",
+    "alt": "CBB61 fan capacitors — Multiple leads and a moulded mounting foot"
   },
   {
     "id": "P103",
     "series": "CBB61",
-    "label": "Multi-lead samples with metal mounting tabs",
+    "label": "Multiple leads and metal mounting tabs",
     "thumb": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-thumb-240.webp",
     "src": "/images/webp-delivery-20261105/cbb61-multi-lead-metal-tabs-20261129-69f9a67-1280.webp",
-    "originalSrc": "/images/real/cbb61-multi-lead-metal-tabs-20261129.jpg"
+    "originalSrc": "/images/real/cbb61-multi-lead-metal-tabs-20261129.jpg",
+    "alt": "CBB61 fan capacitors — Multiple leads and metal mounting tabs"
   }
 ]

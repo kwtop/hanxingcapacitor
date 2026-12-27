@@ -57,7 +57,7 @@ Through our [OEM sample process](https://www.hanxingcapacitor.com/oem/), we revi
 
 Your equipment team also checks the route around the inlet and drain hoses. A clip moved to reach the plug can run the wires through a wet zone or undo the drip routing the original layout used. The specified sleeves and shields stay in place during your fit check. A lead assembly that clears a dry test fixture won't show whether the new route still respects the washer's provisions for filling and draining.
 
-For an illustrative fit check, suppose the tub is 37 mm from the fixed mounting plane at rest and only 24 mm away at its closest point. A 28 mm lead loop gives 37 − 28 = 9 mm clearance at rest. At the closest point, the same 28 mm loop interferes by 28 − 24 = 4 mm. That's a bench fit that would fail once the tub moves.
+Suppose the washing machine tub sits 37 mm from the mounting surface at rest. A 28 mm loop of wire leaves 37 − 28 = 9 mm of clearance. When the tub moves to within 24 mm of the mounting surface, that same loop extends 28 − 24 = 4 mm into its path. A stationary fit test would miss the contact.
 
 In that example, a changed sleeve and approved clip position limit the projection to 18 mm from the same mounting plane. The minimum swept clearance is now 24 − 18 = 6 mm. The fitter still checks the shortest allowed lead at the farthest tub position with the plug latched, drain hose fitted, and panel in place. Whether 6 mm is enough comes from the appliance maker's limits for that assembly, not from the example.
 

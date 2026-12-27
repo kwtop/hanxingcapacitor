@@ -41,7 +41,7 @@ Matching the quick-disconnect size settles only one dimension. [TE Connectivity'
 
 Our [dimensions and mounting guide](https://www.hanxingcapacitor.com/resources/dimensions-terminals-mounting/) covers terminal width, thickness, spacing and installed connector dimensions. In a populated control box, your drawing also needs the mating direction, because a neighboring part can stop the receptacle short of full engagement. With the box isolated and discharged, your qualified technician checks that the approved connector seats in the prescribed service position, and that the panel reaches its final position without dragging the harness across a metal edge.
 
-Example, with illustrative dimensions rather than a specific box: the connected capacitor projects 67 mm from the backplate and the closed door sits 75 mm away, leaving 75 − 67 = 8 mm. During closure, though, a folded door edge passes 64 mm from the backplate in the same corridor. In this illustrative control box, that moving edge interferes by 67 − 64 = 3 mm with the 67 mm connected assembly, a clash that a closed-door measurement would never show.
+Suppose the wired capacitor projects 67 mm from the backplate. The closed door sits 75 mm from the plate, leaving 75 − 67 = 8 mm of clearance. As the door swings shut, its folded edge passes just 64 mm from the plate. The edge catches the assembly with 67 − 64 = 3 mm of interference. Measuring only with the door closed would miss it.
 
 The wire duct sets a second limit. With the panel in its designated service position, the duct leaves 24 mm from the terminal shoulder along the insertion axis. The seated receptacle and sleeve take 19 mm along that axis, and the connector needs another 8 mm of straight approach travel, so the job needs 19 + 8 = 27 mm. This version misses the insertion limit by 3 mm before the door even moves.
 
@@ -53,7 +53,7 @@ The enclosure rating describes the box, and the capacitor needs its own limits f
 
 A metal backplate can collect moisture during cool-down if its surface drops below the dew point of the air inside the box. For a well pump control box, you compare the expected conditions at the capacitor with its documented operating limits, including the well pump capacitor humidity rating, using the location and measurement basis in the part data. If you expect condensation, follow the equipment maker's installation and moisture controls.
 
-Log the terminal area and the nearby metal panel through a cool-down, with the sensors fitted while the box is isolated. Example: an illustrative logged low of 14°C on the backplate against a simultaneous 16°C in-box dew point puts the surface 2°C below dew point. Note when and where it happened, the part's approved moisture conditions and the installed configuration the test represented. A log taken only while the motor runs misses that part of the cycle.
+Fit the sensors while the control box is isolated. Record the temperature near the terminals and on the adjacent metal panel as the box cools. If the backplate reaches 14°C when the dew point inside the box is 16°C, the surface is 2°C below the dew point. Record the time, sensor positions, installation layout and the moisture limits specified for the capacitor. A log that stops with the motor misses the cooling period.
 
 The test method decides what a humidity report covers. [IEC 60068-2-78:2025](https://webstore.iec.ch/en/publication/82357) covers high humidity at constant temperature without condensation on the specimen. The cyclic damp-heat procedure in [IEC 60068-2-30:2025](https://webstore.iec.ch/en/publication/82356) combines high humidity with temperature cycling and generally produces condensation on the specimen. Your approval can rest on a well pump capacitor test report only when its conditions, specimen and acceptance criteria match what the box manufacturer requires.
 
@@ -111,7 +111,7 @@ No. Matching blade width and thickness, such as 6.35 × 0.81 mm, covers only par
 
 ### Is enough space behind the closed door all I need?
 
-No. You need room for the installed part, for the connector's approach and for any moving door or frame. A door edge can pass closer to a connector than it sits when shut: in our illustrative box, 8 mm of closed clearance hid a 3 mm clash during closing. Your fit record should log the approach and movement paths, nearby obstructions and the bracket position so the checks can be repeated.
+No. Allow space for the capacitor, the connector as it slides into place and the full travel of the door or frame. In the example above, an 8 mm gap with the door shut still left a 3 mm clash as it closed. Record the connector path, door travel, nearby obstructions and bracket position so the next inspection can repeat the same measurements.
 
 ### Does an outdoor box rating cover a capacitor in a condensing location?
 
