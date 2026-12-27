@@ -2,6 +2,8 @@ const normalize=value=>value.replace(/\s+/g,' ').trim();
 /** One translator for server HTML and hydrated controls, including dynamic labels. */
 export function arabicMessage(value,messages){
   if(!value)return value;const text=normalize(value);let match;
+  // A warehouse caption describes freight loading, not a player status.
+  if(text==='Loading at the warehouse' && messages[text]) return value.replace(text,messages[text]);
   const patterns=[
     [/^Enlarge (.+)$/,'كبّر الصورة: '],[/^Open full image: (.+)$/,'اعرض الصورة بالحجم الكامل: '],
     [/^Open full photograph: (.+)$/,'اعرض الصورة بالحجم الكامل: '],[/^Further reading for (.+)$/,'للمزيد عن '],

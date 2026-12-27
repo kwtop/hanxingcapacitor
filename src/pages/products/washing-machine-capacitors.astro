@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContextualLinks from '../../components/ContextualLinks.astro';
 import InquiryCallout from '../../components/InquiryCallout.astro';
 import ProductModelDocuments from '../../components/ProductModelDocuments.astro';
 import ProductOrderDetails from '../../components/ProductOrderDetails.astro';
@@ -54,7 +55,7 @@ const galleryPhotos = [
 ].map(photo => ({ ...photo, ...getImageDelivery(photo.src) }));
 ---
 
-<BaseLayout title="Washing Machine Capacitors | CBB60A" description="See CBB60A washing machine capacitor samples marked 28 µF and 28 + 14 µF at 250 VAC. Send your appliance model and original part details for a quote.">
+<BaseLayout title="CBB60A Washing Machine Capacitors 28 µF & 28 + 14 µF | HAN XING" description="See CBB60A washing machine capacitor samples marked 28 µF and 28 + 14 µF at 250 VAC. Send your appliance model and original part details for a quote.">
   <article class="pdr-reference washer-product" data-series={model}>
     <div class="pdr-wrap">
       <section class="pdr-hero" aria-labelledby="washer-title">
@@ -63,7 +64,7 @@ const galleryPhotos = [
         </nav>
         <div class="pdr-hero-copy">
           <h1 id="washer-title">{model} <br />washing machine capacitors</h1>
-          <p class="pdr-hero-summary">Wired motor capacitors for washing machines, with single- and dual-capacitance configurations.</p>
+          <p class="pdr-hero-summary">The 28 µF CBB60A sample has two leads. The 28 + 14 µF sample has four leads and two separate sections for wash and spin motors.</p>
           <dl class="pdr-key-facts" aria-label="CBB60A sample ratings">
             <div><dt>Capacitance</dt><dd>{capacitance}</dd></div>
             <div><dt>Rated voltage</dt><dd>{voltage}</dd></div>
@@ -73,6 +74,7 @@ const galleryPhotos = [
           <div class="pdr-hero-actions">
             <a class="pdr-button" href={quote}>Request a quote</a>
             <a class="spec-jump" href="#specifications">Technical specifications</a>
+          <a class="spec-jump" href="#sample-ratings">Compare sample ratings</a>
           </div>
         </div>
         <ProductReferenceGallery client:load photos={galleryPhotos} code={model} display={{ ...washingMachineProduct.hero, inquiryHref: quote }} />
@@ -85,7 +87,7 @@ const galleryPhotos = [
         <h2 id="washer-samples-title">Sample configurations &amp; fit</h2>
         <div class="pdr-sample-configurations pdr-sample-pair">
           {washingMachineSamples.map(sample => (
-            <article class="pdr-sample-configuration" data-configuration={sample.id}>
+            <article class="pdr-sample-configuration" id={sample.id} data-configuration={sample.id}>
               <figure>
                 <a class="pdr-detail-photo" href={zoomImageUrl(sample.image)} target="_blank" rel="noopener" aria-label={`Open full photograph: ${sample.label}`}>
                   <SiteImage src={sample.image} alt={sample.alt} sizes="(max-width: 800px) calc(100vw - 48px), 46vw" />
@@ -113,11 +115,11 @@ const galleryPhotos = [
           <ul class="pdr-applications">
             <li>
               <h3><a href={applicationHref}>Washing machines</a></h3>
-              <p>Washing machine motors that specify a wired run capacitor.</p>
+              <p>For a washing machine capacitor replacement, compare the case diameter, mounting tabs and lead length with the original part. Two cases of the same diameter can have different fixing points.</p>
             </li>
             <li>
               <h3>Wash and spin circuits</h3>
-              <p>Check the washer wiring diagram for each motor. For a dual-capacitance part, match both values and their lead groups.</p>
+              <p>On the four-wire washing machine capacitor shown here, the label pairs the leads by capacitance. Use the washer diagram to identify the wash and spin circuits. Wire colours vary by model.</p>
             </li>
           </ul>
           <p class="pdr-note"><a href={washingMachineProduct.guide}>Washing machine capacitor selection guide</a></p>
@@ -131,9 +133,10 @@ const galleryPhotos = [
         <ProductOrderDetails />
       </section>
 
-      <InquiryCallout id="prepare-rfq" contained href={quote} chooseSeries={false}
+      <ContextualLinks />
+    <InquiryCallout id="prepare-rfq" contained href={quote} chooseSeries={false}
         heading={`Request a ${model} quote`}
-        description="Send the capacitor label or model number, quantity and delivery destination."
+        description="To price a washing machine capacitor order, we need the washer model, a photo of the original label and the quantity for each wiring configuration."
         buttonLabel={`Ask about ${model}`}>
         <ul>
           <li>Washing machine model and original capacitor label</li>

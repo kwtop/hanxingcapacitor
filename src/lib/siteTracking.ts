@@ -2,8 +2,8 @@ type EventName = 'page_view'|'product_view'|'spec_expand'|'image_view'|'download
 type EventOptions = {product?:string;position?:string;target?:string;failureCode?:string};
 type Meta = {page:string;language:string;referrer:string;utmSource:string;utmMedium:string;utmCampaign:string;sourcePage:string;clientVisitorId:string;clientVisitId:string};
 declare global { interface Window { hxAnalytics?: { track:(type:EventName,options?:EventOptions)=>void; context:()=>Meta }; turnstile?: {render:(node:HTMLElement,options:Record<string,unknown>)=>string;reset:(id:string)=>void} } }
-const knownProducts=['CBB60','CBB61','CBB65','CD60'];
-const product=()=>{const fromPath=location.pathname.match(/\/products\/(cbb60|cbb61|cbb65|cd60)-/i)?.[1].toUpperCase(),fromQuery=new URLSearchParams(location.search).get('series')||'';return fromPath||(knownProducts.includes(fromQuery)?fromQuery:'unknown');};
+const knownProducts=['CBB60','CBB61','CBB65','CD60','CBB60A'];
+const product=()=>{const fromPath=location.pathname.endsWith("/products/washing-machine-capacitors/")?"CBB60A":location.pathname.match(/\/products\/(cbb60|cbb61|cbb65|cd60)-/i)?.[1].toUpperCase(),fromQuery=new URLSearchParams(location.search).get('series')||'';return fromPath||(knownProducts.includes(fromQuery)?fromQuery:'unknown');};
 const safePath=(text:string)=>text.startsWith('/')&&!text.startsWith('//')?text.split(/[?#]/)[0].slice(0,240):'/';
 let fallbackVisitor='',fallbackVisit='';
 export function trackingContext():Meta {
@@ -50,7 +50,16 @@ export function initSiteTracking(){
     catch{attempts++;}finally{busy=false;if(queue.length&&attempts<4)timer=setTimeout(()=>void flush(),Math.min(20000,1000*2**attempts));}
   }
   window.hxAnalytics={track,context:trackingContext};
-  track('page_view',{position:'page'});if(/^\/(?:(?:es|ar)\/)?products\/(cbb60|cbb61|cbb65|cd60)-/i.test(location.pathname))track('product_view',{position:'page'});
+  track('page_view',{position:'page'});
+  if (/^\/(?:(?:es|ar)\/)?products\/(?:cbb60-|cbb61-|cbb65-|cd60-|washing-machine-capacitors\/)/i.test(location.pathname)) {
+    // One view per arrival. Keep only the referring guide path, without query data.
+    let guide = '';
+    if (document.referrer) {
+      const source = new URL(document.referrer);
+      if (source.origin === location.origin && /^\/(?:(?:es|ar)\/)?resources\/(?!articles\/)[^/]+\/$/.test(source.pathname)) guide = source.pathname;
+    }
+    track('product_view', guide ? {position:'from_guide', target:guide} : {position:'page'});
+  }
   document.addEventListener('click',event=>{
     const target=event.target instanceof Element?event.target:null;if(!target)return;
     const tagged=target.closest<HTMLElement>('[data-analytics-event]');
@@ -62,7 +71,7 @@ export function initSiteTracking(){
       if(/^https?:\/\/(wa\.me|(?:api|web)\.whatsapp\.com)\//i.test(href)){track('whatsapp_click',{position:contactPosition(link,'whatsapp_click')});void flush();return;}
       let url:URL;try{url=new URL(href,location.href);}catch{return;}
       if(link.hasAttribute('download')||/\.(pdf|xlsx?|docx?|zip|dxf|dwg)(?:$)/i.test(url.pathname)){track('download_click',{position:position(link),target:url.pathname});return;}
-      if(url.origin===location.origin&&(/^\/(?:es\/)?(contact|request-a-quote)\/?$/.test(url.pathname)||url.hash==='#inquiry-form')){
+      if(url.origin===location.origin&&(/^\/(?:(?:es|ar)\/)?(contact|request-a-quote)\/?$/.test(url.pathname)||url.hash==='#inquiry-form')){
         const series=url.searchParams.get('series')||product();track('inquiry_click',{position:position(link),product:series,target:url.pathname});try{sessionStorage.setItem('hx_source_page',safePath(location.pathname));}catch{}return;
       }
       if(url.origin===location.origin&&/#(?:specifications|single-run-specifications|dual-run-specifications)$/.test(url.hash))track('spec_expand',{position:position(link)});
@@ -70,7 +79,7 @@ export function initSiteTracking(){
     if(target.closest('[data-photo-zoom]'))track('image_view',{position:'product_gallery'});
   });
   document.addEventListener('toggle',event=>{const element=event.target;if(element instanceof HTMLDetailsElement&&element.open&&(/specification|parameter/i.test(element.querySelector('summary')?.textContent||'')||element.closest('#specifications')))track('spec_expand',{position:'specifications'});},true);
-  document.addEventListener('focusin',event=>{if(!formStarted&&event.target instanceof Element&&event.target.matches('input:not([type=hidden]),textarea,select')&&event.target.closest('#contact-inquiry-form')){formStarted=true;track('form_start',{position:'contact_form'});}});
+  document.addEventListener('focusin',event=>{if(!formStarted&&event.target instanceof Element&&event.target.matches('input:not([type=hidden]),textarea,select')&&event.target.closest('#contact-inquiry-form')){formStarted=true;track('form_start',{position:'contact_form',target:trackingContext().sourcePage});}});
   document.addEventListener('submit',event=>{if(event.target instanceof HTMLFormElement&&event.target.matches('.inquiry-callout-form, .su-inquiry')){const select=event.target.querySelector<HTMLSelectElement>('[name=series]');track('inquiry_click',{position:event.target.dataset.analyticsPosition||'inquiry_callout',product:select?.value});try{sessionStorage.setItem('hx_source_page',safePath(location.pathname));}catch{}}});
   window.addEventListener('hx:track',((event:CustomEvent<{type:EventName;options?:EventOptions}>)=>track(event.detail.type,event.detail.options)) as EventListener);
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&queue.length){try{const batch=queue.slice(0,20);navigator.sendBeacon('/api/events/',new Blob([JSON.stringify({...trackingContext(),events:batch})],{type:'application/json'}));}catch{}}else if(document.visibilityState==='visible'&&queue.length&&!timer)timer=setTimeout(()=>void flush(),800);});

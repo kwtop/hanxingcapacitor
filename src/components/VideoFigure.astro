@@ -16,7 +16,7 @@ const portrait = frameRatio === '9/16';
 ---
 <figure class="media-figure video-figure">
   <div class:list={['media-image', 'video-frame', { 'video-frame--portrait': portrait, 'video-frame--editorial': !!cover }]} style={`aspect-ratio:${frameRatio}`}>
-    <video preload="none" playsinline poster={cover ? undefined : displayImageUrl(poster)} data-original-poster={cover ? displayImageUrl(poster) : undefined} aria-label={label} tabindex="-1">
+    <video preload="none" playsinline poster={displayImageUrl(poster)} data-original-poster={cover ? displayImageUrl(poster) : undefined} aria-label={label} tabindex="-1">
       <source src={src} type="video/mp4" />
       Your browser does not support inline video playback.
     </video>

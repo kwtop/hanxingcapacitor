@@ -1,0 +1,186 @@
+{
+  "motor-capacitor-engineering-change-approval": {
+    "What can a prototype and a first production sample prove?": {
+      "href": "/products/cbb61-fan-capacitor/#model-documents",
+      "label": "CBB61 drawing and terminal details"
+    }
+  },
+  "motor-capacitor-inspection-report-checklist": {
+    "Which paperwork covers the parts you received?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#model-documents",
+      "label": "CBB65 model and test documents"
+    }
+  },
+  "motor-run-capacitor-sample-approval-and-ordering": {
+    "Which connection can your existing harness accept?": {
+      "href": "/products/cbb60-motor-run-capacitor/#sample-configurations",
+      "label": "CBB60 wire leads and mounting stud"
+    },
+    "What does the sample actually approve?": {
+      "href": "/resources/motor-capacitor-engineering-change-approval/",
+      "label": "Engineering changes after sample approval"
+    }
+  },
+  "obsolete-motor-capacitor-cross-reference-and-approval": {
+    "How do you identify a capacitor when the label is gone?": {
+      "href": "/products/cbb60-motor-run-capacitor/#sample-configurations",
+      "label": "CBB60 label and mounting examples"
+    },
+    "When is a new part number an official replacement?": {
+      "href": "/resources/cbb60-vs-cbb61-vs-cbb65/",
+      "label": "Compare CBB60, CBB61 and CBB65 case styles"
+    }
+  },
+  "washing-machine-capacitor-harness-fit-and-bulk-order": {
+    "Washing machine capacitor four terminals: how are the blades connected inside?": {
+      "href": "/products/washing-machine-capacitors/#sample-ratings",
+      "label": "Compare 28 µF and 28 + 14 µF washer capacitors"
+    },
+    "Will the cylindrical body or a compact case clear the washer?": {
+      "href": "/products/washing-machine-capacitors/#sample-photographs",
+      "label": "CBB60A cases and mounting ears"
+    }
+  },
+  "washing-machine-motor-capacitor-selection": {
+    "Which µF value and tolerance should you order?": {
+      "href": "/products/washing-machine-capacitors/#sample-ratings",
+      "label": "CBB60A labels for wash and spin motors"
+    }
+  },
+  "fan-blower-capacitor-harness-fit-and-bulk-approval": {
+    "What must match at the blade and connector?": {
+      "href": "/products/cbb61-fan-capacitor/#sample-configurations",
+      "label": "CBB61 blade terminals and lead wires"
+    }
+  },
+  "motor-capacitor-life-class-and-reliability-specification": {
+    "Which temperature and humidity conditions belong on the specification?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#model-documents",
+      "label": "CBB65 temperature ratings by model"
+    }
+  },
+  "motor-capacitor-terminals-wire-leads-and-connector-compatibility": {
+    "Which blade dimensions and spacing have to match?": {
+      "href": "/products/cbb61-fan-capacitor/#sample-configurations",
+      "label": "CBB61 blade terminals and lead wires"
+    }
+  },
+  "private-label-capacitor-packaging-repeat-orders": {
+    "What does the individual box have to protect?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#sample-photographs",
+      "label": "CBB65 sample and carton photographs"
+    }
+  },
+  "well-irrigation-pump-capacitor-control-box": {
+    "How does the starting device take the capacitor out of circuit?": {
+      "href": "/products/cd60-start-capacitor/#specifications",
+      "label": "CD60 start capacitor specifications"
+    },
+    "Which motor and box are in service?": {
+      "href": "/products/cbb60-motor-run-capacitor/#specifications",
+      "label": "CBB60 motor run ratings"
+    }
+  },
+  "well-pump-control-box-capacitor-fit-and-sample-approval": {
+    "Which terminal will mate, and how much room does it need?": {
+      "href": "/products/cbb60-motor-run-capacitor/#sample-configurations",
+      "label": "CBB60 wire leads and mounting stud"
+    }
+  },
+  "wholesale-motor-capacitors-china": {
+    "Where should a distributor buy motor capacitors for resale?": {
+      "href": "/resources/wholesale-motor-capacitors-resale-private-label/",
+      "label": "Stock planning for resale and private labels"
+    }
+  },
+  "motor-capacitor-manufacturers-china": {
+    "Which capacitor models does your equipment need?": {
+      "href": "/resources/china-motor-capacitor-suppliers-pumps-fans-hvac/",
+      "label": "Pump, fan and HVAC quotation examples"
+    }
+  },
+  "air-conditioner-capacitor-replacement-by-model": {
+    "What remains in circuit after the compressor starts?": {
+      "href": "/resources/refrigeration-compressor-capacitor-selection/",
+      "label": "Refrigeration compressor capacitors"
+    }
+  },
+  "cbb60-capacitor-selection": {
+    "Choose the construction and temperature for the installed motor": {
+      "href": "/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "label": "Motor capacitor life classes"
+    }
+  },
+  "cbb60-water-pump-capacitor-selection": {
+    "How do I match water pump capacitors to the installed motor?": {
+      "href": "/resources/cbb60-capacitor-selection/",
+      "label": "CBB60 motor ratings and replacement"
+    }
+  },
+  "cbb65-capacitor-temperature-ratings": {
+    "What does a CBB65 metal can capacitor tell you about its construction?": {
+      "href": "/resources/motor-capacitor-life-class-and-reliability-specification/",
+      "label": "Motor capacitor life classes"
+    }
+  },
+  "ceiling-fan-capacitor-harness-fit-and-bulk-orders": {
+    "What should your fixture reproduce inside the switch housing?": {
+      "href": "/resources/ceiling-fan-capacitor-sections-and-harnesses/",
+      "label": "Ceiling fan speeds and wiring harnesses"
+    }
+  },
+  "ceiling-fan-capacitor-sections-and-harnesses": {
+    "Which fan and capacitor details go on the service record?": {
+      "href": "/products/cbb61-fan-capacitor/#sample-configurations",
+      "label": "CBB61 blade terminals and lead wires"
+    }
+  },
+  "dimensions-terminals-mounting": {
+    "How much usable thread do you need on the stud?": {
+      "href": "/resources/cbb60-capacitor-dimensions-chart/",
+      "label": "CBB60 dimensions and mounting chart"
+    }
+  },
+  "iec-60252-1-capacitor-safety-classes": {
+    "How much space does an overpressure disconnector need?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#model-documents",
+      "label": "CBB65 drawings and test reports"
+    }
+  },
+  "cd60-capacitor-replacement-specifications": {
+    "How do you read 500 µF and 300 VAC against the series range?": {
+      "href": "/products/cd60-start-capacitor/#label-p038-500",
+      "label": "CD60 sample P038 at 500 µF and 300 VAC"
+    }
+  },
+  "dual-run-capacitor-bulk-approval-testing": {
+    "Which capacitance pair and drawing belong on the quote?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#dual-run-specifications",
+      "label": "CBB65 dual-run capacitance and voltage ranges"
+    }
+  },
+  "air-conditioner-capacitor-bulk-stock-and-incoming-inspection": {
+    "Which outdoor-unit builds can share a stock line?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#sample-configurations",
+      "label": "Compare the P029 and P034 capacitor labels"
+    }
+  },
+  "water-pump-capacitor-fit-sample-and-wholesale-approval": {
+    "Will the case and mounting stud clear the pump housing?": {
+      "href": "/products/cbb60-motor-run-capacitor/#label-p003-25",
+      "label": "CBB60 sample P003 with a mounting stud"
+    }
+  },
+  "fan-blower-motor-capacitor-selection": {
+    "Which nominal capacitance and tolerance apply to this motor?": {
+      "href": "/products/cbb61-fan-capacitor/#sample-configurations",
+      "label": "Compare three CBB61 blade-terminal samples"
+    }
+  },
+  "motor-start-capacitor-duty-switching-qualification": {
+    "What does the restart log reveal?": {
+      "href": "/products/cd60-start-capacitor/#model-documents",
+      "label": "Request starting limits for a CD60 model"
+    }
+  }
+}

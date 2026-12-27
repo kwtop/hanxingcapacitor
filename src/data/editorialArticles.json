@@ -37,8 +37,10 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
+      },
+      "alsoInBuyerGuide": true
     },
     "layout": {
       "sections": [
@@ -402,8 +404,10 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
+      },
+      "alsoInBuyerGuide": true
     },
     "layout": {
       "sections": [
@@ -692,7 +696,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -1014,8 +1019,8 @@
       "slug": "cd60-start-capacitor-duty-cycle",
       "defaultSeries": "CD60",
       "title": "CD60 start capacitor duty cycle and restart limits",
-      "seoTitle": "CD60 Duty Cycle: On-Time and Restart Limits",
-      "summary": "Two motors can start equally often yet keep the CD60 connected for different lengths of time. Two examples show how to calculate duty cycle and compare restart limits.",
+      "seoTitle": "CD60 Start Capacitor Duty Cycle, On-Time & Restart Limits | HAN XING",
+      "summary": "How long can a CD60 start capacitor stay connected? Two examples show how on-time, rest time and starts per hour fit together for a given model.",
       "answer": "A CD60 is an intermittent-duty AC motor start capacitor. Its permitted on-time and restart interval come from the selected model’s duty rating. Calculate duty cycle as energized time divided by the complete start-to-start cycle, and retain the maximum on-time as a separate limit.",
       "sources": [
         {
@@ -1052,7 +1057,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -1077,6 +1083,12 @@
               "original": true,
               "showLabelDetail": false
             }
+          ],
+          "links": [
+            {
+              "href": "/products/cd60-start-capacitor/#model-documents",
+              "label": "CD60 model documents and starting limits"
+            }
           ]
         },
         {
@@ -1084,7 +1096,7 @@
           "heading": "Two sequences with the same percentage",
           "paragraphs": [
             "For a calculation example, 2 seconds energized followed by 118 seconds off gives a 120-second cycle. Duty cycle is 2 ÷ 120 × 100 = 1.67%, with 30 evenly spaced starts per hour. A 3-second on-time and 177-second rest also gives 1.67%, but only 20 starts per hour. The second sequence has a longer individual energized interval.",
-            "Our standard CD60 start capacitors are rated for the common starting duty of 1.7%: up to 3 seconds energized per start with at least 177 seconds of rest, or about 20 evenly spaced starts per hour at rated voltage. If your pump or compressor starts more often or needs a longer on-time, send the worst-case sequence and we will quote a model rated for it."
+            "The KEMET MS/MD example rounds the duty cycle to 1.7%. A 3-second start followed by 177 seconds off gives 20 evenly spaced starts per hour. For a CD60, use the limits on the specific model’s datasheet. When requesting a quote, include the longest start and the shortest rest period your pump or compressor requires."
           ],
           "diagram": "starting-duty",
           "citations": [
@@ -1122,8 +1134,8 @@
       "slug": "cd60-capacitor-replacement-specifications",
       "defaultSeries": "CD60",
       "title": "How to specify a CD60 capacitor replacement for a motor start circuit",
-      "seoTitle": "CD60 Capacitor Replacement for a Switched Start Circuit",
-      "summary": "A CD60 replacement must suit the pump or compressor’s starting circuit. The approved cutoff, µF range, AC rating and duty limits matter as much as case size.",
+      "seoTitle": "CD60 Capacitor Replacement for Switched Start Circuits | HAN XING",
+      "summary": "Match a CD60 replacement to the original µF, AC voltage and starting duty. Read a 500 µF, 300 VAC label and compare terminals and case size.",
       "answer": "A CD60 capacitor replacement has to match the approved AC motor start circuit, including the device that cuts the capacitor out once the motor is up to speed. The fitted motor and its starting switch or controller give you the allowed capacitance range, AC voltage at the capacitor, starting duty and connection. If the position stays connected while the motor runs, it needs the equipment's specified run capacitor, not a CD60.",
       "sources": [
         {
@@ -1517,7 +1529,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -1534,6 +1547,16 @@
               "paragraph": 0,
               "label": "Oriental Motor: why AC motors use capacitors",
               "href": "https://faq.orientalmotor.com/why-do-single-phase-ac-motors-need-capacitors"
+            }
+          ],
+          "links": [
+            {
+              "href": "/products/cd60-start-capacitor/#specifications",
+              "label": "CD60 start capacitor specifications"
+            },
+            {
+              "href": "/products/cbb60-motor-run-capacitor/#specifications",
+              "label": "CBB60 motor run ratings"
             }
           ]
         },
@@ -1640,7 +1663,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -1816,7 +1840,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -1972,7 +1997,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -2066,8 +2092,8 @@
       "slug": "washing-machine-motor-capacitor-selection",
       "defaultSeries": "unknown",
       "title": "Washing machine motor capacitor replacement for wash and spin",
-      "seoTitle": "Washing Machine Motor Capacitor Replacement",
-      "summary": "Which capacitor does a twin-tub washer need for washing or spinning? First distinguish the motor run capacitor from a mains filter or an inverter component.",
+      "seoTitle": "Washing Machine Motor Capacitor Replacement: Wash & Spin | HAN XING",
+      "summary": "Replacing a twin-tub washing machine motor capacitor? Identify the wash and spin sections on the label and distinguish the run capacitor from the mains filter.",
       "answer": "Which motor does the capacitor serve? Start with the washing machine model, the motor installed in it and the capacitor’s position on the circuit diagram. On a twin-tub washer, look up wash and spin separately even if one enclosure contains both sections. If the failed part is in a mains filter or inverter board, use the service reference for that assembly. For a motor run position, match the specified capacitance, tolerance, rated AC voltage, frequency and duty, then check the mount and connector. A 450 VAC rating applies only when it meets the approved requirements for that motor and installation.",
       "sources": [
         {
@@ -2113,7 +2139,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -2210,8 +2237,8 @@
       "defaultSeries": "unknown",
       "category": "Understand capacitors",
       "title": "How to read a motor capacitor label",
-      "seoTitle": "Motor Capacitor Markings: µF, MFD and VAC",
-      "summary": "What do µF, MFD and VAC mean on a motor capacitor? Actual CBB65 labels show where to find tolerance, 50/60 Hz and the climatic category.",
+      "seoTitle": "How to Read Motor Capacitor Markings: µF, MFD and VAC | HAN XING",
+      "summary": "Read a CBB65 motor capacitor label marked 20 µF ±5%, 450 VAC and 50/60 Hz. See what MFD means and how to distinguish tolerance from a second rating.",
       "answer": "µF gives capacitance, VAC gives rated AC voltage, and a percentage such as ±5% gives capacitance tolerance. On motor capacitor labels, MFD is commonly used for microfarads. Frequency, climatic category and class markings describe additional conditions; the model and batch codes keep the part identifiable.",
       "sources": [
         {
@@ -2242,7 +2269,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -2267,7 +2295,17 @@
               "zoom": 1.25
             }
           ],
-          "layout": "label"
+          "layout": "label",
+          "links": [
+            {
+              "href": "/products/cbb65-air-conditioner-capacitor/",
+              "label": "CBB65 single and dual ratings"
+            },
+            {
+              "href": "/products/cbb65-air-conditioner-capacitor/#label-p029-20",
+              "label": "CBB65 20 µF, 450 VAC sample label"
+            }
+          ]
         },
         {
           "id": "worked-label-examples",
@@ -2280,6 +2318,10 @@
             {
               "label": "Testing and tolerance calculations",
               "href": "/resources/motor-capacitor-tolerance-test-results/"
+            },
+            {
+              "href": "/products/washing-machine-capacitors/#sample-ratings",
+              "label": "Compare 28 µF and 28 + 14 µF washer capacitors"
             }
           ],
           "photos": [
@@ -2332,7 +2374,7 @@
       "category": "Understand capacitors",
       "title": "Can you change a motor capacitor’s µF or voltage rating?",
       "seoTitle": "Capacitor Replacement: Higher µF or Higher VAC?",
-      "summary": "Can a 440 or 450 VAC motor capacitor replace a 370 VAC part? The motor still needs the specified µF value, even when the tolerance bands overlap.",
+      "summary": "Choose a motor capacitor replacement by matching duty, µF, tolerance and frequency. Compare 370, 440 and 450 VAC, temperature and dual run terminals.",
       "answer": "Keep the motor’s specified µF. A run capacitor with a higher voltage rating, such as 440 VAC in place of 370 VAC, is normally an acceptable replacement if it fits; a lower voltage rating is not. Capacitance and voltage are separate decisions.",
       "sources": [
         {
@@ -2359,8 +2401,10 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
+      },
+      "alsoInBuyerGuide": true
     },
     "layout": {
       "sections": [
@@ -2432,8 +2476,8 @@
       "slug": "dimensions-terminals-mounting",
       "defaultSeries": "unknown",
       "title": "Motor capacitor dimensions for a fit you can approve",
-      "seoTitle": "Motor Capacitor Dimensions, Mounting and Fit Approval",
-      "summary": "Check motor capacitor dimensions from the mounting seat, including studs, tabs, brackets and seated connectors. Approve the fitted sample against its drawing.",
+      "seoTitle": "Motor Capacitor Dimensions, Terminals & Mounting Fit | HAN XING",
+      "summary": "Measure motor capacitor diameter, height and mounting clearance. Compare terminals, studs and bracket fit before approving a replacement.",
       "answer": "Check motor capacitor dimensions from the mounting seat to the outer edge of the fitted assembly, with the connector seated and the lead routed. Compare its largest permitted envelope with your smallest available space at the closed cover or other obstruction. A matching case diameter does not settle the fit: a strap needs to grip at both ends of the diameter tolerance, and a stud needs enough usable thread through the actual mounting hardware. If the drawings leave enough clearance, trial the part with production hardware and the closed cover before you sign off the revision you plan to order.",
       "sources": [],
       "category": "Prepare your RFQ",
@@ -2456,7 +2500,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       },
       "alsoInBuyerGuide": true
     },
@@ -2560,7 +2605,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -2636,6 +2682,12 @@
               "focus": "50%",
               "zoom": 1.25
             }
+          ],
+          "links": [
+            {
+              "href": "/products/washing-machine-capacitors/#sample-ratings",
+              "label": "CBB60A washing machine capacitor ratings"
+            }
           ]
         },
         {
@@ -2678,7 +2730,7 @@
       "category": "Understand capacitors",
       "title": "How to test a motor capacitor with a multimeter",
       "seoTitle": "Motor Capacitor Test: Readings and Tolerance",
-      "summary": "Is a low µF reading outside tolerance? A worked example shows how meter accuracy affects a borderline result and what an OL display can mean.",
+      "summary": "Read motor capacitor test results. Compare capacitance near a limit, insulation resistance, withstand, dissipation factor and both dual-run sections.",
       "answer": "Compare an out-of-circuit capacitance measurement with the part’s nominal value and tolerance under the specified test conditions. For 20 µF ±5%, the calculated limits are 19–21 µF. A reading near a limit also needs the meter’s accuracy and the agreed acceptance rule.",
       "sources": [
         {
@@ -2706,8 +2758,10 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
+      },
+      "alsoInBuyerGuide": true
     },
     "layout": {
       "sections": [
@@ -2817,9 +2871,9 @@
       "defaultSeries": "unknown",
       "category": "Understand capacitors",
       "title": "Motor capacitor failure symptoms and what else to investigate",
-      "seoTitle": "Motor Capacitor Failure Symptoms and Diagnosis",
-      "summary": "A humming, slow or overheating motor can have several causes. Repeated start capacitor failures also warrant a look at the power supply, wiring, load and switch.",
-      "answer": "A motor that hums, starts poorly or overheats can have a capacitor fault, but the same symptoms can come from supply, wiring, a mechanical load or a starting-switch problem. Diagnose the circuit and measure the isolated capacitor before deciding which part needs replacement.",
+      "seoTitle": "Motor Capacitor Failure Symptoms: Start vs. Run Diagnosis | HAN XING",
+      "summary": "Can a motor still start with a bad capacitor? Compare start and run capacitor failure symptoms, from humming at startup to overheating under load.",
+      "answer": "A motor can start even if its run capacitor has lost capacitance. Note when the trouble appears. A hum before the shaft turns and a motor that heats up under load call for different tests. Neither symptom alone proves the capacitor has failed.",
       "sources": [
         {
           "label": "Oriental Motor: AC motor troubleshooting",
@@ -2853,21 +2907,57 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
+      },
+      "sections": [
+        {
+          "id": "symptoms-and-causes",
+          "heading": "Start capacitor or run capacitor? Follow the symptoms",
+          "paragraphs": [
+            "If the motor hums but cannot accelerate, the start capacitor or its switch could be at fault. A technician can use the motor diagram to identify the starting circuit and test the capacitor in isolation.",
+            "A weak run capacitor can affect auxiliary-winding current, torque and heating. A loose terminal or an incorrect connection can interrupt the same circuit. Supply problems or mechanical drag can prevent acceleration even when the capacitor is within its marked capacitance band.",
+            "For a heat pump or air conditioner, separate the compressor circuit from the fan circuit. One complaint can involve either motor, its controls or its capacitor section. Preserve the OEM part reference and wiring diagram during diagnosis; a generic HVAC capacitor cross-reference does not identify the failed circuit."
+          ]
+        },
+        {
+          "id": "visible-capacitor-damage",
+          "heading": "Visible damage is a reason to stop using the part",
+          "paragraphs": [
+            "Bulging, leakage, a cracked case or damaged terminals calls for the component to be removed from service and the cause investigated. A case that looks normal can still contain a faulty capacitor. Visual inspection therefore helps identify damage but cannot establish electrical condition on its own.",
+            "A qualified technician isolates the equipment, follows the approved discharge procedure and measures the disconnected component. A low capacitance result is compared with the nominal tolerance and measurement conditions. Open-circuit and short-circuit diagnoses need an appropriate method; a single OL or zero display in an unspecified meter mode is inconclusive."
+          ]
+        },
+        {
+          "id": "repeated-start-failure",
+          "heading": "If a start capacitor fails again, investigate disconnection",
+          "paragraphs": [
+            "A start capacitor helps produce torque during acceleration and must leave the circuit after the specified interval. A defective switch or relay can keep it energized. A stalled load or repeated automatic retries can also extend the starting duty beyond the intended pattern. Fitting another capacitor without resolving that condition can leave the cause in place.",
+            "Record the maximum on-time, shortest rest and actual restart sequence against the selected model’s limits. Neither a higher voltage label nor more µF makes an intermittent-duty component suitable for permanent connection."
+          ]
+        },
+        {
+          "id": "replacement-after-diagnosis",
+          "heading": "Order from the diagnosed motor requirement",
+          "paragraphs": [
+            "Keep the original nominal µF, required VAC, duty and connection assignment with the approved replacement. On a dual-run HVAC part, retain both section values. Record the equipment model and any diagnosed switching or wiring fault alongside the replacement reference so future orders do not repeat an incorrect substitution."
+          ]
+        }
+      ]
     },
     "layout": {
       "sections": [
         {
           "id": "symptoms-and-causes",
-          "heading": "A symptom narrows the investigation",
+          "heading": "Start capacitor or run capacitor? Follow the symptoms",
           "paragraphs": [
+            "If the motor hums but cannot accelerate, the start capacitor or its switch could be at fault. A technician can use the motor diagram to identify the starting circuit and test the capacitor in isolation.",
             "A weak run capacitor can affect auxiliary-winding current, torque and heating. A loose terminal or an incorrect connection can interrupt the same circuit. Supply problems or mechanical drag can prevent acceleration even when the capacitor is within its marked capacitance band.",
             "For a heat pump or air conditioner, separate the compressor circuit from the fan circuit. One complaint can involve either motor, its controls or its capacitor section. Preserve the OEM part reference and wiring diagram during diagnosis; a generic HVAC capacitor cross-reference does not identify the failed circuit."
           ],
           "citations": [
             {
-              "paragraph": 0,
+              "paragraph": 1,
               "label": "Oriental Motor: AC motor troubleshooting",
               "href": "https://blog.orientalmotor.com/troubleshooting-basics-ac-motors"
             }
@@ -2898,6 +2988,10 @@
             {
               "label": "Start-capacitor timing limits",
               "href": "/resources/cd60-start-capacitor-duty-cycle/"
+            },
+            {
+              "href": "/products/cd60-start-capacitor/",
+              "label": "CD60 motor start specifications"
             }
           ],
           "photos": [
@@ -2917,6 +3011,16 @@
           "heading": "Order from the diagnosed motor requirement",
           "paragraphs": [
             "Keep the original nominal µF, required VAC, duty and connection assignment with the approved replacement. On a dual-run HVAC part, retain both section values. Record the equipment model and any diagnosed switching or wiring fault alongside the replacement reference so future orders do not repeat an incorrect substitution."
+          ],
+          "links": [
+            {
+              "href": "/products/cbb60-motor-run-capacitor/",
+              "label": "CBB60 run capacitor sizes and leads"
+            },
+            {
+              "href": "/products/cbb65-air-conditioner-capacitor/",
+              "label": "CBB65 single and dual ratings"
+            }
           ]
         }
       ],
@@ -3894,10 +3998,10 @@
       "slug": "iec-60252-1-capacitor-safety-classes",
       "defaultSeries": "unknown",
       "category": "Understand capacitors",
-      "title": "IEC 60252-1 safety classes and capacitor design life",
-      "seoTitle": "IEC 60252-1: S0–S3 Safety and A–D Life Classes",
-      "summary": "S0–S3 describe capacitor safety classes. A–D describe operating life under specified conditions. Where do older P0–P2 markings fit in?",
-      "answer": "Safety classes (S0–S3) describe how a capacitor fails safely; operation classes (A–D) describe its design life under rated conditions. They are separate. We state both on the datasheet for each model, together with the rated voltage and temperature.",
+      "title": "Motor capacitor safety classes under IEC 60252",
+      "seoTitle": "Motor Capacitor Safety Classes and IEC 60252 Coverage",
+      "summary": "Compare IEC 60252 safety classes and older P markings, then verify your model's overpressure clearance, CE Declaration of Conformity and CQC certificate.",
+      "answer": "Motor capacitor safety classes tell you how a qualified capacitor is meant to behave when it fails. If your equipment requires an open circuit after a failure, look for documented S2 protection for the exact part, rather than a general self-healing claim. IEC 60252-1 maps the old P0, P1 and P2 designations to S0, S1 and S2; S3 has its own segmented-film requirement. A dedicated start capacitor needs a separate review under Part 2. For a can with an overpressure disconnector, the required travel must still be free after you fit the wires and close the lid.",
       "sources": [
         {
           "label": "IEC 60252-1: AC motor capacitors",
@@ -3936,8 +4040,10 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
+      },
+      "alsoInBuyerGuide": true
     },
     "layout": {
       "sections": [
@@ -4096,8 +4202,10 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
+      },
+      "alsoInBuyerGuide": true
     },
     "layout": {
       "sections": [
@@ -4241,10 +4349,10 @@
     "guide": {
       "slug": "china-motor-capacitor-suppliers-pumps-fans-hvac",
       "title": "Sourcing motor capacitors for pumps, fans and HVAC",
-      "seoTitle": "Motor Capacitors from China for Pumps, Fans & HVAC | HAN XING",
+      "seoTitle": "Motor Capacitor Suppliers in China: Pump, Fan & HVAC RFQs | HAN XING",
       "category": "Compare & select",
-      "summary": "A pump with separate start and run capacitors needs two lines on the quote. The same approach helps Chinese suppliers price CBB60, CBB61, CBB65 and CD60 orders.",
-      "answer": "When sourcing motor capacitors from China, give the supplier one line for each capacitor position on the equipment drawing. A pump can have a run capacitor and a separate start capacitor. An air conditioner can use a single-run part or call for two capacitance sections in one can. Put the circuit duty and the approved part reference on the list before asking for a price.",
+      "summary": "Request quotes from Chinese motor capacitor suppliers for pumps, fans and HVAC. Specify CBB60, CBB61, CBB65 and CD60 parts by circuit and mounting type.",
+      "answer": "A pump with separate start and run capacitors needs two lines on the quote. A sample line for the run circuit might read “CBB60, 35 µF, 450 VAC, wire leads”. Add the drawing reference and quantity. On the next line, list the start capacitor with its own rating and duty limits.",
       "sources": [
         {
           "label": "CBB60 motor run capacitors",
@@ -4283,8 +4391,49 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
+      },
+      "sections": [
+        {
+          "id": "water-pump-run-capacitor",
+          "heading": "Water pumps with a cylindrical run capacitor",
+          "paragraphs": [
+            "If the pump motor specifies a wired 35 µF, 450 VAC run capacitor, the photographed HAN XING CBB60 is one reference to discuss. For the actual order, read the motor documentation and check the case diameter, body height and fixing method. A stud extends below the case. The cable bend and connector need room above or beside it.",
+            "Use separate fields for the capacitor’s rated voltage from the approved specification and the supply voltage on the motor nameplate. If the old capacitor label is unreadable, check the motor parts list or drawing before asking for a replacement."
+          ]
+        },
+        {
+          "id": "fan-and-blower-connections",
+          "heading": "Fans and blowers need the right connection",
+          "paragraphs": [
+            "The CBB61 blade-terminal samples show 4.5 µF, 5 µF and 6 µF as separate parts at 450 VAC. If your fan calls for 5 µF, use that value and confirm the terminal spacing, mounting point and cover clearance. For a wire-lead version, send the harness drawing with the finished wire length and connector type.",
+            "If the fan’s wiring harness changes, mark the new lead length or connector on the drawing. Keep the approved electrical ratings on that drawing or on the datasheet it references. The supplier can then quote the change for the specified part, and your assembly team can check the sample in the fan housing."
+          ]
+        },
+        {
+          "id": "hvac-single-and-dual-run",
+          "heading": "Single and dual run capacitors for HVAC",
+          "paragraphs": [
+            "Read each capacitance section on the equipment diagram. The single-run CBB65 sample shown has one value, 20 µF at 450 VAC. The dual-run sample is marked 50+5 µF at 450 VAC. For a dual-run enquiry, copy both values to the line item and identify the terminal groups from the approved drawing. Include the space needed for the fitted connectors above the can."
+          ]
+        },
+        {
+          "id": "separate-starting-circuit",
+          "heading": "Specify the CD60 starting duty",
+          "paragraphs": [
+            "Check the switching arrangement when a pump or compressor has a separate starting circuit. A CD60 is an electrolytic start capacitor. The circuit must disconnect it after startup. For equipment that can restart frequently, request the allowed time under voltage and the minimum rest interval for the specific part. Confirm enclosure temperature and terminal fit on the same proposal."
+          ]
+        },
+        {
+          "id": "equipment-sourcing-sheet",
+          "heading": "List each capacitor position in the quote request",
+          "paragraphs": [
+            "Identify the reference currently approved for each position and place any proposed substitute on its own line. Add the equipment model, electrical ratings, drawing revision and an annual or first-order quantity where you have one. Specify which dimensions the supplier can change and which the assembly fixes.",
+            "If a supplier proposes a different connector, ask its engineer to mark that change on the drawing. Check the sample in the assembly before adding it to the approved parts list. For a required test or certificate, tell the supplier which model needs the document and where the equipment will be sold."
+          ]
+        }
+      ]
     },
     "layout": {
       "sections": [
@@ -4396,6 +4545,18 @@
             {
               "label": "Model drawings and inspection records",
               "href": "/factory/#model-records"
+            },
+            {
+              "href": "/resources/motor-capacitor-manufacturers-china/",
+              "label": "Comparing capacitor manufacturers in China"
+            },
+            {
+              "href": "/resources/wholesale-motor-capacitors-china/",
+              "label": "Wholesale quotes and landed cost"
+            },
+            {
+              "href": "/resources/motor-capacitor-manufacturers-china/",
+              "label": "How to assess a motor capacitor manufacturer"
             }
           ]
         }
@@ -4413,7 +4574,7 @@
       "title": "Buying wholesale motor capacitors from China (2026)",
       "seoTitle": "Wholesale Motor Capacitors from China | HAN XING",
       "category": "Prepare your RFQ",
-      "summary": "HAN XING’s minimum wholesale order is 5,000 motor capacitors. You can mix models in one order and specify the quantity, rating and connection for each.",
+      "summary": "Compare wholesale motor capacitor quotes on the same specifications, check mixed-model minimums and calculate the cost of getting stock to your warehouse.",
       "answer": "Our minimum order quantity (MOQ) is 5,000 pieces per order, and models can be mixed. Send the requested quantity for each approved rating and connection. The quotation confirms the accepted mix and the unit price for each line, along with sample, packing and delivery terms.",
       "sources": [
         {
@@ -4453,8 +4614,10 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
-      }
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
+      },
+      "alsoInBuyerGuide": true
     },
     "layout": {
       "sections": [
@@ -4664,7 +4827,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -4752,6 +4916,12 @@
             "Begin with the quoted price for each item. Add charges outside the quoted delivery terms, such as inspection, freight, insurance and applicable clearance charges or duties. If the quote already includes a freight leg, record it once. Confirm destination charges with your broker and forwarder.",
             "Suppose a shipment of 6,000 capacitors has USD 900 in additional charges outside the goods quote. If you divide those costs equally, they add USD 0.15 per piece. In a mixed shipment a metal-can capacitor may take up more carton space than a small fan capacitor. Allocate volume-based freight by carton volume when that reflects how the forwarder billed you.",
             "Before taking a price break for a larger order, compare the cash tied up by item and the expected time to sell it. Extra units of a slow model take up budget that could cover a faster seller."
+          ],
+          "links": [
+            {
+              "href": "/resources/wholesale-motor-capacitors-china/",
+              "label": "Compare wholesale quotes from China"
+            }
           ]
         },
         {
@@ -4870,7 +5040,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -5241,7 +5412,8 @@
       "author": {
         "type": "Person",
         "name": "Frank",
-        "jobTitle": "Application Engineer"
+        "jobTitle": "Application Engineer",
+        "url": "/about/#frank"
       }
     },
     "layout": {
@@ -6483,8 +6655,8 @@
       "defaultSeries": "CBB61",
       "category": "Compare & select",
       "title": "How to match ceiling fan capacitors, harnesses and controls",
-      "seoTitle": "Ceiling Fan Capacitors and Replacement Controls by Model",
-      "summary": "A ceiling fan’s speed settings depend on which capacitor sections the switch selects. The model diagram identifies each lead, section value and connection.",
+      "seoTitle": "Ceiling Fan Capacitors, Wiring & Replacement Controls by Model | HAN XING",
+      "summary": "Match a ceiling fan capacitor to the fan model, capacitance sections, speed control and wiring harness. The number of wires alone cannot identify a replacement.",
       "answer": "Choose a ceiling fan capacitor from the fan’s complete model and wiring diagram. A capacitor-run AC motor needs the specified capacitance and tolerance at the correct circuit position. Multi-section speed controls need every section mapped to its switch contacts. Where the manufacturer supplies a complete harness or receiver, use the listed assembly. An AC supply at the ceiling also powers some DC-motor fans, so establish the motor type before ordering a run capacitor.",
       "sources": [
         {

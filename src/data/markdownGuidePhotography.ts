@@ -20,6 +20,17 @@ const testing:PhotoExample={src:sourcePhotography.testing.src,alt:sourcePhotogra
 const washer=(n:number):PhotoExample=>({src:washingMachineSamples[n].image,alt:washingMachineSamples[n].alt,title:washingMachineSamples[n].label,text:n===0?'The sample label shows two capacitance sections. Follow its connection marking and the equipment diagram.':'The sample label and sleeved leads identify this photographed configuration.',original:true});
 export const defaultMarkdownGuidePhotography:Record<string,Placement[]>={CBB60:[photo(cbb60,1),photo(testing,3)],CBB61:[photo(cbb61,1),photo(leads,3)],CBB65:[photo(single,1),photo(dual,3)],CD60:[photo(cd60,1),photo(testing,3)],unknown:[photo(cbb60,1),photo(single,3)]};
 export const markdownGuidePhotography:Record<string,Placement[]>={
+  'iec-60252-1-capacitor-safety-classes':[photo(single,2),photo(testing,5)],
+  'motor-capacitor-tolerance-test-results':[photo({...sourcePhotography['24-test-display'],original:true,title:'Capacitance meter',text:'The inspection report ties each reading to a sample, a test method and an acceptance limit.'},2),photo(dual,6)],
+  'capacitance-voltage-guide':[photo(cd60,2),photo(dual,6)],
+  'wholesale-motor-capacitors-china':[photo(cbb61,2),photo(packing,5)],
+  'cbb61-capacitor-ratings-replacement':[photo(cbb61,1),photo(leads,6)],
+  'cbb60-capacitor-selection':[photo(cbb60,2),photo(testing,7)],
+  'motor-capacitor-manufacturers-china':[photo(film,2),photo(cbb60,3)],
+  'washing-machine-motor-capacitor-selection':[photo(washer(0),2),photo(washer(1),4)],
+  'fan-blower-motor-capacitor-selection':[photo(cbb61,1),photo(leads,4)],
+  'well-irrigation-pump-capacitor-control-box':[photo(cd60,2),photo(cbb60,3)],
+  'cbb60-water-pump-capacitor-selection':[photo(cbb60,1),photo(cd60,3)],
   'cbb65-capacitor-specifications-bulk-order':[photo(single,1),photo(dual,2)],
   'motor-capacitor-engineering-change-approval':[photo(leads,2),photo(testing,3)],
   'single-vs-dual-run-capacitors':[photo(dual,2),photo(single,5)],

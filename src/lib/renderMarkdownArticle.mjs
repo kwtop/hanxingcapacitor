@@ -1,13 +1,13 @@
 import {marked} from 'marked';
 import {load} from 'cheerio';
 
-export function renderMarkdownArticle(raw,legacySections=[]){
+export function renderMarkdownArticle(raw,legacySections=[],linkTarget=(href,_label)=>href){
   const body=raw.replace(/^\uFEFF?---\r?\n[\s\S]*?\r?\n---\r?\n/,'');
   const $=load(marked.parse(body),null,false);
   // Authored local Markdown is the source. No raw executable HTML is needed.
   $('script,style,iframe,object,embed,form').remove();
   $('*').each((_,node)=>{for(const key of Object.keys(node.attribs||{}))if(/^on/i.test(key))$(node).removeAttr(key);});
-  $('a[href]').each((_,node)=>{const a=$(node);const href=a.attr('href');if(/^javascript:/i.test(href))a.removeAttr('href');});
+  $('a[href]').each((_,node)=>{const a=$(node);const href=a.attr('href');if(/^javascript:/i.test(href))a.removeAttr('href');else a.attr('href',linkTarget(href,a.text()));});
   $('h1').first().remove();
   const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   const used=new Set();

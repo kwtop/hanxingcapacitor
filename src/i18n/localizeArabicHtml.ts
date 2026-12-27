@@ -33,11 +33,25 @@ export function localizeArabicHtml(html:string,sourcePath:string){
     if('name'in node&&['script','style'].includes(node.name))return;
     if('name'in node&&/^(?:p|h[1-6]|li|dt|dd|th|td|figcaption|summary)$/.test(node.name)){
       const el=$(node),key=normalize(el.html()||'');if(blocks[key]&&!el.closest('astro-island').length){el.html(blocks[key]);return;}
+      // An in-page product target does not change the translated sentence.
+      const original = key.replace(/(href="(?:https:\/\/www\.hanxingcapacitor\.com)?\/products\/[\w-]+\/)#[\w-]+"/g, '$1"');
+      if(original!==key && blocks[original] && !el.closest('astro-island').length) {
+        const targets = el.find('a').map((_,link)=>$(link).attr('href')).get();
+        el.html(blocks[original]);
+        el.find('a').each((_,link)=>{
+          const url=$(link).attr('href');
+          const target=targets.find(href=>href.startsWith(url+'#'));
+          if(target)$(link).attr('href',target);
+        });
+        return;
+      }
     }
     if(node.type==='text')node.data=arabicText(node.data);
     for(const child of 'children'in node?node.children:[])walk(child);
   }
   walk($.root()[0]);
+  const revised = (metadata.pageModifiedAt as Record<string,string>)[sourcePath] || metadata.modifiedAt;
+  if (revised) $('.guide-editorial-meta time').attr('datetime',revised).text(revised.slice(0,10));
   // A translated rich block can intentionally retain a literal model marking;
   // still resolve any standalone UI labels left inside its inline elements.
   $('body').find('*').contents().each((_,node)=>{if(node.type==='text'&&!['script','style'].includes(node.parent&&'name'in node.parent?node.parent.name:''))node.data=arabicText(node.data);});
@@ -77,6 +91,9 @@ export function localizeArabicHtml(html:string,sourcePath:string){
     }
   });
   $('script[type="application/ld+json"]').each((_,node)=>{$(node).text(JSON.stringify(localizeSchema(JSON.parse($(node).text()),{
+    pageTitle: normalize($('head > title').text()),
+    pageDescription: $('meta[name="description"]').attr('content'),
+    articleAbstract: normalize($('.reader-answer p').first().text()),
     sourcePath,locale:'ar',publishedLanguages:locales,modifiedAt:(metadata.pageModifiedAt as Record<string,string>)[sourcePath]||metadata.modifiedAt,translatedPaths,
     translate:value=>page&&normalize(value)===normalize(sourceTitle)?page[0]:page&&sourcePath.startsWith('/resources/')&&normalize(value)===normalize(sourceHeadline)?heading!:arabicText(value),
   })).replace(/</g,'\\u003c'));});

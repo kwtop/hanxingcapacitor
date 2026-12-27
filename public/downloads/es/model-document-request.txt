@@ -6,7 +6,7 @@ del condensador o el plano existente.
 1. EQUIPO Y COMPONENTE NECESARIO
 Modelo del equipo o motor:
 Modelo del condensador existente y referencia de su etiqueta:
-Serie propuesta: CBB60 / CBB61 / CBB65 simple / CBB65 doble / CD60
+Serie propuesta: CBB60 / CBB61 / CBB65 simple / CBB65 doble / CD60 / CBB60A (lavadora, indique ambos valores si es de doble capacidad)
 Referencia completa del componente propuesto:
 Capacidad nominal (µF; ambos valores si es un condensador doble):
 Tensión nominal de CA (VAC), frecuencia (Hz) y tolerancia de capacidad:

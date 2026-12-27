@@ -8,7 +8,13 @@ export function getStaticPaths() { return products.map(product => ({ params: { s
 const { product } = Astro.props;
 const others = products.filter(p => p.code !== product.code).slice(0, 3);
 const galleryPhotos = getProductGallery(product.code);
-const pageTitle = product.code === 'CBB65' ? "CBB65 Air Conditioner Capacitors: Single & Dual Run" : product.title;
+const titles: Record<string, string> = {
+  "CBB60": "CBB60 Motor Run Capacitors for Water Pumps | HAN XING",
+  "CBB61": "CBB61 Fan Capacitors with Wire Leads or Blade Terminals | HAN XING",
+  "CBB65": "CBB65 Air Conditioner Capacitors: Single & Dual Run | HAN XING",
+  "CD60": "CD60 Motor Start Capacitors for Pumps & Compressors | HAN XING"
+};
+const pageTitle = titles[product.code] ?? product.title;
 ---
 <BaseLayout title={pageTitle} description={product.seoDescription}>
   <ProductReference product={product} photos={galleryPhotos} others={others} />

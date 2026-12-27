@@ -8,7 +8,7 @@ const {slug,class:className,eager=false,sizes}=Astro.props;
 const resourcePhoto=resourceGuidePhotography[slug];
 const visual=resourcePhoto ?? guideVisuals[slug];
 const isLabel=slug==='read-motor-capacitor-label';
-const isRatings=slug==='capacitance-voltage-guide';
+const isRatings=!resourcePhoto && slug==='capacitance-voltage-guide';
 const isSeries=slug==='cbb60-vs-cbb61-vs-cbb65';
 const isDual=slug==='single-vs-dual-run-capacitors';
 ---

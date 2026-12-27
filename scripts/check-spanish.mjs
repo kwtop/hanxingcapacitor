@@ -4,6 +4,7 @@ import {translatePhotoSelection} from '../src/i18n/translatePhotoSelection.mjs';
 const directory='.cloudflare-site';
 const paths=JSON.parse(await readFile('src/i18n/publicPaths.json','utf8'));
 const dictionary={...JSON.parse(await readFile('src/i18n/es.generated.json','utf8')),...JSON.parse(await readFile('src/i18n/es-ui.json','utf8')),...JSON.parse(await readFile('src/i18n/es-extra.json','utf8'))};
+const revisions=JSON.parse(await readFile('src/i18n/es-metadata.json','utf8'));
 const sourceEntries=JSON.parse(await readFile('docs/spanish-localization-20261106/source-inventory.json','utf8'));
 const articleContext=JSON.parse(await readFile('src/i18n/es-article-context.json','utf8'));
 const articleBlocks=JSON.parse(await readFile('src/i18n/es-article-blocks.json','utf8'));
@@ -40,6 +41,15 @@ for(const path of [...paths,'/thank-you/']){
    });
    reviewed.add(node);
    reviewed.add(target[0]);
+ });
+ // Translation dates are editorial records, independent of the original date.
+ const originalDates=en('.guide-editorial-meta time'),localizedDates=es('.guide-editorial-meta time');
+ if(originalDates.length!==localizedDates.length)errors.push(path+': translated update date missing');
+ originalDates.each((i,element)=>{
+   const target=localizedDates.eq(i),date=revisions.pageModifiedAt[path]||revisions.modifiedAt;
+   if(target.attr('datetime')!==date||target.text().trim()!==date.slice(0,10)) errors.push(path+': incorrect Spanish revision date');
+   reviewed.add(element);
+   if(target.length)reviewed.add(target[0]);
  });
  const enTexts=texts(en,reviewed),esTexts=texts(es,reviewed);
  if(enTexts.length!==esTexts.length)errors.push(path+': text nodes differ '+enTexts.length+'/'+esTexts.length);

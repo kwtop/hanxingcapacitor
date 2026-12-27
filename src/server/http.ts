@@ -1,4 +1,4 @@
-import type { BackendEnv, RecordData } from './types';
+import { products, type BackendEnv, type RecordData } from './types';
 
 export class HttpError extends Error {
   constructor(public status: number, public code: string, message: string, public retryAfter?: number) { super(message); }
@@ -23,7 +23,7 @@ export function language(value: unknown): string {
   return /^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$/.test(text) ? text : 'unknown';
 }
 export function productCode(value: unknown): string {
-  return ['CBB60', 'CBB61', 'CBB65', 'CD60'].includes(String(value)) ? String(value) : 'unknown';
+  return (products as readonly string[]).includes(String(value)) ? String(value) : 'unknown';
 }
 export function localMode(request: Request, env: BackendEnv): boolean {
   return env.APP_ENV === 'local' && ['127.0.0.1', 'localhost', '[::1]'].includes(new URL(request.url).hostname);

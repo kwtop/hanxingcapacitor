@@ -183,8 +183,11 @@ body.sunday-site.sunday-inner #main .resource-article.reader-guide {
   & .reader-figure .resource-photo-open { position: relative; border-radius: var(--su-radius) }
   & .reader-figure .photo-detail.shows-complete-photo { aspect-ratio: auto; max-height: none }
   & .reader-figure .photo-detail.shows-complete-photo img { height: auto; max-height: 390px }
-  & .reader-figure .resource-photo-open:has(.is-source-photo) { width: fit-content; max-width: 100%; margin-inline: auto }
-  & .reader-figure .photo-detail.is-source-photo img { width: auto; max-width: 100% }
+  /* Reserve the image box before lazy photos decode, including portrait labels. */
+  & .reader-figure .resource-photo-open:has(.is-source-photo) { width: 100% }
+  & .reader-figure .photo-detail.is-source-photo img {
+    width: 100%; max-width: 100%; object-fit: contain; transform: none;
+  }
   & .resource-photo-dialog { width: fit-content; border-radius: var(--su-radius) }
   & .resource-photo-dialog form { gap: 10px }
   & .reader-zoom {

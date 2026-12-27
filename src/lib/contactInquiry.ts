@@ -30,30 +30,31 @@ export function initContactInquiry(){
   const params=new URLSearchParams(location.search),requestedSeries=params.get('series')||'';
   const configurations:Record<string,Reference>=JSON.parse(form.dataset.configurations||'{}'),photos:Record<string,Reference>=JSON.parse(form.dataset.photoReferences||'{}'),guides:Record<string,string>=JSON.parse(form.dataset.guides||'{}');
   const configurationId=params.get('configuration')||'',photoId=params.get('photo')||'',guideId=params.get('guide')||'',applicationId=params.get('application')||'',requestId=params.get('request')||'';
-  const washerProduct = params.get('product') === washingMachineProduct.slug;
+  const washerProduct = requestedSeries === washingMachineSampleRatings.model || params.get('product') === washingMachineProduct.slug;
   const washerSample = washerProduct ? washingMachineSamples.find(sample => sample.id === configurationId) : undefined;
   const { model, voltage, tolerance, frequency } = washingMachineSampleRatings;
   const washerSampleReference = washerSample ? [model, washerSample.capacitance, voltage, tolerance, frequency].join(' · ') : '';
   const configuration=Object.hasOwn(configurations,configurationId)?configurations[configurationId]:null,photo=Object.hasOwn(photos,photoId)?photos[photoId]:null;
-  const series=Object.hasOwn(seriesPaths,requestedSeries)?requestedSeries:photo && Object.hasOwn(seriesPaths,photo.series)?photo.series:'unknown';
+  const series=washerProduct ? model : Object.hasOwn(seriesPaths,requestedSeries)?requestedSeries:photo && Object.hasOwn(seriesPaths,photo.series)?photo.series:'unknown';
   const guide=Object.hasOwn(guides,guideId)?guides[guideId]:'',application=Object.hasOwn(applications,applicationId)?applications[applicationId]:null,purpose=Object.hasOwn(purposes,requestId)?purposes[requestId]:'';
   let context:string[]=[],referenceIds:string[]=[];
   function syncReferences(){
     const selected=[...form!.querySelectorAll<HTMLInputElement>('[name=products]:checked')].map(input=>input.value);
+    const hasWasher = selected.includes(model);
     const hasConfiguration=!!configuration&&configuration.series===series&&selected.includes(series),hasPhoto=!!photo&&(photo.series===series&&selected.includes(series)||photo.series==='Additional samples'&&selected.includes('unknown'));
     context = [
-      washerProduct ? `Product: ${washingMachineProduct.title}` : '',
-      washerSampleReference ? `Sample reference: ${washerSampleReference}` : hasConfiguration ? `Sample reference: ${configuration!.text}` : '',
+      hasWasher ? `Product: ${washingMachineProduct.title}` : '',
+      hasWasher && washerSampleReference ? `Sample reference: ${washerSampleReference}` : hasConfiguration ? `Sample reference: ${configuration!.text}` : '',
       hasPhoto ? `Photograph: ${photo!.text}` : '',
       application ? `Application: ${application.name}` : '',
       guide ? `Guide: ${guide}` : '',
       purpose ? `Request: ${purpose}` : '',
     ].filter(Boolean);
-    referenceIds=[washerSample||hasConfiguration?`Configuration ID: ${configurationId}`:'',hasPhoto?`Photograph ID: ${photoId}`:''].filter(Boolean);
+    referenceIds=[(hasWasher && washerSample)||hasConfiguration?`Configuration ID: ${configurationId}`:'',hasPhoto?`Photograph ID: ${photoId}`:''].filter(Boolean);
     document.getElementById('contact-context')!.hidden=!context.length;
     document.getElementById('contact-context-value')!.replaceChildren(...context.map(text=>{const li=document.createElement('li');li.textContent=t(text);return li;}));
     const back=document.getElementById('contact-reference-link') as HTMLAnchorElement;
-    if (washerProduct) {
+    if (hasWasher) {
       back.href = localHref(washingMachineProduct.path) + (washerSample ? '#sample-ratings' : '');
       back.textContent = t('Return to product');
     }

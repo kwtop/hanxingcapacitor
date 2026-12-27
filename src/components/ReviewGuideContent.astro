@@ -1,5 +1,7 @@
 ---
+import GuideExample from './GuideExample.astro';
 import '../styles/compact-comparison.css';
+import {productSection} from '../lib/productSection.mjs';
 import { products, productHref } from '../data/site';
 import PhotoDetail from './PhotoDetail.astro';
 import { getFramedPhotography } from '../data/framedPhotography';
@@ -8,15 +10,15 @@ import { zoomImageUrl, displayImageUrl } from '../data/imageDelivery';
 import MeasurementGuide from './MeasurementGuide.astro';
 import StartingDutyDiagram from './StartingDutyDiagram.astro';
 import type { GuideSection } from '../data/guideLayouts';
-interface Props { sections: GuideSection[]; }
-const { sections } = Astro.props;
+interface Props { slug:string; sections: GuideSection[]; }
+const { slug, sections } = Astro.props;
 function productLink(value: string) {
   const match = products.find(product => product.code === value);
   return match && productHref(match);
 }
 ---
 <div class="review-guide-sections">
-  {sections.map(section => <section class:list={['review-guide-section', section.layout && `is-${section.layout}`, {'has-photos':!!section.photos,'is-text-section':!section.photos}]} id={section.id}>
+  {sections.map((section,index) => <section class:list={['review-guide-section', section.layout && `is-${section.layout}`, {'has-photos':!!section.photos,'is-text-section':!section.photos}]} id={section.id}>
     {section.aliases?.map(alias => <span id={alias} class="review-guide-anchor" aria-hidden="true"></span>)}
     <h2>{section.heading}</h2>
     <div class="review-guide-section-body">
@@ -38,7 +40,8 @@ function productLink(value: string) {
           </table></div>)}
         </div>}
         {section.note && <p class="review-guide-note">{section.note}</p>}
-        {section.links && <nav class="review-guide-section-links" aria-label={`Further reading for ${section.heading}`}>{section.links.map(link => <a class="context-link" href={link.href}>{link.label}</a>)}</nav>}
+        <GuideExample slug={slug} chapter={index} />
+        {section.links && <nav class="review-guide-section-links" aria-label={`Further reading for ${section.heading}`}>{section.links.map(link => <a class="context-link" href={productSection(link.href,link.label)}>{link.label}</a>)}</nav>}
         {section.copyText && <div class="review-order-copy" data-copy-block>
           <pre class="review-order-notes" id="order-notes-text" tabindex="0" aria-label="Order confirmation notes to copy"><code>{section.copyText}</code></pre>
           <button class="button secondary" type="button" data-copy-order>Copy order notes</button>

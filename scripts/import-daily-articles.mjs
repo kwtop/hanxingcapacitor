@@ -19,7 +19,7 @@ inventory.capturedAt = new Date().toISOString();
 
 const batchPath = join(directory, 'batches', date);
 const files = (await readdir(batchPath)).filter(file => file.endsWith('.mjs')).sort();
-assert.equal(files.length, 4, 'A daily batch requires four reviewed article files.');
+assert.ok(files.length > 0 && files.length <= state.selectionLimit, 'Batch outside the daily publication limit.');
 const batch = await Promise.all(files.map(async file => (await import(pathToFileURL(join(process.cwd(), batchPath, file)).href)).default));
 const sources = batch.map(article => {
   const source = inventory.sources.find(item => item.id === article.sourceId);
@@ -28,8 +28,8 @@ const sources = batch.map(article => {
   assert.ok(!state.sourceRevisions.some(published => published.sourcePath === source.sourcePath && published.sourceSha256 === source.sha256 && published.status === 'published'), 'This source revision is already published: ' + source.id);
   return source;
 });
-assert.equal(new Set(sources.map(source => source.theme)).size, 4);
-assert.equal(new Set(batch.map(article => article.guide.slug)).size, 4);
+assert.equal(new Set(sources.map(source => source.theme)).size, files.length);
+assert.equal(new Set(batch.map(article => article.guide.slug)).size, files.length);
 if (existingRun) {
   assert.deepEqual(existingRun.articles.map(article => article.slug).sort(), batch.map(article => article.guide.slug).sort());
 }
@@ -68,7 +68,11 @@ for (const [index, entry] of batch.entries()) {
   if (entry.action === 'update') assert.ok(previous !== -1, 'An update must retain an existing article URL.');
   const original = previous === -1 ? undefined : articles[previous];
   const originalPublishedAt = existingRun?.articles.find(item => item.slug === article.guide.slug)?.expectedPublishedAt ?? original?.guide.publishedAt ?? null;
-  if (entry.action === 'update' && originalPublishedAt) article.guide.publishedAt = originalPublishedAt;
+  // Updating a legacy guide cannot establish its original publication day.
+  if (entry.action === 'update') {
+    if (originalPublishedAt) article.guide.publishedAt = originalPublishedAt;
+    else delete article.guide.publishedAt;
+  }
   if (previous === -1) articles.push(article);
   else articles[previous] = article;
   const path = `/resources/${article.guide.slug}/`;
@@ -88,6 +92,7 @@ for (const [index, entry] of batch.entries()) {
     ...(original && !existingRun ? { previousContentSha256: createHash('sha256').update(JSON.stringify(original)).digest('hex') } : {}),
     englishUrl: state.site + path,
     spanishUrl: state.site + '/es' + path,
+    arabicUrl: state.site + '/ar' + path,
     status: 'prepared',
   });
 }

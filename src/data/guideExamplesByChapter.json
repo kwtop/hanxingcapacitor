@@ -1,0 +1,173 @@
+{
+  "washing-machine-motor-capacitor-selection": {
+    "chapter": 1,
+    "title": "A twin-tub washer with two motors",
+    "body": "A CBB60A marked 28 + 14 µF has two sections. The 28 µF version has one. Both samples say 250 VAC. Use the washer diagram to identify the wash and spin circuits before ordering either part.",
+    "links": [
+      {
+        "href": "/products/washing-machine-capacitors/#washer-cbb60a-28-14",
+        "label": "CBB60A · 28 + 14 µF"
+      },
+      {
+        "href": "/products/washing-machine-capacitors/#washer-cbb60a-28",
+        "label": "CBB60A · 28 µF"
+      }
+    ]
+  },
+  "china-motor-capacitor-suppliers-pumps-fans-hvac": {
+    "chapter": 4,
+    "title": "Two sample lines for a request for quotation",
+    "body": "Use only the line that matches the motor specification. The examples refer to separate circuits. Replace the brackets with your order details.",
+    "links": [
+      {
+        "href": "/products/cbb60-motor-run-capacitor/#label-cbb60-35",
+        "label": "CBB60 wire leads"
+      },
+      {
+        "href": "/products/cd60-start-capacitor/#model-documents",
+        "label": "CD60 drawings and duty limits"
+      }
+    ],
+    "lines": [
+      "Run — CBB60, 35 µF, 450 VAC, wire leads. Drawing [ref.], quantity [units].",
+      "Start — CD60, 500 µF, 300 VAC, blade terminals. Drawing [ref.], maximum on-time [s], minimum rest [s], starts per hour [limit], quantity [units]."
+    ]
+  },
+  "read-motor-capacitor-label": {
+    "chapter": 0,
+    "title": "Reading the P029 label",
+    "body": "On this CBB65, 20 µF is the capacitance. An older label might say 20 MFD for the same value. The ±5% beside it gives a range of 19 to 21 µF. The marking 450 VAC gives the AC voltage rating and 50/60 Hz the frequency.",
+    "links": []
+  },
+  "cd60-capacitor-replacement-specifications": {
+    "chapter": 0,
+    "title": "When the old CD60 shows a range",
+    "body": "Keep both endpoints in the replacement request. A single nominal value inside that range leaves the tolerance unresolved. Send the case dimensions and terminal drawing with the motor’s cutoff time and shortest restart interval.",
+    "links": [
+      {
+        "href": "/products/cd60-start-capacitor/#model-documents",
+        "label": "CD60 replacement documents"
+      }
+    ]
+  },
+  "dimensions-terminals-mounting": {
+    "chapter": 1,
+    "title": "Clearance under the cover · worked example",
+    "body": "The connector and lead take up the space above the case. At the dimensional limits, only 1.1 mm remains under the rib. The drawing calls for 2.0 mm.",
+    "links": [
+      {
+        "href": "/products/cbb60-motor-run-capacitor/#model-documents",
+        "label": "CBB60 dimensional drawings"
+      }
+    ],
+    "bars": [
+      {
+        "label": "Case height",
+        "value": "64.7 mm",
+        "width": 64.7
+      },
+      {
+        "label": "With connector and lead",
+        "value": "72.9 mm",
+        "width": 72.9
+      },
+      {
+        "label": "Maximum allowed",
+        "value": "72.0 mm",
+        "width": 72
+      }
+    ]
+  },
+  "ceiling-fan-capacitor-sections-and-harnesses": {
+    "chapter": 2,
+    "title": "Three samples or three speeds?",
+    "body": "P018 shows three separate CBB61 capacitors, each with blade terminals. For a multi-speed ceiling fan, send the factory switch diagram with the connector pinout. That tells the supplier which sections the switch selects at each speed.",
+    "links": [
+      {
+        "href": "/products/cbb61-fan-capacitor/#label-p018-5",
+        "label": "P018 blade terminals"
+      }
+    ]
+  },
+  "cd60-start-capacitor-duty-cycle": {
+    "chapter": 1,
+    "title": "What a CD60 duty figure leaves out",
+    "body": "For the same duty percentage, the longer start sets the stricter on-time requirement. The shorter cycle produces more starts per hour. A cluster of restarts also needs a minimum rest time, which an hourly average cannot show.",
+    "links": [
+      {
+        "href": "/products/cd60-start-capacitor/#label-p038-500",
+        "label": "What the P038 label shows"
+      }
+    ]
+  },
+  "motor-capacitor-failure-diagnosis": {
+    "chapter": 0,
+    "title": "When the replacement fails again",
+    "body": "If a start capacitor fails repeatedly, the technician needs the relay or switch reference and the measured time to disconnection. For a run capacitor, include the motor nameplate and the original µF and VAC markings. A motor that hums can have either problem.",
+    "links": [
+      {
+        "href": "/products/cd60-start-capacitor/#model-documents",
+        "label": "CD60 start circuit"
+      },
+      {
+        "href": "/products/cbb60-motor-run-capacitor/#specifications",
+        "label": "CBB60 run ratings"
+      }
+    ]
+  },
+  "motor-capacitor-manufacturers-china": {
+    "chapter": -1,
+    "title": "How we chose the manufacturers",
+    "body": "HAN XING is our own brand. We compared published series listings for CBB60, CBB61, CBB65 and CD60 on 2026-12-01. A catalog entry establishes which families a company lists. It gives no ranking of suppliers or proof of current stock.",
+    "links": [
+      {
+        "href": "/about/#supplier-records",
+        "label": "Our company details"
+      }
+    ]
+  },
+  "cbb65-capacitor-temperature-ratings": {
+    "chapter": 0,
+    "title": "Does CBB65B carry the same temperature rating?",
+    "body": "Keep the B suffix in the inquiry. The 40/85/21 marking on one CBB65 can tells you nothing about the climatic category of a different model. Match the complete part number to its datasheet and mounting drawing.",
+    "links": [
+      {
+        "href": "/products/cbb65-air-conditioner-capacitor/#model-documents",
+        "label": "CBB65 model records"
+      }
+    ]
+  },
+  "single-vs-dual-run-capacitors": {
+    "chapter": 1,
+    "title": "Reading a 45/5 µF, 440 VAC request",
+    "body": "The two sections are 45 µF and 5 µF. Compare that with P034, marked 50+5 µF, 450 VAC. Only the 5 µF section matches. Keep both values and the required voltage on the order line.",
+    "links": [
+      {
+        "href": "/products/cbb65-air-conditioner-capacitor/#dual-run-specifications",
+        "label": "CBB65 dual-run ratings"
+      }
+    ]
+  },
+  "cbb60-water-pump-capacitor-selection": {
+    "chapter": 0,
+    "title": "Two 1 hp water pumps, two different requests",
+    "body": "Suppose one 1 hp pump motor specifies a 35 µF run capacitor and another 1 hp pump uses a control box with a separate start capacitor. A size chart sorted by horsepower alone would put both on one line. For the second pump, the control box parts list identifies the start component.",
+    "links": [
+      {
+        "href": "/products/cbb60-motor-run-capacitor/#specifications",
+        "label": "CBB60 pump motor ratings"
+      }
+    ]
+  },
+  "refrigeration-compressor-capacitor-selection": {
+    "chapter": 0,
+    "title": "A refrigerator or freezer compressor kit",
+    "body": "Two compressors in the same refrigerator model can have different electrical kits. Quote the full compressor code and the relay or starter part number. If the parts list specifies a complete kit, request that kit before pricing a loose capacitor.",
+    "links": [
+      {
+        "href": "/products/cbb65-air-conditioner-capacitor/#label-p029-20",
+        "label": "Single-run CBB65 example"
+      }
+    ]
+  }
+}

@@ -25,6 +25,7 @@ await run([join(root,'scripts','check-audit-content.mjs')]);
 await run([join(root,'scripts','check-spanish.mjs')]);
 await run([join(root,'scripts','check-arabic.mjs')]);
 await run([npm,'run','test:markdown']);
+await run(['--test','tests/product-discovery.test.mjs']);
 if(args.includes('--deploy')){
   await run([npm,'run','test:access']);
   // Exercise protected admin and inquiry routes against isolated LOCAL D1.

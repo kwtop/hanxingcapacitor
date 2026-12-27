@@ -16,6 +16,8 @@ const pages = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1
 for(const route of pages.filter(route=>route.startsWith('/es/')))revisions[route]=esMetadata.pageModifiedAt?.[route.slice(3)] || esMetadata.modifiedAt;
 for(const route of pages.filter(route=>route.startsWith('/ar/')))revisions[route]=arMetadata.pageModifiedAt?.[route.slice(3)] || arMetadata.modifiedAt;
 const errors = [], missingHistory = [], imageUrls = new Set();
+const articleAnswers = new Map();
+const normalizedText = value => (value || '').normalize('NFKC').replace(/\s+/g, ' ').trim();
 let imageCount = 0, sourceNotes = 0, articleCount = 0;
 const attr = (tag, name) => tag.match(new RegExp('(?:^|\\s)' + name + '="([^"]*)"'))?.[1];
 for (const route of pages) {
@@ -37,10 +39,19 @@ for (const route of pages) {
     articleCount++;
     const sourcePath = route.replace(/^\/(?:es|ar)(?=\/)/,'');
     const record = guideRecords.find(({guide}) => sourcePath === `/resources/${guide.slug}/`)?.guide;
+    const $ = load(html);
+    const answer = normalizedText($('.reader-answer p').first().text() || $('.article-overview').first().text());
+    if (!answer || normalizedText(article.abstract) !== answer) errors.push(route + ': abstract differs from the visible answer');
+    articleAnswers.set(route, answer);
+    const articleUrl = new URL($('link[rel="canonical"]').attr('href'));
+    const visibleLinks = new Set($('main a[href]').toArray().map(a => new URL($(a).attr('href'), articleUrl).href));
+    for (const href of article.citation || []) {
+      if (new URL(href).origin !== articleUrl.origin && !visibleLinks.has(new URL(href).href)) errors.push(route + ': missing visible citation ' + href);
+    }
     if (!record?.author && article.author) errors.push(route + ': unconfirmed author inferred from other metadata');
     if (record?.author && article.author?.name !== record.author.name) errors.push(route + ': author differs from confirmed credit');
     if (!record?.author) {
-      const publisher = load(html)('.guide-editorial-meta a[href$="/about/#supplier-records"]');
+      const publisher = $('.guide-editorial-meta a[href$="/about/#supplier-records"]');
       if (record?.hidePublisherByline && publisher.length) errors.push(route + ': unexpected visible publisher');
       if (!record?.hidePublisherByline && publisher.text().trim() !== 'Hangzhou Zebang Refrigeration Equipment Co., Ltd.') errors.push(route + ': missing visible publisher');
     }
@@ -75,6 +86,10 @@ assert.match(cd60, /Sample P038/);
 const sources = JSON.parse(await fs.readFile(path.join(docs, 'image-sources.json'), 'utf8'));
 const digest = data => crypto.createHash('sha256').update(data).digest('hex');
 for (const record of sources.records) assert.equal(digest(await fs.readFile(path.join('public', record.originalSrc))), record.sourceSha256, 'Source photograph changed: ' + record.originalSrc);
+for (const [route, answer] of articleAnswers) {
+  const englishPath = route.replace(/^\/(?:es|ar)(?=\/)/, '');
+  if (route !== englishPath && answer === articleAnswers.get(englishPath)) errors.push(route + ': untranslated article answer');
+}
 const red = sources.records.find(r => r.lossless);
 assert.ok(red);
 assert.equal(digest(await sharp(path.join('public', red.originalSrc)).rotate().raw().toBuffer()), digest(await sharp(path.join('public', red.zoomSrc)).raw().toBuffer()), 'Red CBB61 pixels changed');

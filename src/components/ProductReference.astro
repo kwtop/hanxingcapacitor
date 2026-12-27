@@ -1,5 +1,6 @@
 ---
 import ProductReferenceGallery from './ProductReferenceGallery';
+import ContextualLinks from './ContextualLinks.astro';
 import InquiryCallout from './InquiryCallout.astro';
 import { usesEditorialPresentation } from '../lib/visualPreview';
 const useEditorial = usesEditorialPresentation(Astro.url.pathname);
@@ -57,14 +58,15 @@ const documents = [
         <dl class="pdr-key-facts">
           <div class="pdr-duty-fact"><dt>Duty</dt><dd>{product.function}<small>{content.dutyContext}</small></dd></div>
           {code === 'CBB65' ? <>
-            <div><dt>Single run</dt><dd>2–100 µF<small>110–450 VAC</small></dd></div>
-            <div><dt>Dual run</dt><dd>1+15 to 15+80 µF<small>370–450 VAC</small></dd></div>
+            <div><dt><a class="context-link" href="#single-run-specifications">Single run</a></dt><dd>2–100 µF<small>110–450 VAC</small></dd></div>
+            <div><dt><a class="context-link" href="#dual-run-specifications">Dual run</a></dt><dd>1+15 to 15+80 µF<small>370–450 VAC</small></dd></div>
           </> : <><div><dt>Capacitance range</dt><dd>{product.capacitance}</dd></div><div><dt>Rated voltage</dt><dd>{product.voltage}</dd></div></>}
         </dl>
         {code === 'CD60' && <p class="pdr-hero-scope">The circuit must disconnect CD60 after startup. Follow the rated starting time and interval between starts.</p>}
         <div class="pdr-hero-actions">
           <a class="pdr-button" href={rfq}>Request a {code} quote</a>
           <a class="spec-jump" href="#specifications">Technical specifications</a>
+          <a class="spec-jump" href="#sample-configurations">Compare sample ratings</a>
         </div>
       </div>
       <ProductReferenceGallery client:load photos={photos} code={code} display={useEditorial ? {src:comparisonProduct(code)?.src ?? siteVisual('product-' + code.toLowerCase()),alt:comparisonProduct(code)?.alt ?? polishedProducts[code].alt} : undefined} />
@@ -111,7 +113,8 @@ const documents = [
       {useEditorial && code === 'CBB65' ? <div class="zi-purchase-layout"><BrochurePhoto name="cbb65-packaging" zoom label="CBB65 product and packaging" sizes="(max-width: 800px) calc(100vw - 32px), 46vw" /><div><ProductOrderDetails /></div></div> : <ProductOrderDetails />}
     </section>
 
-    <InquiryCallout id="prepare-rfq" contained href={rfq} defaultSeries={code} heading={`Request a ${code} quote`} description="Send the capacitor label or model number, quantity and delivery destination." buttonLabel={`Ask about ${code}`}><ul><li>Motor model and capacitor label or specification</li><li>Drawing or measurements for the case, mounting and connections</li>{code === 'CD60' && <li>Starting circuit, switching arrangement and duty limits</li>}<li>Quantity by rating and destination</li></ul><a class="card-link" href="/buying-guide/#rfq-template">Quotation checklist</a></InquiryCallout>
+    <ContextualLinks />
+    <InquiryCallout id="prepare-rfq" contained href={rfq} defaultSeries={code} heading={`Request a ${code} quote`} description={content.quoteBrief} buttonLabel={`Ask about ${code}`}><ul><li>Motor model and capacitor label or specification</li><li>Drawing or measurements for the case, mounting and connections</li>{code === 'CD60' && <li>Starting circuit, switching arrangement and duty limits</li>}<li>Quantity by rating and destination</li></ul><a class="card-link" href="/buying-guide/#rfq-template">Quotation checklist</a></InquiryCallout>
 
     <RelatedCapacitorSeries products={others} {useEditorial} />
   </div>

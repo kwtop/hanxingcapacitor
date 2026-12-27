@@ -28,7 +28,6 @@ export function t(value:string):string {
   for(const [regex,prefix]of patterns)if((match=text.match(regex)))return prefix+t(match[1]);
   const selection=translatePhotoSelection(text,t);
   if(selection)return selection;
-  if((match=text.match(/^View photograph (P\d+): (.+)$/)))return `Ver fotografía ${match[1]}: ${t(match[2])}`;
   if((match=text.match(/^(CBB6[015]|CD60) product view$/)))return `Vista del producto ${match[1]}`;
   if((match=text.match(/^(CBB6[015]|CD60) sample photographs$/)))return `Fotografías de muestras ${match[1]}`;
   if((match=text.match(/^View (CBB6[015]|CD60) details$/)))return `Ver detalles del ${match[1]}`;

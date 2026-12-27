@@ -3,6 +3,7 @@ import { companyProfile } from '../data/company';
 import { displayImageUrl } from '../data/imageDelivery';
 import { aboutHeroFilm } from '../data/aboutHeroFilm';
 import { contentModifiedAt } from '../data/contentRevisions';
+import markdownArticles from '../data/markdownArticles.generated.json';
 import { buyerGuides, guides, guideHref } from '../data/guides';
 import { buyerQuestions } from '../data/buyerQuestions';
 import oemPhotography from '../data/oemPhotography.generated.json';
@@ -85,7 +86,7 @@ export function pageSeo(path: string, title: string, description: string, canoni
         ...(guide.author.jobTitle ? { jobTitle: guide.author.jobTitle } : {}),
         ...(guide.author.url ? { url: absolute(guide.author.url) } : {}) } } : {}),
       ...(contentModifiedAt[path] ? { dateModified: contentModifiedAt[path] } : {}),
-      citation: guide.sources.map(source => absolute(source.href)), image: absolute(image) });
+      citation: ((markdownArticles as Record<string,{citations:string[]}>)[guide.slug]?.citations ?? guide.sources.map(source => source.href)).map(absolute), image: absolute(image) });
     graph[2].mainEntity = { '@id': canonical + '#article' };
   }
   if (path === '/faq/') {

@@ -56,6 +56,8 @@ export function localizeHtml(html:string,sourcePath:string) {
     for(const child of 'children' in node?node.children:[])walk(child);
   }
   walk($.root()[0]);
+  const revised = (esMetadata.pageModifiedAt as Record<string,string>)[sourcePath] || esMetadata.modifiedAt;
+  if (revised) $('.guide-editorial-meta time').attr('datetime',revised).text(revised.slice(0,10));
   $('html').attr('lang','es');
   $('*').each((_,node)=>{
     const element=$(node);
@@ -97,6 +99,9 @@ export function localizeHtml(html:string,sourcePath:string) {
     const island=$(node);island.find('*').addBack().contents().each((_,el)=>{if(el.type==='text'){const text=normalize(el.data);if(messages[text])runtime[text]=messages[text];}});
   });
   $('script[type="application/ld+json"]').each((_,node)=>{$(node).text(JSON.stringify(localizeSchema(JSON.parse($(node).text()),{
+    pageTitle: normalize($('head > title').text()),
+    pageDescription: $('meta[name="description"]').attr('content'),
+    articleAbstract: normalize($('.reader-answer p').first().text()),
     sourcePath, modifiedAt:(esMetadata.pageModifiedAt as Record<string,string>)[sourcePath]||esMetadata.modifiedAt,
     translatedPaths, translate:spanishText,publishedLanguages:locales,
   })).replace(/</g,'\\u003c'));});

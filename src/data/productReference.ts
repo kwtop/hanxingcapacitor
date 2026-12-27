@@ -41,6 +41,10 @@ export const publicSampleLibrary = sampleLibrary.filter(photo => uniqueSampleIds
   return { ...photo, ...(delivery ?? {}), alt, originalSrc, zoomSrc: zoomImageUrl(originalSrc) };
 });
 
+// Keep the sample library and its image sitemap aligned. Product galleries retain their own order.
+export const featuredSampleIds = new Set(["P003", "P018", "P023", "P029", "P034", "P038"]);
+export const featuredSamples = publicSampleLibrary.filter(photo => featuredSampleIds.has(photo.id));
+
 export function getProductGallery(code: string): ReferenceGalleryPhoto[] {
   const used = new Set<string>();
   const featured = (productPhotos[code] || []).map(photo => {
@@ -69,6 +73,7 @@ export const seriesFormats: Record<string, { case: string; connections: string }
 };
 
 type ProductReferenceContent = {
+  quoteBrief: string;
   intro: string;
   dutyContext: string;
   detailId: string;
@@ -82,6 +87,7 @@ type ProductReferenceContent = {
 };
 export const productReference: Record<string, ProductReferenceContent> = {
   CBB60: {
+    quoteBrief: "For a water pump motor run capacitor, send the motor model, µF and VAC ratings, case dimensions and fixing details.",
     technicalGuide: { label: 'Water pump capacitor selection', href: '/resources/cbb60-water-pump-capacitor-selection/' },
     intro: 'Cylindrical run capacitors for water pumps and single-phase motors.',
     dutyContext: 'Single-phase motors', detailId: 'cbb60-stud',
@@ -92,8 +98,8 @@ export const productReference: Record<string, ProductReferenceContent> = {
     ],
     applicationIntro: 'CBB60 applications include the equipment below. The motor specification must call for a run capacitor.',
     applications: [
-      { title: 'Water pumps', examples: 'Water pumps with capacitor-run motors.', href: '/applications/pumps-and-water-systems/' },
-      { title: 'Washing machines', examples: 'Run-capacitor circuits in washing-machine motors.', href: '/applications/appliances-and-small-motors/' },
+      { title: 'Water pumps', examples: 'For a water pump capacitor, use the run rating on the motor specification. Two pumps with the same horsepower can require different capacitances, such as 25 µF and 35 µF.', href: '/applications/pumps-and-water-systems/' },
+      { title: 'Washing machines', examples: 'For separate wash and spin motors, compare the value specified for each motor with the sections on the original capacitor label.', href: '/applications/appliances-and-small-motors/' },
       { title: 'Fans and blowers', examples: 'Smoke exhaust equipment requiring this run-capacitor format.', href: '/applications/fans-and-ventilation/' },
       { title: 'Other single-phase motors', examples: 'Single-phase motor circuits with the specified run-capacitor rating and connection.' },
     ],
@@ -102,6 +108,7 @@ export const productReference: Record<string, ProductReferenceContent> = {
     documentDuty: 'Model-specific life class and application requirements.',
   },
   CBB61: {
+    quoteBrief: "For a wholesale fan capacitor quote, list the quantity for each µF value. Include the harness drawing for wire leads or the blade dimensions for plug-in terminals.",
     technicalGuide: { label: 'CBB61 wire leads vs blade terminals', href: '/resources/cbb61-wire-leads-blade-terminals/' },
     intro: 'Compact rectangular run capacitors for fans, blowers and appliance motors.',
     dutyContext: 'Fan and appliance motors', detailId: 'cbb61-leads',
@@ -112,15 +119,16 @@ export const productReference: Record<string, ProductReferenceContent> = {
     ],
     applicationIntro: 'CBB61 is a run-capacitor format for fans and selected appliance motors.',
     applications: [
-      { title: 'Fans and blowers', examples: 'Fan and blower motor run circuits.', href: '/applications/fans-and-ventilation/' },
-      { title: 'Washing machines', examples: 'Washing-machine motors specified for a rectangular run capacitor.', href: '/applications/appliances-and-small-motors/' },
-      { title: 'Air-conditioner motors', examples: 'Air-conditioner motors specified for this rectangular run-capacitor format.', href: '/applications/hvac-and-refrigeration/#other-run-formats' },
+      { title: 'Fans and blowers', examples: 'For a ceiling fan capacitor replacement, match every µF value to the speed switch diagram. The three CBB61 samples in the table each have a single rating.', href: '/applications/fans-and-ventilation/' },
+      { title: 'Washing machines', examples: 'Use a rectangular CBB61 only if the washer motor specifies that format. A cylindrical CBB60A needs a different mount.', href: '/applications/appliances-and-small-motors/' },
+      { title: 'Air-conditioner motors', examples: 'If the blower motor uses a rectangular CBB61, allow room for the connector as well as the case. Blade terminals need clearance for the mating plug.', href: '/applications/hvac-and-refrigeration/#other-run-formats' },
     ],
     documentDimensions: 'Case length, width, height and mounting-tab dimensions.',
     documentConnections: 'Lead exit, length, connector and blade-terminal spacing.',
     documentDuty: 'Model-specific run duty and application requirements.',
   },
   CBB65: {
+    quoteBrief: "For a dual run capacitor quote, send both µF values, the VAC rating and a top view of the terminal groups. Include the can diameter and height.",
     technicalGuide: { label: 'CBB65 temperature rating', href: '/resources/cbb65-capacitor-temperature-ratings/' },
     intro: 'Single and dual-run metal-can capacitors for HVAC and refrigeration motors.',
     dutyContext: 'Single and dual-run configurations', detailId: 'cbb65-dual',
@@ -131,13 +139,14 @@ export const productReference: Record<string, ProductReferenceContent> = {
     ],
     applicationIntro: 'CBB65 is listed for HVAC and refrigeration motors that require run capacitors.',
     applications: [
-      { title: 'Air conditioners / HVAC', examples: 'Air conditioners, compressors and refrigerated air dryers with single-run or dual-run motor circuits.', href: '/applications/hvac-and-refrigeration/' },
+      { title: 'Air conditioners / HVAC', examples: 'An air conditioner run capacitor can serve the compressor alone or share a can with the fan section. For a dual run capacitor such as the 50+5 µF sample, match both values and the terminal groups to the unit diagram. For a refrigerated air dryer, use the compressor specification for that dryer model.', href: '/applications/hvac-and-refrigeration/' },
     ],
     documentDimensions: 'Can diameter, height, fixing and installed terminal clearance.',
     documentConnections: 'Single or dual-run configuration, with both dual-run values and terminal-group mapping.',
     documentDuty: 'Model-specific run duty and equipment requirements.',
   },
   CD60: {
+    quoteBrief: "For a CD60 motor starting capacitor, include the longest start and the shortest interval between attempts so we can quote for the actual duty.",
     technicalGuide: { label: 'CD60 start capacitor duty cycle', href: '/resources/cd60-start-capacitor-duty-cycle/' },
     intro: 'Electrolytic start capacitors for switched single-phase AC motor circuits.',
     dutyContext: 'For a switched motor-start circuit', detailId: 'cd60-start',
@@ -148,8 +157,8 @@ export const productReference: Record<string, ProductReferenceContent> = {
     ],
     applicationIntro: 'The applications below require a separately switched start-capacitor circuit. Check the required duty in the motor documentation.',
     applications: [
-      { title: 'Water pumps', examples: 'Pump motors with a separately switched start-capacitor circuit.', href: '/applications/pumps-and-water-systems/' },
-      { title: 'Air conditioners / HVAC', examples: 'Compressor motors with a separately switched start-capacitor circuit.', href: '/applications/hvac-and-refrigeration/' },
+      { title: 'Water pumps', examples: 'A well pump control box can contain both start and run capacitors. The CD60 belongs in the start circuit only when the control box specifies it and switches it out after startup.', href: '/applications/pumps-and-water-systems/' },
+      { title: 'Air conditioners / HVAC', examples: 'For a compressor start capacitor, send the compressor model and relay reference with the µF and VAC markings. The permitted starting time and rest interval depend on the selected part.', href: '/applications/hvac-and-refrigeration/' },
       { title: 'Other single-phase AC motor starting', examples: 'Switched start circuits with specified on-time and repeat-start limits.' },
     ],
     documentDimensions: 'Body dimensions, terminal configuration and installed clearance.',

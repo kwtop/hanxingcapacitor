@@ -1,6 +1,7 @@
 ---
 import SectionNav from './sunday/SectionNav.astro';
 import { products, type Application } from '../data/site';
+import ContextualLinks from './ContextualLinks.astro';
 import InquiryCallout from './InquiryCallout.astro';
 import { applicationReference } from '../data/applicationReference';
 import { usesEditorialPresentation } from '../lib/visualPreview';
@@ -73,7 +74,8 @@ const compareRows = [
       </div>
     </section>
 
-    <InquiryCallout id="quote-details" contained href={inquiry} defaultSeries={application.series[0]} heading={`Ask about capacitors for ${application.shortName.toLowerCase()}`} description="Send the motor details and the quantity you need." buttonLabel={content.inquiryLabel}>
+    <ContextualLinks />
+    <InquiryCallout id="quote-details" contained href={inquiry} defaultSeries={application.slug === washingMachineProduct.application ? 'CBB60A' : application.series[0]} heading={`Ask about capacitors for ${application.shortName.toLowerCase()}`} description="Send the motor details and the quantity you need." buttonLabel={content.inquiryLabel}>
       <ul>{content.inquiryFields.map(field => <li>{field}</li>)}</ul>
       <a class="card-link" href="/buying-guide/#rfq-template">Quotation checklist</a>
     </InquiryCallout>

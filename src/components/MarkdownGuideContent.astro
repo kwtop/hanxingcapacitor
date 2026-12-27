@@ -1,13 +1,14 @@
 ---
 import GuideChapters from './GuideChapters.astro';
 import {markdownGuidePhotography,defaultMarkdownGuidePhotography} from '../data/markdownGuidePhotography';
+import {productSection} from '../lib/productSection.mjs';
 import {renderMarkdownArticle} from '../lib/renderMarkdownArticle.mjs';
 import type {GuideSection} from '../data/guideLayouts';
 interface Props {slug:string;legacySections:GuideSection[];series?:string;inspectionGuide?:boolean;}
 const {slug,legacySections,series='unknown',inspectionGuide=false}=Astro.props;
 const sources=import.meta.glob('../content/resource-articles/*.md',{query:'?raw',import:'default',eager:true});
 const raw=sources[`../content/resource-articles/${slug}.md`] as string;
-const sections=renderMarkdownArticle(raw,legacySections);
+const sections=renderMarkdownArticle(raw,legacySections,productSection);
 const placements=markdownGuidePhotography[slug]??defaultMarkdownGuidePhotography[series]??defaultMarkdownGuidePhotography.unknown;
 ---
 <div class="markdown-guide-content" data-source-markdown={slug}>

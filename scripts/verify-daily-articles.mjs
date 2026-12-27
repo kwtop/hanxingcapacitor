@@ -21,8 +21,10 @@ const get = async path => {
 };
 const sitemap = await get('/sitemap.xml');
 const pages = [], images = new Set(), articleUrls = [];
-for (const article of run.articles) for (const language of ['en', 'es']) {
-  const url = language === 'en' ? article.englishUrl : article.spanishUrl;
+const languages = run.articles.every(article => article.arabicUrl) ? ['en','es','ar'] : ['en','es'];
+for (const article of run.articles) for (const language of languages) {
+  const urls = { en: article.englishUrl, es: article.spanishUrl, ar: article.arabicUrl, 'x-default': article.englishUrl };
+  const url = urls[language];
   const path = new URL(url).pathname;
   const $ = load(await get(path));
   const local = load(await readFile('.cloudflare-site' + path + 'index.html', 'utf8'));
@@ -31,8 +33,8 @@ for (const article of run.articles) for (const language of ['en', 'es']) {
   assert.equal($('h1').length, 1, path + ' H1');
   assert.match($('meta[name=robots]').attr('content') ?? '', /^index,follow/, path + ' indexing');
   assert.equal(normalize($('main').text()), normalize(local('main').text()), path + ' current content');
-  for (const [lang, href] of [['en', article.englishUrl], ['es', article.spanishUrl], ['x-default', article.englishUrl]]) {
-    assert.equal($(`link[hreflang="${lang}"]`).attr('href'), href, path + ' alternate ' + lang);
+  for (const lang of [...languages, 'x-default']) {
+    assert.equal($(`link[hreflang="${lang}"]`).attr('href'), urls[lang], path + ' alternate ' + lang);
   }
   const schemas = $('script[type="application/ld+json"]').toArray().flatMap(el => {
     const json = JSON.parse($(el).text()); return json['@graph'] ?? [json];
@@ -64,9 +66,11 @@ for (const article of run.articles) for (const language of ['en', 'es']) {
   }
   pages.push({ url, title: $('h1').text(), language }); articleUrls.push(url);
 }
-for (const path of ['/buying-guide/', '/es/buying-guide/']) {
+for (const language of languages) {
+  const prefix = language === 'en' ? '' : '/' + language;
+  const path = prefix + '/buying-guide/';
   const $ = load(await get(path));
-  for (const article of run.articles) assert.ok($(`a[href="${path.startsWith('/es/') ? '/es' : ''}/resources/${article.slug}/"]`).length, path + ' listing ' + article.slug);
+  for (const article of run.articles) assert.ok($(`a[href="${prefix}/resources/${article.slug}/"]`).length, path + ' listing ' + article.slug);
 }
 for (const path of images) {
   if (live) {

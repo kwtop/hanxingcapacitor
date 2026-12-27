@@ -62,7 +62,7 @@ export function washingMachineInquiryHref({ configuration, request = 'quote' }: 
   const params = new URLSearchParams({
     product: washingMachineProduct.slug,
     application: washingMachineProduct.application,
-    series: 'unknown',
+    series: washingMachineSampleRatings.model,
     request,
   });
   if (configuration) params.set('configuration', configuration);

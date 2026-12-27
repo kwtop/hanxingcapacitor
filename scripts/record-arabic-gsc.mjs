@@ -1,5 +1,6 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {completesRequest} from './article-gsc-revisions.mjs';
 const date=process.argv[2];assert.match(date||'',/^\d{4}-\d{2}-\d{2}$/);
 const read=async path=>JSON.parse((await readFile(path,'utf8')).replace(/^\uFEFF/,''));
 const runPath=`docs/arabic-localization/gsc-runs/${date}.json`,queuePath='docs/arabic-localization/gsc-queue.json';
@@ -13,19 +14,23 @@ const results=new Map((shared.results||[]).map(result=>[result.url,result]));
 for(const result of run.results){
   assert.ok(result.url.startsWith('https://www.hanxingcapacitor.com/ar/'));
   if(result.status==='requested'){
-    assert.equal(result.liveTest,'网址可编入 Google 索引');assert.equal(result.confirmation,'已请求编入索引');assert.ok(result.confirmedAt);
+    assert.ok(['网址可编入 Google 索引','URL is available to Google'].includes(result.liveTest));assert.ok(['已请求编入索引','Indexing requested'].includes(result.confirmation));assert.ok(result.confirmedAt);
     result.requestAt ||= result.confirmedAt;
   }
-  results.set(result.url,{...(results.get(result.url)||{}),...result});
+  results.set(result.url,result);
 }
 shared.results=[...results.values()];shared.confirmed=shared.results.filter(x=>x.status==='requested').length;
 assert.ok(shared.confirmed<=10,'Shared site-wide daily successful request limit exceeded');
-const completed=new Set(shared.results.filter(x=>['requested','indexed','already_requested'].includes(x.status)).map(x=>x.url));
-state.pendingGsc=state.pendingGsc.filter(x=>!completed.has(x.url));
+state.pendingGsc=state.pendingGsc.filter(x=>!completesRequest(x,results.get(x.url)));
 const history=new Map((queue.results||[]).map(x=>[x.url,x]));
 for(const result of run.results)history.set(result.url,result);
 queue.results=[...history.values()];
-for(const row of queue.urls){const result=history.get(row.url);if(result)Object.assign(row,{status:result.status,lastObservedAt:result.confirmedAt||result.observedAt});}
+for(const row of queue.urls){
+  const pending=state.pendingGsc.find(x=>x.url===row.url && x.revision);
+  const result=history.get(row.url);
+  if(pending){row.status=pending.status||'ready';row.revision=pending.revision;continue;}
+  if(result)Object.assign(row,{status:result.status,lastObservedAt:result.confirmedAt||result.observedAt});
+}
 queue.nextUrl=queue.urls.find(x=>!['requested','indexed','already_requested'].includes(x.status))?.url||null;
 queue.updatedAt=new Date().toISOString();run.confirmed=run.results.filter(x=>x.status==='requested').length;run.nextUrl=queue.nextUrl;
 if(shared.stop&&run.accountVerifiedAt){
@@ -47,4 +52,4 @@ let oldLog='';try{oldLog=await readFile(logPath,'utf8');}catch{}
 oldLog=oldLog.replace(new RegExp(marker+'[\\s\\S]*?'+end,'g'),'').trimEnd();
 await writeFile(logPath,oldLog+'\n\n'+marker+'\n'+section+end+'\n');
 await writeFile(`docs/arabic-localization/gsc-runs/${date}.md`,section);
-console.log(JSON.stringify({arabicRequested:run.confirmed,siteDailyRequested:shared.confirmed,pendingArabic:queue.urls.filter(x=>!completed.has(x.url)).length,nextUrl:queue.nextUrl}));
+console.log(JSON.stringify({arabicRequested:run.confirmed,siteDailyRequested:shared.confirmed,pendingArabic:queue.urls.filter(x=>!['requested','indexed','already_requested'].includes(x.status)).length,nextUrl:queue.nextUrl}));

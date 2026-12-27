@@ -7,6 +7,24 @@ export function publicPageMarkdown(html,origin){
   const $=load(html),main=$('main').first(),canonical=$('link[rel="canonical"]').attr('href');
   if(!main.length||!canonical||new URL(canonical).origin!==origin)throw new Error('Public Markdown requires a main landmark and canonical URL');
   const language=$('html').attr('lang')||'en',title=$('title').text().trim(),description=$('meta[name="description"]').attr('content')||'';
+  // Use only the rendered article, including lazy gallery images; no generic OG fallbacks.
+  const pictures = new Set();
+  main.find('img[src],video[poster],video[data-original-poster]').each((_,node)=>{
+    const el=$(node),src=el.attr('poster')||el.attr('data-original-poster')||el.attr('src');
+    if(el.is('img') && (!el.attr('alt')?.trim() || el.closest('dialog,[aria-hidden=true],.ss-inquiry-visual').length))return;
+    if(!src || !/^\/images\/(?!.*(?:qr|icon|logo|avatar|wechat)).+\.webp$/i.test(src))return;
+    const url=new URL(src,origin);
+    if(url.origin===origin)pictures.add(url.href);
+  });
+  main.find('video').each((_,node)=>{
+    const video=$(node), label=video.attr('aria-label')?.trim(),src=video.attr('src')||video.find('source[src]').first().attr('src');
+    const poster=video.attr('poster')||video.attr('data-original-poster');
+    if(!label || !src?.startsWith('/videos/')){video.remove();return;}
+    const link=$('<a>').attr('href',src).text(label);
+    const block=$('<p>');
+    if(poster?.startsWith('/images/'))block.append($('<img>').attr('src',poster).attr('alt',label),' ');
+    video.replaceWith(block.append(link));
+  });
   const tables=main.find('table').length;
   main.find('script,style,template,noscript,dialog,iframe,[hidden],[aria-hidden="true"],[class*="breadcrumb"],.content-filter-controls,.catalog-empty,.sr-only,.visually-hidden,img[alt=""],.pg-caption > span').remove();
   main.find('form').each((_,node)=>{
@@ -14,6 +32,8 @@ export function publicPageMarkdown(html,origin){
     if(!action){form.remove();return;}
     const target=new URL(action,canonical);
     if(target.pathname.startsWith('/api/')){target.pathname=(language==='en'?'':'/'+language)+'/contact/';target.hash=form.attr('id')||'';target.search='';}
+    const policies=form.find('a[href]').filter((_,a)=>$(a).attr('href')?.includes('/privacy-policy/'));
+    if(policies.length)form.after($('<p>').append(policies));
     form.replaceWith($('<p>').append($('<a>').attr('href',target.href).text(label||(language==='ar'?'أرسل الطلب':language==='es'?'Enviar consulta':'Send inquiry'))));
   });
   main.find('svg').each((_,node)=>{
@@ -28,7 +48,10 @@ export function publicPageMarkdown(html,origin){
   main.find('dd > small').each((_,node)=>{const note=$(node);note.replaceWith($('<span>').text(' · '+note.text().trim()));});
   main.find('h1,h2,h3,h4,h5,h6').each((_,node)=>{
     const heading=$(node),text=heading.contents().map((__,part)=>part.type==='text'?part.data:$(part).text()).get().join(' ').replace(/\s+/g,' ').trim();
-    heading.text(text);
+    // Keep links inside headings when converting application and guide cards.
+    if(heading.find('a[href]').length) {
+      heading.find('br').replaceWith(' ');
+    } else heading.text(text);
   });
   // A whole card is clickable in HTML; a Markdown link cannot wrap headings
   // and multiple paragraphs. Put that same destination on the card heading.
@@ -65,5 +88,5 @@ export function publicPageMarkdown(html,origin){
   if(convertedTables!==tables||/<(?:script|style|table|form|astro-island)\b/i.test(content))throw new Error('Public Markdown lost a table or retained page markup: '+canonical);
   const metadata={title,description,url:canonical,language};
   const markdown='---\n'+Object.entries(metadata).map(([key,value])=>key+': '+JSON.stringify(value)).join('\n')+'\n---\n\n'+content+'\n';
-  return {markdown,canonical,language,tables};
+  return {markdown,canonical,language,tables,pictures:[...pictures]};
 }

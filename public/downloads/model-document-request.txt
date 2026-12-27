@@ -5,7 +5,7 @@ Send the completed request with the capacitor label photograph or existing drawi
 1. EQUIPMENT AND REQUIRED PART
 Equipment or motor model:
 Existing capacitor model and label reference:
-Proposed series: CBB60 / CBB61 / CBB65 single run / CBB65 dual run / CD60
+Proposed series: CBB60 / CBB61 / CBB65 single run / CBB65 dual run / CD60 / CBB60A (washing machine, specify both values for dual capacitance)
 Full proposed part number:
 Nominal capacitance (µF; both values for a dual-run part):
 Rated AC voltage (VAC), frequency (Hz) and capacitance tolerance:

@@ -2,6 +2,9 @@ type LocalizationOptions = {
   locale?: 'es' | 'ar';
   publishedLanguages?: readonly string[];
   sourcePath: string;
+  articleAbstract?: string;
+  pageTitle?: string;
+  pageDescription?: string;
   modifiedAt: string | undefined;
   translatedPaths: ReadonlySet<string>;
   translate: (value: string) => string;
@@ -15,6 +18,7 @@ const sharedIds = new Set(['#organization', '#brand', '#website', '#manufacturin
 /** Localize content nodes while retaining the identity of shared entities. */
 export function localizeSchema(value: unknown, options: LocalizationOptions): unknown {
   function visit(value: unknown, key = '', parentType = ''): unknown {
+    if (key === 'abstract' && parentType === 'TechArticle' && options.articleAbstract) return options.articleAbstract;
     if (key === 'inLanguage') return parentType === 'WebSite' ? (options.publishedLanguages || ['en', 'es']) : (options.locale || 'es');
     if (typeof value === 'string') {
       if (['@id', 'url', 'item', 'mainEntityOfPage', 'citation'].includes(key)) {
@@ -36,6 +40,15 @@ export function localizeSchema(value: unknown, options: LocalizationOptions): un
       const result = Object.fromEntries(Object.entries(object).map(([name, item]) => [name,
         sharedTypes.has(type) && name === 'url' ? item : visit(item, name, type),
       ]));
+      // Keep the page graph aligned with localized head overrides. Preserve
+      // separate article descriptions and intentionally short breadcrumb names.
+      if (options.pageDescription && contentTypes.has(type) && type !== 'TechArticle' && typeof object.description === 'string') {
+        result.description = options.pageDescription;
+      }
+      if (type === 'ListItem' && options.pageTitle && typeof object.item === 'string'
+          && result.name === object.name && new URL(object.item, 'https://www.hanxingcapacitor.com').pathname === options.sourcePath) {
+        result.name = options.pageTitle.split(' | ')[0];
+      }
       // An @id-only publisher/author reference is not an article. Inherited
       // context is used for translating text, never to assign editorial dates.
       if (types.some(type => typeof type === 'string' && contentTypes.has(type)) && options.modifiedAt) {

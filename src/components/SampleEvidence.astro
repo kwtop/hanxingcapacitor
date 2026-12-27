@@ -2,6 +2,7 @@
 import { sampleEvidence, sampleEvidenceNotes } from '../data/sampleEvidence';
 interface Props { series: string; }
 const { series } = Astro.props;
+const variantByPhoto: Record<string, string> = { P029: "#single-run-specifications", P034: "#dual-run-specifications" };
 const records = sampleEvidence.filter(sample => sample.series === series);
 ---
 <div class="sample-evidence" aria-label={`${series} photographed sample records`}>
@@ -9,8 +10,8 @@ const records = sampleEvidence.filter(sample => sample.series === series);
     <table>
       <caption>{series} · sample label ratings</caption>
       <thead><tr><th scope="col">Photo reference</th><th scope="col">Capacitance</th><th scope="col">Rated AC voltage</th><th scope="col">Tolerance / frequency</th><th scope="col">Visible connection</th><th scope="col">Inquiry</th></tr></thead>
-      <tbody>{records.map(sample => <tr>
-        <th scope="row">{sample.reference}<span>{sample.location}</span></th>
+      <tbody>{records.map(sample => <tr id={sample.id}>
+        <th scope="row">{sample.reference}<span>{variantByPhoto[sample.reference] ? <a href={variantByPhoto[sample.reference]}>{sample.location}</a> : sample.location}</span></th>
         <td data-label="Capacitance">{sample.capacitance}</td>
         <td data-label="Rated AC voltage">{sample.voltage}</td>
         <td data-label="Tolerance / frequency"><span>{sample.tolerance}<br />{sample.frequency}</span></td>

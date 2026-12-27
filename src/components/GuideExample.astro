@@ -1,0 +1,44 @@
+---
+import examples from '../data/guideExamplesByChapter.json';
+
+interface Props {slug:string; chapter:number}
+type Example = {
+  chapter:number;title:string;body:string;links:{href:string;label:string}[];
+  lines?:string[];bars?:{label:string;value:string;width:number}[];
+};
+const {slug,chapter}=Astro.props;
+const example=(examples as Record<string,Example>)[slug];
+---
+{example?.chapter===chapter && <aside class="guide-example" aria-labelledby="example-title">
+  <strong id="example-title">{example.title}</strong>
+  <p>{example.body}</p>
+  {example.bars && <dl class="fit-bars">
+    {example.bars.map(bar=><div>
+      <dt>{bar.label}</dt><dd><span dir="ltr">{bar.value}</span></dd>
+      <span aria-hidden="true"><i style={{width:bar.width/74*100+'%'}} /></span>
+    </div>)}
+  </dl>}
+  {example.lines && <div class="quote-lines" data-copy-block>
+    <pre tabindex="0"><code>{example.lines.map((line,i)=><>{i>0 && '\n'}<span>{line}</span></>)}</code></pre>
+    <button class="button secondary" type="button" data-copy-order>Copy order notes</button>
+    <span role="status" aria-live="polite"></span>
+  </div>}
+  {example.links.length>0 && <div class="example-links">{example.links.map(link=><a href={link.href} class="context-link"><span>{link.label}</span></a>)}</div>}
+</aside>}
+<style>
+  .guide-example {margin-block:1.5rem;padding:clamp(16px,2vw,24px);background:#eff4f8;border-inline-start:3px solid #326897;color:#172c40;overflow-wrap:anywhere}
+  .guide-example strong {font-size:1.08em;line-height:1.45}
+  .guide-example p {margin-block:.6rem 0;line-height:1.65}
+  .example-links {display:flex;flex-wrap:wrap;gap:8px 24px;margin-block-start:1rem}
+  .example-links a {font-size:1rem;white-space:normal;max-width:100%;line-height:1.5}
+  .quote-lines pre {padding:1rem;white-space:pre-wrap;overflow-wrap:anywhere;background:white;margin-block:1rem}
+  .guide-example .quote-lines pre, .guide-example .quote-lines pre code, .guide-example .quote-lines pre code span {font-family:inherit;letter-spacing:normal}
+  .quote-lines code {font:inherit;line-height:1.65}
+  .quote-lines [role=status] {margin-inline-start:.6rem}
+  .fit-bars {margin:1.25rem 0 0;font-size:.95rem}
+  .fit-bars div {display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin-block:.8rem}
+  .fit-bars dd {font-variant-numeric:tabular-nums;margin:0}
+  .fit-bars div>span {grid-column:1/-1;background:#d2dee7}
+  .fit-bars i {display:block;height:8px;background:#34648a}
+  .fit-bars div:nth-child(2) i {background:#b74b08}
+</style>

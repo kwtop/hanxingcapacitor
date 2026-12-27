@@ -35,7 +35,8 @@ const {
 } = Astro.props;
 const destination = new URL(href, Astro.url);
 const candidate = defaultSeries ?? destination.searchParams.get('series') ?? 'unknown';
-const selectedSeries = products.some(product => product.code === candidate) ? candidate : 'unknown';
+const washer = destination.searchParams.get('application') === 'appliances-and-small-motors';
+const selectedSeries = candidate === 'CBB60A' || products.some(product => product.code === candidate) ? candidate : 'unknown';
 const context = [...destination.searchParams].filter(([name]) => !chooseSeries || name !== 'series');
 if (!destination.searchParams.has('request')) context.push(['request', 'quote']);
 const hasDetails = showDetails ?? Astro.slots.has('default');
@@ -57,6 +58,7 @@ const inquiryVisual = visual ?? (requestKind === 'documents' ? sundayIndustrial.
           <label for={`${id}-series`}>Capacitor series (optional)</label>
           <select id={`${id}-series`} name="series">
             {products.map(product => <option value={product.code} selected={product.code === selectedSeries}>{product.code}</option>)}
+            {(washer || selectedSeries==='CBB60A' || selectedSeries==='unknown') && <option value="CBB60A" selected={selectedSeries==='CBB60A'}>CBB60A · Washing machines</option>}
             <option value="unknown" selected={selectedSeries === 'unknown'}>Not sure yet</option>
           </select>
         </>}

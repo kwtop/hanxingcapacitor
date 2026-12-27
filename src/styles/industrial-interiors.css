@@ -145,6 +145,13 @@ body.sunday-site.sunday-inner #main#main {
   & .guide-hero {
     background: linear-gradient(115deg,#102338 10%,#1c3853 100%) !important;
   }
+  & .resource-article .guide-hero .resource-article-heading h1 { color: #fff !important; }
+  & .resource-article .guide-hero .resource-article-heading > p { color: #d9e5ef !important; }
+  & .resource-article .guide-hero .breadcrumbs,
+  & .resource-article .guide-hero .breadcrumbs a { color: #c6d9ea !important; }
+  & .resource-article:not(.reader-guide) .review-guide-body {
+    padding-block-start: clamp(26px,3vw,44px) !important;
+  }
   & .resource-article-heading h1 {
     font-size: clamp(32px,3.35vw,51px) !important; line-height: 1.14 !important;
     text-wrap: pretty;

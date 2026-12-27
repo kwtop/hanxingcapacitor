@@ -6,4 +6,11 @@
 @import './site-upgrade.css';
 @import './finesse-redesign.css';
 @import './review-site.css';
-@import './product-gallery.css';
+
+
+/* In-page sample and document links stay clear of the sticky navigation. */
+.pdr-reference :is([id],tr[id]):target{scroll-margin-block-start:112px}
+.pdr-reference tr[id]:target,.washer-product .pdr-sample-configuration:target{background:#eff5fa;outline:2px solid #326897;outline-offset:-2px}
+.washer-compare{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.5rem;margin-block:1.5rem}
+.chapter-product-link{max-inline-size:100%;overflow-wrap:anywhere;white-space:normal}
+.reader-copy a.chapter-product-link{display:inline-flex;align-items:center;margin-block-start:.75rem;font-weight:600}

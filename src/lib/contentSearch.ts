@@ -14,7 +14,13 @@ export function initContentSearch() {
     const items=[...directory.querySelectorAll<HTMLElement>('[data-search-item]')];
     const groups=[...directory.querySelectorAll<HTMLElement>('[data-search-group]')];
     const normalize=(value:string)=>normalizeSearch(value,currentLocale());
-    const text=new Map(items.map(item=>[item,normalize(item.textContent || '')]));
+    const text=new Map(items.map(item=>{
+      const href=item.getAttribute('href')||item.querySelector('a')?.getAttribute('href')||'';
+      const aliases=href.includes('/motor-capacitor-tolerance-test-results/')
+        ? 'multimeter multímetro tester capacitance meter المتر المتعدد ملتيميتر جهاز قياس السعة'
+        : href.includes('/washing-machine-motor-capacitor-selection/') ? 'CBB60A washer doble tina غسالة حوضين' : '';
+      return [item,normalize((item.textContent || '')+' '+aliases)];
+    }));
     let searching=false;
     let opened=new Map<HTMLDetailsElement,boolean>();
     function render() {

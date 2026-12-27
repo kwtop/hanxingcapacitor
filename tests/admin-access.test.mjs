@@ -13,7 +13,7 @@ const temporary = join(root, '.qa', `access-auth-test-${randomUUID()}`);
 await mkdir(temporary, { recursive: true });
 // Execute the actual TypeScript authentication code, using only an ephemeral
 // local signing key. No Cloudflare identity, database or customer record is used.
-for (const name of ['auth', 'crypto', 'http', 'rate']) {
+for (const name of ['auth', 'crypto', 'http', 'rate', 'types']) {
   const source = await readFile(join(root, 'src', 'server', `${name}.ts`), 'utf8');
   const output = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText
     .replace(/from (['"])(\.\/[^'"]+)\1/g, (_, quote, path) => `from ${quote}${path}.mjs${quote}`);

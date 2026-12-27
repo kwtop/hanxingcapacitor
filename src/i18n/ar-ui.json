@@ -322,7 +322,7 @@
   "Blade-terminal case sizes": "أحجام الأغلفة ذات الأطراف المسطحة",
   "Terminal lineup, wider view": "منظر أوسع لمجموعة عينات بأطراف توصيل",
   "Case lineup, wider view": "منظر أوسع لمجموعة الأغلفة",
-  "Red wire-lead housings": "أغلفة حمراء بأسلاك توصيل",
+  "Red wire-lead housings": "أغلفة مكثفات بأسلاك توصيل حمراء",
   "Black wire-lead lineup": "مجموعة عينات سوداء بأسلاك توصيل",
   "Single wire-lead sample": "عينة واحدة بأسلاك توصيل",
   "Single sample, wider view": "منظر أوسع لعينة واحدة",
@@ -492,5 +492,10 @@
   "Interface": "واجهة التوصيل",
   "Which temperature belongs on an OEM capacitor drawing?": "ما درجة الحرارة التي تُحدد في رسم مكثف OEM؟",
   "Which approval starts the quoted OEM production period?": "أي اعتماد يبدأ منه احتساب مدة إنتاج OEM؟",
-  "View case and mounting photos": "عرض صور الغلاف وطريقة التثبيت"
+  "View case and mounting photos": "عرض صور الغلاف وطريقة التثبيت",
+  "CBB60A 28 + 14 µF label": "ملصق مكثف CBB60A بسعة 28 + 14 µF",
+  "CBB60A 28 µF label": "ملصق مكثف CBB60A بسعة 28 µF",
+  "CBB60A capacitor marked 28 + 14 µF, with four wire leads.": "مكثف CBB60A بأربعة أسلاك توصيل، مدوّن على غلافه 28 + 14 µF.",
+  "CBB60A capacitor marked 28 µF, with two sleeved leads.": "مكثف CBB60A بسلكين داخل غلاف واقٍ، مدوّن عليه 28 µF.",
+  "CBB61 capacitor sample: Red wire-lead housings": "عينة مكثف CBB61 بأسلاك توصيل حمراء"
 }

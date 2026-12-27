@@ -24,7 +24,7 @@ const familyNotes:Record<string,{duty:string;description:string}>={
 const steps=[
  {title:'Send the model and artwork',text:'Identify the existing part from its label or datasheet. Include your artwork, quantity and delivery destination.',href:'/buying-guide/#rfq-template',label:'Quotation checklist'},
  {title:'Review the proposal',text:'The proposal identifies the model, label and packing revisions, price and order terms.',href:'/factory/packing-and-dispatch/#packing-requirements',label:'Packing requirements'},
- {title:'Approve the sample',text:'Compare the sample with the agreed dimensions, connections, artwork and packing. List any changes against the affected drawing or artwork revision.',href:'/resources/oem-capacitor-sample-approval/',label:'Sample approval guide'},
+ {title:'Approve the sample',text:'Compare the sample with the agreed dimensions, connections, artwork and packing. List any changes against the affected drawing or artwork revision.',href:'/resources/motor-capacitor-engineering-change-approval/',label:'Engineering change approval'},
  {title:'Place the order',text:'Use the approved model and artwork references in the purchase order, along with the quantity, price and delivery terms.',href:'/resources/motor-capacitor-order-shipment-checklist/',label:'Order terms checklist'}
 ];
 ---
@@ -62,7 +62,8 @@ const steps=[
       <dl class="oe-records"><div><dt>Samples</dt><dd>{procurementPolicy.samples}</dd></div><div><dt>Standard MOQ</dt><dd>{STANDARD_MOQ_DESCRIPTION}</dd></div><div><dt>Production timing</dt><dd>{procurementPolicy.leadTime}</dd></div></dl>
       <a class="oe-link oe-terms-link" href="/contact/?request=samples#inquiry-form">Request sample terms</a>
     </div></section>
-    <OemReading links={[{title:'Approve an OEM sample',description:'Keep the sample, drawing and artwork under the same approval reference.',href:'/resources/oem-capacitor-sample-approval/'},{title:'Product documents',description:'Drawings, test conditions and inspection records for the selected model.',href:'/factory/#model-records'},{title:'Packing requirements',description:'Protection, carton quantities and shipping marks.',href:'/factory/packing-and-dispatch/#packing-requirements'}]} />
+    <div class="oe-shell"><a class="oe-link" href="/resources/private-label-capacitor-packaging-repeat-orders/">Private label packaging for repeat orders</a></div>
+    <OemReading links={[{title:'Approve an OEM sample',description:'Keep the sample, drawing and artwork under the same approval reference.',href:'/resources/motor-run-capacitor-sample-approval-and-ordering/'},{title:'Product documents',description:'Drawings, test conditions and inspection records for the selected model.',href:'/factory/#model-records'},{title:'Packing requirements',description:'Protection, carton quantities and shipping marks.',href:'/factory/packing-and-dispatch/#packing-requirements'}]} />
     <InquiryCallout showVisual={false} href="/contact/?request=oem#inquiry-form" defaultSeries="unknown" heading="Send your OEM requirements" description="Share the selected model, your artwork, quantity and destination." buttonLabel="Discuss your OEM order" />
   </article>
 </BaseLayout>

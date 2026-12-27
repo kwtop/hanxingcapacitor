@@ -78,7 +78,9 @@ body.sunday-site.sunday-inner #main .pdr-reference[data-series] {
   .pdr-duty-fact dd { font-size: 17px !important; }
   .pdr-duty-fact small { margin-top: 0; }
   .pdr-hero-scope { max-width: 56ch; margin: -8px 0 22px; color: var(--su-muted); }
-  .pdr-hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; }
+  .pdr-hero-actions { display:grid; grid-template-columns: fit-content(52%) minmax(0,1fr); align-items:center; column-gap:24px; }
+  .pdr-hero-actions .pdr-button { grid-row: 1 / span 2; justify-self:start; }
+  .pdr-hero-actions .spec-jump { min-height:36px; justify-self:start; }
   .pdr-hero-actions .pdr-button {
     background: var(--su-cta) !important;
     border-color: var(--su-cta) !important;
@@ -227,7 +229,9 @@ body.sunday-site.sunday-inner #main .pdr-hero :is(#pdr-title, #washer-title):has
     .pdr-hero { gap: 14px !important; }
     .pdr-hero-summary { font-size: 15px !important; }
     .pdr-hero-actions .pdr-button { width: 100%; }
-    .pdr-hero-actions .spec-jump { display: none; }
+    .pdr-hero-actions .spec-jump { display:inline-flex; min-width:0; justify-content:center; text-align:center; white-space:normal; }
+    .pdr-hero-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 14px; }
+    .pdr-hero-actions .pdr-button { grid-column:1/-1; grid-row:1; }
     .pdr-hero-actions { margin-top: 5px; }
     #specifications { padding: 24px 18px !important; }
     :is(.pdr-specifications, .pdr-variant-summary dl) > div { gap: 12px; padding-block: 12px !important; }

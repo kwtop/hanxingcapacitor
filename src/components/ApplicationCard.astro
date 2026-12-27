@@ -8,6 +8,24 @@ import { industrialApplications } from '../data/industrialApplications';
 import SiteImage from './satechi-preview/SiteImage.astro';
 interface Props { application: Application }
 const { application } = Astro.props;
+const product = ({
+  "pumps-and-water-systems": {
+    "href": "/products/cbb60-motor-run-capacitor/#specifications",
+    "label": "CBB60 pump ratings"
+  },
+  "fans-and-ventilation": {
+    "href": "/products/cbb61-fan-capacitor/#sample-configurations",
+    "label": "CBB61 connections"
+  },
+  "appliances-and-small-motors": {
+    "href": "/products/washing-machine-capacitors/#sample-ratings",
+    "label": "CBB60A washer samples"
+  },
+  "hvac-and-refrigeration": {
+    "href": "/products/cbb65-air-conditioner-capacitor/#dual-run-specifications",
+    "label": "CBB65 dual-run ratings"
+  }
+} as Record<string,{href:string; label:string}>)[application.slug];
 ---
 <article class="card app-card">
   <a href={applicationHref(application)} aria-labelledby={application.slug}>
@@ -19,4 +37,9 @@ const { application } = Astro.props;
     </figure>
     <div class="card-body"><h2 id={application.slug} class="card-title">{application.shortName}</h2><p class="application-series">{application.listing}</p></div>
   </a>
+  {product && <div class="app-product"><a class="context-link" href={product.href}><span>{product.label}</span></a></div>}
 </article>
+<style>
+  .app-product {margin-block-start:auto;padding-block:12px 4px}
+  .app-product a {font-size:1rem;line-height:1.5;white-space:normal}
+</style>

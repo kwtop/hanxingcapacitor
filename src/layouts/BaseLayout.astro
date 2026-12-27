@@ -1,7 +1,7 @@
 ---
-import selectedLayoutCss from '../styles/layout-selected.css?inline';
-import languageSwitchCss from '../styles/language-switch.css?inline';
-import legacyLayoutCss from '../styles/layout-legacy.css?inline';
+import selectedLayoutCss from '../styles/layout-selected.css?url';
+import languageSwitchCss from '../styles/language-switch.css?url';
+import legacyLayoutCss from '../styles/layout-legacy.css?url';
 import { indexablePaths as indexedStylePaths } from '../lib/seoRoutes';
 import interCss from '@fontsource-variable/inter/index.css?url';
 import Header from '../components/Header.astro';
@@ -18,22 +18,20 @@ import oemImageryCss from '../styles/satechi-oem-imagery.css?url';
 import rhythmPreviewCss from '../styles/satechi-rhythm.css?url';
 import brochurePreviewCss from '../styles/satechi-brochure.css?url';
 import interactionCss from '../styles/interaction-states.css?url';
-import interactionInlineCss from '../styles/interaction-states.css?inline';
 import { isSatechiPreview, isSundayRoute } from '../lib/visualPreview';
 import Footer from '../components/Footer.astro';
 import SundayHeader from '../components/sunday/SundayHeader.astro';
-import navigationCss from '../styles/site-navigation.css?inline';
-import homeCss from '../styles/home-industrial-banner.css?inline';
-import interiorCss from '../styles/industrial-interiors.css?inline';
+import navigationCss from '../styles/site-navigation.css?url';
+import homeCss from '../styles/home-industrial-banner.css?url';
+import interiorCss from '../styles/industrial-interiors.css?url';
 import SundayFooter from '../components/sunday/SundayFooter.astro';
 import sundayCss from '../styles/sunday-home.css?url';
+import productGalleryCss from '../styles/product-gallery.css?url';
+import productDetailCss from '../styles/sunday-product-detail.css?url';
 import sundayInnerCss from '../styles/sunday-inner.css?url';
-import sundayInlineCss from '../styles/sunday-home.css?inline';
-import sundayInnerInlineCss from '../styles/sunday-inner.css?inline';
 import sundayRefinementCss from '../styles/sunday-refinement.css?url';
-import sundayRefinementInlineCss from '../styles/sunday-refinement.css?inline';
 import { PUBLIC_BRAND_NAME, SITE_NAME, primaryNav } from '../data/site';
-import sectionCss from '../styles/section-layouts.css?inline';
+import sectionCss from '../styles/section-layouts.css?url';
 import { publicSiteReady } from '../lib/publicSite';
 import { pageBreadcrumbs } from '../lib/pageBreadcrumbs';
 import { pageSeo } from '../lib/pageSeo';
@@ -43,6 +41,8 @@ const { title, description, noindex = false, homeDesign = false } = Astro.props;
 const sundayTheme = isSundayRoute(Astro.url.pathname);
 const useSelectedLayout = sundayTheme && indexedStylePaths.has(Astro.url.pathname);
 const styleInterior = useSelectedLayout && !homeDesign && Astro.url.pathname !== '/' && !Astro.url.pathname.startsWith('/products/');
+const productDetail = /^\/products\/(?:cbb|cd60-|washing-machine-)/.test(Astro.url.pathname);
+const productGallery = productDetail || ['/products/photographs/','/applications/hvac-and-refrigeration/','/factory/process-gallery/'].includes(Astro.url.pathname);
 const sectionLayout = ['/products/photographs/', '/contact/'].includes(Astro.url.pathname)
   || primaryNav.some(item => item.href !== '/' && item.href !== '/products/' &&
     (item.href === Astro.url.pathname || item.children.some(child => child.href === Astro.url.pathname)));
@@ -51,6 +51,21 @@ const previewOnly = !publicSiteReady(Astro.site);
 // Keep the full search phrase. Use the shorter brand when the site name exceeds the title budget.
 const titleBrand = `${title} | ${SITE_NAME}`.length > 75 ? PUBLIC_BRAND_NAME : SITE_NAME;
 const fullTitle = /\b(?:hanxing capacitor|han xing)\b/i.test(title) ? title : `${title} | ${titleBrand}`;
+// Start the selected responsive hero while the browser parses the layout CSS.
+import {comparisonPhotography} from '../data/comparisonPhotography';
+import factoryExterior from '../data/factoryExterior.generated.json';
+import {interiorPhotography} from '../data/interiorPhotography';
+const heroes:Record<string,{src:string;srcset:string}>={
+  '/products/cbb61-fan-capacitor/':comparisonPhotography.CBB61,
+  '/factory/':factoryExterior,
+  '/buying-guide/':interiorPhotography.packing,
+};
+const hero=heroes[Astro.url.pathname];
+const heroSizes:Record<string,string>={
+  '/products/cbb61-fan-capacitor/':'(max-width: 800px) calc(100vw - 48px), (max-width: 1199px) 54vw, (max-width: 1420px) 58vw, 800px',
+  '/factory/':'(max-width: 800px) calc(100vw - 48px), (min-width: 1360px) 700px, 54vw',
+  '/buying-guide/':'(max-width: 600px) calc(100vw - 32px), (max-width: 1020px) 48vw, 46vw',
+};
 const seo = pageSeo(Astro.url.pathname, fullTitle, description, canonical);
 // Pages with a visible, page-specific trail already include it in their graph.
 const breadcrumbs = noindex || seo.schema['@graph'].some(node => node['@type'] === 'BreadcrumbList')
@@ -63,6 +78,7 @@ const breadcrumbs = noindex || seo.schema['@graph'].some(node => node['@type'] =
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#ffffff" />
     <title>{fullTitle}</title>
+    {hero && <link rel="preload" as="image" href={hero.src} imagesrcset={hero.srcset} imagesizes={heroSizes[Astro.url.pathname]} fetchpriority="high" />}
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {!noindex && alternates(Astro.url.pathname,Astro.site?.origin ?? Astro.url.origin).map(link=><link rel="alternate" hreflang={link.lang} href={link.href} />)}
@@ -86,15 +102,16 @@ const breadcrumbs = noindex || seo.schema['@graph'].some(node => node['@type'] =
     <link rel="icon" href="/favicon.svg?v=hanxing" type="image/svg+xml" />
     <slot name="head" />
     {isSatechiPreview && !sundayTheme && <><link rel="stylesheet" href={fidelityCss} /><link rel="stylesheet" href={sitePreviewCss} /><link rel="stylesheet" href={innerPreviewCss} /><link rel="stylesheet" href={mediaPreviewCss} /><link rel="stylesheet" href={linkNavigationCss} /><link rel="stylesheet" href={footerPreviewCss} /><link rel="stylesheet" href={typographyPreviewCss} /><link rel="stylesheet" href={coherencePreviewCss} /><link rel="stylesheet" href={oemImageryCss} /><link rel="stylesheet" href={rhythmPreviewCss} /><link rel="stylesheet" href={brochurePreviewCss} /></>}
-    {useSelectedLayout ? <style is:inline set:html={interactionInlineCss}></style> : <link rel="stylesheet" href={interactionCss} />}
+    <link rel="stylesheet" href={interactionCss} />
     {!useSelectedLayout && <link rel="stylesheet" href={interCss} />}
-    {sundayTheme && <><link rel="preload" href="/fonts/sunday/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/fonts/sunday/geist-latin.woff2" as="font" type="font/woff2" crossorigin />{useSelectedLayout ? <style is:inline set:html={sundayInlineCss}></style> : <link rel="stylesheet" href={sundayCss} />}{!homeDesign && (useSelectedLayout ? <style is:inline set:html={sundayInnerInlineCss}></style> : <link rel="stylesheet" href={sundayInnerCss} />)}{useSelectedLayout ? <style is:inline set:html={sundayRefinementInlineCss}></style> : <link rel="stylesheet" href={sundayRefinementCss} />}</>}
-    {sundayTheme && <style is:inline set:html={languageSwitchCss}></style>}
-    {sundayTheme && <style is:inline set:html={navigationCss}></style>}
-    {sundayTheme && sectionLayout && <style is:inline set:html={sectionCss}></style>}
-    <style is:inline data-layout-styles={useSelectedLayout ? 'selected' : 'legacy'} set:html={useSelectedLayout ? selectedLayoutCss : legacyLayoutCss}></style>
-    {homeDesign && <style is:inline set:html={homeCss}></style>}
-    {styleInterior && <style is:inline set:html={interiorCss}></style>}
+    {sundayTheme && <><link rel="preload" href="/fonts/sunday/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/fonts/sunday/geist-latin.woff2" as="font" type="font/woff2" crossorigin /><link rel="stylesheet" href={sundayCss} />{!homeDesign && <link rel="stylesheet" href={sundayInnerCss} />}{productDetail && <link rel="stylesheet" href={productDetailCss} />}<link rel="stylesheet" href={sundayRefinementCss} /></>}
+    {sundayTheme && <link rel="stylesheet" href={languageSwitchCss} />}
+    {sundayTheme && <link rel="stylesheet" href={navigationCss} />}
+    {sundayTheme && sectionLayout && <link rel="stylesheet" href={sectionCss} />}
+    <link rel="stylesheet" data-layout-styles={useSelectedLayout ? 'selected' : 'legacy'} href={useSelectedLayout ? selectedLayoutCss : legacyLayoutCss} />
+    {useSelectedLayout && productGallery && <link rel="stylesheet" href={productGalleryCss} />}
+    {homeDesign && <link rel="stylesheet" href={homeCss} />}
+    {styleInterior && <link rel="stylesheet" href={interiorCss} />}
   </head>
   <body class:list={[homeDesign ? 'sunday-home sunday-site' : sundayTheme ? 'sunday-site sunday-inner' : isSatechiPreview ? 'satechi-preview satechi-site' : 'porcelain-site reference-site', {'is-home': isSatechiPreview && Astro.url.pathname === '/', 'has-collection-cover':!homeDesign && ['/products/','/applications/'].includes(Astro.url.pathname)}]}>
     <a class="visually-hidden" href="#main">Skip to content</a>

@@ -23,7 +23,7 @@ export interface Visit {
   language: string; is_internal: number; is_bot: number;
 }
 export type RecordData = Record<string, unknown>;
-export const products = ['CBB60', 'CBB61', 'CBB65', 'CD60'] as const;
+export const products = ['CBB60', 'CBB61', 'CBB65', 'CD60', 'CBB60A'] as const;
 export const inquiryProducts = [...products, 'unknown'] as const;
 export const statuses = ['pending', 'following', 'completed', 'spam'] as const;
 export const publicEvents = new Set(['page_view', 'product_view', 'spec_expand', 'image_view', 'download_click', 'inquiry_click', 'whatsapp_click', 'email_click', 'wechat_click', 'form_start', 'form_failure']);

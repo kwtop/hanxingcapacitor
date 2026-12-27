@@ -1,0 +1,11 @@
+---
+import topics from '../data/contextualLinks.json';
+const links = (topics as Record<string, {label:string;href:string}[]>)[Astro.url.pathname];
+---
+{links?.length && <nav class="topic-paths" aria-label="Related resources">
+  {links.map(link => <a class="context-link" href={link.href}>{link.label}</a>)}
+</nav>}
+<style>
+  .topic-paths{display:flex;flex-wrap:wrap;column-gap:clamp(24px,4vw,60px);row-gap:10px;align-items:center;padding-block:clamp(20px,3vw,40px);border-block-start:1px solid #cbd5df}
+  .topic-paths a{font-size:1rem;line-height:1.55;min-inline-size:0;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere}
+</style>

@@ -8,6 +8,7 @@ const { id, showLabel = true, initial } = Astro.props;
   <div class="su-inquiry-field">
     <select id={`${id}-series`} name="series" aria-label={showLabel ? undefined : 'Capacitor series'}>
       {products.map(p=><option value={p.code} selected={initial===p.code}>{p.code} · {p.shortName}</option>)}
+      <option value="CBB60A">CBB60A · Washing machines</option>
       <option value="unknown">Not sure yet</option>
     </select>
     <input type="hidden" name="request" value="quote" />

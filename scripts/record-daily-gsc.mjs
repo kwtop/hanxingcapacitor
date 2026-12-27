@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import { load } from 'cheerio';
+import { completesRequest, revisionOf } from './article-gsc-revisions.mjs';
 
 const [date, receiptPath] = process.argv.slice(2);
 assert.match(date ?? '', /^\d{4}-\d{2}-\d{2}$/);
@@ -17,8 +18,8 @@ const byUrl = new Map((shared.results ?? []).map(result => [result.url, result])
 for (const result of receipt.results) {
   assert.ok(new URL(result.url).origin === state.site);
   if (result.status === 'requested') {
-    assert.equal(result.confirmation, '已请求编入索引');
-    assert.equal(result.liveTest, '网址可编入 Google 索引');
+    assert.ok(['已请求编入索引', 'Indexing requested'].includes(result.confirmation));
+    assert.ok(['网址可编入 Google 索引', 'URL is available to Google'].includes(result.liveTest));
     assert.ok(result.confirmedAt && result.requestAt);
   }
   byUrl.set(result.url, result);
@@ -42,9 +43,9 @@ shared.complete = false;
 shared.activeRun = receipt.finished ? null : '4-gsc';
 shared.remainingToDailyTarget = 10 - shared.confirmed;
 shared.historicalSuccessfulUrls = [...new Set([...shared.historicalSuccessfulUrls, ...shared.results.filter(r => r.status === 'requested').map(r => r.url)])];
-const completed = new Set(shared.results.filter(result => ['requested', 'indexed', 'already_requested'].includes(result.status)).map(result => result.url));
-state.pendingGsc = state.pendingGsc.filter(entry => !completed.has(entry.url)).map(entry => {
+state.pendingGsc = state.pendingGsc.filter(entry => !completesRequest(entry, byUrl.get(entry.url))).map(entry => {
   const result = byUrl.get(entry.url);
+  if (entry.revision && result?.revision !== entry.revision) return entry;
   return { ...entry, ...(result ? { lastAttemptStatus: result.status } : {}), ...(receipt.stop ? { notBefore: receipt.notBefore, holdReason: receipt.stop } : {}) };
 });
 shared.articlePublicationQueue = state.pendingGsc;
@@ -54,17 +55,23 @@ if (receipt.stop) shared.notBefore = receipt.notBefore;
 const $ = load(await readFile('.cloudflare-site/sitemap.xml', 'utf8'), { xmlMode: true });
 shared.entries = $('url').map((index, node) => ({ position: index + 1, url: $(node).find('loc').text(), lastmod: $(node).find('lastmod').text() })).get();
 for (const run of state.runs) {
-  const urls = new Set(run.articles.flatMap(article => [article.englishUrl, article.spanishUrl]));
+  const versions = new Map(run.articles.flatMap(article =>
+    [article.englishUrl, article.spanishUrl, article.arabicUrl].filter(Boolean).map(url => [url, revisionOf(article)])));
+  const urls = new Set(versions.keys());
+  const matches = item => urls.has(item.url) && (run.date >= '2026-12-21'
+    ? Boolean(item.revision) && versions.get(item.url) === item.revision : !item.revision);
+  if (!shared.results.some(matches)) continue;
   const old = new Map((run.gsc?.results ?? []).map(result => [result.url, result]));
-  for (const result of shared.results) if (urls.has(result.url)) old.set(result.url, result);
+  for (const result of shared.results) if (matches(result)) old.set(result.url, result);
   const results = [...old.values()];
-  const remaining = state.pendingGsc.filter(entry => urls.has(entry.url)).length;
+  const remaining = state.pendingGsc.filter(matches).length;
   run.gsc = {
+    ...run.gsc,
     status: remaining ? (receipt.stop ? 'partial_' + receipt.stop : 'in_progress') : 'complete',
     total: urls.size, requested: results.filter(r => r.status === 'requested').length,
     alreadyIndexed: results.filter(r => r.status === 'indexed').length,
     remaining, results, checkedAt: shared.updatedAtUtc,
-    ...(remaining && receipt.stop ? { stop: receipt.stop, nextUrl: state.pendingGsc.find(e => urls.has(e.url))?.url } : {}),
+    ...(remaining && receipt.stop ? { stop: receipt.stop, nextUrl: state.pendingGsc.find(matches)?.url } : {}),
   };
   if (run.date === date) run.sitemapSubmission = receipt.sitemap;
 }

@@ -4,12 +4,13 @@ import {load} from 'cheerio';
 const base=process.argv.find(arg=>arg.startsWith('--base='))?.slice(7);
 const root=process.argv.find(arg=>arg.startsWith('--directory='))?.slice(12)||'.cloudflare-site';
 const paths=JSON.parse(await readFile('src/i18n/publicPaths.json','utf8'));
+const revisions=JSON.parse(await readFile('src/i18n/ar-metadata.json','utf8'));
 const dictionary={...JSON.parse(await readFile('src/i18n/ar.generated.json','utf8')),...JSON.parse(await readFile('src/i18n/ar-ui.json','utf8'))};
 const origin='https://www.hanxingcapacitor.com',errors=[],rows=[],leaks=[];
 async function get(path){if(base){const response=await fetch(new URL(path,base),{signal:AbortSignal.timeout(30000)});if(response.status!==200)throw new Error(path+' HTTP '+response.status);return response.text();}return readFile(join(root,path.replace(/^\//,''),path.endsWith('/')?'index.html':''),'utf8');}
 // The localized H1 is an editorial SEO headline; numeric parity applies to the
 // source article and specifications, not to added terms in that headline.
-const text=($)=>{const main=$('main').clone();main.find('script,style,h1,.catalog-query-count,.sample-library-footer').remove();const parts=[];function walk(node){if(node.type==='text')parts.push(node.data);for(const child of node.children||[])walk(child);}walk(main[0]);return parts.join(' ');};
+const text=($)=>{const main=$('main').clone();main.find('script,style,h1,.guide-editorial-meta time,.catalog-query-count,.sample-library-footer').remove();const parts=[];function walk(node){if(node.type==='text')parts.push(node.data);for(const child of node.children||[])walk(child);}walk(main[0]);return parts.join(' ');};
 const numbers=value=>{const counts={};for(const match of value.matchAll(/\d+(?:[.,]\d+)*/g)){const key=match[0].replace(/,(?=\d{3}(?:\D|$))/g,'');counts[key]=(counts[key]||0)+1;}return counts;};
 for(const path of paths){
   const [en,ar]=await Promise.all([get(path),get('/ar'+path)]),$=load(ar,{scriptingEnabled:false}),source=load(en,{scriptingEnabled:false});
@@ -25,6 +26,13 @@ for(const path of paths){
   for(const selector of ['head>title','h1'])if($(selector).length!==1||!/[\u0600-\u06ff]/.test($(selector).text()))fail('Arabic '+selector);
   const description=$('meta[name="description"]').attr('content')||'';if(!/[\u0600-\u06ff]/.test(description))fail('Arabic description');
   for(const selector of ['main h2','main h3','main h4','main table','main figure'])if($(selector).length!==source(selector).length)fail('Structure '+selector);
+  // Translation revisions can postdate the source. Check the localized date
+  // against its own record and keep every technical numeral in the parity test.
+  const dates=$('.guide-editorial-meta time'),revision=revisions.pageModifiedAt[path]||revisions.modifiedAt;
+  if(dates.length!==source('.guide-editorial-meta time').length)fail('Missing translated update date');
+  dates.each((_,el)=>{
+    if($(el).attr('datetime')!==revision||$(el).text().trim()!==revision.slice(0,10))fail('Incorrect Arabic revision date');
+  });
   const expected=numbers(text(source)),actual=numbers(text($));
   for(const number of new Set([...Object.keys(expected),...Object.keys(actual)]))if(expected[number]!==actual[number])fail(`Numeric parity ${number}: ${expected[number]||0} / ${actual[number]||0}`);
   $('body').find('*').contents().each((_,node)=>{
@@ -36,7 +44,7 @@ for(const path of paths){
     try{JSON.parse($(script).text());}catch{fail('Invalid JSON-LD');}
   }
   if(/HXPH\d|HXSEG\d|فائق التوهج|الشفاء الذاتي/.test(ar))fail('Unresolved placeholder or terminology');
-  const literalErrors=/معجبيك|المعجبين|المعجب الموجود|الإفراج عن الكثير|صندوق الأمتعة|توجيه العميل المتوقع|تصنيفات التصنيف|فئة الحياة|فئة حياة|ضبط النفس|مسند الطول|الملعب|اتصالًا صوتيًا|اتصال صوتي|يقلل من النبات|مخرج رصاص|عينة البدلاء|اختيار القضية|حماية القضية|مدة المقعد|ياقتران|سلك سلك التوصيل/;
+  const literalErrors=/يمكن الجثث|العينة الصحيحة|الأشياء بأسمائها الحقيقية|تحديد العميل المحتمل|رسم الخرائط يتطلب الرسم|سينظف الجسم|أربع محطات|إصدار العرض|رمز سهم|معجبيك|المعجبين|المعجب الموجود|الإفراج عن الكثير|صندوق الأمتعة|توجيه العميل المتوقع|تصنيفات التصنيف|فئة الحياة|فئة حياة|ضبط النفس|مسند الطول|الملعب|اتصالًا صوتيًا|اتصال صوتي|يقلل من النبات|مخرج رصاص|عينة البدلاء|اختيار القضية|حماية القضية|مدة المقعد|ياقتران|سلك سلك التوصيل/;
   if(literalErrors.test(text($)))fail('Literal translation needs editorial review: '+text($).match(literalErrors)?.[0]);
   $('main a[href]').each((_,node)=>{
     const link=$(node);

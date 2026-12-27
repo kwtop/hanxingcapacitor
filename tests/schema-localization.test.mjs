@@ -11,6 +11,14 @@ const options = {
   translate: value => ({'Test guide': 'Guía de prueba', 'Technical team': 'Equipo técnico'}[value] || value),
 };
 
+test('uses the translated opening answer for TechArticle abstracts even when the source has inline links', () => {
+  const article = {'@type': 'TechArticle', abstract: 'English answer with link text'};
+  for (const articleAbstract of ['Respuesta para compradores', 'إجابة للمشترين']) {
+    assert.equal(localizeSchema(article, {...options, articleAbstract}).abstract, articleAbstract);
+  }
+  assert.equal(localizeSchema({...article, '@type': 'Book'}, {...options, articleAbstract: 'Other'}).abstract, article.abstract);
+});
+
 test('localizes article content and URLs without turning entity references into dated articles', () => {
   const input = {'@type': 'TechArticle', headline: 'Test guide', inLanguage: 'en', datePublished: '2026-11-01',
     dateModified: '2026-11-12', url: origin + route,

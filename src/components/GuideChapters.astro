@@ -1,4 +1,6 @@
 ---
+import GuideExample from './GuideExample.astro';
+import sectionLinks from '../data/guideSectionLinks.json';
 import PhotoDetail from './PhotoDetail.astro';
 import GuideLotExample from './GuideLotExample.astro';
 import {getGuidePhotoRetouch} from '../data/guidePhotoRetouch';
@@ -25,6 +27,7 @@ const inspectionTopics: Record<string,string> = {
   'sources': 'Sources',
 };
 
+const resources = (sectionLinks as Record<string,Record<string,{href:string;label:string}>>)[slug];
 const [answer, ...chapters] = sections;
 const isEndMatter = (id:string) => id === 'frequently-asked-questions' || id === 'sources';
 const chapterNumber = (index:number) => String(index+1).padStart(2,'0');
@@ -48,9 +51,11 @@ const chapterNumber = (index:number) => String(index+1).padStart(2,'0');
     {answer.aliases.map(alias => <span id={alias} class="review-guide-anchor" aria-hidden="true"></span>)}
     <Fragment set:html={answer.headingHtml} />
     <Fragment set:html={answer.bodyHtml} />
+    <GuideExample slug={slug} chapter={-1} />
   </section>
 </div>
 {chapters.map((section, index) => {
+  const resource = resources?.[section.heading];
   const topic = inspectionGuide ? inspectionTopics[section.id] : undefined;
   return <section class="reader-chapter" data-chapter={section.id} aria-labelledby={section.id}>
     {section.aliases.map(alias => <span id={alias} class="review-guide-anchor" aria-hidden="true"></span>)}
@@ -73,14 +78,21 @@ const chapterNumber = (index:number) => String(index+1).padStart(2,'0');
               <circle cx="14" cy="14" r="6.5"/><path d="M11 14h6m-3-3v6m5 2 5 5"/>
             </svg>
           </button>
-          <figcaption><strong>{photo.title}</strong>{photo.text}</figcaption>
+          <figcaption><strong>{photo.title}</strong>{photo.text}
+            {slug === 'washing-machine-motor-capacitor-selection' && index === 1 &&
+              <a class="context-link" style="display:block;margin-block-start:0.65em" href="/products/washing-machine-capacitors/#sample-ratings">Washing machine capacitor samples</a>}
+          </figcaption>
         </figure>;
       })}
       {topic === 'Failed lots' && <GuideLotExample type="inspection" />}
       {slug === 'motor-capacitor-order-shipment-checklist' && section.id === 'what-can-ship-when-the-order-is-split' &&
         <GuideLotExample type="shipment" />}
     </div>
-    <div class="reader-copy" set:html={section.bodyHtml}/>
+    <div class="reader-copy">
+      <Fragment set:html={section.bodyHtml} />
+      <GuideExample slug={slug} chapter={index} />
+      {resource && <a class="context-link chapter-product-link" href={resource.href}>{resource.label}</a>}
+    </div>
   </section>;
 })}
 <script>

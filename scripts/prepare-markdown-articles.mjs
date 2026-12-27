@@ -26,7 +26,11 @@ for(const source of sources.values()){
     sections.push({heading,paragraphs});
   }
   if(!title||!answer||!sections.length)throw new Error('Incomplete Markdown: '+path);
-  entries[source.slug]={path,title,answer,sections,sourcePath:source.sourcePath,sourceSha256:createHash('sha256').update(raw).digest('hex')};
+  // Use the same documents as the published Markdown, including PDF page anchors.
+  const cited=$('h2').filter((_,h)=>$(h).text().trim()==='Sources').nextUntil('h2').find('a[href]');
+  const citations=[...new Set(cited.add($('a[href^="https://"],a[href^="http://"]'))
+    .toArray().map(node=>$(node).attr('href')).filter(url=>/^https?:|^\//.test(url)))];
+  entries[source.slug]={path,title,answer,sections,citations,sourcePath:source.sourcePath,sourceSha256:createHash('sha256').update(raw).digest('hex')};
 }
 await writeFile('src/data/markdownArticles.generated.json',JSON.stringify(entries,null,2)+'\n');
 console.log(JSON.stringify({markdownArticles:Object.keys(entries).length}));
