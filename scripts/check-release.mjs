@@ -84,7 +84,12 @@ for(const url of urls){
 }
 const reachable=new Set(['/']),queue=['/'];while(queue.length)for(const p of edges.get(queue.shift())||[])if(!reachable.has(p)){reachable.add(p);queue.push(p);}
 for(const p of pages)if(!reachable.has(p.path)&&!['/privacy-policy/','/terms/'].includes(p.path))warnings.push(`${p.path}: only shared navigation/footer discovery`);
-for(const path of assets)if(!path.includes('/api/')){const r=await get(path);if(/<title>.*(?:Not Found|not found)/.test(r.html))errors.push(`${path}: soft 404`);}
+// The locale dictionary in a successful HTML response also contains 404 messages.
+for(const path of assets)if(!path.includes('/api/')){
+  const r=await get(path);
+  const title=decode(r.html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1]||'');
+  if(/\bnot found\b|\b404\b|página no encontrada|الصفحة غير موجودة/i.test(title))errors.push(`${path}: soft 404`);
+}
 for(const path of ['/thank-you/','/typography-preview/']){if(!noindex(await get(path)))errors.push(`${path}: utility missing noindex`);if(urls.includes(origin+path))errors.push(`${path}: utility in sitemap`);}
 const quoteAlias=await request('/request-a-quote/');
 if(quoteAlias.status!==301||new URL(quoteAlias.headers.location||'/',base).pathname!=='/contact/')errors.push('/request-a-quote/: invalid canonical redirect');
