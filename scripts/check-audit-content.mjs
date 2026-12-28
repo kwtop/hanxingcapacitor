@@ -55,6 +55,10 @@ for (const route of pages) {
       if (record?.hidePublisherByline && publisher.length) errors.push(route + ': unexpected visible publisher');
       if (!record?.hidePublisherByline && publisher.text().trim() !== 'Hangzhou Zebang Refrigeration Equipment Co., Ltd.') errors.push(route + ': missing visible publisher');
     }
+    const byline = $('.guide-editorial-meta');
+    const firstDate = byline.find('time:not([data-updated])');
+    if (article.datePublished !== record?.publishedAt || firstDate.attr('datetime') !== record?.publishedAt || firstDate.length !== Number(Boolean(record?.publishedAt))) errors.push(route + ': first publication date differs from editorial record');
+    if (record?.author && !byline.text().includes(record.author.name)) errors.push(route + ': author missing from byline');
     const missing = [];
     if (!article.datePublished) missing.push('Verified historical publication date');
     if (!article.author) missing.push('Confirmed editorial author/reviewer record');

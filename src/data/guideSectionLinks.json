@@ -39,6 +39,14 @@
     "Will the cylindrical body or a compact case clear the washer?": {
       "href": "/products/washing-machine-capacitors/#sample-photographs",
       "label": "CBB60A cases and mounting ears"
+    },
+    "Which washer part can the supplier quote?": {
+      "href": "/products/washing-machine-capacitors/#washer-cbb60a-28-14",
+      "label": "Four-wire CBB60A sample · 28 + 14 µF, 250 VAC"
+    },
+    "What should pass before you release the first batch?": {
+      "href": "/products/washing-machine-capacitors/#washer-cbb60a-28",
+      "label": "Two-wire CBB60A sample · 28 µF, 250 VAC"
     }
   },
   "washing-machine-motor-capacitor-selection": {
@@ -49,14 +57,14 @@
   },
   "fan-blower-capacitor-harness-fit-and-bulk-approval": {
     "What must match at the blade and connector?": {
-      "href": "/products/cbb61-fan-capacitor/#sample-configurations",
-      "label": "CBB61 blade terminals and lead wires"
+      "href": "/products/cbb61-fan-capacitor/#label-p018-5",
+      "label": "CBB61 blade terminals on the 5 µF, 450 VAC sample"
     }
   },
   "motor-capacitor-life-class-and-reliability-specification": {
     "Which temperature and humidity conditions belong on the specification?": {
-      "href": "/products/cbb65-air-conditioner-capacitor/#model-documents",
-      "label": "CBB65 temperature ratings by model"
+      "href": "/products/cbb65-air-conditioner-capacitor/#label-p029-20",
+      "label": "CBB65 sample P029 · 20 µF, 450 VAC"
     }
   },
   "motor-capacitor-terminals-wire-leads-and-connector-compatibility": {
@@ -91,6 +99,10 @@
     "Where should a distributor buy motor capacitors for resale?": {
       "href": "/resources/wholesale-motor-capacitors-resale-private-label/",
       "label": "Stock planning for resale and private labels"
+    },
+    "What must be the same on both quotations?": {
+      "href": "/products/cbb60-motor-run-capacitor/#label-p003-25",
+      "label": "CBB60 sample P003 with a mounting stud"
     }
   },
   "motor-capacitor-manufacturers-china": {
@@ -109,6 +121,10 @@
     "Choose the construction and temperature for the installed motor": {
       "href": "/resources/motor-capacitor-life-class-and-reliability-specification/",
       "label": "Motor capacitor life classes"
+    },
+    "Read the 25 µF and 35 µF labels separately": {
+      "href": "/products/cbb60-motor-run-capacitor/#label-cbb60-35",
+      "label": "CBB60 with wire leads · 35 µF, 450 VAC"
     }
   },
   "cbb60-water-pump-capacitor-selection": {
@@ -121,12 +137,20 @@
     "What does a CBB65 metal can capacitor tell you about its construction?": {
       "href": "/resources/motor-capacitor-life-class-and-reliability-specification/",
       "label": "Motor capacitor life classes"
+    },
+    "What does a CBB65 capacitor 40/85/21 marking specify?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#label-p029-20",
+      "label": "CBB65 sample P029 · 20 µF, 450 VAC"
     }
   },
   "ceiling-fan-capacitor-harness-fit-and-bulk-orders": {
     "What should your fixture reproduce inside the switch housing?": {
       "href": "/resources/ceiling-fan-capacitor-sections-and-harnesses/",
       "label": "Ceiling fan speeds and wiring harnesses"
+    },
+    "Which part are you asking a ceiling fan capacitor manufacturer to quote?": {
+      "href": "/products/cbb61-fan-capacitor/#label-p018-4p5",
+      "label": "CBB61 sample with blade terminals · 4.5 µF, 450 VAC"
     }
   },
   "ceiling-fan-capacitor-sections-and-harnesses": {
@@ -155,14 +179,22 @@
   },
   "dual-run-capacitor-bulk-approval-testing": {
     "Which capacitance pair and drawing belong on the quote?": {
-      "href": "/products/cbb65-air-conditioner-capacitor/#dual-run-specifications",
-      "label": "CBB65 dual-run capacitance and voltage ranges"
+      "href": "/products/cbb65-air-conditioner-capacitor/#label-p034-50plus5",
+      "label": "P034 dual-run sample · 50 + 5 µF, 450 VAC"
     }
   },
   "air-conditioner-capacitor-bulk-stock-and-incoming-inspection": {
     "Which outdoor-unit builds can share a stock line?": {
       "href": "/products/cbb65-air-conditioner-capacitor/#sample-configurations",
       "label": "Compare the P029 and P034 capacitor labels"
+    },
+    "What has to fit between the strap and the control cover?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#label-p034-50plus5",
+      "label": "P034 dual-run sample · 50 + 5 µF, 450 VAC"
+    },
+    "Which temperature should you measure with the cover closed?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#label-p029-20",
+      "label": "CBB65 sample P029 · 20 µF, 450 VAC"
     }
   },
   "water-pump-capacitor-fit-sample-and-wholesale-approval": {
@@ -181,6 +213,48 @@
     "What does the restart log reveal?": {
       "href": "/products/cd60-start-capacitor/#model-documents",
       "label": "Request starting limits for a CD60 model"
+    }
+  },
+  "cbb65-capacitor-specifications-bulk-order": {
+    "Which photographed rating belongs to the metal can?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#label-p034-50plus5",
+      "label": "P034 dual-run sample · 50 + 5 µF, 450 VAC"
+    }
+  },
+  "cbb60-capacitor-dimensions-chart": {
+    "Which CBB60 case does the chart describe?": {
+      "href": "/products/cbb60-motor-run-capacitor/#model-documents",
+      "label": "Request a dimensioned CBB60 drawing for your mounting bracket"
+    }
+  },
+  "cbb61-wire-leads-blade-terminals": {
+    "Where does the fan harness need to disconnect?": {
+      "href": "/products/cbb61-fan-capacitor/#label-p018-6",
+      "label": "CBB61 with blade terminals · 6 µF, 450 VAC"
+    }
+  },
+  "capacitance-voltage-guide": {
+    "Which two terminal pairs have to agree on a dual run part?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#label-p034-50plus5",
+      "label": "P034 dual-run sample · 50 + 5 µF, 450 VAC"
+    }
+  },
+  "motor-run-capacitor-specifications-oem-approval": {
+    "Which voltage, frequency and tolerance should you specify?": {
+      "href": "/products/cbb65-air-conditioner-capacitor/#label-p029-20",
+      "label": "CBB65 sample P029 · 20 µF, 450 VAC"
+    }
+  },
+  "industrial-motor-start-capacitor-bulk-approval-storage": {
+    "What goes on a motor start capacitor bulk purchase line?": {
+      "href": "/products/cd60-start-capacitor/#label-p038-500",
+      "label": "CD60 sample P038 at 500 µF and 300 VAC"
+    }
+  },
+  "oem-motor-capacitor-specification": {
+    "Set the rating at the capacitor's working position": {
+      "href": "/products/cbb61-fan-capacitor/#label-p018-5",
+      "label": "CBB61 blade terminals on the 5 µF, 450 VAC sample"
     }
   }
 }

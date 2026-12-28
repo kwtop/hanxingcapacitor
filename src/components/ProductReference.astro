@@ -54,7 +54,7 @@ const documents = [
       <nav class="pdr-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/products/">Products</a><span>/</span><span aria-current="page">{code}</span></nav>
       <div class="pdr-hero-copy">
         <h1 id="pdr-title">{code} <br />{code === 'CBB65' ? 'single & dual-run capacitors' : product.title.slice(code.length).trim()}</h1>
-        {useEditorial && <p class="pdr-hero-summary">{product.tagline}</p>}
+        {useEditorial && <p class="pdr-hero-summary">{code === 'CBB61' ? 'CBB61 run capacitors for fans, blowers and appliances come with wire leads or blade terminals. The blade-terminal samples shown here are rated 4.5, 5 and 6 µF at 450 VAC.' : product.tagline}</p>}
         <dl class="pdr-key-facts">
           <div class="pdr-duty-fact"><dt>Duty</dt><dd>{product.function}<small>{content.dutyContext}</small></dd></div>
           {code === 'CBB65' ? <>

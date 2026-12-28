@@ -76,7 +76,8 @@ const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceK
           {readerGuide && <div class="guide-editorial-meta">
             {guide.author && <p><span>By</span> {guide.author.url ? <a href={guide.author.url}>{guide.author.name}</a> : guide.author.name}{guide.author.jobTitle && <span class="guide-author-role">{guide.author.jobTitle}</span>}</p>}
             {showPublisherByline && <p><span>Published by</span> <a href="/about/#supplier-records">{PUBLIC_COMPANY_NAME}</a></p>}
-            {modifiedAt && <p><span>Updated</span> <time datetime={modifiedAt}>{modifiedAt.slice(0, 10)}</time></p>}
+            {guide.publishedAt && <p><span>First published</span> <time datetime={guide.publishedAt} dir="ltr">{guide.publishedAt}</time></p>}
+            {modifiedAt && <p><span>Updated</span> <time data-updated datetime={modifiedAt} dir="ltr">{modifiedAt.slice(0, 10)}</time></p>}
           </div>}
         </div>
         <GuideCover slug={guide.slug} class="resource-article-cover" sizes={inspectionGuide ? '(max-width: 760px) 100vw, 68vw' : readerGuide ? '(max-width: 650px) calc(100vw - 48px), (max-width: 900px) 600px, (max-width: 1360px) 48vw, 620px' : '(max-width: 800px) calc(100vw - 40px), (max-width: 1280px) 48vw, 620px'} eager />
@@ -87,7 +88,8 @@ const referenceLinks = guide.sources.filter(source => !linkedSources.has(sourceK
         {!readerGuide && (guide.author || showPublisherByline || modifiedAt) && <div class="guide-editorial-meta">
           {guide.author && <p><span>By</span> {guide.author.url ? <a href={guide.author.url}>{guide.author.name}</a> : guide.author.name}{guide.author.jobTitle && <span class="guide-author-role">{guide.author.jobTitle}</span>}</p>}
           {showPublisherByline && <p><span>Published by</span> <a href="/about/#supplier-records">{PUBLIC_COMPANY_NAME}</a></p>}
-          {modifiedAt && <p><span>Updated</span> <time datetime={modifiedAt}>{modifiedAt.slice(0, 10)}</time></p>}
+          {guide.publishedAt && <p><span>First published</span> <time datetime={guide.publishedAt} dir="ltr">{guide.publishedAt}</time></p>}
+          {modifiedAt && <p><span>Updated</span> <time data-updated datetime={modifiedAt} dir="ltr">{modifiedAt.slice(0, 10)}</time></p>}
         </div>}
         {isMarkdownArticle ? <MarkdownGuideContent slug={guide.slug} legacySections={layout.sections} series={defaultSeries} inspectionGuide={inspectionGuide}/> : <><p class="article-overview">{guide.answer}</p><ReviewGuideContent slug={guide.slug} sections={layout.sections} /></>}
         {workshopStory && <WorkshopPhotoStory id="guide-workshop-photos" eyebrow={workshopStory.eyebrow} title={workshopStory.title} intro="See how individual packing and loading fit into the dispatch process." photos={workshopStory.photos.slice(0,3)} compact />}

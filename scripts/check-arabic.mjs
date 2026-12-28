@@ -30,8 +30,10 @@ for(const path of paths){
   // against its own record and keep every technical numeral in the parity test.
   const dates=$('.guide-editorial-meta time'),revision=revisions.pageModifiedAt[path]||revisions.modifiedAt;
   if(dates.length!==source('.guide-editorial-meta time').length)fail('Missing translated update date');
-  dates.each((_,el)=>{
-    if($(el).attr('datetime')!==revision||$(el).text().trim()!==revision.slice(0,10))fail('Incorrect Arabic revision date');
+  dates.each((i,el)=>{
+    const original=source('.guide-editorial-meta time').eq(i);
+    const expectedDate=original.is('[data-updated]') ? revision : original.attr('datetime');
+    if($(el).attr('datetime')!==expectedDate||$(el).text().trim()!==expectedDate.slice(0,10))fail('Incorrect Arabic revision date');
   });
   const expected=numbers(text(source)),actual=numbers(text($));
   for(const number of new Set([...Object.keys(expected),...Object.keys(actual)]))if(expected[number]!==actual[number])fail(`Numeric parity ${number}: ${expected[number]||0} / ${actual[number]||0}`);

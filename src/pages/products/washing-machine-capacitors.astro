@@ -55,7 +55,7 @@ const galleryPhotos = [
 ].map(photo => ({ ...photo, ...getImageDelivery(photo.src) }));
 ---
 
-<BaseLayout title="CBB60A Washing Machine Capacitors 28 µF & 28 + 14 µF | HAN XING" description="See CBB60A washing machine capacitor samples marked 28 µF and 28 + 14 µF at 250 VAC. Send your appliance model and original part details for a quote.">
+<BaseLayout title="CBB60A Washing Machine Capacitors | 28 or 28+14 µF | HAN XING" description="Compare a 2-wire 28 µF CBB60A washing machine capacitor with a 4-wire 28 + 14 µF model at 250 VAC. Send the washer model and original label for a quote.">
   <article class="pdr-reference washer-product" data-series={model}>
     <div class="pdr-wrap">
       <section class="pdr-hero" aria-labelledby="washer-title">
@@ -74,7 +74,7 @@ const galleryPhotos = [
           <div class="pdr-hero-actions">
             <a class="pdr-button" href={quote}>Request a quote</a>
             <a class="spec-jump" href="#specifications">Technical specifications</a>
-          <a class="spec-jump" href="#sample-ratings">Compare sample ratings</a>
+            <a class="spec-jump" href="#sample-ratings">Compare sample ratings</a>
           </div>
         </div>
         <ProductReferenceGallery client:load photos={galleryPhotos} code={model} display={{ ...washingMachineProduct.hero, src: displayImageUrl(washingMachineProduct.hero.src), inquiryHref: quote }} />

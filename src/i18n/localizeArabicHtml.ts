@@ -51,7 +51,7 @@ export function localizeArabicHtml(html:string,sourcePath:string){
   }
   walk($.root()[0]);
   const revised = (metadata.pageModifiedAt as Record<string,string>)[sourcePath] || metadata.modifiedAt;
-  if (revised) $('.guide-editorial-meta time').attr('datetime',revised).text(revised.slice(0,10));
+  if (revised) $('.guide-editorial-meta time[data-updated]').attr('datetime',revised).text(revised.slice(0,10));
   // A translated rich block can intentionally retain a literal model marking;
   // still resolve any standalone UI labels left inside its inline elements.
   $('body').find('*').contents().each((_,node)=>{if(node.type==='text'&&!['script','style'].includes(node.parent&&'name'in node.parent?node.parent.name:''))node.data=arabicText(node.data);});
@@ -103,7 +103,7 @@ export function localizeArabicHtml(html:string,sourcePath:string){
   });
   // Technical markings keep their original units and reading direction. Never
   // mirror photographs, terminal diagrams, product markings or brand artwork.
-  const numeric=String.raw`[+±−-]?\d+(?:[.,]\d+)*(?:\s*[+±/×–−-]\s*\d+(?:[.,]\d+)*)*(?:\s*(?:µF|μF|uF|mfd|VAC|VDC|AC|Hz|mm|cm|MΩ|Ω|°C|%))?`;
+  const numeric=String.raw`(?:[Ø⌀]\s*)?[+±−-]?\d+(?:[.,]\d+)*(?:\s*[+±/×–−-]\s*\d+(?:[.,]\d+)*)*(?:\s*(?:µF|μF|uF|mfd|VAC|VDC|AC|Hz|mm|cm|MΩ|Ω|°C|%))?`;
   const technical=new RegExp(String.raw`\b[A-Z][A-Z0-9.-]*\d[A-Z0-9.-]*\b|\b(?:FAN|HERM|COMMON|CQC|OEM|HVAC)\b|${numeric}`,'g');
   $('body').find('*').contents().each((_,node)=>{
     if(node.type!=='text'||!node.parent||!('name'in node.parent)||['script','style','option','textarea','code','pre','bdi'].includes(node.parent.name))return;
@@ -118,7 +118,7 @@ export function localizeArabicHtml(html:string,sourcePath:string){
   });
   $('input[type="email"],input[type="tel"]').attr('dir','ltr');$('input[type="text"],input[type="search"],textarea').attr('dir','auto');
   $('link[rel="preload"][as="font"]').remove();
-  $('head').append('<link rel="stylesheet" href="/fonts/arabic/noto-sans-arabic.css"><link rel="preload" href="/fonts/arabic/noto-sans-arabic-1.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/styles/arabic.css">');
+  $('head').append('<link rel="stylesheet" href="/fonts/arabic/noto-sans-arabic.css?v=6"><link rel="preload" href="/fonts/arabic/v6/noto-sans-arabic-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/styles/arabic.css">');
   $('head').append(`<script id="hx-locale-messages" type="application/json">${JSON.stringify(runtime).replace(/</g,'\\u003c')}</script>`);
   return $.html();
 }

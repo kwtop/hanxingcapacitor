@@ -32,7 +32,8 @@ for(const path of dates.keys()){
   });
   const data={locale,article,entries,bodyLinks,alternates,canonical:$('link[rel=canonical]').attr('href'),lang:$('html').attr('lang'),
     h1:$('h1').length,title:$('title').text().trim(),meta:$('meta[name=description]').attr('content'),
-    ids:new Set($('[id]').toArray().map(n=>$(n).attr('id'))),visible:$('.guide-editorial-meta time').first().text().trim(),
+    ids:new Set($('[id]').toArray().map(n=>$(n).attr('id'))),visible:$('.guide-editorial-meta time[data-updated]').text().trim(),
+    published:$('.guide-editorial-meta time:not([data-updated])').text().trim(),
     anchorCount:$('.chapter-product-link').length,css:$('style').text().length,
     indexable:!$('meta[name=robots]').attr('content')?.includes('noindex')};
   data.missingAlt=$('img:not([alt]),.sample-photo-open img[alt=""]').length;
@@ -59,6 +60,9 @@ test('Public HTML, dates and metadata agree across all three languages',()=>{
       for(const l of [...variants,'x-default'])assert.equal(row.alternates[l],origin+(l==='es'||l==='ar'?'/'+l:'')+base,path);
       if(row.article){
         assert.equal(row.visible,row.article.dateModified.slice(0,10),path);
+        assert.equal(row.published,row.article.datePublished?.slice(0,10)??'',path);
+        assert.equal(row.published,rows[0].published,path);
+        assert.ok(row.article.author?.name,path);
         assert.equal(row.visible,dates.get(path).slice(0,10),path);
         assert.equal(row.anchorCount,rows[0].anchorCount,path);
         assert.ok(row.bodyLinks.length, path+' lacks an in-text product link');
@@ -76,6 +80,13 @@ test('All guide-to-product paths preserve locale and land on a real target',()=>
       for(const id of ['label-p003-25','label-p029-20','label-p034-50plus5','label-p038-500','washer-cbb60a-28','washer-cbb60a-28-14'])assert.ok(anchors.has('#'+id),path+' → '+id);
     }
     if(!row.article)continue;
+    assert.ok(row.article.citation?.length,path+' needs documented sources');
+    for (const source of row.article.citation) {
+      const {origin:host,pathname,hash}=new URL(source);
+      if(host===origin && /^#(?:label-|washer-cbb60a-)/.test(hash)) {
+        assert.ok(row.entries.some(([p,h])=>p===pathname && h===hash),path+' missing sample link '+source);
+      }
+    }
     assert.ok(row.entries.length, path+' needs an appropriate product reference');
     for(const [to,hash] of row.entries){
       assert.equal(language(to),row.locale,path+' → '+to);
@@ -85,6 +96,21 @@ test('All guide-to-product paths preserve locale and land on a real target',()=>
     }
   }
   for(const path of pages.keys())if(product(path))assert.ok(linked.has(path),path);
+});
+
+test('Product detail preloads match the displayed gallery and both section links resolve',()=>{
+  for(const [path,row] of pages) {
+    if(!product(path))continue;
+    const $=load(fs.readFileSync(root+path+'index.html','utf8'));
+    const hero=$('.pg-main img').first(), preload=$('link[rel=preload][as=image]');
+    assert.equal(preload.length,1,path);
+    assert.ok(hero.attr('srcset') && hero.attr('sizes'),path);
+    assert.equal(preload.attr('imagesrcset'),hero.attr('srcset'),path);
+    assert.equal(preload.attr('imagesizes'),hero.attr('sizes'),path);
+    const jumps=$('.pdr-hero-actions a.spec-jump').toArray().map(n=>$(n).attr('href'));
+    assert.deepEqual(jumps,['#specifications',path.includes('washing-machine')?'#sample-ratings':'#sample-configurations'],path);
+    for(const href of jumps)assert.ok(row.ids.has(href.slice(1)),path+href);
+  }
 });
 
 test('Image sitemap contains product and workshop photos delivered as WebP',()=>{
@@ -101,6 +127,12 @@ test('Image sitemap contains product and workshop photos delivered as WebP',()=>
   }
   for(const route of ['interaction-preview','previews/buyer-guide-v4','previews/satechi-home'])assert.ok(!fs.existsSync(root+'/'+route+'/index.html'));
   assert.ok(fs.existsSync(root+'/404.html'));
+});
+
+test('Arabic diameter symbols and dimensions stay in the same left-to-right group',()=>{
+  const $=load(fs.readFileSync(root+'/ar/resources/cbb60-capacitor-dimensions-chart/index.html','utf8'));
+  const measurements=$('.resource-article-heading bdi[dir=ltr]').toArray().map(el=>$(el).text());
+  assert.ok(measurements.some(text=>/^Ø45\s*×\s*90\s*mm$/.test(text)));
 });
 
 test('P018 guide rows and washer quotation forms lead to the matching sample series',()=>{

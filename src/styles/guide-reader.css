@@ -378,11 +378,13 @@ body.sunday-site.sunday-inner #main .resource-article.reader-guide {
 }
 
 /* Keep the site-wide title scale, allowing for Arabic letterforms and narrow screens. */
-html[lang="ar"] body.sunday-site:not(#hx):not(#hx2) #main .reader-guide h1 {
+html[lang="ar"] body.sunday-inner #main .reader-guide h1 {
+  --section-leading: 1.4;
   line-height: 1.4 !important;
   max-width: 12em;
 }
 @media (max-width: 520px) {
+  html[lang="ar"] .reader-guide h1 { --section-title: clamp(30px, 8.8vw, 38px); }
   body.sunday-site:not(#hx):not(#hx2) #main .reader-guide h1 {
     font-size: clamp(30px, 8.8vw, 38px) !important;
   }

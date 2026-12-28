@@ -1,4 +1,5 @@
 import {localizeTree} from '../i18n/react';
+import {productHeroSizes} from '../data/productHeroSizes';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { ReferenceGalleryPhoto } from '../data/productReference';
 import ImageWithFeedback from './ImageWithFeedback';
@@ -15,11 +16,6 @@ function frameStyle(framing: ReferenceGalleryPhoto['framing']): CSSProperties | 
     '--pg-frame-scale': framing.scale,
     '--pg-frame-origin': framing.origin,
   } as CSSProperties;
-}
-
-function galleryImageSizes(scale: number) {
-  const width = (value: number) => Math.round(value * scale);
-  return `(max-width: 800px) calc(${width(100)}vw - ${width(48)}px), (max-width: 1199px) ${width(54)}vw, (max-width: 1420px) ${width(58)}vw, ${width(800)}px`;
 }
 
 export default function ProductReferenceGallery({ photos: originals, code, display }: { photos: GalleryPhoto[]; code: string; display?: GalleryDisplay }) {
@@ -77,7 +73,7 @@ export default function ProductReferenceGallery({ photos: originals, code, displ
       >
         <ImageWithFeedback key={photo.src} src={photo.src} alt={photo.alt}
           width={photo.width ?? 2000} height={photo.height ?? 2000}
-          sizes={galleryImageSizes(photo.framing?.scale ?? 1)}
+          sizes={productHeroSizes(photo.framing?.scale)}
           fetchPriority={active === 0 ? 'high' : 'auto'} retryable={false} />
       </button>
       <button className="pg-step pg-previous" type="button" onClick={() => step(-1)} aria-label={display ? 'Previous product view' : 'Previous sample photograph'}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6" /></svg></button>

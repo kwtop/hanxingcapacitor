@@ -5,6 +5,7 @@ import { displayImageUrl } from '../data/imageDelivery';
 import { aboutHeroFilm } from '../data/aboutHeroFilm';
 import { contentModifiedAt } from '../data/contentRevisions';
 import markdownArticles from '../data/markdownArticles.generated.json';
+import guideSectionLinks from '../data/guideSectionLinks.json';
 import { buyerGuides, guides, guideHref } from '../data/guides';
 import { buyerQuestions } from '../data/buyerQuestions';
 import oemPhotography from '../data/oemPhotography.generated.json';
@@ -80,15 +81,19 @@ export function pageSeo(path: string, title: string, description: string, canoni
       url: canonical, image: absolute(image) };
   }
   if (guide) {
+    const sources = (markdownArticles as Record<string,{citations:string[]}>)[guide.slug]?.citations ?? guide.sources.map(source => source.href);
+    const sectionLinks = guideSectionLinks[guide.slug as keyof typeof guideSectionLinks] ?? {};
+    const sampleLabels = Object.values(sectionLinks).map(link => link.href).filter(href => /#(?:label-|washer-cbb60a-)/.test(href));
     graph.push({ '@type': 'TechArticle', '@id': canonical + '#article', headline: guide.title,
       description: guide.summary, abstract: guide.answer, url: canonical, inLanguage: 'en',
       publisher: { '@id': organizationId }, mainEntityOfPage: { '@id': canonical + '#webpage' },
       ...(guide.publishedAt ? { datePublished: guide.publishedAt } : {}),
       ...(guide.author ? { author: { '@type': guide.author.type, name: guide.author.name,
+        ...(guide.author.type === 'Organization' && guide.author.name === PUBLIC_COMPANY_NAME ? { '@id': organizationId } : {}),
         ...(guide.author.jobTitle ? { jobTitle: guide.author.jobTitle } : {}),
-        ...(guide.author.url ? { url: absolute(guide.author.url) } : {}) } } : {}),
+        ...(guide.author.url && guide.author.type !== 'Organization' ? { url: absolute(guide.author.url) } : {}) } } : {}),
       ...(contentModifiedAt[path] ? { dateModified: contentModifiedAt[path] } : {}),
-      citation: ((markdownArticles as Record<string,{citations:string[]}>)[guide.slug]?.citations ?? guide.sources.map(source => source.href)).map(absolute), image: absolute(image) });
+      citation: [...new Set([...sources, ...sampleLabels].map(absolute))], image: absolute(image) });
     graph[2].mainEntity = { '@id': canonical + '#article' };
   }
   if (path === '/faq/') {

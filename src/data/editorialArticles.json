@@ -40,7 +40,8 @@
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
       },
-      "alsoInBuyerGuide": true
+      "alsoInBuyerGuide": true,
+      "publishedAt": "2026-11-12"
     },
     "layout": {
       "sections": [
@@ -152,7 +153,12 @@
         }
       ],
       "buyerGuideOrder": 3,
-      "buyerCardTitle": "CBB60 dimensions and stud mounting"
+      "buyerCardTitle": "CBB60 dimensions and stud mounting",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -407,7 +413,8 @@
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
       },
-      "alsoInBuyerGuide": true
+      "alsoInBuyerGuide": true,
+      "publishedAt": "2026-11-12"
     },
     "layout": {
       "sections": [
@@ -514,7 +521,12 @@
         }
       ],
       "buyerGuideOrder": 4,
-      "buyerCardTitle": "CBB61 wire leads and terminals"
+      "buyerCardTitle": "CBB61 wire leads and terminals",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -902,7 +914,12 @@
       "alsoInBuyerGuide": true,
       "buyerGuideOrder": 26,
       "buyerCardTitle": "CBB65 temperature and installed clearance",
-      "publishedAt": "2026-11-01"
+      "publishedAt": "2026-11-01",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -1209,7 +1226,13 @@
         }
       ],
       "buyerGuideOrder": 6,
-      "buyerCardTitle": "CD60 replacement and bulk orders"
+      "buyerCardTitle": "CD60 replacement and bulk orders",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      },
+      "publishedAt": "2026-11-12"
     },
     "layout": {
       "sections": [
@@ -1842,7 +1865,8 @@
         "name": "Frank",
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
-      }
+      },
+      "publishedAt": "2026-11-12"
     },
     "layout": {
       "sections": [
@@ -1999,7 +2023,8 @@
         "name": "Frank",
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
-      }
+      },
+      "publishedAt": "2026-11-12"
     },
     "layout": {
       "sections": [
@@ -2141,7 +2166,8 @@
         "name": "Frank",
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
-      }
+      },
+      "publishedAt": "2026-11-12"
     },
     "layout": {
       "sections": [
@@ -2943,7 +2969,8 @@
             "Keep the original nominal µF, required VAC, duty and connection assignment with the approved replacement. On a dual-run HVAC part, retain both section values. Record the equipment model and any diagnosed switching or wiring fault alongside the replacement reference so future orders do not repeat an incorrect substitution."
           ]
         }
-      ]
+      ],
+      "publishedAt": "2026-11-12"
     },
     "layout": {
       "sections": [
@@ -3103,7 +3130,13 @@
         }
       ],
       "buyerGuideOrder": 1,
-      "buyerCardTitle": "Inspection and factory audit"
+      "buyerCardTitle": "Inspection and factory audit",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      },
+      "publishedAt": "2026-11-12"
     },
     "layout": {
       "sections": [
@@ -3367,7 +3400,12 @@
         }
       ],
       "buyerGuideOrder": 8,
-      "buyerCardTitle": "Private-label capacitors and packaging"
+      "buyerCardTitle": "Private-label capacitors and packaging",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -3651,7 +3689,12 @@
       ],
       "buyerGuideOrder": 2,
       "buyerCardTitle": "Order and shipment checklist",
-      "buyerGuideOnly": true
+      "buyerGuideOnly": true,
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -3899,7 +3942,13 @@
       ],
       "alsoInBuyerGuide": true,
       "buyerGuideOrder": 27,
-      "buyerCardTitle": "Inspection reports and lot release"
+      "buyerCardTitle": "Inspection reports and lot release",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      },
+      "publishedAt": "2026-11-12"
     },
     "layout": {
       "sections": [
@@ -4205,7 +4254,8 @@
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
       },
-      "alsoInBuyerGuide": true
+      "alsoInBuyerGuide": true,
+      "publishedAt": "2026-11-19"
     },
     "layout": {
       "sections": [
@@ -4433,7 +4483,8 @@
             "If a supplier proposes a different connector, ask its engineer to mark that change on the drawing. Check the sample in the assembly before adding it to the approved parts list. For a required test or certificate, tell the supplier which model needs the document and where the equipment will be sold."
           ]
         }
-      ]
+      ],
+      "publishedAt": "2026-11-19"
     },
     "layout": {
       "sections": [
@@ -4617,7 +4668,8 @@
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
       },
-      "alsoInBuyerGuide": true
+      "alsoInBuyerGuide": true,
+      "publishedAt": "2026-11-19"
     },
     "layout": {
       "sections": [
@@ -4829,7 +4881,8 @@
         "name": "Frank",
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
-      }
+      },
+      "publishedAt": "2026-11-19"
     },
     "layout": {
       "sections": [
@@ -5042,7 +5095,8 @@
         "name": "Frank",
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
-      }
+      },
+      "publishedAt": "2026-11-30"
     },
     "layout": {
       "sections": [
@@ -5414,7 +5468,8 @@
         "name": "Frank",
         "jobTitle": "Application Engineer",
         "url": "/about/#frank"
-      }
+      },
+      "publishedAt": "2026-11-30"
     },
     "layout": {
       "sections": [
@@ -5654,7 +5709,13 @@
           "href": "https://www.hanxingcapacitor.com/contact/"
         }
       ],
-      "buyerGuideOnly": true
+      "buyerGuideOnly": true,
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      },
+      "publishedAt": "2026-11-30"
     },
     "layout": {
       "sections": [
@@ -6060,7 +6121,13 @@
           "href": "https://www.hanxingcapacitor.com/contact/"
         }
       ],
-      "buyerGuideOnly": true
+      "buyerGuideOnly": true,
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      },
+      "publishedAt": "2026-11-30"
     },
     "layout": {
       "sections": [
@@ -6415,7 +6482,12 @@
       "buyerGuideOrder": 12,
       "buyerGuideOnly": true,
       "buyerCardTitle": "AC capacitor replacement by model",
-      "publishedAt": "2026-12-05"
+      "publishedAt": "2026-12-05",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -6554,7 +6626,12 @@
       "buyerGuideOrder": 13,
       "buyerGuideOnly": true,
       "buyerCardTitle": "Refrigerated air dryer capacitor replacement",
-      "publishedAt": "2026-12-05"
+      "publishedAt": "2026-12-05",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -6695,7 +6772,12 @@
       "buyerGuideOrder": 11,
       "buyerCardTitle": "Ceiling fan capacitors and controls",
       "buyerGuideOnly": true,
-      "publishedAt": "2026-12-05"
+      "publishedAt": "2026-12-05",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -6841,7 +6923,12 @@
       "buyerGuideOrder": 14,
       "buyerGuideOnly": true,
       "buyerCardTitle": "Life class, endurance and warranty",
-      "publishedAt": "2026-12-05"
+      "publishedAt": "2026-12-05",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -6977,7 +7064,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 19,
       "buyerCardTitle": "Obsolete capacitor cross-reference and approval",
-      "publishedAt": "2026-12-06"
+      "publishedAt": "2026-12-06",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -7116,7 +7208,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 16,
       "buyerCardTitle": "Branded packaging and repeat orders",
-      "publishedAt": "2026-12-06"
+      "publishedAt": "2026-12-06",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -7241,7 +7338,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 17,
       "buyerCardTitle": "Start-capacitor bulk approval and storage",
-      "publishedAt": "2026-12-06"
+      "publishedAt": "2026-12-06",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -7372,7 +7474,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 18,
       "buyerCardTitle": "Washer capacitor fit and sample approval",
-      "publishedAt": "2026-12-06"
+      "publishedAt": "2026-12-06",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -7497,7 +7604,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 23,
       "buyerCardTitle": "Connector compatibility and lead design",
-      "publishedAt": "2026-12-07"
+      "publishedAt": "2026-12-07",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -7623,7 +7735,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 21,
       "buyerCardTitle": "Dual-run samples and lot approval",
-      "publishedAt": "2026-12-07"
+      "publishedAt": "2026-12-07",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -7750,7 +7867,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 20,
       "buyerCardTitle": "OEM specifications and feasibility",
-      "publishedAt": "2026-12-07"
+      "publishedAt": "2026-12-07",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -7878,7 +8000,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 22,
       "buyerCardTitle": "Pump capacitor fit and sample approval",
-      "publishedAt": "2026-12-07"
+      "publishedAt": "2026-12-07",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -8016,7 +8143,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 25,
       "buyerCardTitle": "Fan and blower sample approval",
-      "publishedAt": "2026-12-08"
+      "publishedAt": "2026-12-08",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -8160,7 +8292,12 @@
       "buyerGuideOnly": true,
       "buyerGuideOrder": 24,
       "buyerCardTitle": "Well pump control-box fit",
-      "publishedAt": "2026-12-08"
+      "publishedAt": "2026-12-08",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [
@@ -8335,7 +8472,12 @@
           "href": "https://www.hanxingcapacitor.com/terms/"
         }
       ],
-      "buyerCardTitle": "Motor run capacitor samples and bulk release"
+      "buyerCardTitle": "Motor run capacitor samples and bulk release",
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [],
@@ -8416,7 +8558,12 @@
           "label": "Hanxing: Quotation and order terms",
           "href": "https://www.hanxingcapacitor.com/terms/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [],
@@ -8501,7 +8648,12 @@
           "label": "Hanxing: Quotation and order terms",
           "href": "https://www.hanxingcapacitor.com/terms/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [],
@@ -8614,7 +8766,12 @@
           "label": "Hanxing: Motor capacitor inspection report checklist",
           "href": "https://www.hanxingcapacitor.com/resources/motor-capacitor-inspection-report-checklist/"
         }
-      ]
+      ],
+      "author": {
+        "type": "Organization",
+        "name": "Hangzhou Zebang Refrigeration Equipment Co., Ltd.",
+        "url": "/about/#supplier-records"
+      }
     },
     "layout": {
       "sections": [],

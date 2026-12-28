@@ -57,7 +57,7 @@ export function localizeHtml(html:string,sourcePath:string) {
   }
   walk($.root()[0]);
   const revised = (esMetadata.pageModifiedAt as Record<string,string>)[sourcePath] || esMetadata.modifiedAt;
-  if (revised) $('.guide-editorial-meta time').attr('datetime',revised).text(revised.slice(0,10));
+  if (revised) $('.guide-editorial-meta time[data-updated]').attr('datetime',revised).text(revised.slice(0,10));
   $('html').attr('lang','es');
   $('*').each((_,node)=>{
     const element=$(node);

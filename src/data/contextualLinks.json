@@ -103,6 +103,10 @@
     {
       "href": "/resources/well-irrigation-pump-capacitor-control-box/",
       "label": "Well pump control box capacitors"
+    },
+    {
+      "href": "/resources/motor-start-capacitor-duty-switching-qualification/",
+      "label": "CD60 starting limits and switch selection"
     }
   ],
   "/products/washing-machine-capacitors/": [

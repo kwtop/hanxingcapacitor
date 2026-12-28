@@ -46,7 +46,7 @@ for(const path of [...paths,'/thank-you/']){
  const originalDates=en('.guide-editorial-meta time'),localizedDates=es('.guide-editorial-meta time');
  if(originalDates.length!==localizedDates.length)errors.push(path+': translated update date missing');
  originalDates.each((i,element)=>{
-   const target=localizedDates.eq(i),date=revisions.pageModifiedAt[path]||revisions.modifiedAt;
+   const target=localizedDates.eq(i),date=en(element).is('[data-updated]') ? revisions.pageModifiedAt[path]||revisions.modifiedAt : en(element).attr('datetime');
    if(target.attr('datetime')!==date||target.text().trim()!==date.slice(0,10)) errors.push(path+': incorrect Spanish revision date');
    reviewed.add(element);
    if(target.length)reviewed.add(target[0]);

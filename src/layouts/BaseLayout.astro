@@ -55,14 +55,23 @@ const fullTitle = /\b(?:hanxing capacitor|han xing)\b/i.test(title) ? title : `$
 import {comparisonPhotography} from '../data/comparisonPhotography';
 import factoryExterior from '../data/factoryExterior.generated.json';
 import {interiorPhotography} from '../data/interiorPhotography';
+import {interiorScenes} from '../data/sourcePhotography';
+import {washingMachineProduct} from '../data/washingMachineCapacitors';
+import {getImageDelivery} from '../data/imageDelivery';
+import {productHeroSizes} from '../data/productHeroSizes';
 const heroes:Record<string,{src:string;srcset:string}>={
+  '/products/cbb60-motor-run-capacitor/':comparisonPhotography.CBB60,
   '/products/cbb61-fan-capacitor/':comparisonPhotography.CBB61,
+  '/products/cbb65-air-conditioner-capacitor/':comparisonPhotography.CBB65,
+  '/products/cd60-start-capacitor/':comparisonPhotography.CD60,
+  [washingMachineProduct.path]:getImageDelivery(washingMachineProduct.hero.src)!,
   '/factory/':factoryExterior,
+  '/factory/process-gallery/':interiorScenes['film-floor'],
   '/buying-guide/':interiorPhotography.packing,
 };
 const hero=heroes[Astro.url.pathname];
 const heroSizes:Record<string,string>={
-  '/products/cbb61-fan-capacitor/':'(max-width: 800px) calc(100vw - 48px), (max-width: 1199px) 54vw, (max-width: 1420px) 58vw, 800px',
+  '/factory/process-gallery/':'(max-width:800px) calc(100vw - 40px), (min-width:1360px) 660px, 50vw',
   '/factory/':'(max-width: 800px) calc(100vw - 48px), (min-width: 1360px) 700px, 54vw',
   '/buying-guide/':'(max-width: 600px) calc(100vw - 32px), (max-width: 1020px) 48vw, 46vw',
 };
@@ -78,7 +87,7 @@ const breadcrumbs = noindex || seo.schema['@graph'].some(node => node['@type'] =
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#ffffff" />
     <title>{fullTitle}</title>
-    {hero && <link rel="preload" as="image" href={hero.src} imagesrcset={hero.srcset} imagesizes={heroSizes[Astro.url.pathname]} fetchpriority="high" />}
+    {hero && <link rel="preload" as="image" href={hero.src} imagesrcset={hero.srcset} imagesizes={productDetail ? productHeroSizes() : heroSizes[Astro.url.pathname]} fetchpriority="high" />}
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {!noindex && alternates(Astro.url.pathname,Astro.site?.origin ?? Astro.url.origin).map(link=><link rel="alternate" hreflang={link.lang} href={link.href} />)}

@@ -82,7 +82,7 @@ export const products: Product[] = [
     shortName: 'Fan run', function: 'Run',
     seriesDescription: 'Fan capacitor',
     tagline: 'Rectangular motor run capacitors for fans, blowers and appliances, with wire leads or blade terminals to suit the motor harness.',
-    seoDescription: "Compare CBB61 fan capacitors with wire leads or blade terminals. See 4.5, 5 and 6 µF samples at 450 VAC and request a drawing for your fan motor.",
+    seoDescription: "Compare CBB61 fan capacitors with wire leads or blade terminals. See 4.5, 5 and 6 µF samples at 450 VAC and request a quote for your motor and connector.",
     intro: 'CBB61 is a rectangular film run capacitor for fans, blowers and small single-phase motors. It is also used in some air-conditioner and washing-machine motors. Connections include wire leads and blade terminals; compare their layout with the motor drawing.',
     image: '/images/real/cbb61-13.jpg', imageAlt: 'Three rectangular CBB61 samples with blade terminals.',
     catalogImage: '/images/generated/site/cbb61-main.webp', catalogImageAlt: 'Rectangular motor capacitor housing with blade terminals.', capacitance: '0.5–35 µF', voltage: '250–450 VAC',
